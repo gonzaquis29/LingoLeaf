@@ -46,3 +46,9 @@ AGENTS.md
 
 # superpowers brainstorming companion (mockups/session state, no need to version)
 .superpowers/
+
+# publicación en Cloudflare (se genera al construir)
+/.open-next/
+/.wrangler/
+/public/dict/
+.dev.vars

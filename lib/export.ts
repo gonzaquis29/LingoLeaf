@@ -23,19 +23,11 @@ export function downloadCsv(items: CsvRow[], filename = 'vocabulario.csv') {
   triggerDownload(new Blob([toCsv(items)], { type: 'text/csv;charset=utf-8;' }), filename)
 }
 
-// El .apkg se genera en el servidor (app/api/export/apkg/route.ts) — la librería
-// anki-apkg-export no es compatible con bundlers de navegador modernos, pero
-// funciona sin problemas en Node.
-export async function downloadApkg(
-  items: (Pick<VocabularyItem, 'word' | 'translation'> & { context?: string })[],
-  deckName = 'Lingoleaf'
-) {
-  const res = await fetch('/api/export/apkg', {
-    method: 'POST',
-    headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ deckName, items }),
-  })
-  if (!res.ok) throw new Error('No se pudo generar el mazo de Anki')
-  const blob = await res.blob()
-  triggerDownload(blob, `${deckName}.apkg`)
+// Archivo de texto que Anki importa directamente (Archivo → Importar). Se genera en el navegador.
+export function downloadAnki(items: (Pick<VocabularyItem, 'word' | 'translation'> & { context?: string })[], deckName = 'Lingoleaf') {
+  // Anki interpreta HTML: el texto del usuario entra escapado y sin tabuladores ni saltos.
+  const clean = (text: string) => text.replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/[\t\r\n]+/g, ' ')
+  const rows = items.map((v) => `${clean(v.word)}${v.context ? `<br><i>${clean(v.context)}</i>` : ''}\t${clean(v.translation)}`)
+  const header = ['#separator:tab', '#html:true', `#deck:${deckName}`]
+  triggerDownload(new Blob([[...header, ...rows].join('\n')], { type: 'text/plain;charset=utf-8;' }), `${deckName}.txt`)
 }

@@ -1,6 +1,5 @@
 import 'server-only'
-import { readFileSync, existsSync } from 'node:fs'
-import path from 'node:path'
+import { entries } from './store'
 import { toneMarks } from './pinyin'
 import { irregularLemmas, guessLemmas } from './french'
 import { FRENCH_COMMON, CHINESE_COMMON, GERMAN_COMMON, ENGLISH_COMMON } from './common'
@@ -14,15 +13,6 @@ export interface Gloss {
   translation: string
   pinyin?: string
   lemma?: string
-}
-
-const cache = new Map<string, unknown>()
-function load<T>(file: string): T | undefined {
-  if (!cache.has(file)) {
-    const full = path.join(process.cwd(), 'data', 'dict', file)
-    cache.set(file, existsSync(full) ? JSON.parse(readFileSync(full, 'utf8')) : undefined)
-  }
-  return cache.get(file) as T | undefined
 }
 
 export function hasDictionary(from: Language, to: Language): boolean {
@@ -43,13 +33,14 @@ function frEntryText(entries: FrEntry[]): string {
     .join(' · ')
 }
 
-function lookupFrench(word: string): Gloss | null {
+async function lookupFrench(word: string): Promise<Gloss | null> {
   const base = word.toLowerCase().replace(/’/g, "'")
   if (Object.hasOwn(FRENCH_COMMON, base)) return { translation: FRENCH_COMMON[base] }
-  const dict = load<Record<string, FrEntry[]>>('fr-es.json')
+  const forms = await entries<string[]>('fr-lemmas', [base])
+  const fromList = forms && Object.hasOwn(forms, base) ? forms[base] : []
+  const dict = await entries<FrEntry[]>('fr-es', [base, ...fromList, ...(irregularLemmas(base) ?? []), ...guessLemmas(base)])
   if (!dict) return null
 
-  const fromList = load<Record<string, string[]>>('fr-lemmas.json')?.[base] ?? []
   const lemmas = [...new Set([...(irregularLemmas(base) ?? []), ...fromList])]
   if (!lemmas.length && !dict[base]) lemmas.push(...guessLemmas(base).filter((l) => dict[l]).slice(0, 1))
 
@@ -68,14 +59,22 @@ function lookupFrench(word: string): Gloss | null {
 
 // Alemán e inglés: la forma tal cual y su forma base. Los compuestos alemanes que no están se
 // explican por sus dos partes.
-function lookupGermanic(word: string, lang: 'de' | 'en'): Gloss | null {
+async function lookupGermanic(word: string, lang: 'de' | 'en'): Promise<Gloss | null> {
   const base = word.toLowerCase().replace(/’/g, "'").replace(/'s$/, '')
   const common = lang === 'de' ? GERMAN_COMMON : ENGLISH_COMMON
   if (Object.hasOwn(common, base)) return { translation: common[base] }
-  const dict = load<Record<string, FrEntry[]>>(`${lang}-es.json`)
+  const forms = await entries<string[]>(`${lang}-lemmas`, [base])
+  const candidates = [base, ...(forms && Object.hasOwn(forms, base) ? forms[base] : [])]
+  // Partes posibles de un compuesto alemán que no esté entero en el diccionario.
+  if (lang === 'de') {
+    for (let cut = base.length - 3; cut >= 3; cut--) {
+      const first = base.slice(0, cut)
+      candidates.push(base.slice(cut), first, first.replace(/(s|n|en)$/, ''))
+    }
+  }
+  const dict = await entries<FrEntry[]>(`${lang}-es`, candidates)
   if (!dict) return null
   const has = (w: string) => Object.hasOwn(dict, w)
-  const forms = load<Record<string, string[]>>(`${lang}-lemmas.json`)
   const lemmas = (forms && Object.hasOwn(forms, base) ? forms[base] : []).filter((l) => l !== base && has(l)).slice(0, 2)
   const own = has(base) ? [frEntryText(dict[base])] : []
   const parts = [...own, ...lemmas.map((l) => `← ${l}: ${frEntryText(dict[l])}`)]
@@ -89,12 +88,12 @@ function lookupGermanic(word: string, lang: 'de' | 'en'): Gloss | null {
   return null
 }
 
-function lookupChinese(word: string): Gloss | null {
+async function lookupChinese(word: string): Promise<Gloss | null> {
   if (Object.hasOwn(CHINESE_COMMON, word)) {
     const [pinyin, translation] = CHINESE_COMMON[word]
     return { pinyin, translation }
   }
-  const dict = load<Record<string, ZhEntry[]>>('zh-en.json')
+  const dict = await entries<ZhEntry[]>('zh-en', [word, ...word])
   if (!dict) return null
   const format = (entries: ZhEntry[]) => {
     // Los apellidos y las "variantes de" van al final: casi nunca son lo que se está leyendo.
@@ -113,19 +112,21 @@ function lookupChinese(word: string): Gloss | null {
   return { pinyin: chars.map((c) => c.pinyin).join(' '), translation: chars.map((c) => `${c.c}: ${c.translation}`).join(' · ') }
 }
 
-export function lookup(word: string, from: Language): Gloss | null {
+export async function lookup(word: string, from: Language): Promise<Gloss | null> {
   if (from === 'fr') return lookupFrench(word)
   if (from === 'zh') return lookupChinese(word)
   if (from === 'de' || from === 'en') return lookupGermanic(word, from)
   return null
 }
 
-export function lookupMany(words: string[], from: Language, to: Language): Record<string, Gloss> {
+export async function lookupMany(words: string[], from: Language, to: Language): Promise<Record<string, Gloss>> {
   const out: Record<string, Gloss> = {}
   if (!hasDictionary(from, to)) return out
-  for (const word of words) {
-    const gloss = lookup(word, from)
-    if (gloss) out[word.toLowerCase()] = gloss
-  }
+  await Promise.all(
+    words.map(async (word) => {
+      const gloss = await lookup(word, from)
+      if (gloss) out[word.toLowerCase()] = gloss
+    })
+  )
   return out
 }

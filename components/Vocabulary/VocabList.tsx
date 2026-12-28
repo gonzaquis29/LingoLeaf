@@ -3,7 +3,7 @@
 import { updateTranslation } from '@/app/actions/vocabulary'
 import { useMemo, useState } from 'react'
 import { wordLevel } from '@/lib/srs'
-import { downloadCsv, downloadApkg } from '@/lib/export'
+import { downloadCsv, downloadAnki } from '@/lib/export'
 import { COLORS, CARD_RADIUS, accentBase, pillButtonStyle } from '@/lib/theme'
 import { EmptyState } from '@/components/Shared/EmptyState'
 import { AddWordModal } from '@/components/Vocabulary/AddWordModal'
@@ -42,7 +42,6 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
   const [filter, setFilter] = useState<'all' | WordStatus>('all')
   const [rows, setRows] = useState(words)
   const [modalOpen, setModalOpen] = useState(false)
-  const [exporting, setExporting] = useState(false)
   const [exportOpen, setExportOpen] = useState(false)
 
   const filtered = useMemo(() => (filter === 'all' ? rows : rows.filter((r) => r.status === filter)), [rows, filter])
@@ -54,16 +53,9 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
     downloadCsv(filtered, `vocabulario-${language}.csv`)
   }
 
-  async function handleExportApkg() {
-    setExporting(true)
-    try {
-      await downloadApkg(filtered, `Lingoleaf-${language}`)
-      setExportOpen(false)
-    } catch {
-      // el fetch en downloadApkg ya loguea el fallo de red; no hay más que mostrar acá sin un toast global
-    } finally {
-      setExporting(false)
-    }
+  function handleExportAnki() {
+    setExportOpen(false)
+    downloadAnki(filtered, `Lingoleaf-${language}`)
   }
 
   return (
@@ -111,12 +103,12 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
             </button>
             <button
               type="button"
-              onClick={handleExportApkg}
-              disabled={filtered.length === 0 || exporting}
+              onClick={handleExportAnki}
+              disabled={filtered.length === 0}
               className="block w-full rounded-lg px-3 py-2.5 text-left text-sm disabled:opacity-50"
               style={{ color: COLORS.ink }}
             >
-              {exporting ? t('vocab_generating') : t('vocab_export_anki')}
+              {t('vocab_export_anki')}
             </button>
           </div>
           )}

@@ -41,16 +41,17 @@ export default async function PracticePage() {
   ])
 
   const sentences = (texts ?? []).flatMap((x) => tokenizeText(x.content, lang).sentences)
-  const items = shuffle(words ?? [])
+  const chosen = shuffle(words ?? [])
     .flatMap((w) => {
       // Mejor una frase distinta de la que se guardó: así se reconoce la palabra, no la frase.
       const matches = shuffle(sentences.filter((s) => blank(s, w.word)))
       const sentence = matches.find((s) => s !== w.context) ?? matches[0] ?? w.context
       const hidden = sentence ? blank(sentence, w.word) : null
       if (!sentence || !hidden) return []
-      return [{ word: w.word, translation: w.translation, sentence, hidden, pinyin: lang === 'zh' ? lookup(w.word, 'zh')?.pinyin : undefined }]
+      return [{ word: w.word, translation: w.translation, sentence, hidden }]
     })
     .slice(0, ROUND)
+  const items = await Promise.all(chosen.map(async (w) => ({ ...w, pinyin: lang === 'zh' ? (await lookup(w.word, 'zh'))?.pinyin : undefined })))
 
   return (
     <>

@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { getUserId } from '@/lib/supabase/auth'
-import { JSDOM } from 'jsdom'
+import { parseHTML } from 'linkedom'
 import { Readability } from '@mozilla/readability'
 import { detectLanguage } from '@/lib/detectLanguage'
 import { fetchPublicPage } from '@/lib/safeFetch'
@@ -35,8 +35,8 @@ export async function POST(req: NextRequest) {
 
   let article
   try {
-    const dom = new JSDOM(html, { url: parsedUrl.toString() })
-    article = new Readability(dom.window.document).parse()
+    const { document } = parseHTML(html)
+    article = new Readability(document).parse()
   } catch {
     article = null
   }

@@ -53,7 +53,7 @@ export default async function VocabularyPage() {
           ]}
         />
         <div className="mx-auto w-full max-w-[860px] px-5 sm:px-8">
-          <VocabList words={(words ?? []).map((w) => (w.language === 'zh' ? { ...w, pinyin: lookup(w.word, 'zh')?.pinyin } : w))} language={profile.active_lang} />
+          <VocabList words={await Promise.all((words ?? []).map(async (w) => (w.language === 'zh' ? { ...w, pinyin: (await lookup(w.word, 'zh'))?.pinyin } : w)))} language={profile.active_lang} />
         </div>
       </main>
     </>

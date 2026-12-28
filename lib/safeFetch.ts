@@ -33,16 +33,48 @@ const safeLookup: LookupFunction = (hostname, options, callback) => {
 }
 
 const MAX_BYTES = 8 * 1024 * 1024
+const USER_AGENT = 'Mozilla/5.0 (compatible; LingoleafBot/1.0)'
+
+async function fetchFromWorker(start: URL, redirects: number): Promise<string> {
+  const response = await fetch(start, { redirect: 'manual', signal: AbortSignal.timeout(10000), headers: { 'User-Agent': USER_AGENT, Accept: 'text/html' } })
+  const location = response.headers.get('location')
+  if (response.status >= 300 && response.status < 400 && location) {
+    if (!redirects) throw new Error('too many redirects')
+    return fetchPublicPage(new URL(location, start), redirects - 1)
+  }
+  const type = response.headers.get('content-type') ?? ''
+  if (response.status !== 200 || !/text\/html|text\/plain|xhtml/i.test(type) || !response.body) throw new Error('not a page')
+  const chunks: Uint8Array[] = []
+  let size = 0
+  for await (const chunk of response.body as unknown as AsyncIterable<Uint8Array>) {
+    size += chunk.length
+    if (size > MAX_BYTES) throw new Error('too large')
+    chunks.push(chunk)
+  }
+  return decode(Buffer.concat(chunks), type)
+}
+
+function decode(body: Buffer, type: string): string {
+  const charset = type.match(/charset=["']?([\w-]+)/i)?.[1] ?? body.subarray(0, 2048).toString('latin1').match(/<meta[^>]+charset=["']?([\w-]+)/i)?.[1] ?? 'utf-8'
+  try {
+    return new TextDecoder(charset).decode(body)
+  } catch {
+    return new TextDecoder().decode(body)
+  }
+}
 
 export async function fetchPublicPage(start: URL, redirects = 3): Promise<string> {
   if (!['http:', 'https:'].includes(start.protocol)) throw new Error('protocol')
   const host = start.hostname.replace(/^\[|\]$/g, '')
   if (isIP(host) && isPrivateAddress(host)) throw new Error('blocked address')
 
+  // En Cloudflare no existe el cliente http de Node; su fetch no alcanza redes privadas.
+  if (typeof navigator !== 'undefined' && navigator.userAgent === 'Cloudflare-Workers') return fetchFromWorker(start, redirects)
+
   const response = await new Promise<http.IncomingMessage>((resolve, reject) => {
     const client = start.protocol === 'https:' ? https : http
     client
-      .get(start, { lookup: safeLookup, signal: AbortSignal.timeout(10000), headers: { 'User-Agent': 'Mozilla/5.0 (compatible; LingoleafBot/1.0)', Accept: 'text/html' } }, resolve)
+      .get(start, { lookup: safeLookup, signal: AbortSignal.timeout(10000), headers: { 'User-Agent': USER_AGENT, Accept: 'text/html' } }, resolve)
       .on('error', reject)
   })
 
@@ -68,10 +100,5 @@ export async function fetchPublicPage(start: URL, redirects = 3): Promise<string
     }
     chunks.push(chunk)
   }
-  const charset = type.match(/charset=["']?([\w-]+)/i)?.[1] ?? Buffer.concat(chunks).subarray(0, 2048).toString('latin1').match(/<meta[^>]+charset=["']?([\w-]+)/i)?.[1] ?? 'utf-8'
-  try {
-    return new TextDecoder(charset).decode(Buffer.concat(chunks))
-  } catch {
-    return new TextDecoder().decode(Buffer.concat(chunks))
-  }
+  return decode(Buffer.concat(chunks), type)
 }

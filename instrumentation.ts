@@ -1,6 +1,7 @@
 // Se ejecuta una vez al arrancar el servidor.
 export async function register() {
-  if (process.env.NEXT_RUNTIME !== 'nodejs') return
+  // En Cloudflare las conexiones las gestiona la plataforma.
+  if (process.env.NEXT_RUNTIME !== 'nodejs' || navigator.userAgent === 'Cloudflare-Workers') return
 
   // Node cierra las conexiones a los 4 s sin uso, y reconectar con Supabase (en São Paulo) cuesta
   // unos 300 ms por consulta. Reutilizarlas la deja en unos 35 ms.
@@ -13,9 +14,4 @@ export async function register() {
   } catch {
     // Si una versión futura de Node cambia esto, la app sigue funcionando, solo más lenta.
   }
-
-  // Cargar los diccionarios ahora para que la primera lectura no espere.
-  const { lookup } = await import('./lib/dictionary')
-  lookup('maisons', 'fr')
-  lookup('我', 'zh')
 }

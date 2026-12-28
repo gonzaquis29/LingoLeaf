@@ -1,0 +1,209 @@
+# Pinyin y los cuatro tonos | HSK1 | u
+> El pinyin escribe los sonidos del chino. El tono cambia la palabra: mā, má, mǎ, mà significan cosas distintas. Escucha y compara.
+== Los tonos
+1.º alto y plano (ā), 2.º sube (á), 3.º baja y vuelve (ǎ), 4.º cae seco (à). El neutro (sin marca) es corto y suave.
+- 妈 mā | mamá
+- 麻 má | cáñamo
+- 马 mǎ | caballo
+- 骂 mà | regañar
+? ¿Qué tono sube como en una pregunta? | *El segundo | El primero | El cuarto
+? «mǎ» significa: | *caballo | mamá | regañar
+== Cambio del tercer tono
+Dos terceros tonos seguidos: el primero suena como segundo. 你好 se escribe nǐ hǎo y suena «ní hǎo».
+- 你好 | hola
+? ¿Cómo suena el primer carácter de 你好? | *Como segundo tono | Como cuarto | Sin tono
+== Consonantes que engañan
+b/d/g suenan casi como p/t/k sin aire; p/t/k llevan soplo de aire. x, q, j son suaves y con la lengua delante; zh, ch, sh con la lengua curvada atrás. «ü» es como la «u» francesa.
+- 八 bā / 怕 pà | ocho / temer
+- 七 qī / 吃 chī | siete / comer
+? ¿Cuál lleva soplo de aire? | *p | b | d
+W 妈=mamá; 麻=cáñamo, entumecido; 马=caballo; 骂=regañar; 八=ocho; 怕=temer; 七=siete; 吃=comer; 四=cuatro; 十=diez; 书=libro; 树=árbol; 鱼=pez; 雨=lluvia
+
+# Saludos | HSK1
+> Las primeras frases: hola, gracias, perdón y adiós.
+== 你 y 您
+你 es «tú»; 您 es «usted», respetuoso. 你们 es «ustedes».
+- 您好 | buenos días (a usted)
+? Al profesor mayor le dices: | *您好 | 你们 | 再见
+== Preguntas con 吗
+Se añade 吗 al final de la frase para preguntar sí o no. El orden no cambia.
+- 你好吗？ | ¿Cómo estás?
+- 你忙吗？ | ¿Estás ocupado?
+? Convierte «你好» en pregunta: | *你好吗 | 吗你好 | 你吗好
+W 你=tú; 您=usted; 好=bueno, bien; 吗=partícula de pregunta; 我=yo; 很=muy; 谢谢=gracias; 不客气=de nada; 对不起=perdón; 没关系=no pasa nada; 再见=adiós; 请=por favor; 老师=profesor; 学生=estudiante
+D 第一天
+王老师: 你好！ | ¡Hola!
+大卫: 老师，您好！ | ¡Profesor, buenos días!
+王老师: 你好吗？ | ¿Cómo estás?
+大卫: 我很好，谢谢。您呢？ | Muy bien, gracias. ¿Y usted?
+王老师: 我也很好。 | Yo también estoy bien.
+大卫: 老师，再见！ | ¡Adiós, profesor!
+
+# Presentarse | HSK1
+> Nombre, nacionalidad y profesión.
+== 是 para identificar
+是 une dos nombres: 我是学生. Se niega con 不是. No se usa delante de adjetivos.
+- 我是秘鲁人。 | Soy peruano.
+- 他不是老师。 | Él no es profesor.
+? «No soy médico» es: | *我不是医生 | 我是不医生 | 不我是医生
+== 叫, 什么, 哪
+叫 significa «llamarse». La palabra interrogativa va donde iría la respuesta.
+- 你叫什么名字？ | ¿Cómo te llamas?
+- 你是哪国人？ | ¿De qué país eres?
+? Completa: 你叫___名字？ | *什么 | 吗 | 哪儿
+W 叫=llamarse; 什么=qué; 名字=nombre; 是=ser; 不=no; 中国=China; 人=persona; 北京=Pekín; 汉语=idioma chino; 他=él; 她=ella; 谁=quién; 朋友=amigo; 认识=conocer; 高兴=contento; 同学=compañero de clase; 先生=señor; 小姐=señorita
+D 认识你很高兴
+李月: 你好，你叫什么名字？ | Hola, ¿cómo te llamas?
+卢卡: 我叫卢卡。你呢？ | Me llamo Luca. ¿Y tú?
+李月: 我叫李月。你是哪国人？ | Me llamo Li Yue. ¿De dónde eres?
+卢卡: 我是秘鲁人。你是北京人吗？ | Soy peruano. ¿Eres de Pekín?
+李月: 是，我是北京人。 | Sí, soy de Pekín.
+卢卡: 认识你很高兴。 | Encantado de conocerte.
+
+# Números y edad | HSK1
+> Contar hasta 99 y preguntar la edad.
+== Los números
+Del 11 al 19: 十一… 十九. Las decenas: 二十, 三十. 25 = 二十五.
+- 五十八 | 58
+? ¿Qué número es 四十七? | *47 | 74 | 407
+== 几 y 多大
+几 pregunta por cantidades pequeñas (y la edad de un niño); 多大 la edad de un adulto. No hace falta 是.
+- 你今年多大？ | ¿Cuántos años tienes?
+- 她五岁。 | Ella tiene cinco años.
+? Completa: 我二十___。 | *岁 | 年 | 个
+W 一=uno; 二=dos; 三=tres; 四=cuatro; 五=cinco; 六=seis; 七=siete; 八=ocho; 九=nueve; 十=diez; 零=cero; 岁=años de edad; 几=cuántos; 多=mucho; 大=grande; 小=pequeño; 今年=este año
+
+# La familia y 有 | HSK1
+> Quiénes son y cuántos.
+== 有 y 没有
+有 es «tener» y «haber». Se niega con 没, nunca con 不.
+- 我有一个哥哥。 | Tengo un hermano mayor.
+- 我没有狗。 | No tengo perro.
+? «No tengo» es: | *我没有 | 我不有 | 我有不
+== 的 y clasificadores
+的 marca posesión (我的书). Con familia cercana suele omitirse (我妈妈). Entre número y nombre va un clasificador; 个 es el general y «dos» es 两.
+- 我家有四口人。 | En mi casa somos cuatro.
+- 两个孩子 | dos hijos
+? «Dos amigos» es: | *两个朋友 | 二朋友 | 两朋友个
+W 家=casa, familia; 爸爸=papá; 妈妈=mamá; 哥哥=hermano mayor; 姐姐=hermana mayor; 弟弟=hermano menor; 妹妹=hermana menor; 儿子=hijo; 女儿=hija; 有=tener; 没有=no tener; 的=de (posesión); 个=clasificador general; 口=clasificador de familia; 和=y; 狗=perro; 猫=gato; 爱=amar
+R 我的家
+我叫小明，今年八岁。我家有五口人：爸爸、妈妈、姐姐、弟弟和我。爸爸是医生，妈妈是老师。姐姐今年十二岁，弟弟三岁。我们家没有狗，可是有一个小猫。小猫很可爱。我爱我的家。
+q ¿Cuántos son en la familia? | *Cinco | Cuatro | Seis
+q ¿Qué es el padre? | Profesor | *Médico | Estudiante
+q ¿Qué mascota tienen? | Un perro | *Un gatito | Ninguna
+
+# Fechas y hora | HSK1
+> Qué día es y a qué hora.
+== De lo grande a lo pequeño
+La fecha va año, mes, día, día de la semana. Los meses son número + 月.
+- 十二月二十八号，星期一 | lunes 28 de diciembre
+? ¿Qué es 三月? | *marzo | tres meses | miércoles
+== La hora
+点 = hora en punto, 分 = minutos, 半 = media. La hora va antes del verbo.
+- 现在八点半。 | Ahora son las ocho y media.
+- 我七点起床。 | Me levanto a las siete.
+? ¿Cuál es correcta? | *我十点睡觉 | 我睡觉十点 | 睡觉我十点
+W 年=año; 月=mes; 日=día; 号=día del mes; 星期=semana; 今天=hoy; 明天=mañana; 昨天=ayer; 现在=ahora; 点=hora; 分钟=minuto; 上午=por la mañana; 中午=mediodía; 下午=por la tarde; 时候=momento; 睡觉=dormir
+D 几点了
+小美: 今天星期几？ | ¿Qué día es hoy?
+阿明: 今天星期五。 | Hoy es viernes.
+小美: 现在几点？ | ¿Qué hora es?
+阿明: 现在下午三点半。 | Son las tres y media de la tarde.
+小美: 明天你什么时候有时间？ | ¿Cuándo tienes tiempo mañana?
+阿明: 明天上午十点。 | Mañana a las diez.
+
+# Comida y bebida | HSK1
+> Pedir algo de comer y decir lo que te gusta.
+== 想 y 喜欢
+想 + verbo = querer, tener ganas. 喜欢 = gustar.
+- 我想喝茶。 | Quiero tomar té.
+- 我喜欢吃米饭。 | Me gusta comer arroz.
+? «Quiero comer» es: | *我想吃 | 我吃想 | 我是吃
+== 这, 那, 些
+这 este, 那 ese. Con clasificador: 这个, 那杯. 一些 = unos, algo de.
+- 这个很好吃。 | Esto está muy rico.
+? «Ese vaso de agua» es: | *那杯水 | 杯那水 | 那水杯个
+W 吃=comer; 喝=beber; 水=agua; 茶=té; 米饭=arroz cocido; 菜=plato, verdura; 水果=fruta; 苹果=manzana; 杯子=vaso, taza; 饭馆=restaurante; 想=querer; 喜欢=gustar; 这=este; 那=ese; 些=unos; 好吃=rico; 热=caliente; 冷=frío
+D 在饭馆
+服务员: 您好，想吃什么？ | Hola, ¿qué desea comer?
+安娜: 我想吃米饭和菜。 | Quiero arroz y un plato.
+服务员: 喝什么？ | ¿Qué va a beber?
+安娜: 请给我一杯热茶。 | Un té caliente, por favor.
+服务员: 好的。还要水果吗？ | Bien. ¿Quiere fruta también?
+安娜: 不要了，谢谢。 | No, gracias.
+
+# Dónde está | HSK1
+> Lugares y posiciones.
+== 在
+在 = estar en: sujeto + 在 + lugar. Para preguntar, 哪儿.
+- 你在哪儿？ | ¿Dónde estás?
+- 书在桌子上。 | El libro está sobre la mesa.
+? «Estoy en casa» es: | *我在家 | 我家在 | 在我家是
+== Lugar + 有
+Para decir que en un sitio hay algo: lugar + 有 + cosa. Las posiciones van después del nombre: 上, 下, 里, 前面, 后面.
+- 学校里有一个商店。 | En la escuela hay una tienda.
+? «Debajo de la silla» es: | *椅子下 | 下椅子 | 椅子里
+W 在=estar en; 哪儿=dónde; 学校=escuela; 医院=hospital; 商店=tienda; 火车站=estación de tren; 上=encima; 下=debajo; 里=dentro; 前面=delante; 后面=detrás; 桌子=mesa; 椅子=silla; 住=vivir en; 这儿=aquí; 那儿=allí
+R 我的房间
+这是我的房间。房间不大。房间里有一张桌子和一个椅子。桌子上有我的电脑和三本书。椅子下有一只猫。房间前面是一个小商店，后面是学校。我很喜欢住在这儿。
+q ¿Cómo es la habitación? | *No es grande | Muy grande | Muy fría
+q ¿Dónde está el gato? | Sobre la mesa | *Debajo de la silla | En la tienda
+q ¿Qué hay detrás de la habitación? | Una tienda | Un hospital | *La escuela
+
+# Compras y dinero | HSK1
+> Preguntar precios y comprar.
+== 多少 y 钱
+多少 pregunta cuánto. 块 es la forma hablada de yuan.
+- 这个多少钱？ | ¿Cuánto cuesta esto?
+- 三十五块 | 35 yuanes
+? Completa: 那个杯子多少___？ | *钱 | 个 | 块儿个
+== 太…了
+太 + adjetivo + 了 = demasiado.
+- 太贵了！ | ¡Demasiado caro!
+? «Demasiado grande» es: | *太大了 | 大太了 | 很了大
+W 买=comprar; 钱=dinero; 多少=cuánto; 块=yuan; 衣服=ropa; 东西=cosa; 漂亮=bonito; 太=demasiado; 都=todos; 一点儿=un poco; 看见=ver; 开=abrir, conducir; 出租车=taxi; 飞机=avión
+D 买衣服
+客人: 你好，这件衣服多少钱？ | Hola, ¿cuánto cuesta esta prenda?
+老板: 三百块。 | Trescientos yuanes.
+客人: 太贵了！便宜一点儿吧。 | ¡Muy caro! Bájelo un poco.
+老板: 两百五，好吗？ | ¿Doscientos cincuenta?
+客人: 好，我买了。 | Bien, lo compro.
+老板: 谢谢！ | ¡Gracias!
+
+# Estudio y trabajo | HSK1
+> Lo que sabes hacer y lo que haces cada día.
+== 会 y 能
+会 = saber (algo aprendido). 能 = poder (las circunstancias lo permiten).
+- 我会说一点儿汉语。 | Sé hablar un poco de chino.
+- 今天我不能去。 | Hoy no puedo ir.
+? «Sé escribir este carácter» es: | *我会写这个字 | 我能是写这个字 | 我写会这个字
+== 怎么
+怎么 + verbo = cómo se hace.
+- 这个字怎么读？ | ¿Cómo se lee este carácter?
+? «¿Cómo se escribe?» es: | *怎么写 | 写怎么 | 什么写
+W 学习=estudiar; 工作=trabajar, trabajo; 会=saber; 能=poder; 说=hablar; 写=escribir; 读=leer en voz alta; 看=mirar, leer; 听=escuchar; 字=carácter; 书=libro; 医生=médico; 电脑=computadora; 电视=televisión; 电影=película; 怎么=cómo
+R 我学汉语
+我叫玛丽，现在在北京学习汉语。上午我在学校上课，老师说话很慢，我都能听懂。下午我看书、写字。汉字很多，也很难写，可是我很喜欢。晚上我常常看中国电影。现在我会说一点儿汉语了，我很高兴。
+q ¿Dónde estudia Mary? | *En Pekín | En Shanghái | En Lima
+q ¿Qué hace por la mañana? | Ve películas | *Toma clases | Trabaja
+q ¿Qué le parecen los caracteres? | Fáciles | Aburridos | *Difíciles, pero le gustan
+
+# El tiempo y la salud | HSK1
+> Hablar del clima y de cómo te sientes.
+== 怎么样
+怎么样 pregunta «qué tal».
+- 今天天气怎么样？ | ¿Qué tal el tiempo hoy?
+? «¿Qué tal tu salud?» es: | *你身体怎么样 | 你怎么身体 | 怎么样你是身体
+== 了 para un cambio o algo ocurrido
+了 marca que algo pasó o que la situación cambió.
+- 下雨了。 | Se puso a llover.
+- 我买了一本书。 | Compré un libro.
+? «Ya comí» es: | *我吃饭了 | 我了吃饭 | 我吃饭吗
+W 天气=tiempo, clima; 下雨=llover; 身体=cuerpo, salud; 爱=amar; 回=volver; 来=venir; 去=ir; 坐=sentarse, viajar en; 打电话=llamar por teléfono; 喂=aló; 来=venir; 们=plural; 呢=¿y…?
+D 打电话
+妈妈: 喂，你在哪儿呢？ | Aló, ¿dónde estás?
+儿子: 我在学校。下雨了。 | En la escuela. Se puso a llover.
+妈妈: 你怎么回家？ | ¿Cómo vas a volver?
+儿子: 我坐出租车回去。 | Vuelvo en taxi.
+妈妈: 好。回来吃饭吗？ | Bien. ¿Vienes a comer?
+儿子: 回来，妈妈做的菜很好吃。 | Sí, tu comida es muy rica.

@@ -73,7 +73,7 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
               </Link>
             </p>
           )}
-          <ReviewSession key={cards.length} cards={cards.map((c) => (profile.active_lang === 'zh' ? { ...c, pinyin: lookup(c.word, 'zh')?.pinyin } : c))} language={profile.active_lang} />
+          <ReviewSession key={cards.length} cards={await Promise.all(cards.map(async (c) => (profile.active_lang === 'zh' ? { ...c, pinyin: (await lookup(c.word, 'zh'))?.pinyin } : c)))} language={profile.active_lang} />
         </div>
       </main>
     </>

@@ -1,0 +1,239 @@
+# Sonidos del francés | A1 | u
+> Antes de hablar, el oído: letras mudas, vocales que no existen en español y la liaison. Escucha cada palabra y repítela en voz alta.
+== Letras finales mudas
+En general no se pronuncian la -e, -s, -t, -d, -x finales. Sí suelen sonar c, r, f y l (sac, mer, neuf, sel).
+- petit | pequeño (suena «pəti»)
+- nous avons | tenemos
+? ¿Qué letra NO suena en «petit»? | *la t final | la p | la i
+== Vocales nuevas
+«u» se dice con labios de «u» y lengua de «i» (tu). «ou» es nuestra «u» (tout). «eu» suena entre «e» y «o» (deux).
+- tu / tout | tú / todo
+- deux / des | dos / unos
+? ¿Cuál suena como la «u» española? | *ou | u | eu
+== Vocales nasales
+an/en, in/ain, on: el aire sale por la nariz y la «n» no se pronuncia.
+- pain | pan
+- bon | bueno
+- enfant | niño
+? ¿Se pronuncia la «n» de «bon»? | *No, nasaliza la vocal | Sí, como en español | Solo en plural
+W tu=tú; tout=todo; deux=dos; pain=pan; vin=vino; bon=bueno; blanc=blanco; lune=luna; rouge=rojo; fleur=flor; petit=pequeño; enfant=niño; maison=casa; poisson=pescado; rue=calle; roue=rueda; dessus=encima; dessous=debajo
+
+# Saludar y presentarse | A1
+> Decir hola, tu nombre y preguntar cómo está alguien.
+== Tu y vous
+«Tu» para amigos, familia y niños. «Vous» para desconocidos, mayores, y para varias personas.
+- Comment tu t'appelles ? | ¿Cómo te llamas?
+- Comment vous appelez-vous ? | ¿Cómo se llama usted?
+? A la panadera que no conoces le dices: | *vous | tu | toi
+== S'appeler
+Je m'appelle, tu t'appelles, il/elle s'appelle, vous vous appelez.
+- Je m'appelle Gonzalo. | Me llamo Gonzalo.
+- Elle s'appelle Marie. | Ella se llama Marie.
+? Completa: Il ___ Paul. | *s'appelle | m'appelle | t'appelles
+? Completa: Comment vous ___ ? | *appelez | appelle | appelles
+W bonjour=buenos días; salut=hola; bonsoir=buenas noches; au revoir=adiós; merci=gracias; oui=sí; non=no; pardon=perdón; monsieur=señor; madame=señora; nom=apellido; prénom=nombre; ami=amigo; enchanté=encantado; bienvenue=bienvenido; demain=mañana; bientôt=pronto
+D À la réception
+Claire: Bonjour ! Comment vous appelez-vous ? | ¡Buenos días! ¿Cómo se llama?
+Diego: Bonjour, madame. Je m'appelle Diego Ramos. | Buenos días, señora. Me llamo Diego Ramos.
+Claire: Enchantée. Vous allez bien ? | Encantada. ¿Está usted bien?
+Diego: Très bien, merci. Et vous ? | Muy bien, gracias. ¿Y usted?
+Claire: Ça va bien. Bienvenue à Lyon ! | Voy bien. ¡Bienvenido a Lyon!
+Diego: Merci, au revoir ! | ¡Gracias, adiós!
+
+# Ser, nacionalidad y profesión | A1
+> El verbo être para decir quién eres, de dónde vienes y a qué te dedicas.
+== Être
+je suis, tu es, il/elle est, nous sommes, vous êtes, ils/elles sont.
+- Je suis péruvien. | Soy peruano.
+- Nous sommes étudiants. | Somos estudiantes.
+? Vous ___ français ? | *êtes | es | sommes
+? Ils ___ médecins. | *sont | ont | est
+== Femenino y profesiones sin artículo
+Muchos adjetivos añaden -e en femenino (étudiant → étudiante). Con être, la profesión va sin artículo.
+- Elle est étudiante. | Ella es estudiante.
+- Il est professeur. | Él es profesor.
+? Elle est ___. | *avocate | une avocate | avocat
+W pays=país; ville=ciudad; français=francés; espagnol=español; anglais=inglés; chinois=chino; péruvien=peruano; étudiant=estudiante; professeur=profesor; médecin=médico; ingénieur=ingeniero; avocat=abogado; travail=trabajo; école=escuela; université=universidad; bureau=oficina; métier=oficio
+D Dans le train
+Léa: Tu es espagnol ? | ¿Eres español?
+Marco: Non, je suis péruvien. Et toi ? | No, soy peruano. ¿Y tú?
+Léa: Moi, je suis française. Je suis de Nantes. | Yo soy francesa. Soy de Nantes.
+Marco: Tu es étudiante ? | ¿Eres estudiante?
+Léa: Non, je suis médecin. | No, soy médica.
+Marco: Moi, je suis ingénieur. | Yo soy ingeniero.
+
+# La familia y el verbo avoir | A1
+> Hablar de tu familia, decir la edad y usar mi, tu, su.
+== Avoir
+j'ai, tu as, il/elle a, nous avons, vous avez, ils/elles ont. La edad se dice con avoir.
+- J'ai vingt ans. | Tengo veinte años.
+- Ils ont deux enfants. | Tienen dos hijos.
+? Tu ___ quel âge ? | *as | es | a
+? Nous ___ un chien. | *avons | sommes | ont
+== Posesivos
+mon/ta/sa con singular, mes/tes/ses con plural. Ante vocal se usa mon, ton, son aunque sea femenino.
+- mon père, ma mère, mes parents | mi padre, mi madre, mis padres
+- mon amie | mi amiga
+? ___ sœur s'appelle Inès. | *Ma | Mon | Mes
+? ___ amie est là. | *Mon | Ma | Mes
+W famille=familia; père=padre; mère=madre; parents=padres; frère=hermano; sœur=hermana; fils=hijo; fille=hija; mari=marido; femme=mujer; grand-père=abuelo; grand-mère=abuela; oncle=tío; tante=tía; cousin=primo; bébé=bebé; chien=perro; chat=gato; âge=edad
+R La famille de Camille
+Je m'appelle Camille et j'ai vingt-deux ans. Dans ma famille, nous sommes cinq. Mon père s'appelle Hugo. Il est professeur. Ma mère s'appelle Sophie. Elle est infirmière. J'ai un frère et une sœur. Mon frère a dix ans et ma sœur a dix-sept ans. Nous avons aussi un chat. Il s'appelle Caramel et il est très drôle.
+q ¿Cuántas personas hay en la familia? | *Cinco | Cuatro | Seis
+q ¿Qué hace la madre? | Es profesora | *Es enfermera | Es médica
+q ¿Qué animal tienen? | Un perro | Un pájaro | *Un gato
+
+# Números, hora y días | A1
+> Contar, preguntar la hora y decir qué día es.
+== La hora
+«Quelle heure est-il ?» Se responde con «Il est … heures». Y media: et demie. Y cuarto: et quart. Menos cuarto: moins le quart.
+- Il est trois heures et demie. | Son las tres y media.
+- Il est midi. | Son las doce del día.
+? «Las ocho y cuarto» es: | *huit heures et quart | huit heures moins le quart | quatre heures et huit
+== Setenta, ochenta, noventa
+70 = soixante-dix, 80 = quatre-vingts, 90 = quatre-vingt-dix.
+- soixante-quinze | setenta y cinco
+? ¿Qué número es «quatre-vingt-dix»? | *90 | 80 | 24
+W un=uno; trois=tres; quatre=cuatro; cinq=cinco; six=seis; sept=siete; huit=ocho; neuf=nueve; dix=diez; vingt=veinte; cent=cien; heure=hora; minute=minuto; midi=mediodía; minuit=medianoche; lundi=lunes; mardi=martes; mercredi=miércoles; jeudi=jueves; vendredi=viernes; samedi=sábado; dimanche=domingo; aujourd'hui=hoy; semaine=semana
+D Un rendez-vous
+Nina: On se voit quand ? | ¿Cuándo nos vemos?
+Paul: Samedi, ça te va ? | El sábado, ¿te va bien?
+Nina: Oui. À quelle heure ? | Sí. ¿A qué hora?
+Paul: À dix heures et demie. | A las diez y media.
+Nina: Parfait. Où ? | Perfecto. ¿Dónde?
+Paul: Devant le cinéma. | Delante del cine.
+
+# La comida y los artículos partitivos | A1
+> Pedir en una cafetería y decir lo que te gusta.
+== Du, de la, des
+Para una cantidad no contada: du (masc.), de la (fem.), de l' (vocal), des (plural). En negativo pasan a «de».
+- Je bois de l'eau. | Bebo agua.
+- Je ne mange pas de viande. | No como carne.
+? Je voudrais ___ pain. | *du | de la | des
+? Il ne boit pas ___ lait. | *de | du | le
+== Aimer + artículo definido
+Con los gustos se usa le, la, les, no el partitivo.
+- J'aime le chocolat. | Me gusta el chocolate.
+? J'adore ___ fromage. | *le | du | de
+W eau=agua; café=café; thé=té; lait=leche; pain=pan; beurre=mantequilla; fromage=queso; viande=carne; poulet=pollo; riz=arroz; légume=verdura; fruit=fruta; pomme=manzana; œuf=huevo; soupe=sopa; gâteau=pastel; sucre=azúcar; sel=sal; repas=comida; addition=cuenta; manger=comer; boire=beber
+D Au café
+Serveur: Bonjour, vous désirez ? | Buenos días, ¿qué desea?
+Ana: Je voudrais un café au lait, s'il vous plaît. | Quisiera un café con leche, por favor.
+Serveur: Et avec ça ? | ¿Y algo más?
+Ana: Un croissant et un verre d'eau. | Un cruasán y un vaso de agua.
+Serveur: Très bien. | Muy bien.
+Ana: L'addition, s'il vous plaît. C'est combien ? | La cuenta, por favor. ¿Cuánto es?
+Serveur: Sept euros. | Siete euros.
+
+# La casa y «il y a» | A1
+> Describir dónde vives y dónde están las cosas.
+== Il y a
+Significa «hay» y no cambia en plural.
+- Il y a deux chambres. | Hay dos dormitorios.
+- Il n'y a pas de balcon. | No hay balcón.
+? ___ un jardin ? | *Est-ce qu'il y a | Est-ce qu'il est | Il a-t
+== Preposiciones de lugar
+sur (sobre), sous (debajo), dans (dentro), devant (delante), derrière (detrás), entre (entre), à côté de (al lado de).
+- Le chat est sous la table. | El gato está debajo de la mesa.
+? El libro está «sobre» la mesa: | *sur | sous | dans
+W appartement=departamento; chambre=dormitorio; cuisine=cocina; salon=sala; salle de bains=baño; porte=puerta; fenêtre=ventana; table=mesa; chaise=silla; lit=cama; canapé=sofá; lampe=lámpara; clé=llave; étage=piso; jardin=jardín; sur=sobre; sous=debajo; dans=dentro; devant=delante; derrière=detrás
+R Chez Julien
+Julien habite à Toulouse. Son appartement est au deuxième étage. Il n'est pas grand, mais il est très clair. Il y a un salon, une chambre, une petite cuisine et une salle de bains. Dans le salon, il y a un canapé bleu et une table ronde. Sous la table, il y a souvent son chien. Devant la fenêtre, Julien a des plantes. Il n'y a pas de jardin, mais le parc est à côté de l'immeuble.
+q ¿En qué piso vive Julien? | *Segundo | Primero | Tercero
+q ¿Dónde suele estar el perro? | En el sofá | *Debajo de la mesa | En el parque
+q ¿Tiene jardín? | Sí, pequeño | *No, pero hay un parque al lado | Sí, detrás
+
+# La rutina y los verbos en -er | A1
+> Contar tu día en presente.
+== Presente de los verbos en -er
+je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent. Las terminaciones -e, -es, -ent suenan igual.
+- Je travaille le matin. | Trabajo por la mañana.
+- Nous regardons un film. | Vemos una película.
+? Nous ___ à Lima. | *habitons | habitez | habitent
+? Elles ___ français. | *parlent | parle | parlons
+== Verbos pronominales
+se lever, se coucher, s'habiller llevan me, te, se, nous, vous, se.
+- Je me lève à six heures. | Me levanto a las seis.
+? Tu ___ couches tard. | *te | se | me
+W matin=mañana (parte del día); soir=noche; nuit=noche (madrugada); travailler=trabajar; étudier=estudiar; habiter=vivir en; parler=hablar; regarder=mirar; écouter=escuchar; arriver=llegar; rentrer=volver a casa; dormir=dormir; se lever=levantarse; se coucher=acostarse; toujours=siempre; souvent=a menudo; parfois=a veces; jamais=nunca; tôt=temprano; tard=tarde
+R Une journée ordinaire
+Le matin, Thomas se lève tôt. Il prend une douche et il boit un café. Il ne mange pas beaucoup. À huit heures, il arrive au bureau. Il travaille avec une petite équipe. À midi, ils déjeunent ensemble. L'après-midi, Thomas téléphone souvent à des clients. Le soir, il rentre à vélo. Il prépare le dîner, il écoute de la musique et il se couche vers onze heures.
+q ¿Cómo vuelve a casa? | En autobús | *En bicicleta | A pie
+q ¿Qué hace por la tarde? | *Llama a clientes | Estudia | Cocina
+q ¿Come mucho por la mañana? | Sí | *No | No se dice
+
+# La ciudad y pedir direcciones | A1
+> Preguntar dónde está algo y entender la respuesta.
+== Preguntar
+«Où est… ?», «Pour aller à… ?». À + le = au, à + les = aux.
+- Pour aller à la gare, s'il vous plaît ? | ¿Para ir a la estación, por favor?
+- Je vais au musée. | Voy al museo.
+? Je vais ___ cinéma. | *au | à la | aux
+== Aller y el imperativo
+je vais, tu vas, il va, nous allons, vous allez, ils vont. Para indicar: tournez, continuez, prenez.
+- Tournez à gauche. | Gire a la izquierda.
+? Nous ___ à pied. | *allons | allez | vont
+W gare=estación; musée=museo; pharmacie=farmacia; boulangerie=panadería; marché=mercado; banque=banco; hôpital=hospital; hôtel=hotel; place=plaza; pont=puente; gauche=izquierda; droite=derecha; tout droit=todo recto; près=cerca; loin=lejos; train=tren; métro=metro; voiture=auto; vélo=bicicleta; billet=billete
+D Dans la rue
+Touriste: Excusez-moi, où est la gare ? | Disculpe, ¿dónde está la estación?
+Passant: Continuez tout droit jusqu'au pont. | Siga recto hasta el puente.
+Touriste: Et après le pont ? | ¿Y después del puente?
+Passant: Tournez à droite. La gare est en face de la banque. | Gire a la derecha. La estación está frente al banco.
+Touriste: C'est loin ? | ¿Está lejos?
+Passant: Non, dix minutes à pied. | No, diez minutos a pie.
+
+# Compras, ropa y precios | A1
+> Pedir una talla, un color y preguntar cuánto cuesta.
+== Demostrativos
+ce (masc.), cet (masc. ante vocal), cette (fem.), ces (plural).
+- Ce pull est joli. | Este suéter es bonito.
+? ___ robe est chère. | *Cette | Ce | Ces
+== Color y concordancia
+El color va después y concuerda: une chemise verte, des chaussures noires.
+- une veste blanche | una chaqueta blanca
+? des chaussures ___ | *noires | noir | noirs
+W magasin=tienda; prix=precio; cher=caro; argent=dinero; carte=tarjeta; chemise=camisa; pantalon=pantalón; robe=vestido; pull=suéter; veste=chaqueta; manteau=abrigo; chaussure=zapato; chapeau=sombrero; taille=talla; noir=negro; bleu=azul; vert=verde; jaune=amarillo; acheter=comprar; payer=pagar
+D Au magasin
+Vendeuse: Je peux vous aider ? | ¿Puedo ayudarle?
+Luis: Oui, je cherche un manteau. | Sí, busco un abrigo.
+Vendeuse: Quelle taille ? | ¿Qué talla?
+Luis: Du quarante. Ce manteau noir, c'est combien ? | La cuarenta. Este abrigo negro, ¿cuánto es?
+Vendeuse: Quatre-vingts euros. | Ochenta euros.
+Luis: C'est un peu cher. Vous avez moins cher ? | Es un poco caro. ¿Tiene más barato?
+
+# El tiempo, los gustos y los planes | A1
+> Hablar del clima, del tiempo libre y de lo que vas a hacer.
+== El clima
+Il fait beau / chaud / froid. Il pleut. Il neige. Il y a du vent.
+- Il fait froid aujourd'hui. | Hoy hace frío.
+? «Llueve» es: | *Il pleut | Il fait pluie | Il est pluie
+== Futuro próximo
+aller + infinitivo: je vais manger.
+- Demain, je vais nager. | Mañana voy a nadar.
+? Tu ___ voyager ? | *vas | as | es
+W temps=tiempo; soleil=sol; pluie=lluvia; neige=nieve; vent=viento; chaud=calor; froid=frío; été=verano; hiver=invierno; printemps=primavera; automne=otoño; vacances=vacaciones; plage=playa; montagne=montaña; musique=música; cinéma=cine; livre=libro; nager=nadar; courir=correr; lire=leer; voyager=viajar; chanter=cantar
+R Les vacances de Nora
+Cet été, Nora va partir en vacances en Bretagne. Elle adore la mer. Là-bas, il ne fait pas très chaud et il pleut parfois. Le matin, elle va courir sur la plage. L'après-midi, s'il fait beau, elle va nager. S'il pleut, elle va lire au café ou visiter un musée. Le soir, elle va manger des crêpes avec ses cousins. Elle est très contente.
+q ¿Adónde va Nora? | *A Bretaña | A los Alpes | A París
+q ¿Qué hará si llueve? | Nadar | *Leer o visitar un museo | Correr
+q ¿Con quién comerá crêpes? | Con sus padres | Sola | *Con sus primos
+
+# El pasado: passé composé | A1
+> El primer tiempo de pasado, para contar lo que hiciste ayer.
+== Con avoir
+avoir en presente + participio: -er → é (mangé), -ir → i (fini), muchos irregulares (bu, vu, fait, pris).
+- J'ai mangé une soupe. | Comí una sopa.
+- Nous avons vu un film. | Vimos una película.
+? Hier, j'ai ___ un livre. | *lu | lire | lis
+== Con être
+Los de movimiento (aller, venir, arriver, partir, rester) y los pronominales usan être, y el participio concuerda.
+- Elle est allée au marché. | Ella fue al mercado.
+? Ils ___ arrivés tard. | *sont | ont | es
+W hier=ayer; dernier=pasado, último; année=año; mois=mes; faire=hacer; voir=ver; prendre=tomar; venir=venir; partir=irse; rester=quedarse; finir=terminar; commencer=empezar; trouver=encontrar; perdre=perder; oublier=olvidar; visiter=visitar; dîner=cenar; fête=fiesta
+D Lundi matin
+Sara: Tu as passé un bon week-end ? | ¿Pasaste un buen fin de semana?
+Omar: Oui, je suis allé à la montagne. | Sí, fui a la montaña.
+Sara: Tu as marché beaucoup ? | ¿Caminaste mucho?
+Omar: Cinq heures ! Et toi, qu'est-ce que tu as fait ? | ¡Cinco horas! ¿Y tú qué hiciste?
+Sara: Moi, je suis restée à la maison. J'ai dormi et j'ai lu. | Yo me quedé en casa. Dormí y leí.
+Omar: C'est bien aussi. | También está bien.

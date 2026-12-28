@@ -1,0 +1,263 @@
+# Sounds that trip up Spanish speakers | A1 | u
+> Pares mínimos: dos palabras que cambian por un solo sonido. Escucha y distingue.
+== Vocales largas y cortas
+ship / sheep, live / leave: la primera es corta y relajada; la segunda, larga.
+- ship / sheep | barco / oveja
+? ¿Cuál tiene la vocal larga? | *sheep | ship | sit
+== S al inicio y final -ed
+No pongas «e» antes de s: se dice «school», no «eschool». La -ed suena /t/ (worked), /d/ (played) o /ɪd/ (wanted).
+- worked / wanted | trabajé / quise
+? ¿En cuál la -ed forma una sílaba más? | *wanted | worked | played
+W ship=barco; sheep=oveja; live=vivir; leave=irse; bit=pedacito; beat=golpear; full=lleno; fool=tonto; very=muy; berry=baya; think=pensar; sink=lavadero; three=tres; tree=árbol; school=escuela; world=mundo; comfortable=cómodo; vegetable=verdura
+
+# To be y to have | A1
+> La base: quién eres, cómo estás y qué tienes.
+== To be
+I am, you are, he/she/it is, we/they are. La edad se dice con to be. Se niega con not.
+- I am thirty years old. | Tengo treinta años.
+- She isn't at home. | Ella no está en casa.
+? My parents ___ teachers. | *are | is | am
+? ___ you hungry? | *Are | Is | Do
+== Have / has
+I/you/we/they have; he/she/it has.
+- He has two sisters. | Él tiene dos hermanas.
+? She ___ a new job. | *has | have | is
+W family=familia; husband=esposo; wife=esposa; daughter=hija; son=hijo; job=empleo; hungry=con hambre; thirsty=con sed; tired=cansado; busy=ocupado; happy=feliz; young=joven; old=viejo; home=hogar; friend=amigo; neighbour=vecino
+D A new neighbour
+Emma: Hi! Are you new here? | ¡Hola! ¿Eres nuevo aquí?
+Raúl: Yes, I am. I'm Raúl, from Peru. | Sí. Soy Raúl, de Perú.
+Emma: Nice to meet you. I'm Emma. Do you have a family here? | Mucho gusto. Soy Emma. ¿Tienes familia aquí?
+Raúl: My wife is here. We have one daughter. | Mi esposa está aquí. Tenemos una hija.
+Emma: How old is she? | ¿Qué edad tiene?
+Raúl: She is five. | Tiene cinco.
+
+# Present simple y adverbios de frecuencia | A1
+> Rutinas y hechos habituales.
+== La -s de la tercera persona
+he works, she goes, it has. Pregunta y negación con do/does, y el verbo vuelve a su forma base.
+- Does he work here? | ¿Trabaja él aquí?
+- I don't drink coffee. | No tomo café.
+? She ___ to work by bus. | *goes | go | going
+? ___ your brother like football? | *Does | Do | Is
+== Frecuencia
+always, usually, often, sometimes, never van antes del verbo, pero después de to be.
+- I am always late. | Siempre llego tarde.
+? Orden correcto: | *He never eats meat | He eats never meat | Never he eats meat
+W wake up=despertarse; breakfast=desayuno; lunch=almuerzo; dinner=cena; early=temprano; late=tarde; always=siempre; usually=normalmente; often=a menudo; sometimes=a veces; never=nunca; work=trabajar; study=estudiar; walk=caminar; drive=conducir; weekend=fin de semana
+R Ana's mornings
+Ana usually wakes up at six. She doesn't like getting up early, but her job starts at eight. She takes a shower, has breakfast and reads the news on her phone. Then she walks to the bus stop. The bus is often late, so she sometimes takes a taxi. At work she answers emails and meets customers. She never eats lunch at her desk: she goes to a small café with two colleagues. In the evening she studies English for thirty minutes.
+q What time does Ana usually wake up? | *At six | At eight | At seven
+q Why does she sometimes take a taxi? | *The bus is often late | She likes taxis | The café is far
+q Where does she have lunch? | At her desk | *At a café | At home
+
+# Present continuous vs present simple | A2
+> Lo que pasa ahora frente a lo que pasa normalmente.
+== Forma
+am/is/are + verbo-ing. Con verbos de estado (know, like, want, need) se usa el simple.
+- I'm cooking right now. | Estoy cocinando ahora.
+- I want some water. | Quiero agua.
+? Look! It ___. | *is raining | rains | rain
+? I ___ the answer. | *know | am knowing | knowing
+? She usually drives, but today she ___. | *is walking | walks | walk
+W right now=ahora mismo; today=hoy; lately=últimamente; cook=cocinar; clean=limpiar; wait=esperar; look for=buscar; carry=cargar; wear=llevar puesto; meeting=reunión; kitchen=cocina; loud=ruidoso; quiet=silencioso; weather=clima; rain=lluvia
+D On the phone
+Tom: Hey, what are you doing? | Oye, ¿qué haces?
+Mia: I'm waiting for the train. Why? | Estoy esperando el tren. ¿Por qué?
+Tom: I'm cooking and I need some advice. | Estoy cocinando y necesito un consejo.
+Mia: You never cook! | ¡Tú nunca cocinas!
+Tom: Well, today I'm trying. The rice is making a strange noise. | Pues hoy lo intento. El arroz hace un ruido raro.
+Mia: Turn down the heat. It's burning! | Baja el fuego. ¡Se está quemando!
+
+# Past simple | A2
+> Contar hechos terminados.
+== Regulares e irregulares
+Regulares: -ed (walked). Irregulares: go→went, see→saw, buy→bought, take→took. Negación y pregunta con did + forma base.
+- We went to Cusco last year. | Fuimos a Cusco el año pasado.
+- Did you see it? | ¿Lo viste?
+? Yesterday I ___ a great film. | *saw | see | seen
+? She didn't ___. | *come | came | comes
+== Was / were
+Pasado de to be: I/he/she/it was; you/we/they were.
+- The shops were closed. | Las tiendas estaban cerradas.
+? We ___ very tired. | *were | was | did
+W yesterday=ayer; ago=hace (tiempo); trip=viaje; luggage=equipaje; ticket=boleto; flight=vuelo; delay=retraso; miss=perder (un transporte); arrive=llegar; book=reservar; stay=alojarse; crowded=lleno de gente; cheap=barato; expensive=caro; souvenir=recuerdo
+R A trip that started badly
+Last July, Diego and his sister flew to Madrid. Their flight left two hours late, and when they arrived, one suitcase was missing. They waited at the airport for a long time and filled in a form. The hotel they booked was small but clean. The next morning the airline called: the suitcase was on its way. They spent the day walking around the old centre, ate too much and bought a few cheap souvenirs. In the end, it was one of their best trips.
+q What was the problem at the airport? | *A suitcase was missing | They missed the flight | The hotel was closed
+q Who called the next morning? | The hotel | *The airline | Their mother
+q How did Diego feel about the trip in the end? | It was a disaster | It was boring | *It was one of the best
+
+# Contables, incontables y cantidad | A2
+> some, any, much, many, a few, a little.
+== Some / any
+some en afirmativas y ofrecimientos; any en negativas y preguntas.
+- There is some milk. | Hay algo de leche.
+- Would you like some tea? | ¿Quieres té?
+? We don't have ___ eggs. | *any | some | a
+== Much / many
+many + plural contable; much + incontable. a few + plural; a little + incontable.
+- How much money? | ¿Cuánto dinero?
+? How ___ people are there? | *many | much | little
+? I speak ___ French. | *a little | a few | many
+W bread=pan; rice=arroz; milk=leche; egg=huevo; meat=carne; fish=pescado; vegetable=verdura; fruit=fruta; sugar=azúcar; salt=sal; bottle=botella; slice=rebanada; cup=taza; money=dinero; enough=suficiente; several=varios; advice=consejo; information=información
+D At the market
+Seller: What can I get you? | ¿Qué le doy?
+Lucy: How much are the tomatoes? | ¿Cuánto cuestan los tomates?
+Seller: Two pounds a kilo. | Dos libras el kilo.
+Lucy: Half a kilo, please. And do you have any basil? | Medio kilo. ¿Tiene albahaca?
+Seller: Only a little. There isn't much today. | Solo un poco. Hoy no hay mucha.
+Lucy: That's enough, thanks. | Es suficiente, gracias.
+
+# Comparativos y superlativos | A2
+> Comparar personas, lugares y cosas.
+== Cortos y largos
+Cortos: -er / the -est (cheaper, the cheapest). Largos: more / the most. Irregulares: good-better-best, bad-worse-worst.
+- Lima is bigger than Cusco. | Lima es más grande que Cusco.
+- It's the most beautiful city. | Es la ciudad más bonita.
+? This test is ___ than the last one. | *easier | more easy | easiest
+? He is the ___ player. | *best | better | most good
+== As … as
+Igualdad: as tall as. Desigualdad: not as … as.
+- She is as tall as me. | Es tan alta como yo.
+? It's not ___ cold as yesterday. | *as | so than | more
+W big=grande; small=pequeño; tall=alto; short=bajo, corto; fast=rápido; slow=lento; heavy=pesado; light=ligero; safe=seguro; dangerous=peligroso; useful=útil; boring=aburrido; exciting=emocionante; far=lejos; near=cerca; better=mejor; worse=peor
+D Choosing a flat
+Kim: Which flat do you prefer? | ¿Qué departamento prefieres?
+Leo: The first one is bigger than the second. | El primero es más grande que el segundo.
+Kim: But it's much more expensive. | Pero es mucho más caro.
+Leo: And the second is closer to work. | Y el segundo está más cerca del trabajo.
+Kim: Is it as quiet as the first? | ¿Es tan tranquilo como el primero?
+Leo: No, but it's the best deal we've seen. | No, pero es la mejor oferta que hemos visto.
+
+# Futuro: will, going to y present continuous | B1
+> Tres formas de hablar del futuro, cada una con su matiz.
+== Cuándo usar cada una
+going to: plan o algo que ya se ve venir. will: decisión en el momento, promesa, predicción. Present continuous: cita ya acordada.
+- I'm going to learn French. | Voy a aprender francés.
+- I'll help you. | Te ayudo.
+- I'm seeing the dentist at five. | Tengo dentista a las cinco.
+? The phone is ringing. — I ___ it. | *'ll get | am going to get | get
+? Look at those clouds. It ___ rain. | *is going to | will be | is raining to
+== First conditional
+If + present, will + verbo. Nunca will después de if.
+- If it rains, we'll stay in. | Si llueve, nos quedamos.
+? If you ___ now, you'll catch the bus. | *leave | will leave | left
+W plan=planear; decide=decidir; promise=prometer; hope=esperar (desear); appointment=cita; deadline=fecha límite; schedule=horario; improve=mejorar; achieve=lograr; goal=meta; probably=probablemente; maybe=quizá; soon=pronto; next=próximo; unless=a menos que
+R New year, small steps
+This year Carmen is not going to make a long list of promises. Last time she wrote twelve goals and forgot all of them by February. Now she has only two. First, she is going to practise English every day, even if it is only for ten minutes. If she is busy, she will listen to a short story on the bus. Second, she is meeting a friend every Saturday to talk in English. She knows it won't always be easy, but she thinks small steps will take her further than big plans.
+q How many goals does she have now? | *Two | Twelve | Ten
+q What will she do if she is busy? | Skip the day | *Listen to a story on the bus | Call her friend
+q What is arranged for Saturdays? | A class at school | *Meeting a friend to talk | A bus trip
+
+# Present perfect | B1
+> Experiencias y acciones que siguen afectando al presente.
+== Have + participio
+Con ever, never, already, yet, just, for, since. Si dices cuándo (yesterday, in 2020), usa past simple.
+- Have you ever eaten sushi? | ¿Has comido sushi alguna vez?
+- I have lived here since 2019. | Vivo aquí desde 2019.
+? I ___ him yesterday. | *saw | have seen | have saw
+? She has worked here ___ three years. | *for | since | from
+== Been vs gone
+been: fue y volvió. gone: fue y sigue allí.
+- He's gone to the bank. | Ha ido al banco (aún no vuelve).
+? I've ___ to Japan twice. | *been | gone | went
+W ever=alguna vez; already=ya; yet=todavía; just=acabar de; since=desde; for=durante; experience=experiencia; abroad=en el extranjero; skill=habilidad; career=carrera; apply=postular; hire=contratar; training=capacitación; degree=título universitario; recently=recientemente
+D A job interview
+Interviewer: Have you worked in a team before? | ¿Ha trabajado en equipo antes?
+Candidate: Yes, I've worked in teams for four years. | Sí, hace cuatro años que trabajo en equipos.
+Interviewer: Have you ever managed people? | ¿Alguna vez ha dirigido personas?
+Candidate: I led a small project last year. | Dirigí un proyecto pequeño el año pasado.
+Interviewer: What did you learn? | ¿Qué aprendió?
+Candidate: I've learned to listen before I decide. | He aprendido a escuchar antes de decidir.
+
+# Modales: consejo, obligación y posibilidad | B1
+> should, must, have to, might, could.
+== Matices
+should: consejo. must / have to: obligación. mustn't: prohibido. don't have to: no hace falta. might/could: posibilidad.
+- You should rest. | Deberías descansar.
+- You don't have to come. | No hace falta que vengas.
+? Smoking is forbidden: you ___ smoke here. | *mustn't | don't have to | might not
+? It's optional: you ___ wear a tie. | *don't have to | mustn't | shouldn't
+? Take an umbrella, it ___ rain. | *might | must to | should to
+W health=salud; headache=dolor de cabeza; cough=tos; fever=fiebre; medicine=medicina; rest=descansar; rule=regla; allowed=permitido; forbidden=prohibido; advise=aconsejar; avoid=evitar; necessary=necesario; optional=opcional; appointment=cita; pharmacy=farmacia
+D At the doctor's
+Doctor: What seems to be the problem? | ¿Qué le pasa?
+Sam: I've had a cough and a headache since Monday. | Tengo tos y dolor de cabeza desde el lunes.
+Doctor: You might have a cold. Do you have a fever? | Puede ser un resfriado. ¿Tiene fiebre?
+Sam: I don't think so. Should I stay at home? | No creo. ¿Debo quedarme en casa?
+Doctor: You don't have to, but you should rest and drink water. | No es obligatorio, pero debería descansar y tomar agua.
+Sam: Thank you, doctor. | Gracias, doctor.
+
+# Past continuous y used to | B1
+> Contar historias: el fondo, lo que interrumpe y los hábitos de antes.
+== Fondo + suceso
+was/were + -ing para la acción en curso; past simple para lo que la corta. when y while.
+- I was sleeping when you called. | Estaba durmiendo cuando llamaste.
+? While I ___, I met an old friend. | *was walking | walked | have walked
+== Used to
+Hábito o situación pasada que ya no es así.
+- I used to play the guitar. | Antes tocaba la guitarra.
+? She ___ live in Piura, but now she lives in Lima. | *used to | use to | was used
+W suddenly=de repente; while=mientras; childhood=niñez; remember=recordar; forget=olvidar; happen=suceder; knock=tocar la puerta; lights=luces; storm=tormenta; candle=vela; neighbourhood=barrio; grow up=crecer; anymore=ya no; afraid=asustado; laugh=reír
+R The night the lights went out
+When I was a child, we used to live in a small house near the river. One evening I was doing my homework while my mother was making soup. Suddenly there was a loud noise and all the lights went out. A storm was coming. My little brother started to cry because he was afraid of the dark. My grandmother found some candles and began to tell us stories. We laughed so much that we forgot about the storm. I don't live there anymore, but I still remember that night.
+q What was the mother doing? | *Making soup | Doing homework | Reading
+q Why did the brother cry? | He was hungry | *He was afraid of the dark | He broke a candle
+q Who told stories? | The mother | The narrator | *The grandmother
+
+# Condicionales 2 y 3 | B2
+> Hipótesis sobre el presente y sobre el pasado.
+== Second conditional
+If + past, would + verbo: hipotético o improbable.
+- If I had more time, I would read more. | Si tuviera más tiempo, leería más.
+? If I ___ you, I'd accept. | *were | am | would be
+== Third conditional
+If + past perfect, would have + participio: pasado que no ocurrió.
+- If we had left earlier, we wouldn't have missed it. | Si hubiéramos salido antes, no lo habríamos perdido.
+? If she had studied, she ___ passed. | *would have | would | had
+? I would have called if I ___ your number. | *had had | have had | would have
+W regret=arrepentirse; opportunity=oportunidad; choice=elección; risk=riesgo; afford=permitirse (pagar); accept=aceptar; refuse=rechazar; outcome=resultado; otherwise=de lo contrario; instead=en cambio; wish=desear; chance=posibilidad; mistake=error; lucky=afortunado; rely on=depender de
+R The job she didn't take
+Five years ago, Nadia was offered a position in Toronto. The salary was good, but she refused because her father was ill. For a long time she wondered what would have happened if she had gone. She would probably have earned more, and she might have bought a flat by now. However, if she had left, she would not have spent those last months with her father, and she would never have started her own small business. These days, when friends ask whether she regrets it, she says that if she had to choose again, she would do exactly the same.
+q Why did she refuse? | The salary was low | *Her father was ill | She disliked Toronto
+q What would she probably not have done if she had left? | *Started her business | Bought a flat | Earned more
+q Does she regret it? | Yes, deeply | *No, she would choose the same | She doesn't say
+
+# La voz pasiva | B2
+> Cuando importa lo que pasó más que quién lo hizo.
+== Forma
+be (en el tiempo que toque) + participio. El agente, si se dice, con by.
+- English is spoken here. | Aquí se habla inglés.
+- The bridge was built in 1890. | El puente fue construido en 1890.
+? The results ___ tomorrow. | *will be published | will publish | will be publish
+? My bike has been ___. | *stolen | stole | steal
+== Have something done
+Encargar un servicio a otro.
+- I had my hair cut. | Me corté el pelo (me lo cortaron).
+? We're having the house ___. | *painted | paint | painting
+W build=construir; discover=descubrir; invent=inventar; produce=producir; deliver=entregar; repair=reparar; steal=robar; publish=publicar; law=ley; government=gobierno; research=investigación; factory=fábrica; bridge=puente; environment=medio ambiente; waste=residuos
+R What happens to a plastic bottle
+Millions of plastic bottles are thrown away every day. What happens to yours? If it is put in the right bin, it is collected and taken to a sorting centre. There the bottles are separated by colour and type. They are then washed, and the labels are removed. After that, the plastic is cut into small pieces and melted. New products, such as clothes or new containers, can be made from it. A lot of waste, however, is never recycled. It is buried or ends up in rivers, where it can stay for hundreds of years.
+q Where is the bottle taken first? | To a factory | *To a sorting centre | To a river
+q What happens before the plastic is cut? | *It is washed and labels removed | It is melted | It is coloured
+q What happens to waste that is not recycled? | It is always burned | *It is buried or ends up in rivers | It disappears quickly
+
+# Reported speech | B2
+> Contar lo que otro dijo o preguntó.
+== Retroceso de tiempos
+present→past, past→past perfect, will→would. Cambian también las referencias (tomorrow→the next day).
+- She said she was tired. | Dijo que estaba cansada.
+? "I will call." → He said he ___ call. | *would | will | can
+? "I saw it." → She said she ___ it. | *had seen | has seen | was see
+== Preguntas indirectas
+Orden de frase afirmativa, sin do. Sí/no con if o whether.
+- He asked me where I lived. | Me preguntó dónde vivía.
+? She asked me what time ___. | *it was | was it | is it
+W claim=afirmar; admit=admitir; deny=negar; suggest=sugerir; explain=explicar; warn=advertir; complain=quejarse; remind=recordarle a alguien; rumour=rumor; source=fuente; statement=declaración; whether=si (duda); meanwhile=mientras tanto; however=sin embargo; although=aunque
+D Office gossip
+Jo: Did you talk to Alex? | ¿Hablaste con Alex?
+Ben: Yes. He said he was leaving in March. | Sí. Dijo que se iba en marzo.
+Jo: Did he say why? | ¿Dijo por qué?
+Ben: He told me he had found something closer to home. | Me contó que había encontrado algo más cerca de casa.
+Jo: And did he ask about the project? | ¿Y preguntó por el proyecto?
+Ben: He asked whether you could take it over. | Preguntó si tú podrías encargarte.
