@@ -1,0 +1,119 @@
+# Imparfait y passé composé
+W ancien=antiguo; maintenant=ahora; chaque=cada; vacances scolaires=vacaciones escolares; cour=patio; bruit=ruido; peur=miedo; heureux=feliz; calme=tranquilo; ferme=granja; grenier=desván; goûter=merienda; bêtise=travesura; punir=castigar; se promener=pasear; découvrir=descubrir
+D La maison d'autrefois
+Julie: Tu habitais où quand tu étais petit ? | ¿Dónde vivías de pequeño?
+Karim: Dans un village. Il y avait une seule école et une boulangerie. | En un pueblo. Había una sola escuela y una panadería.
+Julie: Et qu'est-ce que tu faisais après l'école ? | ¿Y qué hacías después de la escuela?
+Karim: Je jouais dans la cour avec mes voisins jusqu'au dîner. | Jugaba en el patio con mis vecinos hasta la cena.
+Julie: Tu n'as jamais eu de problèmes ? | ¿Nunca tuviste problemas?
+Karim: Si ! Un jour, j'ai cassé la fenêtre du voisin. | ¡Sí! Un día rompí la ventana del vecino.
+Julie: Et il a crié ? | ¿Y gritó?
+Karim: Non, il riait. Mais mon père, lui, ne riait pas. | No, se reía. Pero mi padre no se reía.
+R Les étés chez ma grand-mère
+Quand j'avais huit ans, je passais tous les étés chez ma grand-mère. Elle habitait une petite ferme près d'une rivière. Le matin, elle se levait avant le soleil et préparait du pain. Moi, je dormais encore. Vers neuf heures, l'odeur me réveillait. L'après-midi, nous nous promenions dans les champs et elle me racontait des histoires de son enfance. Un jour d'août, pendant qu'elle dormait, je suis monté au grenier. Il faisait très chaud. J'ai trouvé une boîte pleine de vieilles photos et de lettres. Sur une photo, il y avait une jeune femme qui riait. C'était elle. Je ne l'avais jamais imaginée si jeune. Quand elle s'est réveillée, elle n'était pas fâchée. Elle s'est assise à côté de moi et elle a commencé à me lire les lettres une par une.
+q Où habitait la grand-mère ? | *Dans une petite ferme près d'une rivière | Dans un appartement en ville | Au bord de la mer
+q Qu'est-ce qui réveillait l'enfant ? | Le bruit | *L'odeur du pain | La chaleur
+q Qu'a-t-il trouvé au grenier ? | Des jouets | *Des photos et des lettres | De l'argent
+q Comment a réagi la grand-mère ? | Elle s'est fâchée | Elle s'est rendormie | *Elle lui a lu les lettres
+
+# Pronombres COD y COI
+W rendre=devolver; recevoir=recibir; remercier=agradecer; aider=ayudar; appeler=llamar; inviter=invitar; anniversaire=cumpleaños; bouquet=ramo; carte postale=postal; poste=correo (oficina); timbre=sello; adresse=dirección; paquet=paquete; surprise=sorpresa
+D Un cadeau pour Sophie
+Marc: C'est bientôt l'anniversaire de Sophie. Tu lui offres quelque chose ? | Pronto es el cumpleaños de Sophie. ¿Le regalas algo?
+Inès: Je lui prépare un album. Et toi ? | Le preparo un álbum. ¿Y tú?
+Marc: Je ne sais pas. Ses parents, tu les connais ? Ils peuvent nous aider. | No sé. ¿Conoces a sus padres? Pueden ayudarnos.
+Inès: Oui, je les ai vus samedi. Je peux leur téléphoner. | Sí, los vi el sábado. Puedo llamarlos.
+Marc: Demande-leur ce qu'elle aime. | Pregúntales qué le gusta.
+Inès: Son appareil photo est cassé. On peut lui en acheter un à deux. | Su cámara está rota. Podemos comprarle una entre los dos.
+Marc: Bonne idée. Mais ne lui dis rien ! | Buena idea. ¡Pero no le digas nada!
+R Le colis
+Madame Roux attendait un colis depuis une semaine. Son fils le lui avait envoyé de Montréal. Chaque matin, elle regardait par la fenêtre et demandait au facteur : « Vous l'avez ? » Le facteur lui répondait toujours non. Le huitième jour, il n'est pas venu. Elle est allée à la poste. L'employé a cherché son nom et ne l'a pas trouvé. En rentrant, très déçue, elle a rencontré sa voisine. « Ah, vous voilà ! J'ai un paquet pour vous. Le facteur me l'a laissé lundi, mais je vous ai oubliée. » Madame Roux l'a remerciée, un peu sèchement. Dans le paquet, il y avait un foulard et une carte : « Pour que tu penses à moi quand il fait froid. » Elle a aussitôt pardonné à la voisine et lui a offert un café.
+q Qui a envoyé le colis ? | *Son fils | Sa voisine | Le facteur
+q Où était le colis ? | À la poste | *Chez la voisine | Dans la rue
+q Qu'y avait-il dedans ? | Un café | Des photos | *Un foulard et une carte
+q « Je vous ai oubliée » se refiere a: | el paquete | *la señora Roux | la carta
+
+# Futur simple y si
+W devenir=llegar a ser; choisir=elegir; continuer=continuar; formation=formación; stage=práctica, pasantía; entretien=entrevista; salaire=sueldo; étranger=extranjero; appartement partagé=piso compartido; inscription=inscripción; bourse=beca; année prochaine=año que viene; peut-être=quizá; sûrement=seguramente
+D Après les études
+Amir: Qu'est-ce que tu feras quand tu auras ton diplôme ? | ¿Qué harás cuando tengas tu título?
+Chloé: Je chercherai un stage à l'étranger, si je peux. | Buscaré unas prácticas en el extranjero, si puedo.
+Amir: Et s'il n'y en a pas ? | ¿Y si no hay?
+Chloé: Alors je resterai ici et je travaillerai un an pour économiser. | Entonces me quedaré y trabajaré un año para ahorrar.
+Amir: Moi, je crois que j'ouvrirai un petit café. | Yo creo que abriré un pequeño café.
+Chloé: Toi ? Tu ne sais même pas faire un café ! | ¿Tú? ¡Ni siquiera sabes hacer un café!
+Amir: J'apprendrai. Et tu viendras le goûter. | Aprenderé. Y vendrás a probarlo.
+R Une lettre à soi-même
+Cher moi, quand tu liras cette lettre, cinq ans auront passé. Aujourd'hui, j'ai vingt ans et beaucoup de doutes. Est-ce que tu auras fini tes études ? J'espère que oui. Si tu as abandonné, ce ne sera pas grave, à condition que tu aies trouvé quelque chose qui te plaît. Je voudrais savoir si tu habiteras toujours la même ville. Moi, je pense que tu partiras. Tu parleras sûrement mieux français, si tu continues à lire un peu chaque jour. Tu n'auras peut-être pas beaucoup d'argent, mais tu auras des amis. Surtout, n'oublie pas d'appeler papa et maman. Ils vieilliront, eux aussi. Et si tu es triste ce jour-là, relis ceci : à vingt ans, tu croyais en toi.
+q Quand la lettre sera-t-elle lue ? | *Dans cinq ans | Demain | Dans vingt ans
+q Comment l'auteur fera-t-il des progrès en français ? | En voyageant | *En lisant un peu chaque jour | En prenant un stage
+q Que demande-t-il de ne pas oublier ? | D'économiser | De déménager | *D'appeler ses parents
+
+# Le conditionnel
+W à ta place=en tu lugar; il vaudrait mieux=sería mejor; envie=ganas; sommeil=sueño; stress=estrés; se détendre=relajarse; sport=deporte; nourriture=comida; habitude=costumbre; ordonnance=receta; rendez-vous=cita; fatigué=cansado; inquiet=preocupado; proposer=proponer
+D Tu devrais dormir
+Nora: Tu as l'air épuisé. Ça va ? | Pareces agotado. ¿Estás bien?
+Théo: Je dors quatre heures par nuit en ce moment. | Últimamente duermo cuatro horas por noche.
+Nora: À ta place, j'arrêterais les écrans après dix heures. | En tu lugar, dejaría las pantallas después de las diez.
+Théo: J'aimerais bien, mais j'ai trop de travail. | Me gustaría, pero tengo demasiado trabajo.
+Nora: Tu pourrais demander un délai à ton chef. | Podrías pedirle más plazo a tu jefe.
+Théo: Il dirait non. | Diría que no.
+Nora: Tu n'en sais rien. Et il vaudrait mieux voir un médecin. | No lo sabes. Y sería mejor ver a un médico.
+Théo: D'accord. Tu pourrais me donner le numéro du tien ? | Vale. ¿Podrías darme el número del tuyo?
+R Et si la semaine avait quatre jours ?
+Plusieurs entreprises ont essayé la semaine de quatre jours, avec des résultats différents. Imaginons qu'elle devienne la règle. Les salariés auraient un jour de plus pour leurs enfants, le sport ou une formation. Les routes seraient peut-être moins chargées et l'on consommerait moins d'énergie dans les bureaux. Certains pensent aussi qu'un employé reposé travaillerait mieux. Tout ne serait pourtant pas simple. Dans un hôpital ou un restaurant, il faudrait embaucher davantage, ce qui coûterait cher. Si les journées devenaient plus longues pour compenser, la fatigue pourrait augmenter au lieu de diminuer. Enfin, que ferions-nous de ce temps libre ? Ceux qui ont peu d'argent n'en profiteraient sans doute pas comme les autres. La question mériterait donc d'être étudiée métier par métier.
+q Quel avantage le texte cite-t-il ? | *Moins d'énergie consommée dans les bureaux | Des salaires plus élevés | Des hôpitaux moins chers
+q Quel risque y a-t-il avec des journées plus longues ? | Moins de routes | *Plus de fatigue | Moins de formations
+q Que conclut l'auteur ? | Il faut l'adopter partout | C'est impossible | *Il faudrait l'étudier métier par métier
+
+# Le subjonctif présent
+W règlement=reglamento; retard=retraso; absence=ausencia; chef=jefe; collègue=colega; tâche=tarea; dossier=expediente; signer=firmar; prévenir=avisar; accepter=aceptar; refuser=rechazar; augmentation=aumento; télétravail=teletrabajo; horaire=horario
+D Demander un congé
+Lucas: Madame Petit, il faut que je vous parle. | Señora Petit, tengo que hablar con usted.
+Mme Petit: Je vous écoute, mais il faut que ce soit rápide. | Le escucho, pero tiene que ser rápido.
+Lucas: J'aimerais que vous m'accordiez une semaine en mars. | Me gustaría que me concediera una semana en marzo.
+Mme Petit: En mars ? Je crains que ce soit difficile. | ¿En marzo? Me temo que será difícil.
+Lucas: Ma sœur se marie au Canada. | Mi hermana se casa en Canadá.
+Mme Petit: Je suis ravie que vous ayez cette joie. Il faut que quelqu'un prenne vos dossiers. | Me alegra que tenga esa alegría. Hace falta que alguien tome sus expedientes.
+Lucas: Claire accepte, pourvu que je la remplace en mai. | Claire acepta, con tal de que yo la reemplace en mayo.
+Mme Petit: Alors envoyez-moi une demande écrite avant vendredi. | Entonces envíeme una solicitud escrita antes del viernes.
+R Nouveau règlement
+À compter du premier mars, chaque salarié pourra travailler chez lui deux jours par semaine. La direction souhaite que cette liberté profite à tous, mais il faut que certaines règles soient respectées. Il est nécessaire que chacun soit joignable entre neuf heures et dix-sept heures. Nous demandons que les réunions d'équipe aient lieu le mardi, en présence de tous. Il est préférable que vous préveniez votre responsable une semaine à l'avance des jours choisis. Les nouveaux employés devront attendre trois mois avant d'en bénéficier, afin qu'ils apprennent le métier auprès de leurs collègues. Nous ferons un bilan en septembre. Bien que les premiers essais aient été positifs, rien n'est définitif : il se peut que nous modifiions ces règles.
+q Combien de jours à la maison ? | Un | *Deux | Trois
+q Quand ont lieu les réunions d'équipe ? | Le lundi | *Le mardi | Le vendredi
+q Qui doit attendre trois mois ? | *Les nouveaux employés | Les responsables | Tous les salariés
+q Les règles sont-elles définitives ? | Oui | *Non, elles peuvent changer | Le texte ne le dit pas
+
+# Pronombres relativos
+W logement=vivienda; loyer=alquiler; habitant=habitante; mairie=alcaldía; transport en commun=transporte público; circulation=tráfico; piéton=peatón; commerce=comercio; quartier populaire=barrio popular; subvention=subvención; travaux=obras; pétition=petición; concertation=consulta; aménagement=ordenamiento
+D Le débat sur la rue piétonne
+Journaliste: La rue dont tout le monde parle sera-t-elle vraiment piétonne ? | ¿La calle de la que todos hablan será realmente peatonal?
+Élue: C'est le projet que nous défendons, oui. | Es el proyecto que defendemos, sí.
+Commerçant: Et les clients qui viennent en voiture, qu'est-ce qu'ils feront ? | ¿Y los clientes que vienen en coche qué harán?
+Élue: Il y aura un parking d'où l'on rejoindra la rue en cinq minutes. | Habrá un aparcamiento desde donde se llega a la calle en cinco minutos.
+Commerçant: Les travaux pendant lesquels je devrai fermer, qui les paiera ? | Las obras durante las cuales tendré que cerrar, ¿quién las paga?
+Élue: Une aide à laquelle vous aurez droit est prévue. | Está prevista una ayuda a la que tendrá derecho.
+Commerçant: C'est une promesse dont je me souviendrai. | Es una promesa de la que me acordaré.
+R La ville où l'on marche
+Il y a dix ans, le centre de notre ville était traversé chaque jour par des milliers de voitures. Le maire de l'époque, dont les adversaires se moquaient, proposa de fermer les rues principales à la circulation. Les commerçants, parmi lesquels régnait une grande inquiétude, lancèrent une pétition. Les travaux, qui durèrent deux ans, furent pénibles. Pourtant, le quartier que l'on connaît aujourd'hui n'a plus rien à voir avec l'ancien. Les terrasses ont remplacé les places de stationnement et les enfants jouent là où stationnaient les bus. Tout le monde n'y a pas gagné. Les loyers, auxquels personne n'avait pensé, ont fortement augmenté, et plusieurs familles qui vivaient là depuis des générations ont dû partir. La réussite dont la mairie est si fière a donc un prix, que certains continuent de payer.
+q Qui était inquiet au début ? | Les enfants | *Les commerçants | Les familles riches
+q Combien de temps ont duré les travaux ? | *Deux ans | Dix ans | Cinq minutes
+q Quel effet négatif est mentionné ? | La pollution | Le bruit des bus | *La hausse des loyers
+q L'auteur pense que le projet : | est un échec total | *est une réussite qui a un coût | n'a rien changé
+
+# Discurso indirecto y pasiva
+W information=información; média=medio de comunicación; journaliste=periodista; rumeur=rumor; vérifier=verificar; témoin=testigo; enquête=investigación; porte-parole=portavoz; annoncer=anunciar; démentir=desmentir; publier=publicar; réseau social=red social; titre=titular; fiable=fiable
+D La nouvelle du jour
+Paul: Tu as entendu ? On dit que le musée va fermer. | ¿Oíste? Dicen que el museo va a cerrar.
+Lina: Qui a dit ça ? | ¿Quién dijo eso?
+Paul: Un voisin m'a affirmé qu'il l'avait lu sur un réseau social. | Un vecino me aseguró que lo había leído en una red social.
+Lina: La directrice a expliqué hier que le musée serait fermé seulement pendant les travaux. | La directora explicó ayer que el museo estaría cerrado solo durante las obras.
+Paul: Elle a précisé combien de temps ? | ¿Precisó cuánto tiempo?
+Lina: Elle a répondu qu'elle ne le savait pas encore. | Respondió que aún no lo sabía.
+Paul: Donc la rumeur n'était pas complètement fausse. | Entonces el rumor no era del todo falso.
+R Comment naît une rumeur
+Un lundi matin, un message affirmant que l'eau de la ville était polluée a été partagé des milliers de fois. Son auteur disait qu'un ami employé à la mairie l'avait prévenu. En quelques heures, les bouteilles avaient disparu des magasins. La mairie a d'abord gardé le silence. Vers midi, un porte-parole a déclaré que des analyses avaient été effectuées la veille et qu'aucun problème n'avait été détecté. Beaucoup n'ont pas été convaincus : ils se demandaient pourquoi la réponse avait tant tardé. L'enquête a ensuite montré que le message reprenait un article publié trois ans auparavant à propos d'une autre commune. Selon les chercheurs, une information inquiétante est relayée bien plus vite que son démenti. Ils conseillent de vérifier la date et la source avant de la transmettre.
+q Que disait le message ? | *Que l'eau était polluée | Que les magasins fermaient | Que la mairie déménageait
+q Qu'a déclaré le porte-parole ? | Que l'eau était dangereuse | *Que des analyses n'avaient rien détecté | Qu'il ne savait rien
+q D'où venait l'information ? | *D'un vieil article sur une autre commune | D'un employé de la mairie | D'un chercheur
+q Que conseillent les chercheurs ? | De partager vite | *De vérifier la date et la source | D'acheter des bouteilles
