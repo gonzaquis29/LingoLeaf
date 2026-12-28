@@ -8,6 +8,7 @@ export interface MyMemoryMatch {
 }
 
 export interface MyMemoryResponse {
+  responseStatus?: number | string
   responseData?: { translatedText?: string }
   matches?: MyMemoryMatch[]
 }

@@ -1,4 +1,4 @@
-import { lookupMany } from '@/lib/dictionary'
+import { knownTranslations } from '@/lib/translate'
 import { ReadingTracker } from '@/components/Reader/ReadingTracker'
 import { redirect, notFound } from 'next/navigation'
 import { currentStreak } from '@/lib/streak'
@@ -27,7 +27,7 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
       .select('active_lang, native_language, learning_languages, streak_days, last_active_date, onboarding_completed')
       .eq('id', userId)
       .single(),
-    supabase.from('texts').select('id, title, content, language, level').eq('id', textId).maybeSingle(),
+    supabase.from('texts').select('id, title, content, language, level, source_type').eq('id', textId).maybeSingle(),
   ])
   if (!profile?.onboarding_completed) redirect('/onboarding')
   if (!text) notFound()
@@ -43,8 +43,10 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
     return filtered.error ? (await build()).data : filtered.data
   }
 
-  // Estas cuatro sí dependen del texto (idioma/id), pero no entre sí — también en paralelo.
-  const [{ data: vocabRows }, grammarPoints, comprehensionQuestions, dueCount] = await Promise.all([
+  const words = [...new Set(tokens.filter((tok) => tok.isWordLike).map((tok) => tok.text.toLowerCase()))]
+
+  // Estas sí dependen del texto (idioma/id), pero no entre sí — también en paralelo.
+  const [{ data: vocabRows }, grammarPoints, comprehensionQuestions, dueCount, glosses] = await Promise.all([
     supabase.from('vocabulary').select('id, word, translation, status, repetitions').eq('user_id', userId).eq('language', text.language),
     inUiLang((lang) => {
       const query = supabase
@@ -58,6 +60,8 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
       return (lang ? query.eq('explanation_lang', lang) : query).order('position', { ascending: true })
     }),
     getDueCount(supabase, userId, text.language),
+    // Significados ya resueltos: tocar una palabra es instantáneo.
+    knownTranslations(words, text.language, profile.native_language),
   ])
 
   const initialVocab: Record<string, { id: string; translation: string; status: WordStatus; repetitions: number }> = {}
@@ -70,9 +74,6 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
     }
   })
 
-  // Significados de todas las palabras del texto, ya resueltos: tocar una palabra es instantáneo.
-  const words = [...new Set(tokens.filter((tok) => tok.isWordLike).map((tok) => tok.text.toLowerCase()))]
-  const glosses = lookupMany(words, text.language, profile.native_language)
 
   return (
     <>
@@ -104,6 +105,8 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
             textId={text.id}
             initialVocab={initialVocab}
             glosses={glosses}
+            // Solo lecturas del catálogo: las tuyas no se mandan a un servicio externo sin que toques la palabra.
+            prefetch={text.source_type === 'curated' && text.language !== profile.native_language}
           />
           <ReadingTracker textId={text.id} />
           <ComprehensionQuiz questions={comprehensionQuestions ?? []} language={text.language} />

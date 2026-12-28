@@ -1,6 +1,7 @@
 'use server'
 
 import { redirect } from 'next/navigation'
+import { after } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { schedule, newCardState } from '@/lib/srs'
 import { touchStreak } from '@/lib/streak'
@@ -52,7 +53,7 @@ export async function saveWord(input: {
     .single()
 
   if (error) return { error: 'err_word_save_failed' }
-  await touchStreak(supabase, user.id)
+  after(() => touchStreak(supabase, user.id))
   return { id: inserted.id }
 }
 
@@ -171,6 +172,6 @@ export async function reviewWord(vocabId: string, grade: Grade): Promise<{ error
     .eq('user_id', user.id)
 
   if (error) return { error: 'err_review_save_failed' }
-  await touchStreak(supabase, user.id)
+  after(() => touchStreak(supabase, user.id))
   return {}
 }

@@ -30,7 +30,9 @@ export function InteractiveText({
   textId,
   initialVocab,
   glosses,
+  prefetch,
 }: {
+  prefetch: boolean
   glosses: Record<string, { translation: string; pinyin?: string }>
   sentences: string[]
   tokens: Token[]
@@ -71,6 +73,28 @@ export function InteractiveText({
     }
     return { newCount, learningCount, knownCount }
   }, [wordTokens, vocab])
+
+  // Trae en segundo plano los significados que faltan, para que al tocar ya estén.
+  useEffect(() => {
+    if (!prefetch) return
+    const stop = new AbortController()
+    const pending = [...new Set(tokens.filter((tok) => tok.isWordLike).map((tok) => tok.text.toLowerCase()))]
+      .filter((w) => glosses[w] === undefined && !initialVocab[w])
+    let next = 0
+    async function worker() {
+      while (next < pending.length && !stop.signal.aborted) {
+        const word = pending[next++]
+        const res = await fetch(`/api/translate?word=${encodeURIComponent(word)}&from=${language}&to=${nativeLanguage}`, { signal: stop.signal })
+        if (!res.ok) return stop.abort() // cuota agotada o sin sesión: no insistir
+        const data = await res.json()
+        setTranslations((t) => (word in t ? t : { ...t, [word]: data.translation ?? '' }))
+      }
+    }
+    for (let i = 0; i < 4; i++) worker().catch(() => {})
+    return () => stop.abort()
+    // Solo al abrir la lectura.
+    // eslint-disable-next-line react-hooks/exhaustive-deps
+  }, [textId])
 
   // La burbuja se abre hacia arriba si abajo no entra, y se desplaza para no salirse de la pantalla.
   function placeBubble(el: HTMLElement) {
@@ -143,21 +167,33 @@ export function InteractiveText({
     setSessionWords((s) => (s.find((w) => w.key === key) ? s : [...s, { key, word }]))
   }
 
-  function handleSave(token: Token) {
+  // Los cambios se ven al instante; si el servidor falla, se deshacen.
+  function setEntry(lower: string, entry: VocabEntry | undefined) {
+    setVocab((v) => {
+      const next = { ...v }
+      if (entry) next[lower] = entry
+      else delete next[lower]
+      return next
+    })
+  }
+
+  function persist(token: Token, status: 'new' | 'known', action: typeof saveWord) {
     const lower = token.text.toLowerCase()
-    const translation = vocab[lower]?.translation || translations[lower]
+    const previous = vocab[lower]
+    const translation = previous?.translation || translations[lower]
     if (!translation) return
+    const entry: VocabEntry = { id: previous?.id ?? '', translation, status, repetitions: status === 'known' ? 4 : 0 }
+    setEntry(lower, entry)
 
     startTransition(async () => {
-      const result = await saveWord({
+      const result = await action({
         word: token.text,
         translation,
         context: sentences[token.sentenceIndex],
         language,
         textId,
-      })
-      if (!result.id) return
-      setVocab((v) => ({ ...v, [lower]: { id: result.id!, translation, status: 'new', repetitions: 0 } }))
+      }).catch(() => ({ id: undefined }))
+      setEntry(lower, result.id ? { ...entry, id: result.id } : previous)
     })
   }
 
@@ -168,27 +204,10 @@ export function InteractiveText({
       setTranslations((t) => ({ ...t, [lower]: value }))
       return
     }
+    setEntry(lower, { ...entry, translation: value })
     startTransition(async () => {
-      const result = await updateTranslation(entry.id, value)
-      if (!result.error) setVocab((v) => ({ ...v, [lower]: { ...entry, translation: value } }))
-    })
-  }
-
-  function handleMarkKnown(token: Token) {
-    const lower = token.text.toLowerCase()
-    const translation = vocab[lower]?.translation || translations[lower]
-    if (!translation) return
-
-    startTransition(async () => {
-      const result = await markWordKnown({
-        word: token.text,
-        translation,
-        context: sentences[token.sentenceIndex],
-        language,
-        textId,
-      })
-      if (!result.id) return
-      setVocab((v) => ({ ...v, [lower]: { id: result.id!, translation, status: 'known', repetitions: 4 } }))
+      const result = await updateTranslation(entry.id, value).catch(() => ({ error: true }))
+      if (result.error) setEntry(lower, entry)
     })
   }
 
@@ -196,15 +215,12 @@ export function InteractiveText({
     const lower = token.text.toLowerCase()
     const entry = vocab[lower]
     if (!entry) return
+    setEntry(lower, undefined)
+    setSessionWords((s) => s.filter((w) => w.key !== key))
 
     startTransition(async () => {
-      await removeWord(entry.id)
-      setVocab((v) => {
-        const next = { ...v }
-        delete next[lower]
-        return next
-      })
-      setSessionWords((s) => s.filter((w) => w.key !== key))
+      const result = await removeWord(entry.id).catch(() => ({ error: true }))
+      if (result.error) setEntry(lower, entry)
     })
   }
 
@@ -336,8 +352,8 @@ export function InteractiveText({
                   level={entry?.status === 'learning' ? wordLevel(entry.repetitions) : undefined}
                   status={entry?.status}
                   onSpeak={speechSupported() ? () => speak(token.text, language) : undefined}
-                  onSave={!entry && translation ? () => handleSave(token) : undefined}
-                  onMarkKnown={entry?.status !== 'known' && translation ? () => handleMarkKnown(token) : undefined}
+                  onSave={!entry && translation ? () => persist(token, 'new', saveWord) : undefined}
+                  onMarkKnown={entry?.status !== 'known' && translation ? () => persist(token, 'known', markWordKnown) : undefined}
                   onRemove={entry ? () => handleRemove(token, key) : undefined}
                   saving={isPending}
                   above={bubblePos.above}

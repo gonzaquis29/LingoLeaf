@@ -24,7 +24,8 @@ export async function proxy(request: NextRequest) {
   )
 
   // Refresca la sesión si el token expiró — necesario para que los Server Components vean al usuario logueado.
-  await supabase.auth.getUser()
+  // getClaims() renueva la sesión si expiró y la valida localmente, sin un viaje a Supabase por petición.
+  await supabase.auth.getClaims()
 
   return response
 }
