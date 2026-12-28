@@ -3,7 +3,7 @@ import { readFileSync, existsSync } from 'node:fs'
 import path from 'node:path'
 import { toneMarks } from './pinyin'
 import { irregularLemmas, guessLemmas } from './french'
-import { FRENCH_COMMON, CHINESE_COMMON } from './common'
+import { FRENCH_COMMON, CHINESE_COMMON, GERMAN_COMMON, ENGLISH_COMMON } from './common'
 import type { Language } from '@/types'
 
 // Diccionarios locales y deterministas: sin red, sin IA, la misma respuesta siempre.
@@ -26,7 +26,7 @@ function load<T>(file: string): T | undefined {
 }
 
 export function hasDictionary(from: Language, to: Language): boolean {
-  return (from === 'fr' && to === 'es') || from === 'zh'
+  return ((from === 'fr' || from === 'de' || from === 'en') && to === 'es') || from === 'zh'
 }
 
 const shorten = (text: string) => (text.length > 140 ? `${text.slice(0, 139)}…` : text)
@@ -66,6 +66,29 @@ function lookupFrench(word: string): Gloss | null {
   return parts.length ? { translation: parts.join(' | '), lemma: used[0] } : null
 }
 
+// Alemán e inglés: la forma tal cual y su forma base. Los compuestos alemanes que no están se
+// explican por sus dos partes.
+function lookupGermanic(word: string, lang: 'de' | 'en'): Gloss | null {
+  const base = word.toLowerCase().replace(/’/g, "'").replace(/'s$/, '')
+  const common = lang === 'de' ? GERMAN_COMMON : ENGLISH_COMMON
+  if (Object.hasOwn(common, base)) return { translation: common[base] }
+  const dict = load<Record<string, FrEntry[]>>(`${lang}-es.json`)
+  if (!dict) return null
+  const has = (w: string) => Object.hasOwn(dict, w)
+  const forms = load<Record<string, string[]>>(`${lang}-lemmas.json`)
+  const lemmas = (forms && Object.hasOwn(forms, base) ? forms[base] : []).filter((l) => l !== base && has(l)).slice(0, 2)
+  const own = has(base) ? [frEntryText(dict[base])] : []
+  const parts = [...own, ...lemmas.map((l) => `← ${l}: ${frEntryText(dict[l])}`)]
+  if (parts.length) return { translation: shorten(parts.join(' | ')), lemma: lemmas[0] }
+  if (lang !== 'de') return null
+  for (let cut = base.length - 3; cut >= 3; cut--) {
+    const head = base.slice(cut)
+    const first = [base.slice(0, cut), base.slice(0, cut).replace(/(s|n|en)$/, '')].find(has)
+    if (first && has(head)) return { translation: shorten(`${first}: ${frEntryText(dict[first])} + ${head}: ${frEntryText(dict[head])}`) }
+  }
+  return null
+}
+
 function lookupChinese(word: string): Gloss | null {
   if (Object.hasOwn(CHINESE_COMMON, word)) {
     const [pinyin, translation] = CHINESE_COMMON[word]
@@ -93,6 +116,7 @@ function lookupChinese(word: string): Gloss | null {
 export function lookup(word: string, from: Language): Gloss | null {
   if (from === 'fr') return lookupFrench(word)
   if (from === 'zh') return lookupChinese(word)
+  if (from === 'de' || from === 'en') return lookupGermanic(word, from)
   return null
 }
 

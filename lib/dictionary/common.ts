@@ -16,3 +16,20 @@ export const CHINESE_COMMON: Record<string, [pinyin: string, meaning: string]> =
   和: ['hé', 'and; with'], 都: ['dōu', 'all; both'], 还: ['hái', 'still; also'], 行: ['xíng', 'to walk; OK (háng: row, trade)'],
   长: ['cháng', 'long (zhǎng: to grow)'], 个: ['gè', 'general measure word'], 是: ['shì', 'to be'], 在: ['zài', 'at; in; (ongoing action)'],
 }
+
+export const GERMAN_COMMON: Record<string, string> = {
+  der: 'el', die: 'la; los, las', das: 'lo, el (neutro); eso', den: 'el, al; a los', dem: 'al, a la', des: 'del',
+  ein: 'un', eine: 'una', einen: 'un (acusativo)', einem: 'a un', einer: 'de una, a una', eines: 'de un',
+  jeder: 'cada, cada uno', jede: 'cada', jedes: 'cada', jeden: 'cada', andere: 'otro, otra', anderen: 'otros, otras',
+  und: 'y', oder: 'o', aber: 'pero', ich: 'yo', du: 'tú', er: 'él', sie: 'ella; ellos; usted', es: 'ello', wir: 'nosotros', ihr: 'vosotros; su (de ella/ellos)',
+  nicht: 'no', kein: 'ningún', ist: 'es, está (sein)', sind: 'son, están (sein)', war: 'era, estaba (sein)', hat: 'tiene, ha (haben)',
+  in: 'en', im: 'en el', am: 'en el, junto al', zu: 'a, hacia; demasiado', zum: 'al, para el', zur: 'a la', mit: 'con', von: 'de', für: 'para', auf: 'sobre, en',
+}
+
+export const ENGLISH_COMMON: Record<string, string> = {
+  the: 'el, la, los, las', a: 'un, una', an: 'un, una', and: 'y', or: 'o', but: 'pero', of: 'de', to: 'a; para', in: 'en', on: 'en, sobre', at: 'en, a',
+  for: 'para, por', with: 'con', i: 'yo', you: 'tú, usted, ustedes', he: 'él', she: 'ella', it: 'ello, eso', we: 'nosotros', they: 'ellos',
+  is: 'es, está', are: 'son, están', was: 'era, estaba', were: 'eran, estaban', am: 'soy, estoy', be: 'ser, estar', not: 'no',
+  saw: 'vio, vi (pasado de see); sierra', went: 'fue, fui (pasado de go)', see: 'ver', go: 'ir', got: 'consiguió, recibió (pasado de get)',
+  this: 'este, esto', that: 'ese, eso; que', my: 'mi', his: 'su (de él)', her: 'su (de ella); la', their: 'su (de ellos)', do: 'hacer; (auxiliar)', does: 'hace; (auxiliar)',
+}
