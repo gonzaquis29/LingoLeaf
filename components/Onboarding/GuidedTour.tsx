@@ -4,39 +4,42 @@ import { useState, useTransition } from 'react'
 import { completeOnboarding } from '@/app/actions/onboarding'
 import { COLORS, accentBase } from '@/lib/theme'
 import { authButtonStyle, authHeadingStyle } from '@/components/Auth/authStyles'
+import { useT } from '@/components/i18n/I18nProvider'
+import type { DictKey } from '@/lib/i18n/dict'
 
 const DEMO_SENTENCE = ['It', 'is', 'a', 'sunny', 'day.', 'Anna', 'and', 'her', 'dog', 'go', 'to', 'the', 'park.']
 const DEMO_WORD_INDEX = 3 // "sunny"
 
-const LEVELS = [
-  { label: 'Nueva', bg: COLORS.stateNewSoft, dot: COLORS.stateNew },
-  { label: 'Aprendiendo', bg: COLORS.stateLearningSoft, dot: COLORS.stateLearning },
-  { label: 'Conocida', bg: COLORS.stateKnownSoft, dot: COLORS.stateKnown },
+const LEVELS: { labelKey: DictKey; bg: string; dot: string }[] = [
+  { labelKey: 'vocab_status_new', bg: COLORS.stateNewSoft, dot: COLORS.stateNew },
+  { labelKey: 'vocab_status_learning', bg: COLORS.stateLearningSoft, dot: COLORS.stateLearning },
+  { labelKey: 'vocab_status_known', bg: COLORS.stateKnownSoft, dot: COLORS.stateKnown },
 ]
 
 function StepIntro() {
+  const t = useT()
   return (
     <div className="text-center">
       <h1 className="font-jakarta" style={{ ...authHeadingStyle, textAlign: 'center' }}>
-        ¡Todo listo!
+        {t('tour_intro_title')}
       </h1>
       <p className="text-sm leading-relaxed" style={{ color: '#3A3D42' }}>
-        Te mostramos la interfaz real: cómo tocar una palabra para traducirla, cómo se ve una
-        tarjeta de repaso, y qué significan los colores de cada palabra. Nada de video aparte.
+        {t('tour_intro_body')}
       </p>
     </div>
   )
 }
 
 function StepWord() {
+  const t = useT()
   const [open, setOpen] = useState(false)
   return (
     <div>
       <h2 className="font-jakarta mb-1.5" style={{ fontSize: 18, fontWeight: 800, color: COLORS.ink }}>
-        Toca cualquier palabra para traducirla
+        {t('tour_word_title')}
       </h2>
       <p className="mb-5 text-sm" style={{ color: COLORS.muted }}>
-        Aparece una burbuja anclada a esa palabra — el texto de alrededor no se mueve.
+        {t('tour_word_sub')}
       </p>
       <p className="text-lg leading-relaxed">
         {DEMO_SENTENCE.map((word, i) =>
@@ -60,9 +63,9 @@ function StepWord() {
                   style={{ background: '#fff', boxShadow: '0 12px 30px rgba(20,24,28,0.18)' }}
                 >
                   <strong className="block" style={{ color: COLORS.ink }}>
-                    soleado
+                    {t('tour_word_gloss')}
                   </strong>
-                  <span style={{ color: COLORS.muted }}>adjetivo · A1</span>
+                  <span style={{ color: COLORS.muted }}>{t('tour_word_pos')}</span>
                 </span>
               )}
             </span>
@@ -76,42 +79,43 @@ function StepWord() {
 }
 
 function StepLevels() {
+  const t = useT()
   return (
     <div>
       <h2 className="font-jakarta mb-5" style={{ fontSize: 18, fontWeight: 800, color: COLORS.ink }}>
-        Los colores muestran qué tan bien conoces cada palabra
+        {t('tour_levels_title')}
       </h2>
       <ul className="flex flex-col gap-2">
         {LEVELS.map((level) => (
           <li
-            key={level.label}
+            key={level.labelKey}
             className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm"
             style={{ background: level.bg }}
           >
             <span className="h-3 w-3 rounded-full" style={{ background: level.dot }} />
-            {level.label}
+            {t(level.labelKey)}
           </li>
         ))}
       </ul>
       <p className="mt-3 text-xs" style={{ color: COLORS.muted }}>
-        &quot;Aprendiendo&quot; tiene 4 niveles internos — el color se intensifica a medida que la
-        repasas.
+        {t('tour_levels_note')}
       </p>
     </div>
   )
 }
 
 function StepReview() {
-  const grades = [
-    { label: 'Otra vez', color: COLORS.stateNew, bg: COLORS.stateNewSoft },
-    { label: 'Difícil', color: COLORS.stateLearning, bg: COLORS.stateLearningSoft },
-    { label: 'Bien', color: COLORS.stateKnown, bg: COLORS.stateKnownSoft },
-    { label: 'Fácil', color: COLORS.stateKnown, bg: COLORS.stateKnownSoft },
+  const t = useT()
+  const grades: { labelKey: DictKey; color: string; bg: string }[] = [
+    { labelKey: 'grade_again', color: COLORS.stateNew, bg: COLORS.stateNewSoft },
+    { labelKey: 'grade_hard', color: COLORS.stateLearning, bg: COLORS.stateLearningSoft },
+    { labelKey: 'grade_good', color: COLORS.stateKnown, bg: COLORS.stateKnownSoft },
+    { labelKey: 'grade_easy', color: COLORS.stateKnown, bg: COLORS.stateKnownSoft },
   ]
   return (
     <div>
       <h2 className="font-jakarta mb-5" style={{ fontSize: 18, fontWeight: 800, color: COLORS.ink }}>
-        Repasas con la frase completa, no la palabra sola
+        {t('tour_review_title')}
       </h2>
       <div
         className="rounded-2xl p-5 text-center"
@@ -126,8 +130,8 @@ function StepReview() {
         </p>
         <div className="mt-4 grid grid-cols-4 gap-2 text-xs">
           {grades.map((g) => (
-            <span key={g.label} className="rounded-lg px-2 py-1.5 font-semibold" style={{ background: g.bg, color: g.color }}>
-              {g.label}
+            <span key={g.labelKey} className="rounded-lg px-2 py-1.5 font-semibold" style={{ background: g.bg, color: g.color }}>
+              {t(g.labelKey)}
             </span>
           ))}
         </div>
@@ -139,6 +143,7 @@ function StepReview() {
 const STEPS = [StepIntro, StepWord, StepLevels, StepReview]
 
 export function GuidedTour() {
+  const t = useT()
   const [step, setStep] = useState(0)
   const [isPending, startTransition] = useTransition()
   const accent = accentBase()
@@ -160,7 +165,7 @@ export function GuidedTour() {
           className="text-sm underline disabled:opacity-60"
           style={{ color: COLORS.muted }}
         >
-          Saltar
+          {t('tour_skip')}
         </button>
 
         <div className="flex gap-1.5">
@@ -180,7 +185,7 @@ export function GuidedTour() {
           className="font-jakarta text-sm"
           style={{ ...authButtonStyle(accent), width: 'auto', marginTop: 0, padding: '10px 20px' }}
         >
-          {isLast ? 'Empezar a leer' : 'Siguiente'}
+          {isLast ? t('tour_start') : t('common_next')}
         </button>
       </div>
     </div>

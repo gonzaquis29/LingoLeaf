@@ -1,22 +1,24 @@
 'use client'
 
-import { useActionState } from 'react'
 import Link from 'next/link'
 import { signUp } from '@/app/actions/auth'
+import { useFormActionState } from '@/lib/useFormActionState'
 import { accentBase } from '@/lib/theme'
+import { useT } from '@/components/i18n/I18nProvider'
 import { authInputStyle, authButtonStyle, authHeadingStyle } from '@/components/Auth/authStyles'
 
 export function RegisterForm() {
-  const [state, formAction, pending] = useActionState(signUp, undefined)
+  const t = useT()
+  const [state, onSubmit, pending] = useFormActionState(signUp)
   const accent = accentBase()
 
   return (
-    <form action={formAction} className="font-sans">
+    <form onSubmit={onSubmit} className="font-sans">
       <h1 className="font-jakarta" style={authHeadingStyle}>
-        Crea tu cuenta
+        {t('auth_register_title')}
       </h1>
       <p className="mb-5 text-sm" style={{ color: '#6B6E76' }}>
-        Lectura interactiva y vocabulario con repetición espaciada, gratis.
+        {t('auth_register_sub')}
       </p>
 
       <input
@@ -24,7 +26,7 @@ export function RegisterForm() {
         type="email"
         required
         autoComplete="email"
-        placeholder="tu@email.com"
+        placeholder={t('auth_email_ph')}
         style={authInputStyle}
       />
       <input
@@ -33,7 +35,7 @@ export function RegisterForm() {
         required
         minLength={8}
         autoComplete="new-password"
-        placeholder="Mínimo 8 caracteres"
+        placeholder={t('auth_password_min')}
         style={authInputStyle}
       />
       <input
@@ -42,24 +44,24 @@ export function RegisterForm() {
         required
         minLength={8}
         autoComplete="new-password"
-        placeholder="Repite tu contraseña"
+        placeholder={t('auth_password_repeat')}
         style={{ ...authInputStyle, marginBottom: 8 }}
       />
 
       {state?.error && (
         <p role="alert" className="text-sm" style={{ color: 'oklch(58% 0.20 25)' }}>
-          {state.error}
+          {t(state.error)}
         </p>
       )}
 
       <button type="submit" disabled={pending} className="font-jakarta" style={authButtonStyle(accent)}>
-        {pending ? 'Creando cuenta…' : 'Crear cuenta'}
+        {pending ? t('auth_creating') : t('auth_register_cta')}
       </button>
 
       <p className="mt-4 text-center text-sm" style={{ color: '#6B6E76' }}>
-        ¿Ya tienes cuenta?{' '}
+        {t('auth_have_account')}{' '}
         <Link href="/login" className="font-semibold" style={{ color: accent }}>
-          Inicia sesión
+          {t('auth_login_link')}
         </Link>
       </p>
     </form>

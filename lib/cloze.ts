@@ -1,0 +1,11 @@
+const CJK = /[\u3400-\u9fff]/
+
+// Oculta la palabra en la frase. Devuelve null si no aparece (para no mostrar la respuesta por error).
+export function blank(sentence: string, word: string): string | null {
+  if (CJK.test(word)) return sentence.includes(word) ? sentence.split(word).join('____') : null
+  const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/['’]/g, "['’]")
+  // \b solo entiende letras sin acento ("été" no se ocultaba); se usan límites Unicode.
+  const re = new RegExp(`(?<![\\p{L}\\p{M}])${escaped}(?![\\p{L}\\p{M}])`, 'giu')
+  const out = sentence.replace(re, '____')
+  return out === sentence ? null : out
+}

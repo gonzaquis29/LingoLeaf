@@ -1,4 +1,7 @@
+import { lookupMany } from '@/lib/dictionary'
+import { ReadingTracker } from '@/components/Reader/ReadingTracker'
 import { redirect, notFound } from 'next/navigation'
+import { currentStreak } from '@/lib/streak'
 import { createClient } from '@/lib/supabase/server'
 import { getUserId } from '@/lib/supabase/auth'
 import { Header } from '@/components/Layout/Header'
@@ -21,7 +24,7 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
   const [{ data: profile }, { data: text }] = await Promise.all([
     supabase
       .from('profiles')
-      .select('active_lang, native_language, learning_languages, streak_days, onboarding_completed')
+      .select('active_lang, native_language, learning_languages, streak_days, last_active_date, onboarding_completed')
       .eq('id', userId)
       .single(),
     supabase.from('texts').select('id, title, content, language, level').eq('id', textId).maybeSingle(),
@@ -32,19 +35,28 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
 
   const { sentences, tokens } = tokenizeText(text.content, text.language)
 
+  // Gramática y preguntas existen en cada idioma de interfaz (columna explanation_lang). Si la
+  // columna todavía no existe (migración v6 sin aplicar) el filtro falla y se cae a la consulta
+  // sin filtrar, que devuelve el contenido original en español.
+  const inUiLang = async <T,>(build: (lang?: string) => PromiseLike<{ data: T[] | null; error: unknown }>) => {
+    const filtered = await build(uiLang)
+    return filtered.error ? (await build()).data : filtered.data
+  }
+
   // Estas cuatro sí dependen del texto (idioma/id), pero no entre sí — también en paralelo.
-  const [{ data: vocabRows }, { data: grammarPoints }, { data: comprehensionQuestions }, dueCount] = await Promise.all([
+  const [{ data: vocabRows }, grammarPoints, comprehensionQuestions, dueCount] = await Promise.all([
     supabase.from('vocabulary').select('id, word, translation, status, repetitions').eq('user_id', userId).eq('language', text.language),
-    supabase
-      .from('grammar_points')
-      .select('id, text_id, sentence_index, language, title, body, quiz_question, quiz_options, quiz_correct_index, created_at')
-      .eq('text_id', text.id)
-      .order('sentence_index', { ascending: true }),
-    supabase
-      .from('comprehension_questions')
-      .select('id, question, options, correct_index')
-      .eq('text_id', text.id)
-      .order('position', { ascending: true }),
+    inUiLang((lang) => {
+      const query = supabase
+        .from('grammar_points')
+        .select('id, text_id, sentence_index, language, title, body, quiz_question, quiz_options, quiz_correct_index, created_at')
+        .eq('text_id', text.id)
+      return (lang ? query.eq('explanation_lang', lang) : query).order('sentence_index', { ascending: true })
+    }),
+    inUiLang((lang) => {
+      const query = supabase.from('comprehension_questions').select('id, question, options, correct_index').eq('text_id', text.id)
+      return (lang ? query.eq('explanation_lang', lang) : query).order('position', { ascending: true })
+    }),
     getDueCount(supabase, userId, text.language),
   ])
 
@@ -58,15 +70,19 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
     }
   })
 
+  // Significados de todas las palabras del texto, ya resueltos: tocar una palabra es instantáneo.
+  const words = [...new Set(tokens.filter((tok) => tok.isWordLike).map((tok) => tok.text.toLowerCase()))]
+  const glosses = lookupMany(words, text.language, profile.native_language)
+
   return (
     <>
       <Header
         activeLang={profile.active_lang ?? undefined}
         learningLanguages={profile.learning_languages}
-        streakDays={profile.streak_days}
+        streakDays={currentStreak(profile)}
         dueCount={dueCount}
       />
-      <main className="mx-auto flex w-full max-w-[1180px] flex-1 gap-10 px-8 pb-20 pt-8">
+      <main className="mx-auto flex w-full max-w-[1180px] flex-1 flex-col gap-6 px-4 pb-16 pt-6 sm:px-8 sm:pt-8 lg:flex-row lg:gap-10 lg:pb-20">
         <div className="min-w-0 flex-1">
           <p
             className="font-jakarta mb-1.5 text-[11px] font-bold uppercase"
@@ -75,8 +91,8 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
             {t('reader_level', uiLang)} {text.level}
           </p>
           <h1
-            className="font-jakarta mb-7"
-            style={{ fontSize: 38, fontWeight: 800, letterSpacing: '-0.02em', lineHeight: 1.05, color: COLORS.ink }}
+            className="font-jakarta mb-5 text-[28px] sm:mb-7 sm:text-[38px]"
+            style={{ fontWeight: 800, letterSpacing: '-0.02em', lineHeight: 1.05, color: COLORS.ink }}
           >
             {text.title}
           </h1>
@@ -87,7 +103,9 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
             nativeLanguage={profile.native_language}
             textId={text.id}
             initialVocab={initialVocab}
+            glosses={glosses}
           />
+          <ReadingTracker textId={text.id} />
           <ComprehensionQuiz questions={comprehensionQuestions ?? []} language={text.language} />
         </div>
         {grammarPoints && grammarPoints.length > 0 && <GrammarPanel points={grammarPoints} />}

@@ -4,6 +4,7 @@ import { useState, useTransition, type FormEvent } from 'react'
 import { saveWord } from '@/app/actions/vocabulary'
 import { authInputStyle, authButtonStyle } from '@/components/Auth/authStyles'
 import { COLORS, CARD_RADIUS, accentBase } from '@/lib/theme'
+import type { ErrorKey } from '@/lib/i18n/dict'
 import { useT } from '@/components/i18n/I18nProvider'
 import type { Language, WordStatus } from '@/types'
 
@@ -34,7 +35,7 @@ export function AddWordModal({
   const [word, setWord] = useState('')
   const [translation, setTranslation] = useState('')
   const [context, setContext] = useState('')
-  const [error, setError] = useState<string | null>(null)
+  const [error, setError] = useState<ErrorKey | null>(null)
   const [isPending, startTransition] = useTransition()
 
   function handleSubmit(e: FormEvent) {
@@ -91,7 +92,7 @@ export function AddWordModal({
         />
         {error && (
           <p role="alert" className="text-sm" style={{ color: 'oklch(58% 0.20 25)' }}>
-            {error}
+            {t(error)}
           </p>
         )}
         <div className="mt-3 flex items-center gap-4">

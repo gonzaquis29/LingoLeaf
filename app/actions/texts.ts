@@ -4,11 +4,12 @@ import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { tokenizeText } from '@/lib/tokenize'
 import { detectLevel } from '@/lib/level'
+import type { ErrorKey } from '@/lib/i18n/dict'
 import type { Language, Level } from '@/types'
 
 const MIN_WORDS = 15
 
-export type AddTextState = { error: string } | undefined
+export type AddTextState = { error: ErrorKey; vars?: Record<string, number> } | undefined
 
 // AC US3.1 (pegar texto) y US3.2 (confirmar el preview extraído de una URL) comparten esta acción —
 // ambas terminan guardando un texto propio con el mismo contrato.
@@ -24,15 +25,15 @@ export async function addText(_prev: AddTextState, formData: FormData): Promise<
   const language = String(formData.get('language') ?? '') as Language
   const levelInput = String(formData.get('level') ?? 'auto')
 
-  if (!title) return { error: 'Ponle un título al texto.' }
-  if (!language) return { error: 'Elige el idioma del texto.' }
-  if (!content) return { error: 'El contenido no puede estar vacío.' }
+  if (!title) return { error: 'err_title_required' }
+  if (!language) return { error: 'err_language_required' }
+  if (!content) return { error: 'err_content_empty' }
 
   const { tokens } = tokenizeText(content, language)
   const wordCount = tokens.filter((t) => t.isWordLike).length
 
   if (wordCount < MIN_WORDS) {
-    return { error: `El texto necesita al menos ${MIN_WORDS} palabras (tiene ${wordCount}).` }
+    return { error: 'err_min_words', vars: { min: MIN_WORDS, count: wordCount } }
   }
 
   const level = (levelInput === 'auto' ? detectLevel(content, wordCount) : levelInput) as Level
@@ -60,6 +61,6 @@ export async function addText(_prev: AddTextState, formData: FormData): Promise<
     cover_url: coverUrl,
   })
 
-  if (error) return { error: 'No se pudo guardar el texto.' }
+  if (error) return { error: 'err_text_save_failed' }
   redirect('/library')
 }

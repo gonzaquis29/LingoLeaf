@@ -2,9 +2,10 @@ import type { Metadata, Viewport } from "next";
 import { Figtree, Plus_Jakarta_Sans } from "next/font/google";
 import { RegisterServiceWorker } from "@/components/RegisterServiceWorker";
 import { I18nProvider } from "@/components/i18n/I18nProvider";
-import { uiLangFromNative } from "@/lib/i18n/t";
+import { t, uiLangFromAcceptLanguage, uiLangFromNative } from "@/lib/i18n/t";
+import { headers } from "next/headers";
 import { createClient } from "@/lib/supabase/server";
-import { getUserId } from "@/lib/supabase/auth";
+import { getUserIdentity } from "@/lib/supabase/auth";
 import "./globals.css";
 
 const figtree = Figtree({
@@ -17,11 +18,15 @@ const plusJakartaSans = Plus_Jakarta_Sans({
   subsets: ["latin"],
 });
 
-export const metadata: Metadata = {
-  title: "Lingoleaf",
-  description: "Lectura interactiva y vocabulario con repetición espaciada, gratis.",
-  manifest: "/manifest.json",
-};
+export async function generateMetadata(): Promise<Metadata> {
+  // Misma regla que el layout cuando no hay sesión: el idioma del navegador.
+  const uiLang = uiLangFromAcceptLanguage((await headers()).get("accept-language"));
+  return {
+    title: "Lingoleaf",
+    description: t("auth_register_sub", uiLang),
+    manifest: "/manifest.json",
+  };
+}
 
 export const viewport: Viewport = {
   themeColor: "#14181C",
@@ -33,15 +38,20 @@ export default async function RootLayout({
   children: React.ReactNode;
 }>) {
   const supabase = await createClient();
-  const userId = await getUserId(supabase);
-  let uiLang: 'es' | 'en' = 'es';
+  const user = await getUserIdentity(supabase);
+  const userId = user?.id;
+  const userInitial = user?.email?.trim().charAt(0).toUpperCase() ?? '';
+  // Sin sesión (login, registro) no hay perfil: se usa el idioma del navegador.
+  let uiLang = uiLangFromAcceptLanguage((await headers()).get("accept-language"));
   if (userId) {
     const { data: profile } = await supabase
       .from('profiles')
-      .select('native_language')
+      .select('native_language, learning_languages')
       .eq('id', userId)
       .single();
-    uiLang = uiLangFromNative(profile?.native_language);
+    // El perfil nuevo trae native_language='es' por defecto aunque nadie lo haya elegido todavía;
+    // solo cuenta como elegido cuando el onboarding ya guardó los idiomas (se guardan juntos).
+    if (profile?.learning_languages?.length) uiLang = uiLangFromNative(profile.native_language);
   }
 
   return (
@@ -50,7 +60,7 @@ export default async function RootLayout({
       className={`${figtree.variable} ${plusJakartaSans.variable} h-full antialiased`}
     >
       <body className="min-h-full flex flex-col">
-        <I18nProvider uiLang={uiLang}>{children}</I18nProvider>
+        <I18nProvider uiLang={uiLang} userInitial={userInitial}>{children}</I18nProvider>
         <RegisterServiceWorker />
       </body>
     </html>

@@ -1,22 +1,31 @@
 'use client'
 
-import { useActionState } from 'react'
+import { useState } from 'react'
 import { saveLanguages } from '@/app/actions/onboarding'
-import { LANGUAGES } from '@/lib/languages'
+import { useFormActionState } from '@/lib/useFormActionState'
+import { LANGUAGES, languageName } from '@/lib/languages'
 import { accentBase } from '@/lib/theme'
 import { authButtonStyle, authHeadingStyle } from '@/components/Auth/authStyles'
 import { LangPill } from '@/components/Shared/LangPill'
+import { useUiLang } from '@/components/i18n/I18nProvider'
+import { t as translate } from '@/lib/i18n/t'
+import type { DictKey } from '@/lib/i18n/dict'
+import type { Language } from '@/types'
 
 export function LanguageForm() {
-  const [state, formAction, pending] = useActionState(saveLanguages, undefined)
+  const detected = useUiLang()
+  // Al elegir el idioma nativo, esta pantalla ya se muestra en ese idioma (sin esperar a guardar).
+  const [native, setNative] = useState<Language>(detected)
+  const t = (key: DictKey) => translate(key, native)
+  const [state, onSubmit, pending] = useFormActionState(saveLanguages)
 
   return (
-    <form action={formAction} className="font-sans">
+    <form onSubmit={onSubmit} className="font-sans">
       <h1 className="font-jakarta" style={authHeadingStyle}>
-        ¿Cuál es tu idioma nativo?
+        {t('onb_native_title')}
       </h1>
       <p className="mb-6 text-sm" style={{ color: '#6B6E76' }}>
-        Lo usamos para tus traducciones y explicaciones de gramática.
+        {t('onb_native_sub')}
       </p>
       <div className="mb-7 flex flex-wrap gap-2.5">
         {LANGUAGES.map((lang) => (
@@ -25,18 +34,20 @@ export function LanguageForm() {
             inputType="radio"
             name="native_language"
             value={lang.code}
-            label={lang.label}
+            // Cada idioma con su propio nombre: quien no lee el idioma actual igual reconoce el suyo.
+            label={languageName(lang.code, lang.code)}
             flag={lang.flag}
-            defaultChecked={lang.code === 'es'}
+            defaultChecked={lang.code === detected}
+            onChange={() => setNative(lang.code)}
           />
         ))}
       </div>
 
       <h2 className="font-jakarta" style={{ ...authHeadingStyle, fontSize: 20 }}>
-        ¿Qué idiomas quieres aprender?
+        {t('onb_learning_title')}
       </h2>
       <p className="mb-6 text-sm" style={{ color: '#6B6E76' }}>
-        Elige al menos uno. El primero que marques queda como tu idioma activo.
+        {t('onb_learning_sub')}
       </p>
       <div className="mb-7 flex flex-wrap gap-2.5">
         {LANGUAGES.map((lang) => (
@@ -45,7 +56,7 @@ export function LanguageForm() {
             inputType="checkbox"
             name="learning_languages"
             value={lang.code}
-            label={lang.label}
+            label={languageName(lang.code, native)}
             flag={lang.flag}
           />
         ))}
@@ -53,12 +64,12 @@ export function LanguageForm() {
 
       {state?.error && (
         <p role="alert" className="mb-3 text-sm" style={{ color: 'oklch(58% 0.20 25)' }}>
-          {state.error}
+          {t(state.error)}
         </p>
       )}
 
       <button type="submit" disabled={pending} className="font-jakarta" style={authButtonStyle(accentBase())}>
-        {pending ? 'Guardando…' : 'Continuar'}
+        {pending ? t('common_saving') : t('onb_continue')}
       </button>
     </form>
   )

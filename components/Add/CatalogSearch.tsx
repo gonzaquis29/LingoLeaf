@@ -2,7 +2,8 @@
 
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
-import { LANGUAGES, languageInfo } from '@/lib/languages'
+import { LANGUAGES, languageInfo, languageName } from '@/lib/languages'
+import { useT, useUiLang } from '@/components/i18n/I18nProvider'
 import { COLORS, CARD_RADIUS, pillButtonStyle, accentBase } from '@/lib/theme'
 import { TextCoverArt } from '@/components/Library/TextCoverArt'
 import { authInputStyle } from '@/components/Auth/authStyles'
@@ -19,6 +20,8 @@ interface CatalogText {
 
 // AC US3.3: buscador + filtro de idioma sobre el catálogo curado, con acceso directo a leer.
 export function CatalogSearch({ texts }: { texts: CatalogText[] }) {
+  const tr = useT()
+  const uiLang = useUiLang()
   const [query, setQuery] = useState('')
   const [langFilter, setLangFilter] = useState<Language | 'all'>('all')
 
@@ -35,12 +38,12 @@ export function CatalogSearch({ texts }: { texts: CatalogText[] }) {
       <input
         value={query}
         onChange={(e) => setQuery(e.target.value)}
-        placeholder="Buscar por título…"
+        placeholder={tr('catalog_search_ph')}
         style={{ ...authInputStyle, maxWidth: 340 }}
       />
       <div className="mb-4 mt-3 flex flex-wrap gap-2">
         <button type="button" onClick={() => setLangFilter('all')} style={pillButtonStyle(langFilter === 'all', COLORS.ink)}>
-          Todos
+          {tr('catalog_all')}
         </button>
         {LANGUAGES.map((l) => (
           <button
@@ -49,7 +52,7 @@ export function CatalogSearch({ texts }: { texts: CatalogText[] }) {
             onClick={() => setLangFilter(l.code)}
             style={pillButtonStyle(langFilter === l.code, accentBase(l.code))}
           >
-            {l.flag} {l.label}
+            {l.flag} {languageName(l.code, uiLang)}
           </button>
         ))}
       </div>
@@ -59,9 +62,10 @@ export function CatalogSearch({ texts }: { texts: CatalogText[] }) {
           return (
             <li
               key={t.id}
-              className="flex flex-col overflow-hidden"
+              className="lf-card relative flex flex-col overflow-hidden"
               style={{ background: COLORS.creamCard, borderRadius: CARD_RADIUS, border: '1px solid rgba(20,24,28,0.08)' }}
             >
+              <Link href={`/reader/${t.id}`} aria-hidden="true" tabIndex={-1} className="absolute inset-0 z-0" />
               <div className="h-[110px] overflow-hidden">
                 <TextCoverArt textId={t.id} language={t.language} coverUrl={t.cover_url} title={t.title} />
               </div>
@@ -70,14 +74,14 @@ export function CatalogSearch({ texts }: { texts: CatalogText[] }) {
                   {t.title}
                 </p>
                 <p className="text-xs" style={{ color: COLORS.muted }}>
-                  {info?.flag} {info?.label} · Nivel {t.level} · {t.word_count} palabras
+                  {info?.flag} {languageName(t.language, uiLang)} · {tr('library_level')} {t.level} · {t.word_count} {tr('stat_words')}
                 </p>
                 <Link
                   href={`/reader/${t.id}`}
-                  className="lf-tap font-jakarta mt-2.5 rounded-full py-2 text-center text-sm font-bold text-white"
+                  className="lf-tap font-jakarta relative z-10 mt-2.5 rounded-full py-2 text-center text-sm font-bold text-white"
                   style={{ background: accentBase(t.language) }}
                 >
-                  Leer
+                  {tr('library_read')}
                 </Link>
               </div>
             </li>
@@ -85,7 +89,7 @@ export function CatalogSearch({ texts }: { texts: CatalogText[] }) {
         })}
         {filtered.length === 0 && (
           <p className="col-span-full text-sm" style={{ color: COLORS.muted }}>
-            Sin resultados.
+            {tr('catalog_none')}
           </p>
         )}
       </ul>

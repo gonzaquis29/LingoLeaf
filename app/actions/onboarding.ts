@@ -1,6 +1,7 @@
 'use server'
 
 import { redirect } from 'next/navigation'
+import { revalidatePath } from 'next/cache'
 import { createClient } from '@/lib/supabase/server'
 import type { AuthActionState } from '@/app/actions/auth'
 import type { Language } from '@/types'
@@ -20,8 +21,8 @@ export async function saveLanguages(
   const nativeLanguage = String(formData.get('native_language') ?? '') as Language
   const learningLanguages = formData.getAll('learning_languages').map(String) as Language[]
 
-  if (!nativeLanguage) return { error: 'Elige tu idioma nativo.' }
-  if (learningLanguages.length === 0) return { error: 'Elige al menos un idioma para aprender.' }
+  if (!nativeLanguage) return { error: 'err_native_required' }
+  if (learningLanguages.length === 0) return { error: 'err_learning_required' }
 
   const { error } = await supabase
     .from('profiles')
@@ -32,8 +33,11 @@ export async function saveLanguages(
     })
     .eq('id', user.id)
 
-  if (error) return { error: 'No se pudo guardar. Intenta de nuevo.' }
+  if (error) return { error: 'err_save_failed' }
 
+  // El idioma de la interfaz se calcula en el layout raíz; sin esto sigue mostrando el idioma anterior
+  // después de la redirección.
+  revalidatePath('/', 'layout')
   redirect('/onboarding/tutorial')
 }
 

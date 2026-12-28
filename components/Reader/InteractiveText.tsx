@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useMemo, useState, useTransition } from 'react'
-import { saveWord, markWordKnown, removeWord } from '@/app/actions/vocabulary'
+import { saveWord, markWordKnown, removeWord, updateTranslation } from '@/app/actions/vocabulary'
 import { speak, speechSupported } from '@/lib/speech'
 import { wordLevel } from '@/lib/srs'
 import { COLORS, accentBase, accentSoft, learningHighlight } from '@/lib/theme'
@@ -20,7 +20,6 @@ interface VocabEntry {
 interface SessionChip {
   key: string
   word: string
-  status: WordStatus
 }
 
 export function InteractiveText({
@@ -30,7 +29,9 @@ export function InteractiveText({
   nativeLanguage,
   textId,
   initialVocab,
+  glosses,
 }: {
+  glosses: Record<string, { translation: string; pinyin?: string }>
   sentences: string[]
   tokens: Token[]
   language: Language
@@ -41,20 +42,28 @@ export function InteractiveText({
   const t = useT()
   const [vocab, setVocab] = useState(initialVocab)
   const [activeKey, setActiveKey] = useState<string | null>(null)
-  const [translations, setTranslations] = useState<Record<string, string>>({})
+  const [translations, setTranslations] = useState<Record<string, string>>(() =>
+    Object.fromEntries(Object.entries(glosses).map(([word, g]) => [word, g.translation]))
+  )
   const [loadingKey, setLoadingKey] = useState<string | null>(null)
   const [sessionWords, setSessionWords] = useState<SessionChip[]>([])
+  const [bubblePos, setBubblePos] = useState({ above: false, shift: 0 })
   const [isPending, startTransition] = useTransition()
   const accent = accentSoft(language)
   const accentStrong = accentBase(language)
 
   const wordTokens = useMemo(() => tokens.filter((t) => t.isWordLike), [tokens])
   const counts = useMemo(() => {
+    // Palabras únicas, no apariciones: "une" dos veces en el texto es una sola palabra nueva.
     let newCount = 0
     let learningCount = 0
     let knownCount = 0
+    const seen = new Set<string>()
     for (const token of wordTokens) {
-      const entry = vocab[token.text.toLowerCase()]
+      const lower = token.text.toLowerCase()
+      if (seen.has(lower)) continue
+      seen.add(lower)
+      const entry = vocab[lower]
       if (!entry) continue
       if (entry.status === 'new') newCount++
       else if (entry.status === 'learning') learningCount++
@@ -63,21 +72,37 @@ export function InteractiveText({
     return { newCount, learningCount, knownCount }
   }, [wordTokens, vocab])
 
-  async function handleTap(token: Token, key: string) {
+  // La burbuja se abre hacia arriba si abajo no entra, y se desplaza para no salirse de la pantalla.
+  function placeBubble(el: HTMLElement) {
+    const BUBBLE_W = 208
+    const BUBBLE_H = 230
+    const MARGIN = 12
+    const r = el.getBoundingClientRect()
+    const center = r.left + r.width / 2
+    const overflowLeft = Math.max(MARGIN - (center - BUBBLE_W / 2), 0)
+    const overflowRight = Math.max(center + BUBBLE_W / 2 - (window.innerWidth - MARGIN), 0)
+    setBubblePos({
+      above: r.bottom + BUBBLE_H > window.innerHeight && r.top > BUBBLE_H,
+      shift: overflowLeft - overflowRight,
+    })
+  }
+
+  async function handleTap(token: Token, key: string, el: HTMLElement) {
     if (activeKey === key) {
       setActiveKey(null)
       return
     }
+    placeBubble(el)
     setActiveKey(key)
     const lower = token.text.toLowerCase()
 
     const existing = vocab[lower]
     if (existing) {
-      pushSession(key, token.text, existing.status)
+      pushSession(key, token.text)
       return
     }
-    if (translations[lower]) {
-      pushSession(key, token.text, 'new')
+    if (translations[lower] !== undefined) {
+      pushSession(key, token.text)
       return
     }
 
@@ -87,10 +112,8 @@ export function InteractiveText({
         `/api/translate?word=${encodeURIComponent(token.text)}&from=${language}&to=${nativeLanguage}`
       )
       const data = await res.json()
-      if (data.translation) {
-        setTranslations((t) => ({ ...t, [lower]: data.translation }))
-        pushSession(key, token.text, 'new')
-      }
+      setTranslations((t) => ({ ...t, [lower]: data.translation ?? '' }))
+      pushSession(key, token.text)
     } finally {
       setLoadingKey(null)
     }
@@ -105,12 +128,19 @@ export function InteractiveText({
         setActiveKey(null)
       }
     }
+    function handleEscape(e: KeyboardEvent) {
+      if (e.key === 'Escape') setActiveKey(null)
+    }
     document.addEventListener('mousedown', handleOutsideClick)
-    return () => document.removeEventListener('mousedown', handleOutsideClick)
+    document.addEventListener('keydown', handleEscape)
+    return () => {
+      document.removeEventListener('mousedown', handleOutsideClick)
+      document.removeEventListener('keydown', handleEscape)
+    }
   }, [activeKey])
 
-  function pushSession(key: string, word: string, status: WordStatus) {
-    setSessionWords((s) => (s.find((w) => w.key === key) ? s : [...s, { key, word, status }]))
+  function pushSession(key: string, word: string) {
+    setSessionWords((s) => (s.find((w) => w.key === key) ? s : [...s, { key, word }]))
   }
 
   function handleSave(token: Token) {
@@ -128,6 +158,19 @@ export function InteractiveText({
       })
       if (!result.id) return
       setVocab((v) => ({ ...v, [lower]: { id: result.id!, translation, status: 'new', repetitions: 0 } }))
+    })
+  }
+
+  function handleEdit(token: Token, value: string) {
+    const lower = token.text.toLowerCase()
+    const entry = vocab[lower]
+    if (!entry) {
+      setTranslations((t) => ({ ...t, [lower]: value }))
+      return
+    }
+    startTransition(async () => {
+      const result = await updateTranslation(entry.id, value)
+      if (!result.error) setVocab((v) => ({ ...v, [lower]: { ...entry, translation: value } }))
     })
   }
 
@@ -167,90 +210,67 @@ export function InteractiveText({
 
   return (
     <div>
-      {/* AC del aprendizaje "el Lector no puede sentirse vacío": banner con progreso siempre visible. */}
-      <div className="mb-3.5 overflow-hidden rounded-2xl" style={{ background: accent }}>
-        <div className="flex items-center gap-3.5 px-5 py-3">
-          <span
-            className="flex h-[26px] w-[26px] shrink-0 items-center justify-center rounded-full text-xs text-white"
-            style={{ background: accentStrong }}
-          >
-            ☝
+      {/* AC del aprendizaje "el Lector no puede sentirse vacío": progreso siempre visible, pero en una
+          sola franja compacta para que el texto empiece pronto. Cada contador lleva una muestra de cómo
+          se ve esa marca en el texto, así que no hace falta una leyenda aparte. */}
+      <div
+        className="mb-4 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl px-4 py-3 text-[13.5px]"
+        style={{ background: accent, color: COLORS.ink }}
+      >
+        {[
+          { status: 'new' as const, value: counts.newCount, label: t(counts.newCount === 1 ? 'reader_stat_new_one' : 'reader_stat_new') },
+          { status: 'learning' as const, value: counts.learningCount, label: t(counts.learningCount === 1 ? 'reader_stat_learning_one' : 'reader_stat_learning') },
+          { status: 'known' as const, value: counts.knownCount, label: t(counts.knownCount === 1 ? 'reader_stat_known_one' : 'reader_stat_known') },
+        ].map((stat) => (
+          <span key={stat.status} className="flex items-center gap-1.5">
+            <MarkSample status={stat.status} />
+            <strong className="font-jakarta">{stat.value}</strong>
+            <span style={{ color: '#3A3D42' }}>{stat.label}</span>
           </span>
-          <span className="text-[13px]" style={{ color: '#3A3D42' }}>
-            {t('reader_hint')}
-          </span>
-        </div>
-        <div className="grid grid-cols-3" style={{ background: 'rgba(255,255,255,0.55)' }}>
-          {[
-            { label: t('reader_stat_new'), value: counts.newCount, color: COLORS.stateNew },
-            { label: t('reader_stat_learning'), value: counts.learningCount, color: COLORS.stateLearning },
-            { label: t('reader_stat_known'), value: counts.knownCount, color: COLORS.stateKnown },
-          ].map((stat) => (
-            <div key={stat.label} className="px-5 py-3 text-center">
-              <p
-                className="font-jakarta"
-                style={{ fontSize: 32, fontWeight: 800, lineHeight: 1, color: stat.color }}
-              >
-                {stat.value}
-              </p>
-              <p
-                className="mt-1 text-[10.5px] font-bold uppercase"
-                style={{ letterSpacing: '0.06em', color: stat.color, opacity: 0.85 }}
-              >
-                {stat.label}
-              </p>
-            </div>
-          ))}
-        </div>
-        <div className="flex items-center gap-1.5 px-5 py-2.5" style={{ background: 'rgba(255,255,255,0.35)' }}>
-          <span className="text-[10.5px] font-semibold" style={{ color: '#3A3D42' }}>
-            {t('reader_legend_new')}
-          </span>
-          {[1, 2, 3, 4].map((level) => (
-            <span
-              key={level}
-              className="h-3.5 w-3.5 rounded-full"
-              style={{ background: learningHighlight(level), border: '1px solid rgba(20,24,28,0.12)' }}
-              aria-hidden="true"
-            />
-          ))}
-          <span className="text-[10.5px] font-semibold" style={{ color: '#3A3D42' }}>
-            {t('reader_legend_known')}
-          </span>
-        </div>
+        ))}
+        <span className="basis-full text-[13px] sm:ml-auto sm:basis-auto" style={{ color: '#3A3D42' }}>
+          {t('reader_hint')}
+        </span>
       </div>
 
-      <div className="mb-5 flex flex-wrap items-center gap-2.5 px-1">
-        <span className="text-[13px]" style={{ color: COLORS.muted }}>
-          {t('reader_session_label')}
-        </span>
-        {sessionWords.length === 0 ? (
-          <span className="text-[13px] italic" style={{ color: '#9A9DA4' }}>
-            {t('reader_session_empty')}
+      {sessionWords.length > 0 && (
+        <div className="mb-4 flex flex-wrap items-center gap-2 px-1">
+          <span className="text-[13px]" style={{ color: COLORS.muted }}>
+            {t('reader_session_label')}
           </span>
-        ) : (
-          sessionWords.map((chip) => (
-            <span
-              key={chip.key}
-              className="rounded-full px-2.5 py-1 text-xs font-semibold"
-              style={{
-                background: chip.status === 'known' ? COLORS.stateKnownSoft : COLORS.stateNewSoft,
-                color: chip.status === 'known' ? COLORS.stateKnown : COLORS.stateNew,
-              }}
-            >
-              {chip.word}
-            </span>
-          ))
-        )}
-      </div>
+          {sessionWords.map((chip) => {
+            // El punto sigue el estado actual de la palabra: gris si solo la consultaste, y cambia
+            // cuando la guardas o la marcas como conocida.
+            const status = vocab[chip.word.toLowerCase()]?.status
+            const dot =
+              status === 'known'
+                ? COLORS.stateKnown
+                : status === 'learning'
+                  ? COLORS.stateLearning
+                  : status === 'new'
+                    ? COLORS.stateNew
+                    : '#B4B7BD'
+            return (
+              <span
+                key={chip.key}
+                className="flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-semibold"
+                style={{ background: COLORS.mossSoft, color: COLORS.ink }}
+              >
+                <span className="h-1.5 w-1.5 rounded-full" style={{ background: dot }} aria-hidden="true" />
+                {chip.word}
+              </span>
+            )
+          })}
+        </div>
+      )}
 
       <p
-        className="text-[22px] leading-[2.15]"
+        lang={language}
+        className="px-5 py-6 text-[19px] leading-[2.05] sm:px-11 sm:py-10 sm:text-[22px] sm:leading-[2.15]"
         style={{
           color: COLORS.ink,
           background: COLORS.creamCard,
           borderRadius: 24,
-          padding: '40px 44px',
           borderLeft: '1px solid rgba(20,24,28,0.08)',
           borderRight: '1px solid rgba(20,24,28,0.08)',
           borderBottom: '1px solid rgba(20,24,28,0.08)',
@@ -266,28 +286,52 @@ export function InteractiveText({
           const isActive = activeKey === key
           const translation = entry?.translation || translations[lower]
 
-          let highlight = 'transparent'
-          if (entry?.status === 'new') highlight = COLORS.stateNewSoft
-          else if (entry?.status === 'learning') highlight = learningHighlight(wordLevel(entry.repetitions))
+          // Nueva = resaltado rojizo con subrayado; aprendiendo = degradado que se aclara con cada nivel;
+          // conocida = sin marca. Una palabra que nunca tocaste solo reacciona al pasar el cursor.
+          let highlight: string | undefined
+          let underline: string | undefined
+          if (entry?.status === 'new') {
+            highlight = COLORS.stateNewSoft
+            underline = COLORS.stateNew
+          } else if (entry?.status === 'learning') {
+            highlight = learningHighlight(wordLevel(entry.repetitions))
+            underline = COLORS.stateLearning
+          }
 
           return (
             <span key={key} className="relative" data-word-key={key}>
-              <button
-                type="button"
-                onClick={() => handleTap(token, key)}
-                className="cursor-pointer rounded px-0.5"
+              <span
+                role="button"
+                tabIndex={0}
+                aria-expanded={isActive}
+                data-marked={highlight ? '' : undefined}
+                onClick={(e) => handleTap(token, key, e.currentTarget)}
+                onKeyDown={(e) => {
+                  if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault()
+                    handleTap(token, key, e.currentTarget)
+                  }
+                }}
+                className="lf-word"
                 style={{
                   background: highlight,
-                  boxShadow: isActive ? `0 0 0 2px ${accentStrong}` : 'none',
+                  boxShadow: isActive
+                    ? `0 0 0 2px ${accentStrong}`
+                    : underline
+                      ? `inset 0 -2px 0 ${underline}`
+                      : undefined,
                   color: COLORS.ink,
                 }}
               >
                 {token.text}
-              </button>
+              </span>
               {isActive && (
                 <WordBubble
                   word={token.text}
                   translation={translation}
+                  pinyin={glosses[lower]?.pinyin}
+                  dictionary={entry && glosses[lower] && glosses[lower].translation !== entry.translation ? glosses[lower].translation : undefined}
+                  onEdit={(value) => handleEdit(token, value)}
                   loading={loadingKey === key}
                   level={entry?.status === 'learning' ? wordLevel(entry.repetitions) : undefined}
                   status={entry?.status}
@@ -296,6 +340,8 @@ export function InteractiveText({
                   onMarkKnown={entry?.status !== 'known' && translation ? () => handleMarkKnown(token) : undefined}
                   onRemove={entry ? () => handleRemove(token, key) : undefined}
                   saving={isPending}
+                  above={bubblePos.above}
+                  shift={bubblePos.shift}
                 />
               )}
             </span>
@@ -303,5 +349,20 @@ export function InteractiveText({
         })}
       </p>
     </div>
+  )
+}
+
+// Muestra en miniatura de cómo se marca cada estado en el texto (misma regla que las palabras).
+function MarkSample({ status }: { status: WordStatus }) {
+  const style =
+    status === 'new'
+      ? { background: COLORS.stateNewSoft, boxShadow: `inset 0 -2px 0 ${COLORS.stateNew}` }
+      : status === 'learning'
+        ? { background: learningHighlight(2), boxShadow: `inset 0 -2px 0 ${COLORS.stateLearning}` }
+        : { boxShadow: 'inset 0 0 0 1px rgba(20,24,28,0.18)' }
+  return (
+    <span aria-hidden="true" className="rounded px-1 text-[12px] font-semibold leading-[18px]" style={{ ...style, color: COLORS.ink }}>
+      Aa
+    </span>
   )
 }

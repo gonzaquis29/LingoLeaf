@@ -5,9 +5,10 @@ import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
 import { signOut } from '@/app/actions/auth'
 import { setActiveLang } from '@/app/actions/profile'
-import { languageInfo } from '@/lib/languages'
-import { COLORS } from '@/lib/theme'
-import { useT } from '@/components/i18n/I18nProvider'
+import { languageInfo, languageName } from '@/lib/languages'
+import { COLORS, accentBase } from '@/lib/theme'
+import { useT, useUiLang, useUserInitial } from '@/components/i18n/I18nProvider'
+import { Icon } from '@/components/Shared/Icon'
 import type { Language } from '@/types'
 
 export function Header({
@@ -22,6 +23,8 @@ export function Header({
   dueCount?: number
 }) {
   const t = useT()
+  const uiLang = useUiLang()
+  const initial = useUserInitial()
   const router = useRouter()
   const pathname = usePathname()
   const [openMenu, setOpenMenu] = useState<'lang' | 'user' | null>(null)
@@ -58,6 +61,7 @@ export function Header({
   }
 
   return (
+    <>
     <header
       ref={headerRef}
       className="sticky top-0 z-30 flex h-[68px] items-center justify-between gap-3 px-4 sm:px-8"
@@ -73,25 +77,39 @@ export function Header({
         </span>
       </Link>
 
-      <div className="hidden items-center gap-[26px] md:flex">
-        <Link href="/library" className="text-sm font-semibold" style={{ color: '#14181C' }}>
-          {t('nav_library')}
-        </Link>
-        <Link href="/vocabulary" className="text-sm font-semibold" style={{ color: '#14181C' }}>
-          {t('nav_vocabulary')}
-        </Link>
-        <Link href="/review" className="flex items-center gap-1.5 text-sm font-semibold" style={{ color: '#14181C' }}>
-          {t('nav_review')}
-          {!!dueCount && (
-            <span
-              className="flex h-[18px] min-w-[18px] items-center justify-center rounded-full px-1 text-[10.5px] font-bold text-white"
-              style={{ background: 'oklch(58% 0.20 25)' }}
+      <nav className="hidden items-center gap-[26px] md:flex">
+        {[
+          { href: '/library', label: t('nav_library'), badge: undefined as number | undefined },
+          { href: '/vocabulary', label: t('nav_vocabulary'), badge: undefined },
+          { href: '/review', label: t('nav_review'), badge: dueCount },
+          { href: '/practice', label: t('nav_practice'), badge: undefined },
+          { href: '/videos', label: t('nav_videos'), badge: undefined },
+        ].map((item) => {
+          const current = pathname === item.href || (item.href === '/library' && pathname.startsWith('/reader'))
+          return (
+            <Link
+              key={item.href}
+              href={item.href}
+              aria-current={current ? 'page' : undefined}
+              className="flex items-center gap-1.5 py-[22px] text-sm font-semibold"
+              style={{
+                color: '#14181C',
+                boxShadow: current ? `inset 0 -3px 0 ${accentBase(activeLang)}` : undefined,
+              }}
             >
-              {dueCount}
-            </span>
-          )}
-        </Link>
-      </div>
+              {item.label}
+              {!!item.badge && (
+                <span
+                  className="flex h-[18px] min-w-[18px] items-center justify-center rounded-full px-1 text-[10.5px] font-bold text-white"
+                  style={{ background: 'oklch(58% 0.20 25)' }}
+                >
+                  {item.badge}
+                </span>
+              )}
+            </Link>
+          )
+        })}
+      </nav>
 
       <div className="flex shrink-0 items-center gap-2 sm:gap-3.5">
         {typeof streakDays === 'number' && (
@@ -99,7 +117,7 @@ export function Header({
             className="flex items-center gap-1.5 rounded-full px-2.5 py-1.5 sm:px-3"
             style={{ background: 'oklch(92% 0.05 40)' }}
           >
-            <span className="text-sm">🔥</span>
+            <Icon name="flame" size={15} strokeWidth={2.2} style={{ color: 'oklch(58% 0.17 40)' }} />
             <span className="text-sm font-bold" style={{ color: 'oklch(42% 0.14 40)' }}>
               {streakDays}
             </span>
@@ -117,7 +135,7 @@ export function Header({
               style={{ background: '#fff', border: '1px solid rgba(20,24,28,0.14)', opacity: switching ? 0.6 : 1 }}
             >
               <span className="text-[15px]">{active.flag}</span>
-              <span className="hidden text-sm sm:inline">{active.label}</span>
+              <span className="hidden text-sm sm:inline">{languageName(activeLang as Language, uiLang)}</span>
               <span className="text-[11px]" style={{ color: '#6B6E76' }}>
                 ▾
               </span>
@@ -142,7 +160,7 @@ export function Header({
                       style={{ color: '#14181C' }}
                     >
                       <span className="text-[15px]">{info.flag}</span>
-                      {info.label}
+                      {languageName(code, uiLang)}
                     </button>
                   )
                 })}
@@ -168,7 +186,11 @@ export function Header({
             className="flex h-[34px] w-[34px] cursor-pointer items-center justify-center rounded-full font-jakarta font-bold text-white"
             style={{ background: '#14181C' }}
           >
-            L
+            {initial || (
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
+                <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21a8 8 0 0 1 16 0" />
+              </svg>
+            )}
           </button>
           {openMenu === 'user' && (
           <div
@@ -177,20 +199,14 @@ export function Header({
             className="absolute right-0 top-[44px] z-40 w-[200px] rounded-2xl p-2"
             style={{ background: '#fff', boxShadow: '0 12px 30px rgba(20,24,28,0.18)' }}
           >
-            <div className="mb-1 flex flex-col border-b pb-1 md:hidden" style={{ borderColor: 'rgba(20,24,28,0.08)' }}>
-              <Link href="/library" className="rounded-lg px-3 py-2.5 text-left text-sm" style={{ color: '#14181C' }}>
-                {t('nav_library')}
-              </Link>
-              <Link href="/vocabulary" className="rounded-lg px-3 py-2.5 text-left text-sm" style={{ color: '#14181C' }}>
-                {t('nav_vocabulary')}
-              </Link>
-              <Link href="/review" className="rounded-lg px-3 py-2.5 text-left text-sm" style={{ color: '#14181C' }}>
-                {t('nav_review')}{!!dueCount && ` (${dueCount})`}
-              </Link>
-            </div>
             <Link href="/profile" className="block rounded-lg px-3 py-2.5 text-left text-sm" style={{ color: '#14181C' }}>
               {t('nav_profile')}
             </Link>
+            {[['/practice', t('nav_practice')], ['/videos', t('nav_videos')]].map(([href, label]) => (
+              <Link key={href} href={href} className="block rounded-lg px-3 py-2.5 text-left text-sm md:hidden" style={{ color: '#14181C' }}>
+                {label}
+              </Link>
+            ))}
             <Link href="/add" className="block rounded-lg px-3 py-2.5 text-left text-sm" style={{ color: '#14181C' }}>
               {t('nav_add_content')}
             </Link>
@@ -208,5 +224,69 @@ export function Header({
         </div>
       </div>
     </header>
+    <BottomNav pathname={pathname} activeLang={activeLang} dueCount={dueCount} />
+    </>
+  )
+}
+
+const NAV_ICONS = {
+  library: <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15ZM4 20.5A2.5 2.5 0 0 0 6.5 23H20" />,
+  vocabulary: <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z" />,
+  review: <path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 3v5h5M4 13a8 8 0 0 0 14.5 4.5L20 16m0 5v-5h-5" />,
+  add: <path d="M12 5v14M5 12h14" />,
+  profile: <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21a8 8 0 0 1 16 0" />,
+}
+
+// Navegación inferior fija para móvil (en escritorio la navegación vive en el header).
+function BottomNav({ pathname, activeLang, dueCount }: { pathname: string; activeLang?: Language; dueCount?: number }) {
+  const t = useT()
+  const items = [
+    { href: '/library', icon: NAV_ICONS.library, label: t('nav_library'), match: (p: string) => p === '/library' || p.startsWith('/reader') },
+    { href: '/vocabulary', icon: NAV_ICONS.vocabulary, label: t('nav_vocabulary'), match: (p: string) => p === '/vocabulary' },
+    { href: '/review', icon: NAV_ICONS.review, label: t('nav_review'), match: (p: string) => p === '/review', badge: dueCount },
+    { href: '/add', icon: NAV_ICONS.add, label: t('nav_add_short'), match: (p: string) => p === '/add' },
+    { href: '/profile', icon: NAV_ICONS.profile, label: t('nav_profile'), match: (p: string) => p === '/profile' },
+  ]
+  const accent = accentBase(activeLang)
+  return (
+    <nav
+      aria-label={t('nav_main_aria')}
+      className="lf-bottom-nav fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 md:hidden"
+      style={{
+        background: 'rgba(250,250,251,0.96)',
+        backdropFilter: 'blur(10px)',
+        borderTop: '1px solid rgba(20,24,28,0.12)',
+        paddingBottom: 'env(safe-area-inset-bottom)',
+      }}
+    >
+      {items.map((item) => {
+        const current = item.match(pathname)
+        return (
+          <Link
+            key={item.href}
+            href={item.href}
+            aria-current={current ? 'page' : undefined}
+            className="relative flex h-[62px] flex-col items-center justify-center gap-1 text-[10.5px] font-semibold"
+            style={{ color: current ? accent : '#6B6E76' }}
+          >
+            {current && <span className="absolute left-1/2 top-0 h-[3px] w-8 -translate-x-1/2 rounded-b-full" style={{ background: accent }} />}
+            <span className="relative">
+              <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={current ? 2.1 : 1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                {item.icon}
+              </svg>
+              {!!item.badge && (
+                <span
+                  className="absolute -right-2.5 -top-1.5 flex h-[16px] min-w-[16px] items-center justify-center rounded-full px-1 text-[9.5px] font-bold text-white"
+                  style={{ background: 'oklch(58% 0.20 25)' }}
+                >
+                  {item.badge}
+                </span>
+              )}
+            </span>
+            <span className="max-w-full truncate px-1">{item.label}</span>
+          </Link>
+        )
+      })}
+    </nav>
   )
 }

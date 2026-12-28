@@ -1,4 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { createClient } from '@/lib/supabase/server'
+import { getUserId } from '@/lib/supabase/auth'
 // @ts-expect-error -- no aporta tipos propios
 import AnkiExport from 'anki-apkg-export'
 
@@ -11,6 +13,8 @@ interface ExportableCard {
 }
 
 export async function POST(req: NextRequest) {
+  if (!(await getUserId(await createClient()))) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
+
   const { deckName, items }: { deckName?: string; items: ExportableCard[] } = await req.json()
 
   if (!Array.isArray(items) || items.length === 0) {

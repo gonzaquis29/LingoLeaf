@@ -1,8 +1,11 @@
 'use client'
 
-import { useState, useActionState } from 'react'
+import { useState } from 'react'
 import { addText } from '@/app/actions/texts'
-import { LANGUAGES, languageInfo } from '@/lib/languages'
+import { useFormActionState } from '@/lib/useFormActionState'
+import { LANGUAGES, languageInfo, languageName } from '@/lib/languages'
+import { useT, useUiLang } from '@/components/i18n/I18nProvider'
+import type { ErrorKey } from '@/lib/i18n/dict'
 import { authInputStyle, authButtonStyle } from '@/components/Auth/authStyles'
 import { accentBase, COLORS } from '@/lib/theme'
 import type { Language } from '@/types'
@@ -15,11 +18,13 @@ interface Preview {
 }
 
 export function UrlImportForm({ defaultLanguage }: { defaultLanguage: Language }) {
+  const t = useT()
+  const uiLang = useUiLang()
   const [url, setUrl] = useState('')
   const [preview, setPreview] = useState<Preview | null>(null)
-  const [fetchError, setFetchError] = useState<string | null>(null)
+  const [fetchError, setFetchError] = useState<ErrorKey | null>(null)
   const [loading, setLoading] = useState(false)
-  const [state, formAction, pending] = useActionState(addText, undefined)
+  const [state, onSubmit, pending] = useFormActionState(addText)
 
   async function handleExtract() {
     setLoading(true)
@@ -32,12 +37,12 @@ export function UrlImportForm({ defaultLanguage }: { defaultLanguage: Language }
       })
       const data = await res.json()
       if (!res.ok) {
-        setFetchError(data.error || 'No se pudo extraer el contenido.')
+        setFetchError((data.error as ErrorKey) || 'err_url_extract')
         return
       }
       setPreview(data)
     } catch {
-      setFetchError('No se pudo acceder a esa URL.')
+      setFetchError('err_url_unreachable')
     } finally {
       setLoading(false)
     }
@@ -49,12 +54,12 @@ export function UrlImportForm({ defaultLanguage }: { defaultLanguage: Language }
         <input
           value={url}
           onChange={(e) => setUrl(e.target.value)}
-          placeholder="https://ejemplo.com/articulo"
+          placeholder={t('add_url_ph')}
           style={authInputStyle}
         />
         {fetchError && (
           <p role="alert" className="text-sm" style={{ color: 'oklch(58% 0.20 25)' }}>
-            {fetchError}
+            {t(fetchError)}
           </p>
         )}
         <button
@@ -64,7 +69,7 @@ export function UrlImportForm({ defaultLanguage }: { defaultLanguage: Language }
           className="font-jakarta self-start"
           style={{ ...authButtonStyle(accentBase(defaultLanguage)), width: 'auto', padding: '12px 28px', marginTop: 4 }}
         >
-          {loading ? 'Extrayendo…' : 'Extraer contenido'}
+          {loading ? t('add_extracting') : t('add_extract')}
         </button>
       </div>
     )
@@ -73,19 +78,19 @@ export function UrlImportForm({ defaultLanguage }: { defaultLanguage: Language }
   const info = languageInfo(preview.language)
 
   return (
-    <form action={formAction} className="flex flex-col gap-3.5" style={{ maxWidth: 560 }}>
-      <input name="title" defaultValue={preview.title} style={authInputStyle} />
+    <form onSubmit={onSubmit} className="flex flex-col gap-3.5" style={{ maxWidth: 560 }}>
+      <input name="title" defaultValue={preview.title || t('common_untitled')} style={authInputStyle} />
       <input type="hidden" name="content" value={preview.content} />
-      <div className="flex gap-3">
+      <div className="flex flex-col gap-3 sm:flex-row">
         <select name="language" defaultValue={preview.language} style={{ ...authInputStyle, marginBottom: 0 }}>
           {LANGUAGES.map((l) => (
             <option key={l.code} value={l.code}>
-              {l.flag} {l.label}
+              {l.flag} {languageName(l.code, uiLang)}
             </option>
           ))}
         </select>
         <select name="level" defaultValue="auto" style={{ ...authInputStyle, marginBottom: 0 }}>
-          <option value="auto">Detectar automáticamente</option>
+          <option value="auto">{t('add_level_auto')}</option>
           {['A1', 'A2', 'B1', 'B2', 'C1'].map((lvl) => (
             <option key={lvl} value={lvl}>
               {lvl}
@@ -94,7 +99,7 @@ export function UrlImportForm({ defaultLanguage }: { defaultLanguage: Language }
         </select>
       </div>
       <p className="text-xs" style={{ color: COLORS.muted }}>
-        Idioma detectado: {info?.flag} {info?.label} · {preview.wordCount} palabras
+        {t('add_detected')} {info?.flag} {languageName(preview.language, uiLang)} · {preview.wordCount} {t('stat_words')}
       </p>
       <div
         className="max-h-40 overflow-y-auto rounded-lg p-3 text-sm"
@@ -106,13 +111,13 @@ export function UrlImportForm({ defaultLanguage }: { defaultLanguage: Language }
 
       {state?.error && (
         <p role="alert" className="text-sm" style={{ color: 'oklch(58% 0.20 25)' }}>
-          {state.error}
+          {t(state.error, state.vars)}
         </p>
       )}
 
       <div className="flex items-center gap-4">
         <button type="button" onClick={() => setPreview(null)} className="text-sm underline" style={{ color: COLORS.muted }}>
-          Cancelar
+          {t('vocab_cancel')}
         </button>
         <button
           type="submit"
@@ -120,7 +125,7 @@ export function UrlImportForm({ defaultLanguage }: { defaultLanguage: Language }
           className="font-jakarta"
           style={{ ...authButtonStyle(accentBase(defaultLanguage)), width: 'auto', padding: '12px 28px', marginTop: 0 }}
         >
-          {pending ? 'Guardando…' : 'Guardar en mi biblioteca'}
+          {pending ? t('common_saving') : t('add_save')}
         </button>
       </div>
     </form>

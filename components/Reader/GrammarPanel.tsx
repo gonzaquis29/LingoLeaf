@@ -1,5 +1,6 @@
 'use client'
 
+import { shuffledOrder } from '@/lib/shuffle'
 import { useState } from 'react'
 import { COLORS, CARD_RADIUS } from '@/lib/theme'
 import { useT } from '@/components/i18n/I18nProvider'
@@ -15,7 +16,8 @@ function GrammarQuiz({ point }: { point: GrammarPoint }) {
         {point.quiz_question}
       </p>
       <div className="flex flex-col gap-1.5">
-        {point.quiz_options?.map((opt, i) => {
+        {shuffledOrder(point.id, point.quiz_options?.length ?? 0).map((i) => {
+          const opt = point.quiz_options![i]
           const isCorrect = i === point.quiz_correct_index
           const chosen = selected === i
           return (
@@ -52,7 +54,7 @@ export function GrammarPanel({ points }: { points: GrammarPoint[] }) {
   const [openId, setOpenId] = useState<string | null>(points[0]?.id ?? null)
 
   return (
-    <aside className="sticky top-[88px] hidden w-[280px] shrink-0 self-start lg:block">
+    <aside className="w-full shrink-0 lg:sticky lg:top-[88px] lg:w-[280px] lg:self-start">
       <h2
         className="font-jakarta mb-3"
         style={{ fontSize: 12.5, fontWeight: 800, color: COLORS.muted, textTransform: 'uppercase', letterSpacing: '0.04em' }}

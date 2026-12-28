@@ -1,9 +1,13 @@
 'use server'
 
 import { redirect } from 'next/navigation'
+import { revalidatePath } from 'next/cache'
 import { createClient } from '@/lib/supabase/server'
+import type { ErrorKey } from '@/lib/i18n/dict'
 
-export type AuthActionState = { error: string } | undefined
+// El error es una clave del diccionario: la acción corre en el servidor sin saber el idioma de la
+// interfaz, así que el formulario (cliente) la traduce.
+export type AuthActionState = { error: ErrorKey } | undefined
 
 // AC US1.1: valida formato de email y longitud mínima antes de enviar.
 export async function signUp(
@@ -15,13 +19,13 @@ export async function signUp(
   const confirmPassword = String(formData.get('confirmPassword') ?? '')
 
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
-    return { error: 'Ingresa un email válido.' }
+    return { error: 'err_email_invalid' }
   }
   if (password.length < 8) {
-    return { error: 'La contraseña debe tener al menos 8 caracteres.' }
+    return { error: 'err_password_short' }
   }
   if (password !== confirmPassword) {
-    return { error: 'Las contraseñas no coinciden.' }
+    return { error: 'err_password_mismatch' }
   }
 
   const supabase = await createClient()
@@ -29,9 +33,12 @@ export async function signUp(
 
   // AC US1.1: si el email ya existe, error genérico — no confirma ni niega la cuenta.
   if (error) {
-    return { error: 'No se pudo crear la cuenta. Verifica el email o intenta iniciar sesión.' }
+    return { error: 'err_signup_failed' }
   }
 
+  // El idioma de la interfaz se calcula en el layout raíz; sin esto sigue mostrando el idioma anterior
+  // después de la redirección.
+  revalidatePath('/', 'layout')
   redirect('/onboarding')
 }
 
@@ -44,16 +51,19 @@ export async function signIn(
   const password = String(formData.get('password') ?? '')
 
   if (!email || !password) {
-    return { error: 'Completa email y contraseña.' }
+    return { error: 'err_fill_credentials' }
   }
 
   const supabase = await createClient()
   const { error } = await supabase.auth.signInWithPassword({ email, password })
 
   if (error) {
-    return { error: 'Email o contraseña incorrectos.' }
+    return { error: 'err_bad_credentials' }
   }
 
+  // El idioma de la interfaz se calcula en el layout raíz; sin esto sigue mostrando el idioma anterior
+  // después de la redirección.
+  revalidatePath('/', 'layout')
   redirect('/library')
 }
 
@@ -61,5 +71,6 @@ export async function signIn(
 export async function signOut() {
   const supabase = await createClient()
   await supabase.auth.signOut()
+  revalidatePath('/', 'layout')
   redirect('/login')
 }

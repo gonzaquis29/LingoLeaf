@@ -37,7 +37,11 @@ export function tokenizeText(text: string, language: Language): TokenizedText {
     if (!trimmed) continue
     sentences.push(trimmed)
     for (const { segment, isWordLike } of wordSegmenter.segment(sentence)) {
-      tokens.push({ text: segment, isWordLike: Boolean(isWordLike), sentenceIndex })
+      // Francés: "l'homme" son dos palabras (l' + homme). Intl.Segmenter las deja pegadas.
+      const elision = language === 'fr' && isWordLike ? segment.match(/^((?:l|d|j|n|s|c|m|t|qu|jusqu|lorsqu|puisqu)['’])(.+)$/i) : null
+      for (const text of elision ? [elision[1], elision[2]] : [segment]) {
+        tokens.push({ text, isWordLike: Boolean(isWordLike), sentenceIndex })
+      }
     }
     sentenceIndex++
   }

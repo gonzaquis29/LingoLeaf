@@ -18,16 +18,27 @@ export const COLORS = {
   stateKnownSoft: 'oklch(93% 0.045 145)',
 } as const
 
-const ACCENT_HUES: Record<Language, number> = { fr: 264, zh: 22, de: 100, en: 190, es: 330 }
+// Un color por idioma, alusivo a su bandera y bien separado de los demás en el círculo cromático:
+// fr azul, zh rojo, es amarillo/ámbar, de verde, en violeta. El amarillo es claro por naturaleza,
+// así que `baseL` lo oscurece un poco para que el texto blanco sobre botones siga legible.
+const ACCENTS: Record<Language, { hue: number; baseL: number }> = {
+  fr: { hue: 264, baseL: 58 },
+  zh: { hue: 22, baseL: 58 },
+  es: { hue: 80, baseL: 62 },
+  de: { hue: 150, baseL: 56 },
+  en: { hue: 305, baseL: 56 },
+}
+const DEFAULT_ACCENT = ACCENTS.fr
 
 export function accentBase(code?: Language): string {
-  return `oklch(58% 0.19 ${code ? ACCENT_HUES[code] : 264})`
+  const { hue, baseL } = code ? ACCENTS[code] : DEFAULT_ACCENT
+  return `oklch(${baseL}% 0.19 ${hue})`
 }
 export function accentSoft(code?: Language): string {
-  return `oklch(95% 0.05 ${code ? ACCENT_HUES[code] : 264})`
+  return `oklch(95% 0.05 ${(code ? ACCENTS[code] : DEFAULT_ACCENT).hue})`
 }
 export function accentStrong(code?: Language): string {
-  return `oklch(40% 0.15 ${code ? ACCENT_HUES[code] : 264})`
+  return `oklch(40% 0.15 ${(code ? ACCENTS[code] : DEFAULT_ACCENT).hue})`
 }
 
 // Radio asimétrico (una esquina recta) — la firma "menos rectangular" del prototipo,

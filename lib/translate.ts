@@ -1,5 +1,7 @@
 import { after } from 'next/server'
 import { createAdminClient } from '@/lib/supabase/admin'
+import { pickTranslation, type MyMemoryResponse } from '@/lib/translatePick'
+import { hasDictionary, lookup } from '@/lib/dictionary'
 import type { Language } from '@/types'
 
 const MYMEMORY_URL = 'https://api.mymemory.translated.net/get'
@@ -11,6 +13,10 @@ export async function translateWord(
   sourceLang: Language,
   targetLang: Language
 ): Promise<string> {
+  // Francés y chino salen del diccionario local: determinista, sin red y sin IA. Si no está, no se
+  // inventa nada; el usuario puede escribir su propio significado.
+  if (hasDictionary(sourceLang, targetLang)) return lookup(word, sourceLang)?.translation ?? ''
+
   const supabase = createAdminClient()
   const key = word.toLowerCase()
 
@@ -27,8 +33,8 @@ export async function translateWord(
   const res = await fetch(
     `${MYMEMORY_URL}?q=${encodeURIComponent(word)}&langpair=${sourceLang}|${targetLang}`
   )
-  const data = await res.json()
-  const translation: string = data.responseData?.translatedText ?? ''
+  const data: MyMemoryResponse = await res.json()
+  const translation = pickTranslation(data, word, targetLang)
 
   if (translation) {
     // La escritura al caché no bloquea la respuesta: el usuario ya tiene su traducción.

@@ -1,5 +1,18 @@
 @import "tailwindcss";
 
+/* Tailwind 4 deja los <button> con cursor por defecto; todo lo clicable debe mostrar la manito. */
+@layer base {
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']),
+  [role='menuitem'],
+  summary,
+  select,
+  label:has(input[type='radio']),
+  label:has(input[type='checkbox']) {
+    cursor: pointer;
+  }
+}
+
 /* Tokens portados de LingoLeaf-vf.html — ver lib/theme.ts para los equivalentes en TS
    (colores de estado, acentos por idioma) que no pueden ser CSS estático. */
 :root {
@@ -56,11 +69,11 @@ button:not(:disabled):active {
 @keyframes lf-bubble-in {
   from {
     opacity: 0;
-    transform: translate(-50%, -4px);
+    translate: 0 -4px;
   }
   to {
     opacity: 1;
-    transform: translate(-50%, 0);
+    translate: 0 0;
   }
 }
 
@@ -124,3 +137,74 @@ button:not(:disabled):active {
     animation: none;
   }
 }
+
+/* Palabra tocable del Lector: marca suave al pasar el cursor, y el resaltado de estado se
+   dibuja por línea (box-decoration-break) para que no sea un bloque alto de interlineado. */
+.lf-word {
+  cursor: pointer;
+  border-radius: 6px;
+  padding: 1px 2px;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+  transition: background-color 0.12s ease;
+}
+.lf-word:hover:not([data-marked]) {
+  background-color: rgba(20, 24, 28, 0.07);
+}
+.lf-word:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 1px;
+}
+
+/* Tarjetas que se pueden abrir completas: se elevan un poco al pasar el cursor. */
+.lf-card {
+  transition: transform 0.18s ease, box-shadow 0.18s ease;
+}
+.lf-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px rgba(20, 24, 28, 0.12);
+}
+
+/* Motivos ambientales del banner: deriva lenta, casi imperceptible. */
+@keyframes lf-drift {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-5px); }
+}
+.lf-drift {
+  animation: lf-drift 7s ease-in-out infinite;
+}
+.lf-drift-slow {
+  animation: lf-drift 11s ease-in-out infinite;
+  animation-delay: -4s;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .lf-card,
+  .lf-card:hover {
+    transition: none;
+    transform: none;
+  }
+  .lf-drift,
+  .lf-drift-slow {
+    animation: none;
+  }
+}
+
+/* Fila horizontal desplazable sin barra visible (chips y filtros en móvil). */
+.lf-scroll-x {
+  overflow-x: auto;
+  scrollbar-width: none;
+  -webkit-overflow-scrolling: touch;
+}
+.lf-scroll-x::-webkit-scrollbar {
+  display: none;
+}
+
+/* Con la barra de navegación inferior (solo móvil) el contenido no debe quedar tapado. */
+@media (max-width: 767px) {
+  body:has(.lf-bottom-nav) {
+    padding-bottom: calc(68px + env(safe-area-inset-bottom));
+  }
+}
+
+button[data-suggested] { outline: 2px solid currentColor; outline-offset: 2px; }

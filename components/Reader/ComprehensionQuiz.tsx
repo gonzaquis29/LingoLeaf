@@ -1,5 +1,6 @@
 'use client'
 
+import { shuffledOrder } from '@/lib/shuffle'
 import { useState } from 'react'
 import { COLORS, CARD_RADIUS, accentBase } from '@/lib/theme'
 import { useT } from '@/components/i18n/I18nProvider'
@@ -54,7 +55,7 @@ export function ComprehensionQuiz({ questions, language }: { questions: Question
         style={{ maxWidth: 480, background: COLORS.creamCard, borderRadius: CARD_RADIUS, padding: '32px 28px', border: '1px solid rgba(20,24,28,0.08)' }}
       >
         <h3 className="font-jakarta mb-2" style={{ fontSize: 18, fontWeight: 800, color: COLORS.ink }}>
-          {correctCount}/{questions.length} {t('quiz_correct_suffix')}
+          {t('quiz_score', { n: correctCount, total: questions.length })}
         </h3>
         <p className="text-sm" style={{ color: COLORS.muted }}>
           {correctCount === questions.length ? t('quiz_all_correct') : t('quiz_retry_hint')}
@@ -86,13 +87,14 @@ export function ComprehensionQuiz({ questions, language }: { questions: Question
       style={{ maxWidth: 480, background: COLORS.creamCard, borderRadius: CARD_RADIUS, padding: 28, border: '1px solid rgba(20,24,28,0.08)' }}
     >
       <p className="mb-3 text-xs font-semibold" style={{ color: COLORS.muted }}>
-        {t('quiz_question_prefix')} {index + 1} {t('quiz_question_of')} {questions.length}
+        {t('quiz_progress', { n: index + 1, total: questions.length })}
       </p>
       <p className="font-jakarta mb-4" style={{ fontSize: 16, fontWeight: 700, color: COLORS.ink }}>
         {current.question}
       </p>
       <div className="flex flex-col gap-2">
-        {current.options.map((opt, i) => {
+        {shuffledOrder(current.id, current.options.length).map((i) => {
+          const opt = current.options[i]
           const isCorrect = i === current.correct_index
           const chosen = selected === i
           const showResult = selected !== null

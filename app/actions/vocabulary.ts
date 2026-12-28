@@ -3,6 +3,8 @@
 import { redirect } from 'next/navigation'
 import { createClient } from '@/lib/supabase/server'
 import { schedule, newCardState } from '@/lib/srs'
+import { touchStreak } from '@/lib/streak'
+import type { ErrorKey } from '@/lib/i18n/dict'
 import type { Language, Grade } from '@/types'
 
 // AC US4.x / US12.1 (guardar desde el Lector) y US5.5 (agregar palabra suelta desde Vocabulario) —
@@ -14,7 +16,7 @@ export async function saveWord(input: {
   context?: string
   language: Language
   textId?: string
-}): Promise<{ error?: string; id?: string }> {
+}): Promise<{ error?: ErrorKey; id?: string }> {
   const supabase = await createClient()
   const {
     data: { user },
@@ -22,7 +24,7 @@ export async function saveWord(input: {
   if (!user) redirect('/login')
 
   const word = input.word.trim()
-  if (!word || !input.translation.trim()) return { error: 'Falta la palabra o la traducción.' }
+  if (!word || !input.translation.trim()) return { error: 'err_word_missing' }
 
   const { data: existing } = await supabase
     .from('vocabulary')
@@ -49,7 +51,8 @@ export async function saveWord(input: {
     .select('id')
     .single()
 
-  if (error) return { error: 'No se pudo guardar la palabra.' }
+  if (error) return { error: 'err_word_save_failed' }
+  await touchStreak(supabase, user.id)
   return { id: inserted.id }
 }
 
@@ -62,7 +65,7 @@ export async function markWordKnown(input: {
   context?: string
   language: Language
   textId?: string
-}): Promise<{ error?: string; id?: string }> {
+}): Promise<{ error?: ErrorKey; id?: string }> {
   const supabase = await createClient()
   const {
     data: { user },
@@ -70,7 +73,7 @@ export async function markWordKnown(input: {
   if (!user) redirect('/login')
 
   const word = input.word.trim()
-  if (!word || !input.translation.trim()) return { error: 'Falta la palabra o la traducción.' }
+  if (!word || !input.translation.trim()) return { error: 'err_word_missing' }
 
   const knownState = {
     ease_factor: 2.5,
@@ -90,7 +93,7 @@ export async function markWordKnown(input: {
 
   if (existing) {
     const { error } = await supabase.from('vocabulary').update(knownState).eq('id', existing.id)
-    if (error) return { error: 'No se pudo actualizar.' }
+    if (error) return { error: 'err_word_update_failed' }
     return { id: existing.id }
   }
 
@@ -108,14 +111,14 @@ export async function markWordKnown(input: {
     .select('id')
     .single()
 
-  if (error) return { error: 'No se pudo guardar la palabra.' }
+  if (error) return { error: 'err_word_save_failed' }
   return { id: inserted.id }
 }
 
 // Deshacer: el usuario puede quitar una palabra de su repaso en cualquier momento, desde la
 // burbuja del Lector o desde Vocabulario — cumple con la heurística de Nielsen de control y
 // libertad del usuario (ninguna acción de "agregar" queda sin forma de revertirse).
-export async function removeWord(vocabId: string): Promise<{ error?: string }> {
+export async function removeWord(vocabId: string): Promise<{ error?: ErrorKey }> {
   const supabase = await createClient()
   const {
     data: { user },
@@ -123,12 +126,27 @@ export async function removeWord(vocabId: string): Promise<{ error?: string }> {
   if (!user) redirect('/login')
 
   const { error } = await supabase.from('vocabulary').delete().eq('id', vocabId).eq('user_id', user.id)
-  if (error) return { error: 'No se pudo quitar la palabra.' }
+  if (error) return { error: 'err_word_remove_failed' }
+  return {}
+}
+
+// Corregir a mano el significado de una palabra guardada.
+export async function updateTranslation(vocabId: string, translation: string): Promise<{ error?: ErrorKey }> {
+  const supabase = await createClient()
+  const {
+    data: { user },
+  } = await supabase.auth.getUser()
+  if (!user) redirect('/login')
+
+  const value = translation.trim().slice(0, 500)
+  if (!value) return { error: 'err_word_missing' }
+  const { error } = await supabase.from('vocabulary').update({ translation: value }).eq('id', vocabId).eq('user_id', user.id)
+  if (error) return { error: 'err_word_update_failed' }
   return {}
 }
 
 // AC US6.x: aplica SM-2 (schedule()) y persiste el nuevo estado de la tarjeta.
-export async function reviewWord(vocabId: string, grade: Grade): Promise<{ error?: string }> {
+export async function reviewWord(vocabId: string, grade: Grade): Promise<{ error?: ErrorKey }> {
   const supabase = await createClient()
   const {
     data: { user },
@@ -137,12 +155,12 @@ export async function reviewWord(vocabId: string, grade: Grade): Promise<{ error
 
   const { data: card } = await supabase
     .from('vocabulary')
-    .select('ease_factor, interval_days, repetitions')
+    .select('ease_factor, interval_days, repetitions, last_reviewed_at')
     .eq('id', vocabId)
     .eq('user_id', user.id)
     .maybeSingle()
 
-  if (!card) return { error: 'Tarjeta no encontrada.' }
+  if (!card) return { error: 'err_card_not_found' }
 
   const result = schedule(card, grade)
 
@@ -152,6 +170,7 @@ export async function reviewWord(vocabId: string, grade: Grade): Promise<{ error
     .eq('id', vocabId)
     .eq('user_id', user.id)
 
-  if (error) return { error: 'No se pudo guardar el repaso.' }
+  if (error) return { error: 'err_review_save_failed' }
+  await touchStreak(supabase, user.id)
   return {}
 }

@@ -1,4 +1,6 @@
 import { NextRequest, NextResponse } from 'next/server'
+import { createClient } from '@/lib/supabase/server'
+import { getUserId } from '@/lib/supabase/auth'
 import { JSDOM } from 'jsdom'
 import { Readability } from '@mozilla/readability'
 import { detectLanguage } from '@/lib/detectLanguage'
@@ -6,10 +8,12 @@ import { detectLanguage } from '@/lib/detectLanguage'
 // AC US3.2: extrae el contenido principal (sin nav/anuncios/comentarios) con Readability —
 // la misma librería detrás de la vista de lectura de Firefox, sin costo ni API key.
 export async function POST(req: NextRequest) {
+  if (!(await getUserId(await createClient()))) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
+
   const { url } = await req.json()
 
   if (!url || typeof url !== 'string') {
-    return NextResponse.json({ error: 'Falta la URL.' }, { status: 400 })
+    return NextResponse.json({ error: 'err_url_missing' }, { status: 400 })
   }
 
   let parsedUrl: URL
@@ -17,7 +21,7 @@ export async function POST(req: NextRequest) {
     parsedUrl = new URL(url)
     if (!['http:', 'https:'].includes(parsedUrl.protocol)) throw new Error('protocol')
   } catch {
-    return NextResponse.json({ error: 'Esa URL no es válida.' }, { status: 400 })
+    return NextResponse.json({ error: 'err_url_invalid' }, { status: 400 })
   }
 
   let html: string
@@ -29,7 +33,7 @@ export async function POST(req: NextRequest) {
     if (!res.ok) throw new Error('fetch failed')
     html = await res.text()
   } catch {
-    return NextResponse.json({ error: 'No se pudo acceder a esa URL.' }, { status: 422 })
+    return NextResponse.json({ error: 'err_url_unreachable' }, { status: 422 })
   }
 
   let article
@@ -45,13 +49,13 @@ export async function POST(req: NextRequest) {
 
   if (!content || wordCount < 15) {
     return NextResponse.json(
-      { error: 'No se pudo extraer texto legible de esa página.' },
+      { error: 'err_url_extract' },
       { status: 422 }
     )
   }
 
   return NextResponse.json({
-    title: article?.title?.trim() || 'Sin título',
+    title: article?.title?.trim() || '',
     content,
     language: detectLanguage(content),
     wordCount,

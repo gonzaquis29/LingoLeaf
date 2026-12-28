@@ -1,9 +1,11 @@
 'use client'
 
+import { updateTranslation } from '@/app/actions/vocabulary'
 import { useMemo, useState } from 'react'
 import { wordLevel } from '@/lib/srs'
 import { downloadCsv, downloadApkg } from '@/lib/export'
 import { COLORS, CARD_RADIUS, accentBase, pillButtonStyle } from '@/lib/theme'
+import { EmptyState } from '@/components/Shared/EmptyState'
 import { AddWordModal } from '@/components/Vocabulary/AddWordModal'
 import { useT } from '@/components/i18n/I18nProvider'
 import type { DictKey } from '@/lib/i18n/dict'
@@ -19,6 +21,7 @@ interface VocabRow {
   repetitions: number
   due_date: string
   created_at: string
+  pinyin?: string
 }
 
 const STATUS_LABEL_KEY: Record<WordStatus, DictKey> = {
@@ -65,15 +68,18 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
 
   return (
     <div className="relative">
-      <div className="mb-5 flex flex-wrap items-center justify-between gap-3">
-        <div className="flex flex-wrap gap-2">
+      <div className="mb-5 flex items-center justify-between gap-3">
+        <div className="lf-scroll-x -ml-5 flex min-w-0 gap-2 pl-5 pr-2 sm:ml-0 sm:flex-wrap sm:overflow-visible sm:p-0">
           {(['all', 'new', 'learning', 'known'] as const).map((f) => (
             <button
               key={f}
               type="button"
               onClick={() => setFilter(f)}
-              style={pillButtonStyle(filter === f, f === 'all' ? accentBase(language) : STATUS_COLOR[f])}
+              style={{ ...pillButtonStyle(filter === f, accentBase(language)), flexShrink: 0, whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', gap: 6 }}
             >
+              {f !== 'all' && (
+                <span className="h-2 w-2 rounded-full" style={{ background: STATUS_COLOR[f], boxShadow: filter === f ? '0 0 0 1.5px #fff' : undefined }} aria-hidden="true" />
+              )}
               {f === 'all' ? t('vocab_filter_all') : t(STATUS_LABEL_KEY[f])}
             </button>
           ))}
@@ -84,7 +90,7 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
             type="button"
             onClick={() => setExportOpen((o) => !o)}
             aria-expanded={exportOpen}
-            className="cursor-pointer rounded-full px-4 py-2 text-xs font-bold"
+            className="shrink-0 cursor-pointer rounded-full px-4 py-2 text-xs font-bold"
             style={{ border: '1px solid rgba(20,24,28,0.14)', color: COLORS.ink }}
           >
             {t('vocab_export')}
@@ -118,9 +124,20 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
       </div>
 
       {filtered.length === 0 ? (
-        <p className="text-sm" style={{ color: COLORS.muted }}>
-          {rows.length === 0 ? t('vocab_empty_language') : t('vocab_empty_filter')}
-        </p>
+        rows.length === 0 ? (
+          <EmptyState
+            scene="languages"
+            title={t('empty_vocab_title')}
+            hint={t('empty_vocab_hint')}
+            href="/library"
+            cta={t('empty_vocab_cta')}
+            accent={accentBase(language)}
+          />
+        ) : (
+          <p className="text-sm" style={{ color: COLORS.muted }}>
+            {t('vocab_empty_filter')}
+          </p>
+        )
       ) : (
         <ul className="flex flex-col gap-2">
           {filtered.map((row) => (
@@ -132,9 +149,22 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
               <div className="min-w-0">
                 <p className="font-jakarta" style={{ fontWeight: 700, color: COLORS.ink, fontSize: 15 }}>
                   {row.word}
+                  {row.pinyin && <span className="ml-2 font-normal">{row.pinyin}</span>}
                 </p>
                 <p className="text-sm" style={{ color: COLORS.muted }}>
-                  {row.translation}
+                  {row.translation}{' '}
+                  <button
+                    type="button"
+                    className="text-xs underline"
+                    onClick={async () => {
+                      const value = window.prompt(t('bubble_edit'), row.translation)?.trim()
+                      if (!value) return
+                      const result = await updateTranslation(row.id, value)
+                      if (!result.error) setRows((all) => all.map((r) => (r.id === row.id ? { ...r, translation: value } : r)))
+                    }}
+                  >
+                    {t('bubble_edit')}
+                  </button>
                 </p>
                 {row.context && (
                   <p className="mt-1 truncate text-xs italic" style={{ color: COLORS.muted, maxWidth: 340 }}>
@@ -143,7 +173,8 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
                 )}
               </div>
               <div className="shrink-0 text-right">
-                <span className="text-xs font-semibold" style={{ color: STATUS_COLOR[row.status] }}>
+                <span className="flex items-center justify-end gap-1.5 text-xs font-semibold" style={{ color: COLORS.ink }}>
+                  <span className="h-2 w-2 rounded-full" style={{ background: STATUS_COLOR[row.status] }} aria-hidden="true" />
                   {t(STATUS_LABEL_KEY[row.status])}
                   {row.status === 'learning' ? ` · ${t('vocab_level_short')} ${wordLevel(row.repetitions)}/4` : ''}
                 </span>
@@ -159,7 +190,7 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
       <button
         type="button"
         onClick={() => setModalOpen(true)}
-        className="fixed bottom-8 right-8 flex h-14 w-14 items-center justify-center rounded-full text-2xl text-white"
+        className="fixed bottom-[88px] right-5 flex h-14 w-14 items-center justify-center rounded-full text-2xl text-white md:bottom-8 md:right-8"
         style={{ background: accentBase(language), boxShadow: '0 12px 30px rgba(20,24,28,0.25)' }}
         aria-label={t('vocab_add_aria')}
       >

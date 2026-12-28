@@ -1,0 +1,4227 @@
+{
+ "_comment": "Traducciones de explicaciones de gramática y preguntas de comprensión. La versión original (es) ya está en la base de datos; esto agrega en/fr/de/zh. Se carga con scripts/seed-i18n-content.mjs.",
+ "grammar": [
+  {
+   "text_title": "Le Petit Prince — Chapitre I",
+   "sentence_index": 0,
+   "es_title": "¿Por qué \"j'avais\" y no \"j'ai eu\"?",
+   "translations": {
+    "en": {
+     "title": "Why \"j'avais\" and not \"j'ai eu\"?",
+     "body": "The imparfait (\"j'avais six ans\") describes a background state — how things were — while the passé composé (\"j'ai vu\") marks the single action that happened during that state. It is the classic \"description + event\" pattern of narrative French.",
+     "quiz_question": "Why is \"j'avais\" (imparfait) used instead of \"j'ai eu\" (passé composé) to give an age?",
+     "quiz_options": [
+      "Because it describes a background state, not a single action",
+      "Because \"avoir\" never takes the passé composé",
+      "Because it is an arbitrary rule with no reason"
+     ]
+    },
+    "fr": {
+     "title": "Pourquoi « j'avais » et pas « j'ai eu » ?",
+     "body": "L'imparfait (« j'avais six ans ») décrit un état de fond — comment étaient les choses — tandis que le passé composé (« j'ai vu ») marque l'action ponctuelle survenue pendant cet état. C'est le schéma classique « description + événement » du récit en français.",
+     "quiz_question": "Pourquoi emploie-t-on « j'avais » (imparfait) et non « j'ai eu » (passé composé) pour donner l'âge ?",
+     "quiz_options": [
+      "Parce qu'il décrit un état de fond, pas une action ponctuelle",
+      "Parce que « avoir » ne se met jamais au passé composé",
+      "Parce que c'est une règle arbitraire sans raison"
+     ]
+    },
+    "de": {
+     "title": "Warum „j'avais“ und nicht „j'ai eu“?",
+     "body": "Das Imparfait („j'avais six ans“) beschreibt einen Hintergrundzustand — wie die Dinge waren —, während das Passé composé („j'ai vu“) die einmalige Handlung markiert, die in diesem Zustand geschah. Das ist das klassische Muster „Beschreibung + Ereignis“ des erzählenden Französisch.",
+     "quiz_question": "Warum steht für die Altersangabe „j'avais“ (Imparfait) und nicht „j'ai eu“ (Passé composé)?",
+     "quiz_options": [
+      "Weil es einen Hintergrundzustand beschreibt, keine einmalige Handlung",
+      "Weil „avoir“ nie im Passé composé steht",
+      "Weil es eine willkürliche Regel ohne Grund ist"
+     ]
+    },
+    "zh": {
+     "title": "为什么用 \"j'avais\" 而不是 \"j'ai eu\"？",
+     "body": "未完成过去时（\"j'avais six ans\"）描述背景状态——事物当时的样子；复合过去时（\"j'ai vu\"）则表示在这种状态下发生的一次性动作。这是法语叙事中经典的“描写 + 事件”模式。",
+     "quiz_question": "说年龄时为什么用 \"j'avais\"（未完成过去时），而不用 \"j'ai eu\"（复合过去时）？",
+     "quiz_options": [
+      "因为它描述的是背景状态，而不是一次性动作",
+      "因为 \"avoir\" 从不使用复合过去时",
+      "因为这是一条没有理由的任意规则"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Le Petit Prince — Chapitre I",
+   "sentence_index": 3,
+   "es_title": "\"sans la mâcher\" — sin + infinitivo",
+   "translations": {
+    "en": {
+     "title": "\"sans la mâcher\" — sans + infinitive",
+     "body": "\"Sans\" + infinitive works like \"without\" + -ing in English: it describes an action that does NOT happen. \"Avaler sans mâcher\" = to swallow without chewing. The verb after \"sans\" always stays in the infinitive, never conjugated.",
+     "quiz_question": "What does \"sans\" + infinitive do in \"sans la mâcher\"?",
+     "quiz_options": [
+      "It shows an action that is NOT done, like \"without\" + -ing in English",
+      "It is a special French verb tense",
+      "It turns the verb into a noun"
+     ]
+    },
+    "fr": {
+     "title": "« sans la mâcher » — sans + infinitif",
+     "body": "« Sans » + infinitif exprime une action qui n'a PAS lieu. « Avaler sans mâcher » = avaler en ne mâchant pas. Le verbe après « sans » reste toujours à l'infinitif, jamais conjugué.",
+     "quiz_question": "Quel rôle joue « sans » + infinitif dans « sans la mâcher » ?",
+     "quiz_options": [
+      "Il indique une action qui n'est PAS faite",
+      "C'est un temps verbal particulier du français",
+      "Il transforme le verbe en nom"
+     ]
+    },
+    "de": {
+     "title": "„sans la mâcher“ — sans + Infinitiv",
+     "body": "„Sans“ + Infinitiv entspricht dem deutschen „ohne … zu“: Es beschreibt eine Handlung, die NICHT stattfindet. „Avaler sans mâcher“ = schlucken, ohne zu kauen. Das Verb nach „sans“ bleibt immer im Infinitiv, nie konjugiert.",
+     "quiz_question": "Welche Funktion hat „sans“ + Infinitiv in „sans la mâcher“?",
+     "quiz_options": [
+      "Es zeigt eine Handlung, die NICHT passiert, wie „ohne … zu“",
+      "Es ist eine besondere französische Zeitform",
+      "Es macht aus dem Verb ein Nomen"
+     ]
+    },
+    "zh": {
+     "title": "\"sans la mâcher\" —— sans + 不定式",
+     "body": "\"Sans\" + 不定式相当于汉语的“不……就……”或“没有……地”，表示某个动作没有发生。\"Avaler sans mâcher\" 就是“不嚼就吞下”。\"sans\" 后面的动词永远用不定式，不变位。",
+     "quiz_question": "在 \"sans la mâcher\" 中，\"sans\" + 不定式起什么作用？",
+     "quiz_options": [
+      "表示没有做某个动作",
+      "它是法语里一种特殊的时态",
+      "它把动词变成名词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Mein Tag — Ein einfacher Text",
+   "sentence_index": 0,
+   "es_title": "¿Por qué \"auf\" está al final?",
+   "translations": {
+    "en": {
+     "title": "Why is \"auf\" at the end?",
+     "body": "\"Aufstehen\" (to get up) is a separable verb: the prefix \"auf\" splits off and goes to the end of the main clause (\"Ich stehe ... auf\"). In the infinitive the two parts stay together, but in a conjugated sentence they always separate.",
+     "quiz_question": "Where does the prefix \"auf\" of \"aufstehen\" go in a main clause?",
+     "quiz_options": [
+      "At the end of the clause",
+      "Always attached to the verb, as in the infinitive",
+      "At the beginning of the clause"
+     ]
+    },
+    "fr": {
+     "title": "Pourquoi « auf » est-il à la fin ?",
+     "body": "« Aufstehen » (se lever) est un verbe à particule séparable : le préfixe « auf » se détache du verbe et passe à la fin de la proposition principale (« Ich stehe ... auf »). À l'infinitif les deux parties restent unies, mais dans une phrase conjuguée elles se séparent toujours.",
+     "quiz_question": "Où se place le préfixe « auf » de « aufstehen » dans une proposition principale ?",
+     "quiz_options": [
+      "À la fin de la proposition",
+      "Toujours collé au verbe, comme à l'infinitif",
+      "Au début de la proposition"
+     ]
+    },
+    "de": {
+     "title": "Warum steht „auf“ am Ende?",
+     "body": "„Aufstehen“ ist ein trennbares Verb: Das Präfix „auf“ löst sich vom Verb und rückt ans Ende des Hauptsatzes („Ich stehe ... auf“). Im Infinitiv bleiben beide Teile zusammen, im konjugierten Satz werden sie immer getrennt.",
+     "quiz_question": "Wo steht das Präfix „auf“ von „aufstehen“ im Hauptsatz?",
+     "quiz_options": [
+      "Am Ende des Satzes",
+      "Immer am Verb, wie im Infinitiv",
+      "Am Satzanfang"
+     ]
+    },
+    "zh": {
+     "title": "为什么 \"auf\" 在句末？",
+     "body": "\"Aufstehen\"（起床）是可分动词：前缀 \"auf\" 会从动词上分离，移到主句句末（\"Ich stehe ... auf\"）。不定式中两部分连在一起，但在变位的句子里总是分开。",
+     "quiz_question": "在主句中，\"aufstehen\" 的前缀 \"auf\" 放在哪里？",
+     "quiz_options": [
+      "放在句末",
+      "始终和动词连在一起，像不定式那样",
+      "放在句首"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Mein Tag — Ein einfacher Text",
+   "sentence_index": 3,
+   "es_title": "\"mit dem Bus\" — dativo después de \"mit\"",
+   "translations": {
+    "en": {
+     "title": "\"mit dem Bus\" — dative after \"mit\"",
+     "body": "The preposition \"mit\" (with) always takes the dative case. That is why \"der Bus\" becomes \"dem Bus\": the article changes form to mark the case, not the noun itself.",
+     "quiz_question": "The preposition \"mit\" always requires the:",
+     "quiz_options": [
+      "Dative",
+      "Accusative",
+      "Genitive"
+     ]
+    },
+    "fr": {
+     "title": "« mit dem Bus » — datif après « mit »",
+     "body": "La préposition « mit » (avec) se construit toujours avec le datif. C'est pourquoi « der Bus » devient « dem Bus » : c'est l'article qui change de forme pour marquer le cas, pas le nom lui-même.",
+     "quiz_question": "La préposition « mit » exige toujours :",
+     "quiz_options": [
+      "Le datif",
+      "L'accusatif",
+      "Le génitif"
+     ]
+    },
+    "de": {
+     "title": "„mit dem Bus“ — Dativ nach „mit“",
+     "body": "Die Präposition „mit“ verlangt immer den Dativ. Deshalb wird aus „der Bus“ „dem Bus“: Der Artikel ändert seine Form, um den Fall zu markieren, nicht das Nomen selbst.",
+     "quiz_question": "Die Präposition „mit“ verlangt immer den:",
+     "quiz_options": [
+      "Dativ",
+      "Akkusativ",
+      "Genitiv"
+     ]
+    },
+    "zh": {
+     "title": "\"mit dem Bus\" —— \"mit\" 后用第三格",
+     "body": "介词 \"mit\"（和、乘）后面总是接第三格（与格）。所以 \"der Bus\" 变成 \"dem Bus\"：变化的是冠词，用来标明格，而不是名词本身。",
+     "quiz_question": "介词 \"mit\" 后面总是要求：",
+     "quiz_options": [
+      "第三格（与格）",
+      "第四格（宾格）",
+      "第二格（属格）"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "A Day at the Park",
+   "sentence_index": 0,
+   "es_title": "El \"it\" que no significa nada",
+   "translations": {
+    "en": {
+     "title": "The \"it\" that means nothing",
+     "body": "In English, talking about the weather always needs an explicit subject, even though there is nothing real for it to refer to — the \"dummy it\". You cannot just say \"Is sunny\"; it has to be \"It is sunny\".",
+     "quiz_question": "In \"It is a sunny day\", what does \"it\" refer to?",
+     "quiz_options": [
+      "Nothing in particular — it is required in English to talk about the weather",
+      "The sun",
+      "The previous day"
+     ]
+    },
+    "fr": {
+     "title": "Le « it » qui ne veut rien dire",
+     "body": "En anglais, parler de la météo exige toujours un sujet explicite, même s'il ne renvoie à rien de réel : c'est le « dummy it ». On ne peut pas dire simplement « Is sunny » ; il faut « It is sunny » (comme « il fait beau » en français).",
+     "quiz_question": "Dans « It is a sunny day », à quoi renvoie « it » ?",
+     "quiz_options": [
+      "À rien de précis — il est obligatoire en anglais pour parler de la météo",
+      "Au soleil",
+      "À la veille"
+     ]
+    },
+    "de": {
+     "title": "Das „it“, das nichts bedeutet",
+     "body": "Im Englischen braucht man beim Wetter immer ein ausdrückliches Subjekt, auch wenn es sich auf nichts Konkretes bezieht — das „dummy it“. Man kann nicht einfach „Is sunny“ sagen, es muss „It is sunny“ heißen (wie das deutsche „es“ in „es regnet“).",
+     "quiz_question": "Worauf bezieht sich „it“ in „It is a sunny day“?",
+     "quiz_options": [
+      "Auf nichts Bestimmtes — im Englischen ist es beim Wetter Pflicht",
+      "Auf die Sonne",
+      "Auf den Vortag"
+     ]
+    },
+    "zh": {
+     "title": "没有实际意义的 \"it\"",
+     "body": "在英语中，谈论天气时必须有一个明确的主语，即使它并不指代任何实际的东西——这就是“形式主语 it”。不能只说 \"Is sunny\"，必须说 \"It is sunny\"。",
+     "quiz_question": "在 \"It is a sunny day\" 中，\"it\" 指的是什么？",
+     "quiz_options": [
+      "不指具体的东西——英语谈论天气时必须加上它",
+      "太阳",
+      "前一天"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "A Day at the Park",
+   "sentence_index": 1,
+   "es_title": "\"Anna and her dog go\" — sujeto compuesto",
+   "translations": {
+    "en": {
+     "title": "\"Anna and her dog go\" — compound subject",
+     "body": "When two subjects are joined with \"and\" (\"Anna and her dog\"), the verb is plural (\"go\"), even though each subject on its own would be singular (\"Anna goes\", \"the dog goes\").",
+     "quiz_question": "\"Anna and her dog go to the park\" uses \"go\" and not \"goes\" because:",
+     "quiz_options": [
+      "A compound subject always takes a plural verb",
+      "Anna is a plural noun",
+      "It is a mistake in the text"
+     ]
+    },
+    "fr": {
+     "title": "« Anna and her dog go » — sujet composé",
+     "body": "Quand deux sujets sont reliés par « and » (« Anna and her dog »), le verbe se met au pluriel (« go »), même si chaque sujet pris seul serait au singulier (« Anna goes », « the dog goes »). C'est le même principe qu'en français : « Anna et son chien vont ».",
+     "quiz_question": "« Anna and her dog go to the park » emploie « go » et non « goes » parce que :",
+     "quiz_options": [
+      "Un sujet composé met toujours le verbe au pluriel",
+      "Anna est un nom pluriel",
+      "C'est une erreur du texte"
+     ]
+    },
+    "de": {
+     "title": "„Anna and her dog go“ — zusammengesetztes Subjekt",
+     "body": "Werden zwei Subjekte mit „and“ verbunden („Anna and her dog“), steht das Verb im Plural („go“), obwohl jedes Subjekt allein im Singular stünde („Anna goes“, „the dog goes“). Es ist dasselbe Prinzip wie im Deutschen: „Anna und ihr Hund gehen“.",
+     "quiz_question": "„Anna and her dog go to the park“ steht mit „go“ und nicht „goes“, weil:",
+     "quiz_options": [
+      "Ein zusammengesetztes Subjekt immer ein Verb im Plural verlangt",
+      "Anna ein Pluralnomen ist",
+      "Es ein Fehler im Text ist"
+     ]
+    },
+    "zh": {
+     "title": "\"Anna and her dog go\" —— 并列主语",
+     "body": "当两个主语用 \"and\" 连接时（\"Anna and her dog\"），动词用复数形式（\"go\"），尽管每个主语单独出现时是单数（\"Anna goes\"、\"the dog goes\"）。这和汉语“安娜和她的狗去”的逻辑一致。",
+     "quiz_question": "\"Anna and her dog go to the park\" 用 \"go\" 而不是 \"goes\"，是因为：",
+     "quiz_options": [
+      "并列主语的动词总是用复数",
+      "Anna 是复数名词",
+      "这是文本里的错误"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "La ciudad de mis sueños",
+   "sentence_index": 3,
+   "es_title": "\"diseñada por\" — voz pasiva",
+   "translations": {
+    "en": {
+     "title": "\"diseñada por\" — passive voice",
+     "body": "The passive voice in Spanish is formed with \"ser\" + past participle + \"por\" + the agent who performs the action: \"la Sagrada Familia [fue] diseñada por Gaudí\" (the Sagrada Familia was designed by Gaudí). The participle agrees in gender and number with the subject (\"diseñada\", feminine, for \"la Sagrada Familia\").",
+     "quiz_question": "\"diseñada por el arquitecto\" is a passive. How is it formed?",
+     "quiz_options": [
+      "ser/estar + participle + por + agent",
+      "the participle alone, with no auxiliary verb",
+      "always with the verb \"hacer\""
+     ]
+    },
+    "fr": {
+     "title": "« diseñada por » — la voix passive",
+     "body": "La voix passive en espagnol se forme avec « ser » + participe passé + « por » + l'agent qui accomplit l'action : « la Sagrada Familia [fue] diseñada por Gaudí » (la Sagrada Familia a été conçue par Gaudí). Le participe s'accorde en genre et en nombre avec le sujet (« diseñada », féminin, pour « la Sagrada Familia »).",
+     "quiz_question": "« diseñada por el arquitecto » est une voix passive. Comment se forme-t-elle ?",
+     "quiz_options": [
+      "ser/estar + participe + por + agent",
+      "le participe seul, sans verbe auxiliaire",
+      "toujours avec le verbe « hacer »"
+     ]
+    },
+    "de": {
+     "title": "„diseñada por“ — Passiv",
+     "body": "Das Passiv wird im Spanischen mit „ser“ + Partizip + „por“ + dem Urheber der Handlung gebildet: „la Sagrada Familia [fue] diseñada por Gaudí“ (die Sagrada Família wurde von Gaudí entworfen). Das Partizip stimmt in Genus und Numerus mit dem Subjekt überein („diseñada“, feminin, wegen „la Sagrada Familia“).",
+     "quiz_question": "„diseñada por el arquitecto“ ist ein Passiv. Wie wird es gebildet?",
+     "quiz_options": [
+      "ser/estar + Partizip + por + Urheber",
+      "nur das Partizip, ohne Hilfsverb",
+      "immer mit dem Verb „hacer“"
+     ]
+    },
+    "zh": {
+     "title": "\"diseñada por\" —— 被动语态",
+     "body": "西班牙语的被动语态由 \"ser\" + 过去分词 + \"por\" + 动作执行者构成：「la Sagrada Familia [fue] diseñada por Gaudí」（圣家堂由高迪设计）。过去分词要与主语的性、数一致（\"diseñada\" 是阴性，因为主语是 \"la Sagrada Familia\"）。",
+     "quiz_question": "\"diseñada por el arquitecto\" 是被动语态，它是怎么构成的？",
+     "quiz_options": [
+      "ser/estar + 过去分词 + por + 执行者",
+      "只有过去分词，没有助动词",
+      "总是用动词 \"hacer\""
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "La ciudad de mis sueños",
+   "sentence_index": 6,
+   "es_title": "\"le gusta\" — verbos como gustar",
+   "translations": {
+    "en": {
+     "title": "\"le gusta\" — verbs like gustar",
+     "body": "With \"gustar\" the grammatical subject is the thing that is liked (\"salir a cenar tarde\"), and the person appears as an indirect object (\"le\"). That is why Spanish says \"le gusta salir\", not \"él gusta salir\" — the verb agrees with what is liked, not with the person.",
+     "quiz_question": "In \"le gusta salir\", what is the role of \"le\"?",
+     "quiz_options": [
+      "Indirect object — the one who receives the liking, not the one acting",
+      "Subject of the sentence",
+      "An article"
+     ]
+    },
+    "fr": {
+     "title": "« le gusta » — les verbes comme gustar",
+     "body": "Avec « gustar », le sujet grammatical est la chose qui plaît (« salir a cenar tarde »), et la personne apparaît comme complément d'objet indirect (« le »). C'est pourquoi on dit « le gusta salir » (« sortir lui plaît »), et non « él gusta salir » : le verbe s'accorde avec ce qui plaît, pas avec la personne.",
+     "quiz_question": "Dans « le gusta salir », quel est le rôle de « le » ?",
+     "quiz_options": [
+      "Complément d'objet indirect — celui qui reçoit le plaisir, pas celui qui agit",
+      "Sujet de la phrase",
+      "Un article"
+     ]
+    },
+    "de": {
+     "title": "„le gusta“ — Verben wie gustar",
+     "body": "Bei „gustar“ ist das grammatische Subjekt die Sache, die gefällt („salir a cenar tarde“), und die Person erscheint als indirektes Objekt („le“). Deshalb heißt es „le gusta salir“ („ihm gefällt es auszugehen“), nicht „él gusta salir“ — das Verb richtet sich nach dem, was gefällt, nicht nach der Person.",
+     "quiz_question": "Welche Funktion hat „le“ in „le gusta salir“?",
+     "quiz_options": [
+      "Indirektes Objekt — wer das Gefallen empfängt, nicht wer handelt",
+      "Subjekt des Satzes",
+      "Ein Artikel"
+     ]
+    },
+    "zh": {
+     "title": "\"le gusta\" —— 类似 gustar 的动词",
+     "body": "使用 \"gustar\" 时，语法上的主语是“被喜欢的事物”（\"salir a cenar tarde\"），而人则作为间接宾语出现（\"le\"）。所以西班牙语说 \"le gusta salir\"（他喜欢出去），而不是 \"él gusta salir\"——动词与被喜欢的东西保持一致，而不是与人一致。",
+     "quiz_question": "在 \"le gusta salir\" 中，\"le\" 起什么作用？",
+     "quiz_options": [
+      "间接宾语——接受“喜欢”的人，而不是执行动作的人",
+      "句子的主语",
+      "冠词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "我的家庭 — Mi familia",
+   "sentence_index": 1,
+   "es_title": "\"在学校工作\" — 在 + lugar antes del verbo",
+   "translations": {
+    "en": {
+     "title": "\"在学校工作\" — 在 + place before the verb",
+     "body": "In Chinese, the \"at + place\" phrase (在学校 = \"at school\") goes BEFORE the verb, the opposite of English (\"works at school\"). The literal order is \"he at-school works\".",
+     "quiz_question": "Where does \"在 + place\" go relative to the verb in Chinese?",
+     "quiz_options": [
+      "Before the verb, the opposite of English",
+      "After the verb, just like English",
+      "Always at the end of the whole sentence"
+     ]
+    },
+    "fr": {
+     "title": "« 在学校工作 » — 在 + lieu avant le verbe",
+     "body": "En chinois, le groupe « à + lieu » (在学校 = « à l'école ») se place AVANT le verbe, à l'inverse du français (« il travaille à l'école »). L'ordre littéral est « il à-l'école travaille ».",
+     "quiz_question": "Où se place « 在 + lieu » par rapport au verbe en chinois ?",
+     "quiz_options": [
+      "Avant le verbe, à l'inverse du français",
+      "Après le verbe, comme en français",
+      "Toujours à la fin de la phrase"
+     ]
+    },
+    "de": {
+     "title": "„在学校工作“ — 在 + Ort vor dem Verb",
+     "body": "Im Chinesischen steht die Ortsangabe „在 + Ort“ (在学校 = „in der Schule“) VOR dem Verb, anders als im Deutschen („er arbeitet in der Schule“). Wörtlich lautet die Reihenfolge „er in-der-Schule arbeitet“.",
+     "quiz_question": "Wo steht „在 + Ort“ im Chinesischen im Verhältnis zum Verb?",
+     "quiz_options": [
+      "Vor dem Verb, anders als im Deutschen",
+      "Nach dem Verb, wie im Deutschen",
+      "Immer am Ende des ganzen Satzes"
+     ]
+    },
+    "zh": {
+     "title": "\"在学校工作\" —— \"在 + 地点\" 放在动词前",
+     "body": "汉语里，“在 + 地点”（在学校）放在动词之前，例如“他在学校工作”，而不是放在动词之后。这是汉语语序的一个重要特点，学习者要特别留意。",
+     "quiz_question": "汉语中，“在 + 地点”和动词的位置关系是怎样的？",
+     "quiz_options": [
+      "放在动词之前",
+      "放在动词之后",
+      "总是放在整句话的最后"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "我的家庭 — Mi familia",
+   "sentence_index": 4,
+   "es_title": "La edad sin verbo \"ser\": \"二十岁\"",
+   "translations": {
+    "en": {
+     "title": "Age without the verb \"to be\": \"二十岁\"",
+     "body": "To give an age, Chinese does not use the verb \"to be\" (是): \"哥哥今年二十岁\" is literally \"brother this-year twenty-years\", with no verb between the subject and the age. Adding \"是\" here would sound unnatural.",
+     "quiz_question": "\"哥哥今年二十岁\" (my brother is 20) does not use the verb \"to be\" (是). Why?",
+     "quiz_options": [
+      "Age in Chinese is expressed directly with number + 岁, with no verb",
+      "It is a common beginner mistake",
+      "\"是\" is only dropped with animals"
+     ]
+    },
+    "fr": {
+     "title": "L'âge sans le verbe « être » : « 二十岁 »",
+     "body": "Pour donner l'âge, le chinois n'emploie pas le verbe « être » (是) : « 哥哥今年二十岁 » est littéralement « frère cette-année vingt-ans », sans aucun verbe entre le sujet et l'âge. Ajouter « 是 » sonnerait peu naturel.",
+     "quiz_question": "« 哥哥今年二十岁 » (mon frère a 20 ans) n'utilise pas le verbe « être » (是). Pourquoi ?",
+     "quiz_options": [
+      "L'âge se dit directement avec nombre + 岁, sans verbe",
+      "C'est une erreur fréquente chez les débutants",
+      "On n'omet « 是 » qu'avec les animaux"
+     ]
+    },
+    "de": {
+     "title": "Das Alter ohne das Verb „sein“: „二十岁“",
+     "body": "Um das Alter anzugeben, benutzt Chinesisch nicht das Verb „sein“ (是): „哥哥今年二十岁“ heißt wörtlich „Bruder dieses-Jahr zwanzig-Jahre“, ohne Verb zwischen Subjekt und Alter. „是“ hinzuzufügen würde unnatürlich klingen.",
+     "quiz_question": "„哥哥今年二十岁“ (mein Bruder ist 20) benutzt nicht das Verb „sein“ (是). Warum?",
+     "quiz_options": [
+      "Das Alter wird direkt mit Zahl + 岁 ausgedrückt, ohne Verb",
+      "Das ist ein häufiger Anfängerfehler",
+      "„是“ wird nur bei Tieren weggelassen"
+     ]
+    },
+    "zh": {
+     "title": "表示年龄不用动词“是”：\"二十岁\"",
+     "body": "表达年龄时，汉语不使用动词“是”：“哥哥今年二十岁”，主语和年龄之间没有任何动词。在这里加上“是”会显得不自然。",
+     "quiz_question": "“哥哥今年二十岁”没有用动词“是”，为什么？",
+     "quiz_options": [
+      "汉语表达年龄时直接用“数字 + 岁”，不需要动词",
+      "这是初学者常犯的错误",
+      "只有说动物的年龄时才省略“是”"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Le marché du samedi",
+   "sentence_index": 0,
+   "es_title": "¿Por qué \"au marché\" y no \"à le marché\"?",
+   "translations": {
+    "en": {
+     "title": "Why \"au marché\" and not \"à le marché\"?",
+     "body": "In French, the preposition \"à\" and the article \"le\" must contract into \"au\". They can never be written separately: \"va au marché\" (not \"va à le marché\"). It is a fixed rule, not a matter of style.",
+     "quiz_question": "Why do we say \"au marché\" and not \"à le marché\"?",
+     "quiz_options": [
+      "Because \"à\" + \"le\" always contract into \"au\"",
+      "Because \"au\" is the feminine form of \"à\"",
+      "Because it is a common mistake that is tolerated"
+     ]
+    },
+    "fr": {
+     "title": "Pourquoi « au marché » et pas « à le marché » ?",
+     "body": "En français, la préposition « à » et l'article « le » se contractent obligatoirement en « au ». On ne peut jamais les écrire séparément : « va au marché » (et non « va à le marché »). C'est une règle fixe, pas un choix de style.",
+     "quiz_question": "Pourquoi dit-on « au marché » et non « à le marché » ?",
+     "quiz_options": [
+      "Parce que « à » + « le » se contractent toujours en « au »",
+      "Parce que « au » est la forme féminine de « à »",
+      "Parce que c'est une erreur courante qu'on tolère"
+     ]
+    },
+    "de": {
+     "title": "Warum „au marché“ und nicht „à le marché“?",
+     "body": "Im Französischen verschmelzen die Präposition „à“ und der Artikel „le“ zwingend zu „au“. Sie dürfen nie getrennt geschrieben werden: „va au marché“ (nicht „va à le marché“). Das ist eine feste Regel, keine Stilfrage.",
+     "quiz_question": "Warum sagt man „au marché“ und nicht „à le marché“?",
+     "quiz_options": [
+      "Weil „à“ + „le“ immer zu „au“ verschmelzen",
+      "Weil „au“ die feminine Form von „à“ ist",
+      "Weil es ein häufiger, geduldeter Fehler ist"
+     ]
+    },
+    "zh": {
+     "title": "为什么说 \"au marché\" 而不是 \"à le marché\"？",
+     "body": "在法语中，介词 \"à\" 和冠词 \"le\" 必须缩合成 \"au\"，永远不能分开写：说 \"va au marché\"，而不是 \"va à le marché\"。这是固定规则，不是风格选择。",
+     "quiz_question": "为什么说 \"au marché\"，而不说 \"à le marché\"？",
+     "quiz_options": [
+      "因为 \"à\" + \"le\" 总是缩合成 \"au\"",
+      "因为 \"au\" 是 \"à\" 的阴性形式",
+      "因为这是一种常见且被容忍的错误"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Le marché du samedi",
+   "sentence_index": 4,
+   "es_title": "\"du pain\" — el artículo partitivo",
+   "translations": {
+    "en": {
+     "title": "\"du pain\" — the partitive article",
+     "body": "\"Du\" is the partitive article: it is used for an unspecified amount of something uncountable, like bread or cheese. It corresponds to English \"some\" (\"some bread\"), but French requires it where English often leaves it out (\"buy bread\").",
+     "quiz_question": "What does \"du\" do in \"du pain frais\"?",
+     "quiz_options": [
+      "Partitive article: an unspecified amount of something uncountable",
+      "Masculine singular definite article",
+      "Preposition of place"
+     ]
+    },
+    "fr": {
+     "title": "« du pain » — l'article partitif",
+     "body": "« Du » est l'article partitif : il sert à parler d'une quantité indéterminée de quelque chose qui ne se compte pas, comme le pain ou le fromage. On ne peut pas l'omettre : « acheter du pain », et non « acheter pain ».",
+     "quiz_question": "Quel rôle joue « du » dans « du pain frais » ?",
+     "quiz_options": [
+      "Article partitif : une quantité indéterminée d'une chose non dénombrable",
+      "Article défini masculin singulier",
+      "Préposition de lieu"
+     ]
+    },
+    "de": {
+     "title": "„du pain“ — der Teilungsartikel",
+     "body": "„Du“ ist der Teilungsartikel (Partitiv): Er steht für eine unbestimmte Menge von etwas Unzählbarem, etwa Brot oder Käse. Im Deutschen steht dafür meist kein Artikel („Brot kaufen“), im Französischen ist er Pflicht: „acheter du pain“.",
+     "quiz_question": "Welche Funktion hat „du“ in „du pain frais“?",
+     "quiz_options": [
+      "Teilungsartikel: eine unbestimmte Menge von etwas Unzählbarem",
+      "Bestimmter Artikel, maskulin Singular",
+      "Ortspräposition"
+     ]
+    },
+    "zh": {
+     "title": "\"du pain\" —— 部分冠词",
+     "body": "\"Du\" 是部分冠词：用来表示不可数事物（如面包、奶酪）的不确定数量，相当于汉语里的“一些”。法语里这个冠词不能省略：说 \"acheter du pain\"，而不是 \"acheter pain\"。",
+     "quiz_question": "在 \"du pain frais\" 中，\"du\" 起什么作用？",
+     "quiz_options": [
+      "部分冠词：表示不可数事物的不确定数量",
+      "阳性单数定冠词",
+      "地点介词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Au restaurant",
+   "sentence_index": 0,
+   "es_title": "\"s'il a une réservation\" — la pregunta indirecta",
+   "translations": {
+    "en": {
+     "title": "\"s'il a une réservation\" — the indirect question",
+     "body": "In an indirect question (inside another sentence), French uses \"si\" instead of \"est-ce que\", and there is no inversion between subject and verb. \"Il demande s'il a une réservation\" means \"he asks whether he has a reservation\".",
+     "quiz_question": "In \"demande... s'il a une réservation\", what marks it as an indirect question?",
+     "quiz_options": [
+      "The use of \"si\" without subject-verb inversion",
+      "The use of \"est-ce que\"",
+      "Subject-verb inversion, as in a direct question"
+     ]
+    },
+    "fr": {
+     "title": "« s'il a une réservation » — la question indirecte",
+     "body": "Dans une question indirecte (à l'intérieur d'une autre phrase), le français emploie « si » à la place de « est-ce que », et il n'y a pas d'inversion entre le sujet et le verbe. « Il demande s'il a une réservation » exprime la question « A-t-il une réservation ? » rapportée.",
+     "quiz_question": "Dans « demande... s'il a une réservation », qu'est-ce qui marque la question indirecte ?",
+     "quiz_options": [
+      "L'emploi de « si » sans inversion sujet-verbe",
+      "L'emploi de « est-ce que »",
+      "L'inversion sujet-verbe, comme dans une question directe"
+     ]
+    },
+    "de": {
+     "title": "„s'il a une réservation“ — die indirekte Frage",
+     "body": "In einer indirekten Frage (innerhalb eines anderen Satzes) benutzt das Französische „si“ statt „est-ce que“, und es gibt keine Inversion von Subjekt und Verb. „Il demande s'il a une réservation“ heißt „Er fragt, ob er eine Reservierung hat“.",
+     "quiz_question": "Woran erkennt man in „demande... s'il a une réservation“ die indirekte Frage?",
+     "quiz_options": [
+      "Am „si“ ohne Inversion von Subjekt und Verb",
+      "Am „est-ce que“",
+      "An der Inversion von Subjekt und Verb wie in einer direkten Frage"
+     ]
+    },
+    "zh": {
+     "title": "\"s'il a une réservation\" —— 间接疑问句",
+     "body": "在间接疑问句（嵌套在另一个句子里）中，法语用 \"si\"（是否）代替 \"est-ce que\"，并且主语和动词不倒装。\"Il demande s'il a une réservation\" 意思是“他问自己是否有预订”。",
+     "quiz_question": "在 \"demande... s'il a une réservation\" 中，什么标志着这是间接疑问句？",
+     "quiz_options": [
+      "使用 \"si\"，且主语和动词不倒装",
+      "使用 \"est-ce que\"",
+      "像直接疑问句那样主语和动词倒装"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Au restaurant",
+   "sentence_index": 9,
+   "es_title": "\"avant de choisir\" — avant de + infinitivo",
+   "translations": {
+    "en": {
+     "title": "\"avant de choisir\" — avant de + infinitive",
+     "body": "\"Avant de\" + infinitive indicates an action that comes before another, and it is only used when the subject of both actions is the same. It corresponds to English \"before\" + -ing: \"avant de choisir\" = \"before choosing\".",
+     "quiz_question": "Why does \"choisir\" stay in the infinitive after \"avant de\"?",
+     "quiz_options": [
+      "Because \"avant de\" is followed by an infinitive when the subject does not change",
+      "Because \"avant de\" is a verb tense in itself",
+      "Because \"choisir\" is an irregular verb"
+     ]
+    },
+    "fr": {
+     "title": "« avant de choisir » — avant de + infinitif",
+     "body": "« Avant de » + infinitif indique une action antérieure à une autre, et ne s'emploie que lorsque le sujet des deux actions est le même. « Avant de choisir » = avant le moment où l'on choisit : le verbe reste à l'infinitif.",
+     "quiz_question": "Pourquoi « choisir » reste-t-il à l'infinitif après « avant de » ?",
+     "quiz_options": [
+      "Parce que « avant de » est suivi d'un infinitif quand le sujet ne change pas",
+      "Parce que « avant de » est un temps verbal à lui seul",
+      "Parce que « choisir » est un verbe irrégulier"
+     ]
+    },
+    "de": {
+     "title": "„avant de choisir“ — avant de + Infinitiv",
+     "body": "„Avant de“ + Infinitiv bezeichnet eine Handlung, die vor einer anderen liegt, und steht nur, wenn beide Handlungen dasselbe Subjekt haben. Es entspricht dem deutschen „bevor … zu“ bzw. „vor dem …“: „avant de choisir“ = „bevor man wählt“.",
+     "quiz_question": "Warum bleibt „choisir“ nach „avant de“ im Infinitiv?",
+     "quiz_options": [
+      "Weil auf „avant de“ ein Infinitiv folgt, wenn das Subjekt gleich bleibt",
+      "Weil „avant de“ selbst eine Zeitform ist",
+      "Weil „choisir“ ein unregelmäßiges Verb ist"
+     ]
+    },
+    "zh": {
+     "title": "\"avant de choisir\" —— avant de + 不定式",
+     "body": "\"Avant de\" + 不定式表示先于另一个动作发生的动作，并且只在两个动作的主语相同时使用。相当于汉语的“在……之前”：“avant de choisir”就是“在选择之前”。",
+     "quiz_question": "为什么 \"choisir\" 在 \"avant de\" 之后保持不定式？",
+     "quiz_options": [
+      "因为主语不变时，\"avant de\" 后面接不定式",
+      "因为 \"avant de\" 本身就是一种时态",
+      "因为 \"choisir\" 是不规则动词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Faut-il apprendre plusieurs langues étrangères ?",
+   "sentence_index": 8,
+   "es_title": "\"Bien que l'anglais reste\" — bien que + subjuntivo",
+   "translations": {
+    "en": {
+     "title": "\"Bien que l'anglais reste\" — bien que + subjunctive",
+     "body": "\"Bien que\" (although) always requires the subjunctive in the clause it introduces, even when the fact is real, as here, where English being indispensable is a fact. It is one of the most frequent concessive conjunctions in formal argumentative writing.",
+     "quiz_question": "Why is \"reste\" in the subjunctive after \"bien que\"?",
+     "quiz_options": [
+      "Because \"bien que\" always requires the subjunctive in its clause",
+      "Because \"reste\" is misspelled",
+      "Because the subjunctive is only used to express doubt"
+     ]
+    },
+    "fr": {
+     "title": "« Bien que l'anglais reste » — bien que + subjonctif",
+     "body": "« Bien que » exige toujours le subjonctif dans la proposition qu'il introduit, même quand le fait est réel, comme ici où l'indispensabilité de l'anglais est un fait. C'est l'une des conjonctions de concession les plus fréquentes dans le registre argumentatif soutenu.",
+     "quiz_question": "Pourquoi « reste » est-il au subjonctif après « bien que » ?",
+     "quiz_options": [
+      "Parce que « bien que » exige toujours le subjonctif dans sa proposition",
+      "Parce que « reste » est mal orthographié",
+      "Parce que le subjonctif ne sert qu'à exprimer le doute"
+     ]
+    },
+    "de": {
+     "title": "„Bien que l'anglais reste“ — bien que + Subjonctif",
+     "body": "„Bien que“ (obwohl) verlangt im eingeleiteten Nebensatz immer den Subjonctif, selbst wenn die Tatsache real ist wie hier, wo Englisch tatsächlich unverzichtbar bleibt. Es ist eine der häufigsten konzessiven Konjunktionen im formellen, argumentativen Stil.",
+     "quiz_question": "Warum steht „reste“ nach „bien que“ im Subjonctif?",
+     "quiz_options": [
+      "Weil „bien que“ in seinem Nebensatz immer den Subjonctif verlangt",
+      "Weil „reste“ falsch geschrieben ist",
+      "Weil der Subjonctif nur Zweifel ausdrückt"
+     ]
+    },
+    "zh": {
+     "title": "\"Bien que l'anglais reste\" —— bien que + 虚拟式",
+     "body": "\"Bien que\"（尽管）所引导的从句中总是要用虚拟式，即使所说的是事实，比如这里“英语依然不可或缺”就是事实。它是正式议论文体中最常见的让步连词之一。",
+     "quiz_question": "为什么 \"bien que\" 之后 \"reste\" 要用虚拟式？",
+     "quiz_options": [
+      "因为 \"bien que\" 引导的从句总是要求虚拟式",
+      "因为 \"reste\" 拼写错误",
+      "因为虚拟式只用来表示怀疑"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Faut-il apprendre plusieurs langues étrangères ?",
+   "sentence_index": 10,
+   "es_title": "\"il conviendrait que\" — condicional + subjuntivo",
+   "translations": {
+    "en": {
+     "title": "\"il conviendrait que\" — conditional + subjunctive",
+     "body": "\"Il conviendrait que\" combines an impersonal conditional (\"it would be advisable\") with the subjunctive in the subordinate clause (\"investissent\"). This combination is typical of formal argumentative writing to present a hypothetical, nuanced recommendation.",
+     "quiz_question": "\"il conviendrait que les systèmes... investissent\" combines:",
+     "quiz_options": [
+      "An impersonal conditional + subjunctive in the subordinate clause",
+      "Two verbs in the indicative",
+      "An imperative + infinitive"
+     ]
+    },
+    "fr": {
+     "title": "« il conviendrait que » — conditionnel + subjonctif",
+     "body": "« Il conviendrait que » associe un conditionnel impersonnel à un subjonctif dans la subordonnée (« investissent »). Cette combinaison est typique du registre argumentatif soutenu pour formuler une recommandation hypothétique et nuancée.",
+     "quiz_question": "« il conviendrait que les systèmes... investissent » associe :",
+     "quiz_options": [
+      "Un conditionnel impersonnel + un subjonctif dans la subordonnée",
+      "Deux verbes à l'indicatif",
+      "Un impératif + un infinitif"
+     ]
+    },
+    "de": {
+     "title": "„il conviendrait que“ — Konditional + Subjonctif",
+     "body": "„Il conviendrait que“ verbindet ein unpersönliches Konditional („es wäre angebracht“) mit dem Subjonctif im Nebensatz („investissent“). Diese Kombination ist typisch für den formellen argumentativen Stil, um eine hypothetische, abgewogene Empfehlung auszusprechen.",
+     "quiz_question": "„il conviendrait que les systèmes... investissent“ verbindet:",
+     "quiz_options": [
+      "Ein unpersönliches Konditional + Subjonctif im Nebensatz",
+      "Zwei Verben im Indikativ",
+      "Einen Imperativ + Infinitiv"
+     ]
+    },
+    "zh": {
+     "title": "\"il conviendrait que\" —— 条件式 + 虚拟式",
+     "body": "\"Il conviendrait que\"（宜于、最好是）把无人称的条件式和从句中的虚拟式（\"investissent\"）结合起来。这种组合在正式议论文体中很典型，用来提出带有假设意味、措辞委婉的建议。",
+     "quiz_question": "\"il conviendrait que les systèmes... investissent\" 结合了：",
+     "quiz_options": [
+      "无人称条件式 + 从句中的虚拟式",
+      "两个陈述式动词",
+      "命令式 + 不定式"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Ein Ausflug in die Berge",
+   "sentence_index": 9,
+   "es_title": "\"Am Nachmittag gehen sie\" — la regla V2",
+   "translations": {
+    "en": {
+     "title": "\"Am Nachmittag gehen sie\" — the V2 rule",
+     "body": "When a German sentence starts with an element that is not the subject (here \"Am Nachmittag\"), the conjugated verb still takes the second position and the subject comes after it: \"Am Nachmittag gehen sie zurück\". This is the V2 rule, central to German syntax.",
+     "quiz_question": "In \"Am Nachmittag gehen sie zurück zum Auto\", why does \"gehen\" come before \"sie\"?",
+     "quiz_options": [
+      "Because the conjugated verb always takes the second position (V2 rule)",
+      "Because it is a question",
+      "Because \"gehen\" is a modal verb"
+     ]
+    },
+    "fr": {
+     "title": "« Am Nachmittag gehen sie » — la règle V2",
+     "body": "Quand une phrase allemande commence par un élément qui n'est pas le sujet (ici « Am Nachmittag »), le verbe conjugué reste en deuxième position et le sujet passe après : « Am Nachmittag gehen sie zurück ». C'est la règle V2, centrale dans la syntaxe allemande.",
+     "quiz_question": "Dans « Am Nachmittag gehen sie zurück zum Auto », pourquoi « gehen » est-il avant « sie » ?",
+     "quiz_options": [
+      "Parce que le verbe conjugué occupe toujours la deuxième position (règle V2)",
+      "Parce que c'est une question",
+      "Parce que « gehen » est un verbe modal"
+     ]
+    },
+    "de": {
+     "title": "„Am Nachmittag gehen sie“ — die V2-Regel",
+     "body": "Beginnt ein deutscher Satz mit einem Element, das nicht das Subjekt ist (hier „Am Nachmittag“), bleibt das konjugierte Verb trotzdem an zweiter Stelle, und das Subjekt folgt danach: „Am Nachmittag gehen sie zurück“. Das ist die V2-Regel, zentral für die deutsche Satzstellung.",
+     "quiz_question": "Warum steht in „Am Nachmittag gehen sie zurück zum Auto“ „gehen“ vor „sie“?",
+     "quiz_options": [
+      "Weil das konjugierte Verb immer an zweiter Stelle steht (V2-Regel)",
+      "Weil es eine Frage ist",
+      "Weil „gehen“ ein Modalverb ist"
+     ]
+    },
+    "zh": {
+     "title": "\"Am Nachmittag gehen sie\" —— V2 规则",
+     "body": "当德语句子以非主语成分开头时（这里是 \"Am Nachmittag\"），变位动词仍然占据第二位，主语排在它后面：「Am Nachmittag gehen sie zurück」。这就是 V2 规则，是德语句法的核心。",
+     "quiz_question": "在 \"Am Nachmittag gehen sie zurück zum Auto\" 中，为什么 \"gehen\" 在 \"sie\" 前面？",
+     "quiz_options": [
+      "因为变位动词总是占据第二位（V2 规则）",
+      "因为这是一个疑问句",
+      "因为 \"gehen\" 是情态动词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Ein Ausflug in die Berge",
+   "sentence_index": 7,
+   "es_title": "\"Brot und Käse\" sin artículo",
+   "translations": {
+    "en": {
+     "title": "\"Brot und Käse\" without an article",
+     "body": "In German, uncountable nouns used in a general sense, such as \"Brot\" (bread) or \"Käse\" (cheese), take no article. English works the same way (\"bread and cheese\"), while French and Spanish usually add one (\"le pain\", \"el queso\").",
+     "quiz_question": "Why do \"Brot\" and \"Käse\" have no article in \"Sie essen Brot und Käse\"?",
+     "quiz_options": [
+      "Because they are uncountable nouns used in a general sense",
+      "Because they are plural",
+      "Because they are proper names"
+     ]
+    },
+    "fr": {
+     "title": "« Brot und Käse » sans article",
+     "body": "En allemand, les noms non dénombrables employés au sens général, comme « Brot » (pain) ou « Käse » (fromage), n'ont pas d'article. C'est différent du français, où l'on dirait souvent « le pain, le fromage » ou « du pain et du fromage ».",
+     "quiz_question": "Pourquoi « Brot » et « Käse » n'ont-ils pas d'article dans « Sie essen Brot und Käse » ?",
+     "quiz_options": [
+      "Parce que ce sont des noms non dénombrables employés au sens général",
+      "Parce qu'ils sont au pluriel",
+      "Parce que ce sont des noms propres"
+     ]
+    },
+    "de": {
+     "title": "„Brot und Käse“ ohne Artikel",
+     "body": "Nicht zählbare Nomen, die im allgemeinen Sinn gebraucht werden, wie „Brot“ oder „Käse“, stehen im Deutschen ohne Artikel: „Sie essen Brot und Käse“. Dieser Nullartikel ist im Plural und bei Stoffnamen ganz normal.",
+     "quiz_question": "Warum haben „Brot“ und „Käse“ in „Sie essen Brot und Käse“ keinen Artikel?",
+     "quiz_options": [
+      "Weil es nicht zählbare Nomen im allgemeinen Sinn sind",
+      "Weil sie im Plural stehen",
+      "Weil es Eigennamen sind"
+     ]
+    },
+    "zh": {
+     "title": "不带冠词的 \"Brot und Käse\"",
+     "body": "在德语中，泛指的不可数名词，例如 \"Brot\"（面包）和 \"Käse\"（奶酪），不带冠词：「Sie essen Brot und Käse」（他们吃面包和奶酪）。这和汉语不需要冠词的习惯相近，却和法语、西班牙语常加冠词不同。",
+     "quiz_question": "在 \"Sie essen Brot und Käse\" 中，为什么 \"Brot\" 和 \"Käse\" 不带冠词？",
+     "quiz_options": [
+      "因为它们是泛指的不可数名词",
+      "因为它们是复数",
+      "因为它们是专有名词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Beim Arzt",
+   "sentence_index": 0,
+   "es_title": "\"weil sie... hat\" — el verbo al final",
+   "translations": {
+    "en": {
+     "title": "\"weil sie... hat\" — the verb at the end",
+     "body": "The conjunction \"weil\" (because) sends the conjugated verb to the end of the subordinate clause: \"weil sie seit drei Tagen Kopfschmerzen hat\". Also, \"seit\" (for/since) always takes the dative and expresses an action that continues into the present.",
+     "quiz_question": "In a subordinate clause introduced by \"weil\", where does the conjugated verb go?",
+     "quiz_options": [
+      "At the end of the subordinate clause",
+      "In second position, as in a main clause",
+      "At the beginning of the subordinate clause"
+     ]
+    },
+    "fr": {
+     "title": "« weil sie... hat » — le verbe à la fin",
+     "body": "La conjonction « weil » (parce que) rejette le verbe conjugué à la fin de la subordonnée : « weil sie seit drei Tagen Kopfschmerzen hat ». De plus, « seit » (depuis) se construit toujours avec le datif et exprime une action qui se poursuit dans le présent.",
+     "quiz_question": "Dans une subordonnée introduite par « weil », où se place le verbe conjugué ?",
+     "quiz_options": [
+      "À la fin de la subordonnée",
+      "En deuxième position, comme dans une principale",
+      "Au début de la subordonnée"
+     ]
+    },
+    "de": {
+     "title": "„weil sie... hat“ — das Verb am Ende",
+     "body": "Die Konjunktion „weil“ schickt das konjugierte Verb ans Ende des Nebensatzes: „weil sie seit drei Tagen Kopfschmerzen hat“. Außerdem verlangt „seit“ immer den Dativ und drückt eine Handlung aus, die bis in die Gegenwart andauert.",
+     "quiz_question": "Wo steht in einem Nebensatz mit „weil“ das konjugierte Verb?",
+     "quiz_options": [
+      "Am Ende des Nebensatzes",
+      "An zweiter Stelle wie im Hauptsatz",
+      "Am Anfang des Nebensatzes"
+     ]
+    },
+    "zh": {
+     "title": "\"weil sie... hat\" —— 动词放句末",
+     "body": "连词 \"weil\"（因为）会把变位动词推到从句末尾：「weil sie seit drei Tagen Kopfschmerzen hat」。另外，\"seit\"（自从）后面总是接第三格，表示持续到现在的动作。",
+     "quiz_question": "在由 \"weil\" 引导的从句中，变位动词放在哪里？",
+     "quiz_options": [
+      "放在从句末尾",
+      "放在第二位，像主句那样",
+      "放在从句开头"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Beim Arzt",
+   "sentence_index": 7,
+   "es_title": "\"empfiehlt... zu trinken\" — zu + infinitivo",
+   "translations": {
+    "en": {
+     "title": "\"empfiehlt... zu trinken\" — zu + infinitive",
+     "body": "Verbs like \"empfehlen\" (to recommend) are followed by a construction with \"zu\" + infinitive when the subject does not change. Here three infinitives with \"zu\" are chained: \"zu trinken\", \"zu machen\", \"zu gehen\".",
+     "quiz_question": "What structure follows \"empfiehlt ihr\" to give the three pieces of advice?",
+     "quiz_options": [
+      "zu + infinitive",
+      "dass + conjugated verb",
+      "the direct imperative"
+     ]
+    },
+    "fr": {
+     "title": "« empfiehlt... zu trinken » — zu + infinitif",
+     "body": "Des verbes comme « empfehlen » (recommander) sont suivis d'une construction avec « zu » + infinitif lorsque le sujet ne change pas. Ici, trois infinitifs avec « zu » s'enchaînent : « zu trinken », « zu machen », « zu gehen ».",
+     "quiz_question": "Quelle structure suit « empfiehlt ihr » pour donner les trois conseils ?",
+     "quiz_options": [
+      "zu + infinitif",
+      "dass + verbe conjugué",
+      "l'impératif direct"
+     ]
+    },
+    "de": {
+     "title": "„empfiehlt... zu trinken“ — zu + Infinitiv",
+     "body": "Auf Verben wie „empfehlen“ folgt eine Konstruktion mit „zu“ + Infinitiv, wenn das Subjekt gleich bleibt. Hier sind drei Infinitive mit „zu“ aneinandergereiht: „zu trinken“, „zu machen“, „zu gehen“.",
+     "quiz_question": "Welche Struktur folgt auf „empfiehlt ihr“, um die drei Ratschläge zu geben?",
+     "quiz_options": [
+      "zu + Infinitiv",
+      "dass + konjugiertes Verb",
+      "der direkte Imperativ"
+     ]
+    },
+    "zh": {
+     "title": "\"empfiehlt... zu trinken\" —— zu + 不定式",
+     "body": "像 \"empfehlen\"（建议）这样的动词，当主语不变时，后面接 \"zu\" + 不定式的结构。这里连续出现了三个带 \"zu\" 的不定式：\"zu trinken\"、\"zu machen\"、\"zu gehen\"。",
+     "quiz_question": "在 \"empfiehlt ihr\" 之后，用什么结构来给出这三条建议？",
+     "quiz_options": [
+      "zu + 不定式",
+      "dass + 变位动词",
+      "直接用命令式"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Die Mülltrennung in Deutschland",
+   "sentence_index": 3,
+   "es_title": "\"wurde eingeführt\" — voz pasiva en pretérito",
+   "translations": {
+    "en": {
+     "title": "\"wurde eingeführt\" — passive voice in the past",
+     "body": "\"Wurde eingeführt\" is the passive voice in the simple past (Präteritum Passiv): \"werden\" conjugated in the past + past participle. It is used to focus attention on the action (the introduction of the system) rather than on who carried it out.",
+     "quiz_question": "\"Das System wurde... eingeführt\" is an example of:",
+     "quiz_options": [
+      "Passive voice in the past (werden + past participle)",
+      "Active voice in the present",
+      "Subjunctive I (indirect speech)"
+     ]
+    },
+    "fr": {
+     "title": "« wurde eingeführt » — voix passive au prétérit",
+     "body": "« Wurde eingeführt » est la voix passive au prétérit (Präteritum Passiv) : « werden » conjugué au prétérit + participe passé. On l'emploie pour centrer l'attention sur l'action (l'introduction du système) plutôt que sur celui qui l'a accomplie.",
+     "quiz_question": "« Das System wurde... eingeführt » est un exemple de :",
+     "quiz_options": [
+      "Voix passive au prétérit (werden + participe passé)",
+      "Voix active au présent",
+      "Subjonctif I (discours indirect)"
+     ]
+    },
+    "de": {
+     "title": "„wurde eingeführt“ — Passiv im Präteritum",
+     "body": "„Wurde eingeführt“ ist das Passiv im Präteritum (Präteritum Passiv): „werden“ im Präteritum + Partizip II. Es lenkt die Aufmerksamkeit auf die Handlung (die Einführung des Systems) statt darauf, wer sie ausgeführt hat.",
+     "quiz_question": "„Das System wurde... eingeführt“ ist ein Beispiel für:",
+     "quiz_options": [
+      "Passiv im Präteritum (werden + Partizip II)",
+      "Aktiv im Präsens",
+      "Konjunktiv I (indirekte Rede)"
+     ]
+    },
+    "zh": {
+     "title": "\"wurde eingeführt\" —— 过去时被动语态",
+     "body": "\"Wurde eingeführt\" 是过去时的被动语态（Präteritum Passiv）：\"werden\" 的过去式 + 第二分词。它用来把注意力集中在动作本身（系统的引入），而不是执行者上。",
+     "quiz_question": "\"Das System wurde... eingeführt\" 属于：",
+     "quiz_options": [
+      "过去时被动语态（werden + 第二分词）",
+      "现在时主动语态",
+      "虚拟式一式（间接引语）"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Die Mülltrennung in Deutschland",
+   "sentence_index": 4,
+   "es_title": "\"hat sich... erhöht\" — verbo reflexivo",
+   "translations": {
+    "en": {
+     "title": "\"hat sich... erhöht\" — reflexive verb",
+     "body": "\"Sich erhöhen\" is a reflexive verb: the rate \"raises itself\", it does not raise something else. Note also that \"dass\" sends the conjugated verb (\"wird\") to the end of its clause, even inside a sentence already introduced by \"auch wenn\".",
+     "quiz_question": "What kind of verb is \"sich erhöhen\" in \"die Recyclingquote hat sich... erhöht\"?",
+     "quiz_options": [
+      "A reflexive verb",
+      "A modal verb",
+      "A separable verb"
+     ]
+    },
+    "fr": {
+     "title": "« hat sich... erhöht » — verbe réfléchi",
+     "body": "« Sich erhöhen » est un verbe pronominal réfléchi : le taux « s'élève » lui-même, il n'élève pas autre chose. Notez aussi que « dass » rejette le verbe conjugué (« wird ») à la fin de sa proposition, même à l'intérieur d'une phrase déjà introduite par « auch wenn ».",
+     "quiz_question": "Quel type de verbe est « sich erhöhen » dans « die Recyclingquote hat sich... erhöht » ?",
+     "quiz_options": [
+      "Un verbe pronominal (réfléchi)",
+      "Un verbe modal",
+      "Un verbe à particule séparable"
+     ]
+    },
+    "de": {
+     "title": "„hat sich... erhöht“ — reflexives Verb",
+     "body": "„Sich erhöhen“ ist ein reflexives Verb: Die Quote „erhöht sich“ selbst, sie erhöht nicht etwas anderes. Beachte auch, dass „dass“ das konjugierte Verb („wird“) ans Ende seines Satzes schickt, selbst innerhalb eines Satzes, der schon mit „auch wenn“ eingeleitet wurde.",
+     "quiz_question": "Was für ein Verb ist „sich erhöhen“ in „die Recyclingquote hat sich... erhöht“?",
+     "quiz_options": [
+      "Ein reflexives Verb",
+      "Ein Modalverb",
+      "Ein trennbares Verb"
+     ]
+    },
+    "zh": {
+     "title": "\"hat sich... erhöht\" —— 反身动词",
+     "body": "\"Sich erhöhen\" 是反身动词：回收率是“自己提高了”，而不是提高了别的东西。另外请注意，\"dass\" 会把变位动词（\"wird\"）推到自己从句的末尾，即使这个从句本身已嵌在由 \"auch wenn\" 引导的句子里。",
+     "quiz_question": "在 \"die Recyclingquote hat sich... erhöht\" 中，\"sich erhöhen\" 是哪种动词？",
+     "quiz_options": [
+      "反身动词",
+      "情态动词",
+      "可分动词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Booking a Hotel Room",
+   "sentence_index": 1,
+   "es_title": "\"would like to\" — una forma educada de pedir",
+   "translations": {
+    "en": {
+     "title": "\"would like to\" — a polite way to ask",
+     "body": "\"Would like to\" is a polite way of saying \"want to\", widely used to ask for things courteously. Here it also appears in indirect speech (\"Laura says she would like...\"), without quotation marks or a question mark.",
+     "quiz_question": "Why is \"would like to book\" used instead of \"want to book\"?",
+     "quiz_options": [
+      "It is a more polite, courteous way to ask for something",
+      "It is in the past tense",
+      "It is a direct order"
+     ]
+    },
+    "fr": {
+     "title": "« would like to » — une façon polie de demander",
+     "body": "« Would like to » est une manière courtoise de dire « want to », très utilisée pour demander poliment quelque chose. Ici, elle apparaît aussi au style indirect (« Laura says she would like... »), sans guillemets ni point d'interrogation. Elle correspond à « je voudrais » en français.",
+     "quiz_question": "Pourquoi emploie-t-on « would like to book » plutôt que « want to book » ?",
+     "quiz_options": [
+      "C'est une façon plus polie de demander quelque chose",
+      "C'est au temps passé",
+      "C'est un ordre direct"
+     ]
+    },
+    "de": {
+     "title": "„would like to“ — eine höfliche Art zu fragen",
+     "body": "„Would like to“ ist eine höfliche Art, „want to“ zu sagen, und wird oft benutzt, um etwas freundlich zu erbitten. Es entspricht dem deutschen „ich möchte“. Hier steht es außerdem in indirekter Rede („Laura says she would like...“), ohne Anführungszeichen und Fragezeichen.",
+     "quiz_question": "Warum steht „would like to book“ statt „want to book“?",
+     "quiz_options": [
+      "Es ist eine höflichere Art, um etwas zu bitten",
+      "Es steht in der Vergangenheit",
+      "Es ist ein direkter Befehl"
+     ]
+    },
+    "zh": {
+     "title": "\"would like to\" —— 礼貌的请求方式",
+     "body": "\"Would like to\" 是 \"want to\" 的礼貌说法，常用来客气地提出请求，相当于汉语的“想要……”“我想……”。这里它还出现在间接引语中（\"Laura says she would like...\"），没有引号，也没有问号。",
+     "quiz_question": "为什么用 \"would like to book\" 而不用 \"want to book\"？",
+     "quiz_options": [
+      "这是更礼貌、更客气的请求方式",
+      "它是过去时",
+      "它是直接命令"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Booking a Hotel Room",
+   "sentence_index": 6,
+   "es_title": "\"breakfast included\" — participio como frase reducida",
+   "translations": {
+    "en": {
+     "title": "\"breakfast included\" — participle as a reduced phrase",
+     "body": "\"Breakfast included\" is a reduced form of \"with breakfast included\", with no conjugated verb. These constructions with a past participle are very common in English for giving information briefly.",
+     "quiz_question": "\"breakfast included\" is a reduced form of:",
+     "quiz_options": [
+      "\"with breakfast included\" (the breakfast is included)",
+      "\"the breakfast was included yesterday\"",
+      "a question about breakfast"
+     ]
+    },
+    "fr": {
+     "title": "« breakfast included » — participe en proposition réduite",
+     "body": "« Breakfast included » est une forme réduite de « with breakfast included » (« petit-déjeuner compris »), sans verbe conjugué. Ces constructions avec un participe passé sont très courantes en anglais pour donner une information de façon brève.",
+     "quiz_question": "« breakfast included » est une forme réduite de :",
+     "quiz_options": [
+      "« with breakfast included » (le petit-déjeuner est compris)",
+      "« the breakfast was included yesterday »",
+      "une question sur le petit-déjeuner"
+     ]
+    },
+    "de": {
+     "title": "„breakfast included“ — Partizip als verkürzte Wendung",
+     "body": "„Breakfast included“ ist eine verkürzte Form von „with breakfast included“ („Frühstück inklusive“), ohne konjugiertes Verb. Solche Konstruktionen mit Partizip II sind im Englischen sehr häufig, um Informationen knapp zu geben.",
+     "quiz_question": "„breakfast included“ ist eine verkürzte Form von:",
+     "quiz_options": [
+      "„with breakfast included“ (das Frühstück ist inbegriffen)",
+      "„the breakfast was included yesterday“",
+      "eine Frage zum Frühstück"
+     ]
+    },
+    "zh": {
+     "title": "\"breakfast included\" —— 过去分词构成的省略结构",
+     "body": "\"Breakfast included\" 是 \"with breakfast included\"（含早餐）的省略形式，没有变位动词。这种带过去分词的结构在英语中非常常见，用来简洁地提供信息。",
+     "quiz_question": "\"breakfast included\" 是下面哪一句的省略形式？",
+     "quiz_options": [
+      "\"with breakfast included\"（含早餐）",
+      "\"the breakfast was included yesterday\"",
+      "一个关于早餐的问句"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Should Schools Teach Coding?",
+   "sentence_index": 1,
+   "es_title": "\"while\" como conector de contraste",
+   "translations": {
+    "en": {
+     "title": "\"while\" as a contrast connector",
+     "body": "In this sentence, \"while\" does not mean \"during the time that\", but introduces a contrast between two opposing opinions, equivalent to \"whereas\". It is a typical connector in English opinion texts.",
+     "quiz_question": "In \"some people think this..., while others believe...\", \"while\" works as:",
+     "quiz_options": [
+      "A contrast connector (whereas)",
+      "A time connector (during)",
+      "A conditional conjunction (if)"
+     ]
+    },
+    "fr": {
+     "title": "« while » comme connecteur d'opposition",
+     "body": "Dans cette phrase, « while » ne signifie pas « pendant que » au sens temporel, mais introduit un contraste entre deux opinions opposées, comme « alors que » en français. C'est un connecteur typique des textes d'opinion en anglais.",
+     "quiz_question": "Dans « some people think this..., while others believe... », « while » fonctionne comme :",
+     "quiz_options": [
+      "Connecteur d'opposition (alors que)",
+      "Connecteur de temps (pendant)",
+      "Conjonction conditionnelle (si)"
+     ]
+    },
+    "de": {
+     "title": "„while“ als Gegensatz-Konnektor",
+     "body": "In diesem Satz bedeutet „while“ nicht „während“ im zeitlichen Sinn, sondern leitet einen Gegensatz zwischen zwei entgegengesetzten Meinungen ein, wie „wohingegen“. Es ist ein typischer Konnektor in englischen Meinungstexten.",
+     "quiz_question": "In „some people think this..., while others believe...“ funktioniert „while“ als:",
+     "quiz_options": [
+      "Gegensatz-Konnektor (wohingegen)",
+      "Zeit-Konnektor (während)",
+      "Konditionale Konjunktion (wenn)"
+     ]
+    },
+    "zh": {
+     "title": "\"while\" 作为对比连接词",
+     "body": "在这个句子里，\"while\" 不是表示时间的“当……时”，而是引出两种相反观点之间的对比，相当于“而”“然而”。这是英语观点类文章中典型的连接词。",
+     "quiz_question": "在 \"some people think this..., while others believe...\" 中，\"while\" 的作用是：",
+     "quiz_options": [
+      "对比连接词（而）",
+      "时间连接词（在……期间）",
+      "条件连词（如果）"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Should Schools Teach Coding?",
+   "sentence_index": 5,
+   "es_title": "\"should not force\" — recomendación, no prohibición",
+   "translations": {
+    "en": {
+     "title": "\"should not force\" — recommendation, not prohibition",
+     "body": "\"Should\" expresses a recommendation or a moral obligation, different from \"must\", which expresses a strict obligation. \"Should not force\" means \"ought not to force\": it is a suggestion about what would be right to do, not a legal prohibition.",
+     "quiz_question": "\"schools should not force children\" expresses...",
+     "quiz_options": [
+      "A recommendation, not an absolute prohibition",
+      "A strict legal obligation",
+      "An action that already happened in the past"
+     ]
+    },
+    "fr": {
+     "title": "« should not force » — recommandation, pas interdiction",
+     "body": "« Should » exprime une recommandation ou une obligation morale, à la différence de « must », qui exprime une obligation stricte. « Should not force » signifie « ne devraient pas forcer » : c'est une suggestion sur ce qu'il serait juste de faire, pas une interdiction légale.",
+     "quiz_question": "« schools should not force children » exprime...",
+     "quiz_options": [
+      "Une recommandation, pas une interdiction absolue",
+      "Une obligation légale stricte",
+      "Une action déjà accomplie dans le passé"
+     ]
+    },
+    "de": {
+     "title": "„should not force“ — Empfehlung, kein Verbot",
+     "body": "„Should“ drückt eine Empfehlung oder moralische Verpflichtung aus, anders als „must“, das eine strenge Pflicht ausdrückt. „Should not force“ heißt „sollten nicht zwingen“: Es ist ein Vorschlag, was richtig wäre, kein gesetzliches Verbot.",
+     "quiz_question": "„schools should not force children“ drückt aus...",
+     "quiz_options": [
+      "Eine Empfehlung, kein absolutes Verbot",
+      "Eine strenge gesetzliche Pflicht",
+      "Eine Handlung, die schon in der Vergangenheit geschah"
+     ]
+    },
+    "zh": {
+     "title": "\"should not force\" —— 建议，而非禁止",
+     "body": "\"Should\" 表示建议或道德上的责任，不同于表示严格义务的 \"must\"。\"Should not force\" 的意思是“不应该强迫”：这是对怎样做才合适的建议，而不是法律上的禁令。",
+     "quiz_question": "\"schools should not force children\" 表达的是……",
+     "quiz_options": [
+      "一种建议，而不是绝对的禁止",
+      "严格的法律义务",
+      "一件已经发生在过去的事"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "How Coffee Reaches Your Cup",
+   "sentence_index": 4,
+   "es_title": "\"in which\" — relativo con preposición",
+   "translations": {
+    "en": {
+     "title": "\"in which\" — relative with a preposition",
+     "body": "\"In which\" is a relative pronoun with a preposition, typical of the formal written register, meaning \"where / in the course of which\". It appears twice here to explain each method of processing coffee.",
+     "quiz_question": "Why is \"in which\" used in \"the washed method, in which the fruit is removed...\"?",
+     "quiz_options": [
+      "It is a relative with a preposition, typical of the formal register",
+      "It is an indirect question",
+      "It is a special passive construction"
+     ]
+    },
+    "fr": {
+     "title": "« in which » — relatif avec préposition",
+     "body": "« In which » est un pronom relatif accompagné d'une préposition, typique du registre écrit soutenu, équivalent à « dans lequel / dans laquelle ». Il apparaît deux fois ici pour expliquer chaque méthode de traitement du café.",
+     "quiz_question": "Pourquoi emploie-t-on « in which » dans « the washed method, in which the fruit is removed... » ?",
+     "quiz_options": [
+      "C'est un relatif avec préposition, propre au registre soutenu",
+      "C'est une question indirecte",
+      "C'est une construction passive particulière"
+     ]
+    },
+    "de": {
+     "title": "„in which“ — Relativ mit Präposition",
+     "body": "„In which“ ist ein Relativpronomen mit Präposition, typisch für die formelle Schriftsprache, entsprechend dem deutschen „in dem / bei dem“. Es erscheint hier zweimal, um jedes Verarbeitungsverfahren des Kaffees zu erklären.",
+     "quiz_question": "Warum steht „in which“ in „the washed method, in which the fruit is removed...“?",
+     "quiz_options": [
+      "Es ist ein Relativ mit Präposition, typisch für die formelle Sprache",
+      "Es ist eine indirekte Frage",
+      "Es ist eine besondere Passivkonstruktion"
+     ]
+    },
+    "zh": {
+     "title": "\"in which\" —— 带介词的关系代词",
+     "body": "\"In which\" 是带介词的关系代词，是正式书面语的典型用法，相当于“在其中”“在这种方法中”。这里出现了两次，用来解释咖啡的每一种加工方法。",
+     "quiz_question": "在 \"the washed method, in which the fruit is removed...\" 中，为什么用 \"in which\"？",
+     "quiz_options": [
+      "它是带介词的关系代词，属于正式语体",
+      "它是间接疑问句",
+      "它是一种特殊的被动结构"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "How Coffee Reaches Your Cup",
+   "sentence_index": 9,
+   "es_title": "\"a burnt, bitter one\" — \"one\" para no repetir",
+   "translations": {
+    "en": {
+     "title": "\"a burnt, bitter one\" — \"one\" to avoid repetition",
+     "body": "\"One\" replaces \"cup\" to avoid repeating it: \"a burnt, bitter one\" is equivalent to \"a burnt, bitter cup\". It is a very common device in English to avoid repeating a noun already mentioned in the sentence.",
+     "quiz_question": "In \"a burnt, bitter one\", what does \"one\" replace?",
+     "quiz_options": [
+      "\"cup\", to avoid repeating it",
+      "Coffee in general, as a concept",
+      "\"roasting\""
+     ]
+    },
+    "fr": {
+     "title": "« a burnt, bitter one » — « one » pour éviter la répétition",
+     "body": "« One » remplace « cup » pour éviter de le répéter : « a burnt, bitter one » équivaut à « a burnt, bitter cup » (« une tasse brûlée et amère »). C'est un procédé très courant en anglais pour ne pas répéter un nom déjà mentionné dans la phrase.",
+     "quiz_question": "Dans « a burnt, bitter one », que remplace « one » ?",
+     "quiz_options": [
+      "« cup », pour éviter de le répéter",
+      "Le café en général, en tant que concept",
+      "« roasting »"
+     ]
+    },
+    "de": {
+     "title": "„a burnt, bitter one“ — „one“ vermeidet Wiederholung",
+     "body": "„One“ ersetzt „cup“, um die Wiederholung zu vermeiden: „a burnt, bitter one“ entspricht „a burnt, bitter cup“ („eine verbrannte, bittere Tasse“). Das ist im Englischen ein sehr gängiges Mittel, ein bereits genanntes Nomen nicht zu wiederholen.",
+     "quiz_question": "Wofür steht „one“ in „a burnt, bitter one“?",
+     "quiz_options": [
+      "Für „cup“, um die Wiederholung zu vermeiden",
+      "Für Kaffee im Allgemeinen, als Begriff",
+      "Für „roasting“"
+     ]
+    },
+    "zh": {
+     "title": "\"a burnt, bitter one\" —— 用 \"one\" 避免重复",
+     "body": "\"One\" 代替 \"cup\"，以避免重复：「a burnt, bitter one」等于 \"a burnt, bitter cup\"（一杯烧焦的、苦涩的咖啡）。英语里常用这种方式避免重复句中已经出现过的名词。",
+     "quiz_question": "在 \"a burnt, bitter one\" 中，\"one\" 代替的是什么？",
+     "quiz_options": [
+      "\"cup\"，为了避免重复",
+      "泛指的咖啡这个概念",
+      "\"roasting\""
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Un día en la playa",
+   "sentence_index": 0,
+   "es_title": "\"hace mucho sol\" — construcciones impersonales del clima",
+   "translations": {
+    "en": {
+     "title": "\"hace mucho sol\" — impersonal weather constructions",
+     "body": "In Spanish, the weather is described with impersonal constructions with \"hacer\" (\"hace sol\", \"hace calor\"), with no explicit grammatical subject. \"Hace mucho sol\" literally means \"it makes a lot of sun\".",
+     "quiz_question": "Why does \"hace mucho sol\" have no explicit subject?",
+     "quiz_options": [
+      "Because it is an impersonal construction typical for talking about the weather",
+      "Because a word is missing from the sentence",
+      "\"Sol\" is the subject of the sentence"
+     ]
+    },
+    "fr": {
+     "title": "« hace mucho sol » — constructions impersonnelles de la météo",
+     "body": "En espagnol, la météo se décrit avec des constructions impersonnelles avec « hacer » (« hace sol », « hace calor »), sans sujet grammatical explicite, comme « il fait beau » en français. « Hace mucho sol » signifie littéralement « il fait beaucoup de soleil ».",
+     "quiz_question": "Pourquoi « hace mucho sol » n'a-t-il pas de sujet explicite ?",
+     "quiz_options": [
+      "Parce que c'est une construction impersonnelle typique pour parler de la météo",
+      "Parce qu'il manque un mot dans la phrase",
+      "« Sol » est le sujet de la phrase"
+     ]
+    },
+    "de": {
+     "title": "„hace mucho sol“ — unpersönliche Wetterkonstruktionen",
+     "body": "Im Spanischen wird das Wetter mit unpersönlichen Konstruktionen mit „hacer“ beschrieben („hace sol“, „hace calor“), ohne ausdrückliches grammatisches Subjekt. „Hace mucho sol“ heißt wörtlich „es macht viel Sonne“, also „es ist sehr sonnig“.",
+     "quiz_question": "Warum hat „hace mucho sol“ kein ausdrückliches Subjekt?",
+     "quiz_options": [
+      "Weil es eine unpersönliche Konstruktion ist, die typisch fürs Wetter ist",
+      "Weil im Satz ein Wort fehlt",
+      "„Sol“ ist das Subjekt des Satzes"
+     ]
+    },
+    "zh": {
+     "title": "\"hace mucho sol\" —— 描述天气的无人称结构",
+     "body": "西班牙语用 \"hacer\" 的无人称结构来描述天气（\"hace sol\"、\"hace calor\"），没有明确的语法主语。\"Hace mucho sol\" 字面意思是“做了很多太阳”，也就是“太阳很大”。",
+     "quiz_question": "为什么 \"hace mucho sol\" 没有明确的主语？",
+     "quiz_options": [
+      "因为这是谈论天气时典型的无人称结构",
+      "因为句子里漏了一个词",
+      "\"sol\" 是句子的主语"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Un día en la playa",
+   "sentence_index": 8,
+   "es_title": "\"se pone naranja\" — ponerse + adjetivo",
+   "translations": {
+    "en": {
+     "title": "\"se pone naranja\" — ponerse + adjective",
+     "body": "\"Ponerse\" + adjective describes a change of state, not a permanent characteristic: the sky changes color at that moment. It differs from \"ser\" or \"estar\", which would describe a fixed quality or a more stable situation.",
+     "quiz_question": "\"el cielo se pone naranja y rosa\" describes...",
+     "quiz_options": [
+      "A change of state that happens at that moment",
+      "A fixed, permanent characteristic of the sky",
+      "An action that ended a long time ago"
+     ]
+    },
+    "fr": {
+     "title": "« se pone naranja » — ponerse + adjectif",
+     "body": "« Ponerse » + adjectif décrit un changement d'état, pas une caractéristique permanente : le ciel change de couleur à ce moment-là. C'est différent de « ser » ou « estar », qui décriraient une qualité fixe ou une situation plus stable.",
+     "quiz_question": "« el cielo se pone naranja y rosa » décrit...",
+     "quiz_options": [
+      "Un changement d'état qui se produit à ce moment-là",
+      "Une caractéristique fixe et permanente du ciel",
+      "Une action terminée il y a longtemps"
+     ]
+    },
+    "de": {
+     "title": "„se pone naranja“ — ponerse + Adjektiv",
+     "body": "„Ponerse“ + Adjektiv beschreibt eine Zustandsveränderung, keine dauerhafte Eigenschaft: Der Himmel ändert in diesem Moment seine Farbe. Das unterscheidet es von „ser“ oder „estar“, die eine feste Eigenschaft oder eine stabilere Situation beschreiben würden.",
+     "quiz_question": "„el cielo se pone naranja y rosa“ beschreibt...",
+     "quiz_options": [
+      "Eine Zustandsveränderung, die in diesem Moment geschieht",
+      "Eine feste, dauerhafte Eigenschaft des Himmels",
+      "Eine Handlung, die schon lange vorbei ist"
+     ]
+    },
+    "zh": {
+     "title": "\"se pone naranja\" —— ponerse + 形容词",
+     "body": "\"Ponerse\" + 形容词描述状态的变化，而不是永久的特征：天空在那一刻改变了颜色。它不同于 \"ser\" 或 \"estar\"，后两者描述的是固定的性质或较稳定的状态。",
+     "quiz_question": "\"el cielo se pone naranja y rosa\" 描述的是……",
+     "quiz_options": [
+      "在那一刻发生的状态变化",
+      "天空固定不变的永久特征",
+      "很久以前就已结束的动作"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "El tapeo: una tradición española",
+   "sentence_index": 3,
+   "es_title": "\"para evitar que entraran\" — finalidad + subjuntivo",
+   "translations": {
+    "en": {
+     "title": "\"para evitar que entraran\" — purpose + subjunctive",
+     "body": "\"Para evitar que\" introduces a negative purpose and requires the subjunctive in the subordinate clause (\"entraran\"), because it is about a hypothetical action that one wants to prevent, not a fact confirmed as real.",
+     "quiz_question": "Why is \"entraran\" in the subjunctive after \"para evitar que\"?",
+     "quiz_options": [
+      "Because purpose conjunctions with \"que\" require the subjunctive",
+      "Because it describes a past, certain fact",
+      "Because \"evitar\" always requires an infinitive"
+     ]
+    },
+    "fr": {
+     "title": "« para evitar que entraran » — but + subjonctif",
+     "body": "« Para evitar que » introduit un but négatif et exige le subjonctif dans la subordonnée (« entraran »), car il s'agit d'une action hypothétique que l'on veut empêcher, et non d'un fait constaté comme réel. Comme en français : « pour éviter qu'ils n'entrent ».",
+     "quiz_question": "Pourquoi « entraran » est-il au subjonctif après « para evitar que » ?",
+     "quiz_options": [
+      "Parce que les conjonctions de but avec « que » exigent le subjonctif",
+      "Parce qu'il décrit un fait passé et certain",
+      "Parce que « evitar » est toujours suivi d'un infinitif"
+     ]
+    },
+    "de": {
+     "title": "„para evitar que entraran“ — Zweck + Subjuntivo",
+     "body": "„Para evitar que“ leitet einen negativen Zweck ein und verlangt im Nebensatz den Subjuntivo („entraran“), weil es um eine hypothetische Handlung geht, die man verhindern will, nicht um eine als real festgestellte Tatsache. Ähnlich wie im Deutschen: „um zu vermeiden, dass sie eintreten“.",
+     "quiz_question": "Warum steht „entraran“ nach „para evitar que“ im Subjuntivo?",
+     "quiz_options": [
+      "Weil Finalkonjunktionen mit „que“ den Subjuntivo verlangen",
+      "Weil es eine vergangene, sichere Tatsache beschreibt",
+      "Weil „evitar“ immer einen Infinitiv verlangt"
+     ]
+    },
+    "zh": {
+     "title": "\"para evitar que entraran\" —— 目的 + 虚拟式",
+     "body": "\"Para evitar que\"（为了避免）引出一个否定的目的，从句中要用虚拟式（\"entraran\"），因为这是一个想要阻止的假设性动作，而不是已被确认的事实。",
+     "quiz_question": "为什么 \"para evitar que\" 之后 \"entraran\" 要用虚拟式？",
+     "quiz_options": [
+      "因为带 \"que\" 的目的连词要求虚拟式",
+      "因为它描述的是过去已确定的事实",
+      "因为 \"evitar\" 后面总是必须接不定式"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "El tapeo: una tradición española",
+   "sentence_index": 6,
+   "es_title": "\"suelen moverse\" — soler + infinitivo",
+   "translations": {
+    "en": {
+     "title": "\"suelen moverse\" — soler + infinitive",
+     "body": "\"Soler\" + infinitive expresses a habitual action: \"suelen moverse\" means \"they usually move\". The gerund that follows, \"probando\", indicates an action simultaneous with the main one, without needing another conjugated verb.",
+     "quiz_question": "\"los grupos suelen moverse de un local a otro\" expresses...",
+     "quiz_options": [
+      "A habitual action, something that normally happens",
+      "A strict obligation",
+      "A single action that happened only once"
+     ]
+    },
+    "fr": {
+     "title": "« suelen moverse » — soler + infinitif",
+     "body": "« Soler » + infinitif exprime une action habituelle : « suelen moverse » signifie « ils ont l'habitude de se déplacer ». Le gérondif qui suit, « probando », indique une action simultanée à l'action principale, sans avoir besoin d'un autre verbe conjugué.",
+     "quiz_question": "« los grupos suelen moverse de un local a otro » exprime...",
+     "quiz_options": [
+      "Une action habituelle, quelque chose qui arrive normalement",
+      "Une obligation stricte",
+      "Une action unique qui n'a eu lieu qu'une fois"
+     ]
+    },
+    "de": {
+     "title": "„suelen moverse“ — soler + Infinitiv",
+     "body": "„Soler“ + Infinitiv drückt eine gewohnheitsmäßige Handlung aus: „suelen moverse“ heißt „sie bewegen sich gewöhnlich“. Das folgende Gerundium „probando“ bezeichnet eine Handlung, die gleichzeitig mit der Haupthandlung abläuft, ohne ein weiteres konjugiertes Verb zu brauchen.",
+     "quiz_question": "„los grupos suelen moverse de un local a otro“ drückt aus...",
+     "quiz_options": [
+      "Eine gewohnheitsmäßige Handlung, etwas, das normalerweise geschieht",
+      "Eine strenge Pflicht",
+      "Eine einmalige Handlung"
+     ]
+    },
+    "zh": {
+     "title": "\"suelen moverse\" —— soler + 不定式",
+     "body": "\"Soler\" + 不定式表示习惯性的动作：\"suelen moverse\" 的意思是“他们通常会走动”。后面的副动词 \"probando\" 表示与主要动作同时发生的动作，不需要另一个变位动词。",
+     "quiz_question": "\"los grupos suelen moverse de un local a otro\" 表达的是……",
+     "quiz_options": [
+      "习惯性的动作，通常会发生的事",
+      "严格的义务",
+      "只发生过一次的动作"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "El teletrabajo, ¿libertad o aislamiento?",
+   "sentence_index": 3,
+   "es_title": "\"reducir el debate... resulta simplista\" — infinitivo como sujeto",
+   "translations": {
+    "en": {
+     "title": "\"reducir el debate... resulta simplista\" — infinitive as subject",
+     "body": "In Spanish, an infinitive can function as the subject of a sentence, just like a noun: \"reducir el debate a una simple dicotomía... resulta excesivamente simplista\" amounts to \"that reduction is overly simplistic\". English does this with the -ing form (\"reducing the debate...\").",
+     "quiz_question": "In this sentence, \"reducir el debate a una simple dicotomía\" works as:",
+     "quiz_options": [
+      "The subject of the sentence (a nominalized infinitive)",
+      "The direct object of the verb",
+      "A command or instruction"
+     ]
+    },
+    "fr": {
+     "title": "« reducir el debate... resulta simplista » — infinitif sujet",
+     "body": "En espagnol, un infinitif peut fonctionner comme sujet de la phrase, tout comme un nom : « reducir el debate a una simple dicotomía... resulta excesivamente simplista » équivaut à « cette réduction est excessivement simpliste ». Le français fait de même : « réduire le débat à... est simpliste ».",
+     "quiz_question": "Dans cette phrase, « reducir el debate a una simple dicotomía » fonctionne comme :",
+     "quiz_options": [
+      "Le sujet de la phrase (infinitif substantivé)",
+      "Le complément d'objet direct du verbe",
+      "Un ordre ou une instruction"
+     ]
+    },
+    "de": {
+     "title": "„reducir el debate... resulta simplista“ — Infinitiv als Subjekt",
+     "body": "Im Spanischen kann ein Infinitiv wie ein Nomen als Subjekt des Satzes fungieren: „reducir el debate a una simple dicotomía... resulta excesivamente simplista“ entspricht „diese Verkürzung ist übertrieben vereinfachend“. Im Deutschen geht das auch: „Die Debatte zu verkürzen, ist zu einfach.“",
+     "quiz_question": "In diesem Satz fungiert „reducir el debate a una simple dicotomía“ als:",
+     "quiz_options": [
+      "Subjekt des Satzes (substantivierter Infinitiv)",
+      "Direktes Objekt des Verbs",
+      "Ein Befehl oder eine Anweisung"
+     ]
+    },
+    "zh": {
+     "title": "\"reducir el debate... resulta simplista\" —— 不定式作主语",
+     "body": "在西班牙语中，不定式可以像名词一样充当句子的主语：\"reducir el debate a una simple dicotomía... resulta excesivamente simplista\" 相当于“这种简化过于简单化了”。汉语里也可以说“把争论简化成非此即彼，未免太简单了”。",
+     "quiz_question": "在这个句子中，\"reducir el debate a una simple dicotomía\" 充当：",
+     "quiz_options": [
+      "句子的主语（名词化的不定式）",
+      "动词的直接宾语",
+      "一条命令或指示"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "El teletrabajo, ¿libertad o aislamiento?",
+   "sentence_index": 7,
+   "es_title": "\"no creo que sea\" — negación de opinión + subjuntivo",
+   "translations": {
+    "en": {
+     "title": "\"no creo que sea\" — negated opinion + subjunctive",
+     "body": "Verbs of opinion in the negative, such as \"no creo que\", require the subjunctive in the subordinate clause (\"sea\"), because they deny the certainty of what is stated. By contrast, \"creo que\" in the affirmative takes the indicative (\"es\").",
+     "quiz_question": "Why is \"sea\" in the subjunctive after \"no creo que\"?",
+     "quiz_options": [
+      "Because negating a verb of opinion requires the subjunctive",
+      "Because \"malo\" is an irregular adjective",
+      "Because the whole sentence is a question"
+     ]
+    },
+    "fr": {
+     "title": "« no creo que sea » — opinion niée + subjonctif",
+     "body": "Les verbes d'opinion à la forme négative, comme « no creo que », exigent le subjonctif dans la subordonnée (« sea »), car ils nient la certitude de ce qui est affirmé. En revanche, « creo que » à la forme affirmative prendrait l'indicatif (« es »). Même logique qu'en français : « je ne crois pas que ce soit ».",
+     "quiz_question": "Pourquoi « sea » est-il au subjonctif après « no creo que » ?",
+     "quiz_options": [
+      "Parce que la négation d'un verbe d'opinion exige le subjonctif",
+      "Parce que « malo » est un adjectif irrégulier",
+      "Parce que toute la phrase est une question"
+     ]
+    },
+    "de": {
+     "title": "„no creo que sea“ — verneinte Meinung + Subjuntivo",
+     "body": "Meinungsverben in der Verneinung, wie „no creo que“, verlangen im Nebensatz den Subjuntivo („sea“), weil sie die Gewissheit des Gesagten verneinen. Dagegen steht nach bejahtem „creo que“ der Indikativ („es“).",
+     "quiz_question": "Warum steht „sea“ nach „no creo que“ im Subjuntivo?",
+     "quiz_options": [
+      "Weil die Verneinung eines Meinungsverbs den Subjuntivo verlangt",
+      "Weil „malo“ ein unregelmäßiges Adjektiv ist",
+      "Weil der ganze Satz eine Frage ist"
+     ]
+    },
+    "zh": {
+     "title": "\"no creo que sea\" —— 否定的看法 + 虚拟式",
+     "body": "否定形式的表示看法的动词，例如 \"no creo que\"（我不认为），要求从句使用虚拟式（\"sea\"），因为它否定了所述内容的确定性。相反，肯定形式的 \"creo que\"（我认为）后面用陈述式（\"es\"）。",
+     "quiz_question": "为什么 \"no creo que\" 之后 \"sea\" 要用虚拟式？",
+     "quiz_options": [
+      "因为对表示看法的动词进行否定，要求使用虚拟式",
+      "因为 \"malo\" 是不规则形容词",
+      "因为整个句子是疑问句"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "在商店",
+   "sentence_index": 2,
+   "es_title": "\"一支笔\" — los clasificadores numerales",
+   "translations": {
+    "en": {
+     "title": "\"一支笔\" — measure words",
+     "body": "In Chinese, between a number and a noun there almost always has to be an appropriate measure word (量词): \"一支笔\" (a pen, measure word 支) or \"一本本子\" (a notebook, measure word 本). You cannot simply say \"一笔\".",
+     "quiz_question": "Why does \"一支笔\" need the word \"支\" between the number and \"笔\"?",
+     "quiz_options": [
+      "Because in Chinese, numbers always need a measure word before the noun",
+      "Because \"支\" means \"pen\"",
+      "Because \"支\" is an adjective describing color"
+     ]
+    },
+    "fr": {
+     "title": "« 一支笔 » — les classificateurs numéraux",
+     "body": "En chinois, entre un nombre et un nom, il faut presque toujours un classificateur (量词) approprié : « 一支笔 » (un stylo, classificateur 支) ou « 一本本子 » (un cahier, classificateur 本). On ne peut pas dire simplement « 一笔 ».",
+     "quiz_question": "Pourquoi « 一支笔 » a-t-il besoin du mot « 支 » entre le nombre et « 笔 » ?",
+     "quiz_options": [
+      "Parce qu'en chinois les nombres ont toujours besoin d'un classificateur devant le nom",
+      "Parce que « 支 » signifie « stylo »",
+      "Parce que « 支 » est un adjectif qui décrit la couleur"
+     ]
+    },
+    "de": {
+     "title": "„一支笔“ — Zählwörter",
+     "body": "Im Chinesischen muss zwischen einer Zahl und einem Nomen fast immer ein passendes Zählwort (量词) stehen: „一支笔“ (ein Stift, Zählwort 支) oder „一本本子“ (ein Heft, Zählwort 本). Man kann nicht einfach „一笔“ sagen.",
+     "quiz_question": "Warum braucht „一支笔“ das Wort „支“ zwischen der Zahl und „笔“?",
+     "quiz_options": [
+      "Weil im Chinesischen Zahlen vor dem Nomen immer ein Zählwort brauchen",
+      "Weil „支“ „Stift“ bedeutet",
+      "Weil „支“ ein Adjektiv ist, das die Farbe beschreibt"
+     ]
+    },
+    "zh": {
+     "title": "\"一支笔\" —— 量词",
+     "body": "汉语里，数词和名词之间几乎总要有一个合适的量词：“一支笔”（量词是“支”）、“一本本子”（量词是“本”）。不能只说“一笔”。",
+     "quiz_question": "为什么“一支笔”在数字和“笔”之间需要“支”这个字？",
+     "quiz_options": [
+      "因为汉语的数词在名词前总是需要量词",
+      "因为“支”的意思是“笔”",
+      "因为“支”是描述颜色的形容词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "在商店",
+   "sentence_index": 5,
+   "es_title": "\"本子的价钱\" — 的 posesivo",
+   "translations": {
+    "en": {
+     "title": "\"本子的价钱\" — possessive 的",
+     "body": "\"的\" connects one noun to another to indicate possession or an attribute, like \"'s\" or \"of\" in English: \"本子的价钱\" means \"the price of the notebook\" (literally \"notebook-的-price\"). The possessor always comes before \"的\".",
+     "quiz_question": "In \"本子的价钱\" (the price of the notebook), what does \"的\" do?",
+     "quiz_options": [
+      "It marks possession/attribute, like \"of\" or \"'s\"",
+      "It is a verb meaning \"to have\"",
+      "It is a measure word"
+     ]
+    },
+    "fr": {
+     "title": "« 本子的价钱 » — le 的 possessif",
+     "body": "« 的 » relie un nom à un autre pour indiquer la possession ou un attribut, comme « de » en français : « 本子的价钱 » signifie « le prix du cahier » (littéralement « cahier-的-prix »). Le possesseur se place toujours avant « 的 ».",
+     "quiz_question": "Dans « 本子的价钱 » (le prix du cahier), quel rôle joue « 的 » ?",
+     "quiz_options": [
+      "Il marque la possession ou l'attribut, comme « de »",
+      "C'est un verbe qui signifie « avoir »",
+      "C'est un classificateur numéral"
+     ]
+    },
+    "de": {
+     "title": "„本子的价钱“ — possessives 的",
+     "body": "„的“ verbindet ein Nomen mit einem anderen, um Besitz oder eine Eigenschaft auszudrücken, wie das deutsche Genitiv bzw. „von“: „本子的价钱“ heißt „der Preis des Heftes“ (wörtlich „Heft-的-Preis“). Der Besitzer steht immer vor „的“.",
+     "quiz_question": "Welche Funktion hat „的“ in „本子的价钱“ (der Preis des Heftes)?",
+     "quiz_options": [
+      "Es markiert Besitz bzw. Zugehörigkeit, wie „von“ oder der Genitiv",
+      "Es ist ein Verb mit der Bedeutung „haben“",
+      "Es ist ein Zählwort"
+     ]
+    },
+    "zh": {
+     "title": "\"本子的价钱\" —— 表示领属的“的”",
+     "body": "“的”连接两个名词，表示领属或修饰关系：“本子的价钱”就是“本子的价格”。所有者总是放在“的”之前。",
+     "quiz_question": "在“本子的价钱”中，“的”起什么作用？",
+     "quiz_options": [
+      "表示领属或修饰关系",
+      "它是表示“拥有”的动词",
+      "它是量词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "第一次骑自行车",
+   "sentence_index": 6,
+   "es_title": "\"放开了手\" — 了 de acción completada",
+   "translations": {
+    "en": {
+     "title": "\"放开了手\" — 了 for a completed action",
+     "body": "\"了\" right after the verb (放开了) marks that the action is completed: he let go of the hand. In contrast, \"还在往前骑\" uses \"在\" before the verb to indicate an ongoing action: he was still pedaling forward at that very moment.",
+     "quiz_question": "What does \"了\" indicate in \"爸爸悄悄地放开了手\"?",
+     "quiz_options": [
+      "That the action is completed (he let go of the hand)",
+      "That the action is habitual and repeated every day",
+      "That the action has not happened yet"
+     ]
+    },
+    "fr": {
+     "title": "« 放开了手 » — 了 de l'action accomplie",
+     "body": "« 了 » juste après le verbe (放开了) marque que l'action est accomplie : il a lâché la main. En revanche, « 还在往前骑 » emploie « 在 » avant le verbe pour indiquer une action en cours : il pédalait encore vers l'avant à ce moment précis.",
+     "quiz_question": "Qu'indique « 了 » dans « 爸爸悄悄地放开了手 » ?",
+     "quiz_options": [
+      "Que l'action est accomplie (il a lâché la main)",
+      "Que l'action est habituelle et se répète tous les jours",
+      "Que l'action n'a pas encore eu lieu"
+     ]
+    },
+    "de": {
+     "title": "„放开了手“ — 了 für eine abgeschlossene Handlung",
+     "body": "„了“ direkt nach dem Verb (放开了) markiert, dass die Handlung abgeschlossen ist: Er hat die Hand losgelassen. Dagegen verwendet „还在往前骑“ das „在“ vor dem Verb, um eine laufende Handlung anzuzeigen: Er fuhr genau in diesem Moment noch weiter nach vorn.",
+     "quiz_question": "Was zeigt „了“ in „爸爸悄悄地放开了手“ an?",
+     "quiz_options": [
+      "Dass die Handlung abgeschlossen ist (er hat die Hand losgelassen)",
+      "Dass die Handlung gewohnheitsmäßig ist und sich täglich wiederholt",
+      "Dass die Handlung noch nicht stattgefunden hat"
+     ]
+    },
+    "zh": {
+     "title": "\"放开了手\" —— 表示动作完成的“了”",
+     "body": "紧跟在动词后面的“了”（放开了）表示动作已经完成：爸爸松开了手。相比之下，“还在往前骑”在动词前用“在”，表示动作正在进行：那一刻他还在往前骑。",
+     "quiz_question": "在“爸爸悄悄地放开了手”中，“了”表示什么？",
+     "quiz_options": [
+      "动作已经完成（松开了手）",
+      "动作是习惯性的，每天都会重复",
+      "动作还没有发生"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "第一次骑自行车",
+   "sentence_index": 8,
+   "es_title": "\"学会\" — verbo compuesto de resultado",
+   "translations": {
+    "en": {
+     "title": "\"学会\" — resultative compound verb",
+     "body": "\"学会\" is a resultative compound verb: \"学\" (to study/learn) + \"会\" (to know how to, as an achieved result). Together they mean \"to learn until mastering it\", unlike \"学\" alone, which indicates the process without guaranteeing the result.",
+     "quiz_question": "What does \"会\" add to the verb \"学\" in the word \"学会\"?",
+     "quiz_options": [
+      "It shows that the learning reached an achieved result (he now knows how)",
+      "It shows that he has just started learning something new",
+      "It is a measure word"
+     ]
+    },
+    "fr": {
+     "title": "« 学会 » — verbe composé de résultat",
+     "body": "« 学会 » est un verbe composé de résultat : « 学 » (étudier/apprendre) + « 会 » (savoir faire, comme résultat atteint). Ensemble, ils signifient « apprendre jusqu'à maîtriser », à la différence de « 学 » seul, qui indique le processus sans garantir le résultat.",
+     "quiz_question": "Qu'ajoute « 会 » au verbe « 学 » dans le mot « 学会 » ?",
+     "quiz_options": [
+      "Il indique que l'apprentissage a abouti (il sait désormais le faire)",
+      "Il indique qu'il vient de commencer à apprendre quelque chose de nouveau",
+      "C'est un classificateur numéral"
+     ]
+    },
+    "de": {
+     "title": "„学会“ — Resultativverb",
+     "body": "„学会“ ist ein zusammengesetztes Resultativverb: „学“ (lernen/studieren) + „会“ (können, als erreichtes Ergebnis). Zusammen bedeuten sie „so lange lernen, bis man es kann“, im Gegensatz zu „学“ allein, das den Prozess ohne Ergebnisgarantie bezeichnet.",
+     "quiz_question": "Was fügt „会“ dem Verb „学“ im Wort „学会“ hinzu?",
+     "quiz_options": [
+      "Es zeigt, dass das Lernen zu einem Ergebnis geführt hat (er kann es jetzt)",
+      "Es zeigt, dass er gerade erst angefangen hat, etwas Neues zu lernen",
+      "Es ist ein Zählwort"
+     ]
+    },
+    "zh": {
+     "title": "\"学会\" —— 结果补语式复合动词",
+     "body": "“学会”是表示结果的复合动词：“学”（学习）+“会”（掌握、能做，作为达成的结果）。合起来表示“学到掌握为止”，而单用“学”只说明过程，不保证结果。",
+     "quiz_question": "在“学会”这个词中，“会”给动词“学”增加了什么？",
+     "quiz_options": [
+      "表示学习达到了结果（现在已经会了）",
+      "表示刚开始学一样新东西",
+      "它是量词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "手机应该怎么用？",
+   "sentence_index": 4,
+   "es_title": "\"如果...那...\" — estructura condicional",
+   "translations": {
+    "en": {
+     "title": "\"如果...那...\" — conditional structure",
+     "body": "\"如果...那...\" forms a conditional structure (if..., then...), very common in Chinese to express a hypothesis and its consequence. Here \"那\" works as \"then\", not as the demonstrative pronoun \"that\".",
+     "quiz_question": "In this sentence, what function does \"那\" have before \"手机就变成了\"?",
+     "quiz_options": [
+      "It introduces the consequence of a condition (then)",
+      "It is a demonstrative pronoun (that)",
+      "It is a measure word"
+     ]
+    },
+    "fr": {
+     "title": "« 如果...那... » — structure conditionnelle",
+     "body": "« 如果...那... » forme une structure conditionnelle (si..., alors...), très courante en chinois pour exprimer une hypothèse et sa conséquence. Ici « 那 » fonctionne comme « alors », et non comme le pronom démonstratif « ce/cela ».",
+     "quiz_question": "Dans cette phrase, quelle fonction a « 那 » avant « 手机就变成了 » ?",
+     "quiz_options": [
+      "Il introduit la conséquence d'une condition (alors)",
+      "C'est un pronom démonstratif (ce/cela)",
+      "C'est un classificateur numéral"
+     ]
+    },
+    "de": {
+     "title": "„如果...那...“ — Konditionalstruktur",
+     "body": "„如果...那...“ bildet eine Konditionalstruktur (wenn..., dann...), im Chinesischen sehr häufig, um eine Annahme und ihre Folge auszudrücken. Hier funktioniert „那“ als „dann“, nicht als Demonstrativpronomen „jenes“.",
+     "quiz_question": "Welche Funktion hat „那“ in diesem Satz vor „手机就变成了“?",
+     "quiz_options": [
+      "Es leitet die Folge einer Bedingung ein (dann)",
+      "Es ist ein Demonstrativpronomen (jenes)",
+      "Es ist ein Zählwort"
+     ]
+    },
+    "zh": {
+     "title": "\"如果...那...\" —— 条件复句",
+     "body": "“如果……那……”构成条件复句（如果……那么……），汉语里很常用，用来表达假设及其结果。这里的“那”相当于“那么”，而不是指示代词“那个”。",
+     "quiz_question": "在这个句子里，“手机就变成了”前面的“那”起什么作用？",
+     "quiz_options": [
+      "引出条件的结果（那么）",
+      "它是指示代词（那个）",
+      "它是量词"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "手机应该怎么用？",
+   "sentence_index": 8,
+   "es_title": "\"用手机一个小时\" — el complemento de duración",
+   "translations": {
+    "en": {
+     "title": "\"用手机一个小时\" — the duration complement",
+     "body": "\"一个小时\" (one hour) is placed after the verb phrase \"用手机\" to indicate how long the action lasts, a typical Chinese duration complement. Its position is much stricter than in English, where \"for an hour\" can float to the start or end of the sentence.",
+     "quiz_question": "Where is \"一个小时\" (one hour) placed relative to the verb to indicate how long the action lasts?",
+     "quiz_options": [
+      "After the verb, as a duration complement",
+      "Always before the verb",
+      "At the beginning of the whole sentence"
+     ]
+    },
+    "fr": {
+     "title": "« 用手机一个小时 » — le complément de durée",
+     "body": "« 一个小时 » (une heure) se place après le groupe verbal « 用手机 » pour indiquer la durée de l'action : c'est le complément de durée typique du chinois. Sa position est bien plus stricte qu'en français, où « pendant une heure » peut se déplacer en début ou en fin de phrase.",
+     "quiz_question": "Où se place « 一个小时 » (une heure) par rapport au verbe pour indiquer la durée de l'action ?",
+     "quiz_options": [
+      "Après le verbe, comme complément de durée",
+      "Toujours avant le verbe",
+      "Au début de toute la phrase"
+     ]
+    },
+    "de": {
+     "title": "„用手机一个小时“ — die Dauerergänzung",
+     "body": "„一个小时“ (eine Stunde) steht nach der Verbgruppe „用手机“, um die Dauer der Handlung anzugeben — eine typisch chinesische Dauerergänzung. Ihre Stellung ist viel strenger als im Deutschen, wo „eine Stunde lang“ an den Satzanfang oder ans Satzende wandern kann.",
+     "quiz_question": "Wo steht „一个小时“ (eine Stunde) im Verhältnis zum Verb, um die Dauer der Handlung anzugeben?",
+     "quiz_options": [
+      "Nach dem Verb, als Dauerergänzung",
+      "Immer vor dem Verb",
+      "Am Anfang des ganzen Satzes"
+     ]
+    },
+    "zh": {
+     "title": "\"用手机一个小时\" —— 时量补语",
+     "body": "“一个小时”放在动词短语“用手机”之后，表示动作持续的时间，这就是汉语典型的时量补语。它的位置比较固定，不能随意挪到别处。",
+     "quiz_question": "要表示动作持续了多久，“一个小时”应放在动词的什么位置？",
+     "quiz_options": [
+      "放在动词之后，作时量补语",
+      "总是放在动词之前",
+      "放在整句话的开头"
+     ]
+    }
+   }
+  }
+ ],
+ "questions": [
+  {
+   "text_title": "Le Petit Prince — Chapitre I",
+   "position": 0,
+   "es_question": "¿Qué representaba la imagen que vio el narrador en el libro sobre la Selva Virgen?",
+   "translations": {
+    "en": {
+     "question": "What did the picture the narrator saw in the book about the Primeval Forest show?",
+     "options": [
+      "A boa constrictor swallowing a wild beast",
+      "A lion hunting",
+      "An elephant in the jungle"
+     ]
+    },
+    "fr": {
+     "question": "Que représentait l'image que le narrateur a vue dans le livre sur la Forêt Vierge ?",
+     "options": [
+      "Un boa constricteur qui avale un fauve",
+      "Un lion en train de chasser",
+      "Un éléphant dans la jungle"
+     ]
+    },
+    "de": {
+     "question": "Was zeigte das Bild, das der Erzähler in dem Buch über den Urwald sah?",
+     "options": [
+      "Eine Boa constrictor, die ein Raubtier verschlingt",
+      "Einen jagenden Löwen",
+      "Einen Elefanten im Dschungel"
+     ]
+    },
+    "zh": {
+     "question": "叙述者在那本关于原始森林的书里看到的图画画的是什么？",
+     "options": [
+      "一条巨蟒正在吞下一只猛兽",
+      "一头狮子在捕猎",
+      "一头大象在丛林里"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Le Petit Prince — Chapitre I",
+   "position": 1,
+   "es_question": "Según el libro, ¿qué hacen los boas después de tragar a su presa?",
+   "translations": {
+    "en": {
+     "question": "According to the book, what do boas do after swallowing their prey?",
+     "options": [
+      "They sleep for six months, unable to move",
+      "They throw it up immediately",
+      "They run very fast"
+     ]
+    },
+    "fr": {
+     "question": "Selon le livre, que font les boas après avoir avalé leur proie ?",
+     "options": [
+      "Ils dorment six mois sans pouvoir bouger",
+      "Ils la vomissent aussitôt",
+      "Ils courent très vite"
+     ]
+    },
+    "de": {
+     "question": "Was tun die Boas laut dem Buch, nachdem sie ihre Beute verschlungen haben?",
+     "options": [
+      "Sie schlafen sechs Monate, ohne sich bewegen zu können",
+      "Sie erbrechen sie sofort",
+      "Sie rennen sehr schnell"
+     ]
+    },
+    "zh": {
+     "question": "书上说，巨蟒吞下猎物之后会怎么样？",
+     "options": [
+      "睡上六个月，动弹不得",
+      "马上把猎物吐出来",
+      "跑得飞快"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Le Petit Prince — Chapitre I",
+   "position": 2,
+   "es_question": "¿Qué edad tenía el narrador cuando vio esta imagen por primera vez?",
+   "translations": {
+    "en": {
+     "question": "How old was the narrator when he first saw this picture?",
+     "options": [
+      "Six years old",
+      "Ten years old",
+      "Three years old"
+     ]
+    },
+    "fr": {
+     "question": "Quel âge avait le narrateur quand il a vu cette image pour la première fois ?",
+     "options": [
+      "Six ans",
+      "Dix ans",
+      "Trois ans"
+     ]
+    },
+    "de": {
+     "question": "Wie alt war der Erzähler, als er dieses Bild zum ersten Mal sah?",
+     "options": [
+      "Sechs Jahre",
+      "Zehn Jahre",
+      "Drei Jahre"
+     ]
+    },
+    "zh": {
+     "question": "叙述者第一次看到这幅图画时几岁？",
+     "options": [
+      "六岁",
+      "十岁",
+      "三岁"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Mein Tag — Ein einfacher Text",
+   "position": 0,
+   "es_question": "¿A qué hora se levanta la persona cada mañana?",
+   "translations": {
+    "en": {
+     "question": "What time does the person get up every morning?",
+     "options": [
+      "At seven",
+      "At eight",
+      "At six"
+     ]
+    },
+    "fr": {
+     "question": "À quelle heure la personne se lève-t-elle chaque matin ?",
+     "options": [
+      "À sept heures",
+      "À huit heures",
+      "À six heures"
+     ]
+    },
+    "de": {
+     "question": "Um wie viel Uhr steht die Person jeden Morgen auf?",
+     "options": [
+      "Um sieben Uhr",
+      "Um acht Uhr",
+      "Um sechs Uhr"
+     ]
+    },
+    "zh": {
+     "question": "这个人每天早上几点起床？",
+     "options": [
+      "七点",
+      "八点",
+      "六点"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Mein Tag — Ein einfacher Text",
+   "position": 1,
+   "es_question": "¿Qué come de desayuno?",
+   "translations": {
+    "en": {
+     "question": "What does the person have for breakfast?",
+     "options": [
+      "Bread with butter and coffee",
+      "Cereal with milk",
+      "Eggs and juice"
+     ]
+    },
+    "fr": {
+     "question": "Que mange la personne au petit-déjeuner ?",
+     "options": [
+      "Du pain avec du beurre et du café",
+      "Des céréales avec du lait",
+      "Des œufs et du jus"
+     ]
+    },
+    "de": {
+     "question": "Was isst die Person zum Frühstück?",
+     "options": [
+      "Brot mit Butter und Kaffee",
+      "Müsli mit Milch",
+      "Eier und Saft"
+     ]
+    },
+    "zh": {
+     "question": "这个人早餐吃什么？",
+     "options": [
+      "面包配黄油和咖啡",
+      "麦片配牛奶",
+      "鸡蛋和果汁"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Mein Tag — Ein einfacher Text",
+   "position": 2,
+   "es_question": "¿Cómo llega al trabajo?",
+   "translations": {
+    "en": {
+     "question": "How does the person get to work?",
+     "options": [
+      "By bus",
+      "On foot",
+      "By bicycle"
+     ]
+    },
+    "fr": {
+     "question": "Comment la personne se rend-elle au travail ?",
+     "options": [
+      "En bus",
+      "À pied",
+      "À vélo"
+     ]
+    },
+    "de": {
+     "question": "Wie kommt die Person zur Arbeit?",
+     "options": [
+      "Mit dem Bus",
+      "Zu Fuß",
+      "Mit dem Fahrrad"
+     ]
+    },
+    "zh": {
+     "question": "这个人怎么去上班？",
+     "options": [
+      "坐公交车",
+      "走路",
+      "骑自行车"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "A Day at the Park",
+   "position": 0,
+   "es_question": "¿Qué hace Anna en el parque con la pelota?",
+   "translations": {
+    "en": {
+     "question": "What does Anna do with the ball at the park?",
+     "options": [
+      "She throws it to the dog",
+      "She loses it",
+      "She puts it in her bag"
+     ]
+    },
+    "fr": {
+     "question": "Que fait Anna avec la balle au parc ?",
+     "options": [
+      "Elle la lance au chien",
+      "Elle la perd",
+      "Elle la range dans son sac"
+     ]
+    },
+    "de": {
+     "question": "Was macht Anna im Park mit dem Ball?",
+     "options": [
+      "Sie wirft ihn dem Hund zu",
+      "Sie verliert ihn",
+      "Sie steckt ihn in ihre Tasche"
+     ]
+    },
+    "zh": {
+     "question": "安娜在公园里怎么玩那个球？",
+     "options": [
+      "把球扔给小狗",
+      "把球弄丢了",
+      "把球放进包里"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "A Day at the Park",
+   "position": 1,
+   "es_question": "¿Cuánto tiempo se quedan en el parque?",
+   "translations": {
+    "en": {
+     "question": "How long do they stay at the park?",
+     "options": [
+      "Two hours",
+      "Half an hour",
+      "All day"
+     ]
+    },
+    "fr": {
+     "question": "Combien de temps restent-ils au parc ?",
+     "options": [
+      "Deux heures",
+      "Une demi-heure",
+      "Toute la journée"
+     ]
+    },
+    "de": {
+     "question": "Wie lange bleiben sie im Park?",
+     "options": [
+      "Zwei Stunden",
+      "Eine halbe Stunde",
+      "Den ganzen Tag"
+     ]
+    },
+    "zh": {
+     "question": "他们在公园里待了多久？",
+     "options": [
+      "两个小时",
+      "半个小时",
+      "一整天"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "A Day at the Park",
+   "position": 2,
+   "es_question": "¿Qué hace Anna al llegar a casa, antes de que el perro duerma?",
+   "translations": {
+    "en": {
+     "question": "What does Anna do when she gets home, before the dog sleeps?",
+     "options": [
+      "She gives the dog water and food",
+      "She gives it a bath",
+      "She leaves it outside"
+     ]
+    },
+    "fr": {
+     "question": "Que fait Anna en rentrant à la maison, avant que le chien dorme ?",
+     "options": [
+      "Elle donne de l'eau et à manger au chien",
+      "Elle lui donne un bain",
+      "Elle le laisse dehors"
+     ]
+    },
+    "de": {
+     "question": "Was macht Anna, wenn sie nach Hause kommt, bevor der Hund schläft?",
+     "options": [
+      "Sie gibt dem Hund Wasser und Futter",
+      "Sie badet ihn",
+      "Sie lässt ihn draußen"
+     ]
+    },
+    "zh": {
+     "question": "安娜到家后，在小狗睡觉之前做了什么？",
+     "options": [
+      "给小狗喂水和吃的",
+      "给小狗洗澡",
+      "把小狗留在门外"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "La ciudad de mis sueños",
+   "position": 0,
+   "es_question": "¿Quién diseñó la Sagrada Familia?",
+   "translations": {
+    "en": {
+     "question": "Who designed the Sagrada Familia?",
+     "options": [
+      "Antoni Gaudí",
+      "Pablo Picasso",
+      "Salvador Dalí"
+     ]
+    },
+    "fr": {
+     "question": "Qui a conçu la Sagrada Familia ?",
+     "options": [
+      "Antoni Gaudí",
+      "Pablo Picasso",
+      "Salvador Dalí"
+     ]
+    },
+    "de": {
+     "question": "Wer hat die Sagrada Família entworfen?",
+     "options": [
+      "Antoni Gaudí",
+      "Pablo Picasso",
+      "Salvador Dalí"
+     ]
+    },
+    "zh": {
+     "question": "圣家堂是谁设计的？",
+     "options": [
+      "安东尼·高迪",
+      "巴勃罗·毕加索",
+      "萨尔瓦多·达利"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "La ciudad de mis sueños",
+   "position": 1,
+   "es_question": "¿A qué hora suele salir a cenar la gente de Barcelona?",
+   "translations": {
+    "en": {
+     "question": "At what time do people in Barcelona usually go out for dinner?",
+     "options": [
+      "At nine or ten at night",
+      "At six in the evening",
+      "At noon"
+     ]
+    },
+    "fr": {
+     "question": "À quelle heure les gens de Barcelone sortent-ils généralement dîner ?",
+     "options": [
+      "À neuf ou dix heures du soir",
+      "À six heures du soir",
+      "À midi"
+     ]
+    },
+    "de": {
+     "question": "Um wie viel Uhr gehen die Menschen in Barcelona üblicherweise zum Abendessen aus?",
+     "options": [
+      "Um neun oder zehn Uhr abends",
+      "Um sechs Uhr abends",
+      "Mittags"
+     ]
+    },
+    "zh": {
+     "question": "巴塞罗那人通常几点出去吃晚饭？",
+     "options": [
+      "晚上九点或十点",
+      "傍晚六点",
+      "中午"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "La ciudad de mis sueños",
+   "position": 2,
+   "es_question": "¿Cómo se llama el barrio antiguo de calles estrechas?",
+   "translations": {
+    "en": {
+     "question": "What is the old neighborhood with narrow streets called?",
+     "options": [
+      "The Gothic Quarter",
+      "The Eixample",
+      "La Barceloneta"
+     ]
+    },
+    "fr": {
+     "question": "Comment s'appelle le vieux quartier aux rues étroites ?",
+     "options": [
+      "Le Quartier gothique",
+      "L'Eixample",
+      "La Barceloneta"
+     ]
+    },
+    "de": {
+     "question": "Wie heißt das alte Viertel mit den engen Gassen?",
+     "options": [
+      "Das Gotische Viertel",
+      "Der Eixample",
+      "La Barceloneta"
+     ]
+    },
+    "zh": {
+     "question": "那个街道狭窄的老城区叫什么名字？",
+     "options": [
+      "哥特区",
+      "扩建区（Eixample）",
+      "巴塞罗内塔（La Barceloneta）"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "我的家庭 — Mi familia",
+   "position": 0,
+   "es_question": "¿A qué se dedica el papá de la familia?",
+   "translations": {
+    "en": {
+     "question": "What is the father of the family's job?",
+     "options": [
+      "He is a teacher",
+      "He is a doctor",
+      "He is an engineer"
+     ]
+    },
+    "fr": {
+     "question": "Quel est le métier du père de la famille ?",
+     "options": [
+      "Il est professeur",
+      "Il est médecin",
+      "Il est ingénieur"
+     ]
+    },
+    "de": {
+     "question": "Was macht der Vater der Familie beruflich?",
+     "options": [
+      "Er ist Lehrer",
+      "Er ist Arzt",
+      "Er ist Ingenieur"
+     ]
+    },
+    "zh": {
+     "question": "这家的爸爸是做什么工作的？",
+     "options": [
+      "老师",
+      "医生",
+      "工程师"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "我的家庭 — Mi familia",
+   "position": 1,
+   "es_question": "¿Cómo se llama el gato de la familia?",
+   "translations": {
+    "en": {
+     "question": "What is the family's cat called?",
+     "options": [
+      "小白 (Xiǎobái)",
+      "小黑 (Xiǎohēi)",
+      "咪咪 (Mīmī)"
+     ]
+    },
+    "fr": {
+     "question": "Comment s'appelle le chat de la famille ?",
+     "options": [
+      "小白 (Xiǎobái)",
+      "小黑 (Xiǎohēi)",
+      "咪咪 (Mīmī)"
+     ]
+    },
+    "de": {
+     "question": "Wie heißt die Katze der Familie?",
+     "options": [
+      "小白 (Xiǎobái)",
+      "小黑 (Xiǎohēi)",
+      "咪咪 (Mīmī)"
+     ]
+    },
+    "zh": {
+     "question": "这家的猫叫什么名字？",
+     "options": [
+      "小白 (Xiǎobái)",
+      "小黑 (Xiǎohēi)",
+      "咪咪 (Mīmī)"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "我的家庭 — Mi familia",
+   "position": 2,
+   "es_question": "¿Qué hace la familia los fines de semana?",
+   "translations": {
+    "en": {
+     "question": "What does the family do on weekends?",
+     "options": [
+      "They stroll in the park or watch movies at home",
+      "They travel abroad",
+      "They work all day"
+     ]
+    },
+    "fr": {
+     "question": "Que fait la famille le week-end ?",
+     "options": [
+      "Elle se promène au parc ou regarde des films à la maison",
+      "Elle part en voyage à l'étranger",
+      "Elle travaille toute la journée"
+     ]
+    },
+    "de": {
+     "question": "Was macht die Familie am Wochenende?",
+     "options": [
+      "Sie spaziert im Park oder sieht zu Hause Filme",
+      "Sie reist ins Ausland",
+      "Sie arbeitet den ganzen Tag"
+     ]
+    },
+    "zh": {
+     "question": "这家人周末做什么？",
+     "options": [
+      "在公园散步或在家看电影",
+      "出国旅行",
+      "一整天都在工作"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Le marché du samedi",
+   "position": 0,
+   "es_question": "¿Con quién va Julie al mercado?",
+   "translations": {
+    "en": {
+     "question": "Who does Julie go to the market with?",
+     "options": [
+      "With her mother",
+      "With her father",
+      "With her grandmother"
+     ]
+    },
+    "fr": {
+     "question": "Avec qui Julie va-t-elle au marché ?",
+     "options": [
+      "Avec sa mère",
+      "Avec son père",
+      "Avec sa grand-mère"
+     ]
+    },
+    "de": {
+     "question": "Mit wem geht Julie auf den Markt?",
+     "options": [
+      "Mit ihrer Mutter",
+      "Mit ihrem Vater",
+      "Mit ihrer Großmutter"
+     ]
+    },
+    "zh": {
+     "question": "朱莉和谁一起去集市？",
+     "options": [
+      "和妈妈",
+      "和爸爸",
+      "和奶奶"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Le marché du samedi",
+   "position": 1,
+   "es_question": "¿Qué compra la madre de Julie en el mercado?",
+   "translations": {
+    "en": {
+     "question": "What does Julie's mother buy at the market?",
+     "options": [
+      "Fresh bread and cheese",
+      "Meat and fish",
+      "Shoes"
+     ]
+    },
+    "fr": {
+     "question": "Qu'achète la mère de Julie au marché ?",
+     "options": [
+      "Du pain frais et du fromage",
+      "De la viande et du poisson",
+      "Des chaussures"
+     ]
+    },
+    "de": {
+     "question": "Was kauft Julies Mutter auf dem Markt?",
+     "options": [
+      "Frisches Brot und Käse",
+      "Fleisch und Fisch",
+      "Schuhe"
+     ]
+    },
+    "zh": {
+     "question": "朱莉的妈妈在集市上买了什么？",
+     "options": [
+      "新鲜的面包和奶酪",
+      "肉和鱼",
+      "鞋子"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Le marché du samedi",
+   "position": 2,
+   "es_question": "¿Qué hacen Julie y su madre después del mercado?",
+   "translations": {
+    "en": {
+     "question": "What do Julie and her mother do after the market?",
+     "options": [
+      "They drink a hot chocolate at a café",
+      "They go to the cinema",
+      "They go straight home without stopping"
+     ]
+    },
+    "fr": {
+     "question": "Que font Julie et sa mère après le marché ?",
+     "options": [
+      "Elles boivent un chocolat chaud dans un café",
+      "Elles vont au cinéma",
+      "Elles rentrent directement à la maison sans s'arrêter"
+     ]
+    },
+    "de": {
+     "question": "Was machen Julie und ihre Mutter nach dem Markt?",
+     "options": [
+      "Sie trinken in einem Café eine heiße Schokolade",
+      "Sie gehen ins Kino",
+      "Sie gehen ohne Halt direkt nach Hause"
+     ]
+    },
+    "zh": {
+     "question": "逛完集市后，朱莉和妈妈做了什么？",
+     "options": [
+      "在咖啡馆喝了一杯热巧克力",
+      "去看电影",
+      "没有停留，直接回家"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Au restaurant",
+   "position": 0,
+   "es_question": "Au nom de qui est la réservation ?",
+   "translations": {
+    "en": {
+     "question": "Au nom de qui est la réservation ?",
+     "options": [
+      "Dupont",
+      "Martin",
+      "Lefèvre"
+     ]
+    },
+    "fr": {
+     "question": "Au nom de qui est la réservation ?",
+     "options": [
+      "Dupont",
+      "Martin",
+      "Lefèvre"
+     ]
+    },
+    "de": {
+     "question": "Au nom de qui est la réservation ?",
+     "options": [
+      "Dupont",
+      "Martin",
+      "Lefèvre"
+     ]
+    },
+    "zh": {
+     "question": "Au nom de qui est la réservation ?",
+     "options": [
+      "Dupont",
+      "Martin",
+      "Lefèvre"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Au restaurant",
+   "position": 1,
+   "es_question": "Qu'est-ce que le serveur recommande comme entrée ?",
+   "translations": {
+    "en": {
+     "question": "Qu'est-ce que le serveur recommande comme entrée ?",
+     "options": [
+      "La soupe à l'oignon",
+      "La salade verte",
+      "Les escargots"
+     ]
+    },
+    "fr": {
+     "question": "Qu'est-ce que le serveur recommande comme entrée ?",
+     "options": [
+      "La soupe à l'oignon",
+      "La salade verte",
+      "Les escargots"
+     ]
+    },
+    "de": {
+     "question": "Qu'est-ce que le serveur recommande comme entrée ?",
+     "options": [
+      "La soupe à l'oignon",
+      "La salade verte",
+      "Les escargots"
+     ]
+    },
+    "zh": {
+     "question": "Qu'est-ce que le serveur recommande comme entrée ?",
+     "options": [
+      "La soupe à l'oignon",
+      "La salade verte",
+      "Les escargots"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Au restaurant",
+   "position": 2,
+   "es_question": "Que choisissent-ils comme dessert ?",
+   "translations": {
+    "en": {
+     "question": "Que choisissent-ils comme dessert ?",
+     "options": [
+      "Une tarte aux pommes",
+      "Une glace au chocolat",
+      "Rien, ils n'ont pas de dessert"
+     ]
+    },
+    "fr": {
+     "question": "Que choisissent-ils comme dessert ?",
+     "options": [
+      "Une tarte aux pommes",
+      "Une glace au chocolat",
+      "Rien, ils n'ont pas de dessert"
+     ]
+    },
+    "de": {
+     "question": "Que choisissent-ils comme dessert ?",
+     "options": [
+      "Une tarte aux pommes",
+      "Une glace au chocolat",
+      "Rien, ils n'ont pas de dessert"
+     ]
+    },
+    "zh": {
+     "question": "Que choisissent-ils comme dessert ?",
+     "options": [
+      "Une tarte aux pommes",
+      "Une glace au chocolat",
+      "Rien, ils n'ont pas de dessert"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Faut-il apprendre plusieurs langues étrangères ?",
+   "position": 0,
+   "es_question": "Selon l'auteur, qu'est-ce qu'apprendre une langue permet, au-delà de la communication ?",
+   "translations": {
+    "en": {
+     "question": "Selon l'auteur, qu'est-ce qu'apprendre une langue permet, au-delà de la communication ?",
+     "options": [
+      "S'ouvrir à une culture et à une autre manière de penser",
+      "Gagner plus d'argent immédiatement",
+      "Éviter d'apprendre l'anglais"
+     ]
+    },
+    "fr": {
+     "question": "Selon l'auteur, qu'est-ce qu'apprendre une langue permet, au-delà de la communication ?",
+     "options": [
+      "S'ouvrir à une culture et à une autre manière de penser",
+      "Gagner plus d'argent immédiatement",
+      "Éviter d'apprendre l'anglais"
+     ]
+    },
+    "de": {
+     "question": "Selon l'auteur, qu'est-ce qu'apprendre une langue permet, au-delà de la communication ?",
+     "options": [
+      "S'ouvrir à une culture et à une autre manière de penser",
+      "Gagner plus d'argent immédiatement",
+      "Éviter d'apprendre l'anglais"
+     ]
+    },
+    "zh": {
+     "question": "Selon l'auteur, qu'est-ce qu'apprendre une langue permet, au-delà de la communication ?",
+     "options": [
+      "S'ouvrir à une culture et à une autre manière de penser",
+      "Gagner plus d'argent immédiatement",
+      "Éviter d'apprendre l'anglais"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Faut-il apprendre plusieurs langues étrangères ?",
+   "position": 1,
+   "es_question": "Que montrent les études mentionnées dans le texte à propos du plurilinguisme ?",
+   "translations": {
+    "en": {
+     "question": "Que montrent les études mentionnées dans le texte à propos du plurilinguisme ?",
+     "options": [
+      "Il améliore les capacités cognitives et retarde certaines maladies",
+      "Il n'a aucun effet sur le cerveau",
+      "Il complique uniquement la vie quotidienne"
+     ]
+    },
+    "fr": {
+     "question": "Que montrent les études mentionnées dans le texte à propos du plurilinguisme ?",
+     "options": [
+      "Il améliore les capacités cognitives et retarde certaines maladies",
+      "Il n'a aucun effet sur le cerveau",
+      "Il complique uniquement la vie quotidienne"
+     ]
+    },
+    "de": {
+     "question": "Que montrent les études mentionnées dans le texte à propos du plurilinguisme ?",
+     "options": [
+      "Il améliore les capacités cognitives et retarde certaines maladies",
+      "Il n'a aucun effet sur le cerveau",
+      "Il complique uniquement la vie quotidienne"
+     ]
+    },
+    "zh": {
+     "question": "Que montrent les études mentionnées dans le texte à propos du plurilinguisme ?",
+     "options": [
+      "Il améliore les capacités cognitives et retarde certaines maladies",
+      "Il n'a aucun effet sur le cerveau",
+      "Il complique uniquement la vie quotidienne"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Faut-il apprendre plusieurs langues étrangères ?",
+   "position": 2,
+   "es_question": "Quelle est la conclusion de l'auteur sur l'apprentissage de plusieurs langues ?",
+   "translations": {
+    "en": {
+     "question": "Quelle est la conclusion de l'auteur sur l'apprentissage de plusieurs langues ?",
+     "options": [
+      "Ce n'est pas strictement nécessaire, mais cela reste très enrichissant",
+      "C'est totalement inutile aujourd'hui",
+      "C'est obligatoire pour tout le monde"
+     ]
+    },
+    "fr": {
+     "question": "Quelle est la conclusion de l'auteur sur l'apprentissage de plusieurs langues ?",
+     "options": [
+      "Ce n'est pas strictement nécessaire, mais cela reste très enrichissant",
+      "C'est totalement inutile aujourd'hui",
+      "C'est obligatoire pour tout le monde"
+     ]
+    },
+    "de": {
+     "question": "Quelle est la conclusion de l'auteur sur l'apprentissage de plusieurs langues ?",
+     "options": [
+      "Ce n'est pas strictement nécessaire, mais cela reste très enrichissant",
+      "C'est totalement inutile aujourd'hui",
+      "C'est obligatoire pour tout le monde"
+     ]
+    },
+    "zh": {
+     "question": "Quelle est la conclusion de l'auteur sur l'apprentissage de plusieurs langues ?",
+     "options": [
+      "Ce n'est pas strictement nécessaire, mais cela reste très enrichissant",
+      "C'est totalement inutile aujourd'hui",
+      "C'est obligatoire pour tout le monde"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Ein Ausflug in die Berge",
+   "position": 0,
+   "es_question": "¿Qué día va la familia Meyer a las montañas?",
+   "translations": {
+    "en": {
+     "question": "Which day does the Meyer family go to the mountains?",
+     "options": [
+      "On Sunday",
+      "On Saturday",
+      "On Monday"
+     ]
+    },
+    "fr": {
+     "question": "Quel jour la famille Meyer va-t-elle à la montagne ?",
+     "options": [
+      "Le dimanche",
+      "Le samedi",
+      "Le lundi"
+     ]
+    },
+    "de": {
+     "question": "An welchem Tag fährt die Familie Meyer in die Berge?",
+     "options": [
+      "Am Sonntag",
+      "Am Samstag",
+      "Am Montag"
+     ]
+    },
+    "zh": {
+     "question": "迈耶一家哪一天去山里？",
+     "options": [
+      "星期日",
+      "星期六",
+      "星期一"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Ein Ausflug in die Berge",
+   "position": 1,
+   "es_question": "¿Qué hacen los niños durante la caminata?",
+   "translations": {
+    "en": {
+     "question": "What do the children do during the hike?",
+     "options": [
+      "They pick colorful flowers",
+      "They fish in the lake",
+      "They sleep in a tent"
+     ]
+    },
+    "fr": {
+     "question": "Que font les enfants pendant la randonnée ?",
+     "options": [
+      "Ils cueillent des fleurs colorées",
+      "Ils pêchent dans le lac",
+      "Ils dorment sous une tente"
+     ]
+    },
+    "de": {
+     "question": "Was machen die Kinder während der Wanderung?",
+     "options": [
+      "Sie pflücken bunte Blumen",
+      "Sie angeln im See",
+      "Sie schlafen in einem Zelt"
+     ]
+    },
+    "zh": {
+     "question": "徒步时孩子们做了什么？",
+     "options": [
+      "采摘五颜六色的花",
+      "在湖里钓鱼",
+      "在帐篷里睡觉"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Ein Ausflug in die Berge",
+   "position": 2,
+   "es_question": "¿Qué animal ven volar sobre ellos?",
+   "translations": {
+    "en": {
+     "question": "Which animal do they see flying above them?",
+     "options": [
+      "An eagle",
+      "A bear",
+      "A deer"
+     ]
+    },
+    "fr": {
+     "question": "Quel animal voient-ils voler au-dessus d'eux ?",
+     "options": [
+      "Un aigle",
+      "Un ours",
+      "Un cerf"
+     ]
+    },
+    "de": {
+     "question": "Welches Tier sehen sie über sich fliegen?",
+     "options": [
+      "Einen Adler",
+      "Einen Bären",
+      "Einen Hirsch"
+     ]
+    },
+    "zh": {
+     "question": "他们看到什么动物在头顶上飞过？",
+     "options": [
+      "一只鹰",
+      "一头熊",
+      "一只鹿"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Beim Arzt",
+   "position": 0,
+   "es_question": "Seit wann hat Frau Becker Kopfschmerzen?",
+   "translations": {
+    "en": {
+     "question": "Seit wann hat Frau Becker Kopfschmerzen?",
+     "options": [
+      "Seit drei Tagen",
+      "Seit einer Woche",
+      "Seit heute Morgen"
+     ]
+    },
+    "fr": {
+     "question": "Seit wann hat Frau Becker Kopfschmerzen?",
+     "options": [
+      "Seit drei Tagen",
+      "Seit einer Woche",
+      "Seit heute Morgen"
+     ]
+    },
+    "de": {
+     "question": "Seit wann hat Frau Becker Kopfschmerzen?",
+     "options": [
+      "Seit drei Tagen",
+      "Seit einer Woche",
+      "Seit heute Morgen"
+     ]
+    },
+    "zh": {
+     "question": "Seit wann hat Frau Becker Kopfschmerzen?",
+     "options": [
+      "Seit drei Tagen",
+      "Seit einer Woche",
+      "Seit heute Morgen"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Beim Arzt",
+   "position": 1,
+   "es_question": "Was vermutet der Arzt als Ursache für die Kopfschmerzen?",
+   "translations": {
+    "en": {
+     "question": "Was vermutet der Arzt als Ursache für die Kopfschmerzen?",
+     "options": [
+      "Stress bei der Arbeit",
+      "Eine Erkältung",
+      "Eine Allergie"
+     ]
+    },
+    "fr": {
+     "question": "Was vermutet der Arzt als Ursache für die Kopfschmerzen?",
+     "options": [
+      "Stress bei der Arbeit",
+      "Eine Erkältung",
+      "Eine Allergie"
+     ]
+    },
+    "de": {
+     "question": "Was vermutet der Arzt als Ursache für die Kopfschmerzen?",
+     "options": [
+      "Stress bei der Arbeit",
+      "Eine Erkältung",
+      "Eine Allergie"
+     ]
+    },
+    "zh": {
+     "question": "Was vermutet der Arzt als Ursache für die Kopfschmerzen?",
+     "options": [
+      "Stress bei der Arbeit",
+      "Eine Erkältung",
+      "Eine Allergie"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Beim Arzt",
+   "position": 2,
+   "es_question": "Was soll Frau Becker tun, wenn die Kopfschmerzen nicht besser werden?",
+   "translations": {
+    "en": {
+     "question": "Was soll Frau Becker tun, wenn die Kopfschmerzen nicht besser werden?",
+     "options": [
+      "In einer Woche wiederkommen",
+      "Sofort ins Krankenhaus gehen",
+      "Die Arbeit kündigen"
+     ]
+    },
+    "fr": {
+     "question": "Was soll Frau Becker tun, wenn die Kopfschmerzen nicht besser werden?",
+     "options": [
+      "In einer Woche wiederkommen",
+      "Sofort ins Krankenhaus gehen",
+      "Die Arbeit kündigen"
+     ]
+    },
+    "de": {
+     "question": "Was soll Frau Becker tun, wenn die Kopfschmerzen nicht besser werden?",
+     "options": [
+      "In einer Woche wiederkommen",
+      "Sofort ins Krankenhaus gehen",
+      "Die Arbeit kündigen"
+     ]
+    },
+    "zh": {
+     "question": "Was soll Frau Becker tun, wenn die Kopfschmerzen nicht besser werden?",
+     "options": [
+      "In einer Woche wiederkommen",
+      "Sofort ins Krankenhaus gehen",
+      "Die Arbeit kündigen"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Die Mülltrennung in Deutschland",
+   "position": 0,
+   "es_question": "Wann wurde das Mülltrennungssystem in Deutschland eingeführt?",
+   "translations": {
+    "en": {
+     "question": "Wann wurde das Mülltrennungssystem in Deutschland eingeführt?",
+     "options": [
+      "In den 1990er-Jahren",
+      "Im 19. Jahrhundert",
+      "Nach dem Zweiten Weltkrieg"
+     ]
+    },
+    "fr": {
+     "question": "Wann wurde das Mülltrennungssystem in Deutschland eingeführt?",
+     "options": [
+      "In den 1990er-Jahren",
+      "Im 19. Jahrhundert",
+      "Nach dem Zweiten Weltkrieg"
+     ]
+    },
+    "de": {
+     "question": "Wann wurde das Mülltrennungssystem in Deutschland eingeführt?",
+     "options": [
+      "In den 1990er-Jahren",
+      "Im 19. Jahrhundert",
+      "Nach dem Zweiten Weltkrieg"
+     ]
+    },
+    "zh": {
+     "question": "Wann wurde das Mülltrennungssystem in Deutschland eingeführt?",
+     "options": [
+      "In den 1990er-Jahren",
+      "Im 19. Jahrhundert",
+      "Nach dem Zweiten Weltkrieg"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Die Mülltrennung in Deutschland",
+   "position": 1,
+   "es_question": "Was kritisieren manche Menschen am deutschen Recyclingsystem?",
+   "translations": {
+    "en": {
+     "question": "Was kritisieren manche Menschen am deutschen Recyclingsystem?",
+     "options": [
+      "Dass ein Teil des getrennten Mülls trotzdem verbrannt wird",
+      "Dass es in Deutschland gar keine Mülltrennung gibt",
+      "Dass die Tonnen zu klein sind"
+     ]
+    },
+    "fr": {
+     "question": "Was kritisieren manche Menschen am deutschen Recyclingsystem?",
+     "options": [
+      "Dass ein Teil des getrennten Mülls trotzdem verbrannt wird",
+      "Dass es in Deutschland gar keine Mülltrennung gibt",
+      "Dass die Tonnen zu klein sind"
+     ]
+    },
+    "de": {
+     "question": "Was kritisieren manche Menschen am deutschen Recyclingsystem?",
+     "options": [
+      "Dass ein Teil des getrennten Mülls trotzdem verbrannt wird",
+      "Dass es in Deutschland gar keine Mülltrennung gibt",
+      "Dass die Tonnen zu klein sind"
+     ]
+    },
+    "zh": {
+     "question": "Was kritisieren manche Menschen am deutschen Recyclingsystem?",
+     "options": [
+      "Dass ein Teil des getrennten Mülls trotzdem verbrannt wird",
+      "Dass es in Deutschland gar keine Mülltrennung gibt",
+      "Dass die Tonnen zu klein sind"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Die Mülltrennung in Deutschland",
+   "position": 2,
+   "es_question": "Was bietet das Pfandsystem den Verbrauchern?",
+   "translations": {
+    "en": {
+     "question": "Was bietet das Pfandsystem den Verbrauchern?",
+     "options": [
+      "Einen finanziellen Anreiz, Flaschen und Dosen zurückzugeben",
+      "Kostenlose Mülltonnen für zu Hause",
+      "Einen Rabatt beim nächsten Einkauf"
+     ]
+    },
+    "fr": {
+     "question": "Was bietet das Pfandsystem den Verbrauchern?",
+     "options": [
+      "Einen finanziellen Anreiz, Flaschen und Dosen zurückzugeben",
+      "Kostenlose Mülltonnen für zu Hause",
+      "Einen Rabatt beim nächsten Einkauf"
+     ]
+    },
+    "de": {
+     "question": "Was bietet das Pfandsystem den Verbrauchern?",
+     "options": [
+      "Einen finanziellen Anreiz, Flaschen und Dosen zurückzugeben",
+      "Kostenlose Mülltonnen für zu Hause",
+      "Einen Rabatt beim nächsten Einkauf"
+     ]
+    },
+    "zh": {
+     "question": "Was bietet das Pfandsystem den Verbrauchern?",
+     "options": [
+      "Einen finanziellen Anreiz, Flaschen und Dosen zurückzugeben",
+      "Kostenlose Mülltonnen für zu Hause",
+      "Einen Rabatt beim nächsten Einkauf"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Booking a Hotel Room",
+   "position": 0,
+   "es_question": "How many nights does Laura want to stay?",
+   "translations": {
+    "en": {
+     "question": "How many nights does Laura want to stay?",
+     "options": [
+      "Two nights",
+      "Three nights",
+      "One night"
+     ]
+    },
+    "fr": {
+     "question": "How many nights does Laura want to stay?",
+     "options": [
+      "Two nights",
+      "Three nights",
+      "One night"
+     ]
+    },
+    "de": {
+     "question": "How many nights does Laura want to stay?",
+     "options": [
+      "Two nights",
+      "Three nights",
+      "One night"
+     ]
+    },
+    "zh": {
+     "question": "How many nights does Laura want to stay?",
+     "options": [
+      "Two nights",
+      "Three nights",
+      "One night"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Booking a Hotel Room",
+   "position": 1,
+   "es_question": "Why does Laura want a double room?",
+   "translations": {
+    "en": {
+     "question": "Why does Laura want a double room?",
+     "options": [
+      "Because her husband is coming with her",
+      "Because it is cheaper than a single room",
+      "Because the single rooms are full"
+     ]
+    },
+    "fr": {
+     "question": "Why does Laura want a double room?",
+     "options": [
+      "Because her husband is coming with her",
+      "Because it is cheaper than a single room",
+      "Because the single rooms are full"
+     ]
+    },
+    "de": {
+     "question": "Why does Laura want a double room?",
+     "options": [
+      "Because her husband is coming with her",
+      "Because it is cheaper than a single room",
+      "Because the single rooms are full"
+     ]
+    },
+    "zh": {
+     "question": "Why does Laura want a double room?",
+     "options": [
+      "Because her husband is coming with her",
+      "Because it is cheaper than a single room",
+      "Because the single rooms are full"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Booking a Hotel Room",
+   "position": 2,
+   "es_question": "How does Laura decide to pay?",
+   "translations": {
+    "en": {
+     "question": "How does Laura decide to pay?",
+     "options": [
+      "Now, online",
+      "Later, at the hotel",
+      "She does not pay at all"
+     ]
+    },
+    "fr": {
+     "question": "How does Laura decide to pay?",
+     "options": [
+      "Now, online",
+      "Later, at the hotel",
+      "She does not pay at all"
+     ]
+    },
+    "de": {
+     "question": "How does Laura decide to pay?",
+     "options": [
+      "Now, online",
+      "Later, at the hotel",
+      "She does not pay at all"
+     ]
+    },
+    "zh": {
+     "question": "How does Laura decide to pay?",
+     "options": [
+      "Now, online",
+      "Later, at the hotel",
+      "She does not pay at all"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Should Schools Teach Coding?",
+   "position": 0,
+   "es_question": "According to the text, what is one benefit of learning to code?",
+   "translations": {
+    "en": {
+     "question": "According to the text, what is one benefit of learning to code?",
+     "options": [
+      "It teaches students to think logically and solve problems step by step",
+      "It guarantees a high-paying job for everyone",
+      "It replaces the need for math class"
+     ]
+    },
+    "fr": {
+     "question": "According to the text, what is one benefit of learning to code?",
+     "options": [
+      "It teaches students to think logically and solve problems step by step",
+      "It guarantees a high-paying job for everyone",
+      "It replaces the need for math class"
+     ]
+    },
+    "de": {
+     "question": "According to the text, what is one benefit of learning to code?",
+     "options": [
+      "It teaches students to think logically and solve problems step by step",
+      "It guarantees a high-paying job for everyone",
+      "It replaces the need for math class"
+     ]
+    },
+    "zh": {
+     "question": "According to the text, what is one benefit of learning to code?",
+     "options": [
+      "It teaches students to think logically and solve problems step by step",
+      "It guarantees a high-paying job for everyone",
+      "It replaces the need for math class"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Should Schools Teach Coding?",
+   "position": 1,
+   "es_question": "What does the author suggest schools should NOT do?",
+   "translations": {
+    "en": {
+     "question": "What does the author suggest schools should NOT do?",
+     "options": [
+      "Force children to spend all their time in front of a screen",
+      "Teach any technology at all",
+      "Allow students to choose their own subjects"
+     ]
+    },
+    "fr": {
+     "question": "What does the author suggest schools should NOT do?",
+     "options": [
+      "Force children to spend all their time in front of a screen",
+      "Teach any technology at all",
+      "Allow students to choose their own subjects"
+     ]
+    },
+    "de": {
+     "question": "What does the author suggest schools should NOT do?",
+     "options": [
+      "Force children to spend all their time in front of a screen",
+      "Teach any technology at all",
+      "Allow students to choose their own subjects"
+     ]
+    },
+    "zh": {
+     "question": "What does the author suggest schools should NOT do?",
+     "options": [
+      "Force children to spend all their time in front of a screen",
+      "Teach any technology at all",
+      "Allow students to choose their own subjects"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Should Schools Teach Coding?",
+   "position": 2,
+   "es_question": "What is the author's overall opinion about coding in schools?",
+   "translations": {
+    "en": {
+     "question": "What is the author's overall opinion about coding in schools?",
+     "options": [
+      "Schools should continue to introduce coding without replacing other subjects",
+      "Coding should be the only subject taught",
+      "Coding is not useful for most students"
+     ]
+    },
+    "fr": {
+     "question": "What is the author's overall opinion about coding in schools?",
+     "options": [
+      "Schools should continue to introduce coding without replacing other subjects",
+      "Coding should be the only subject taught",
+      "Coding is not useful for most students"
+     ]
+    },
+    "de": {
+     "question": "What is the author's overall opinion about coding in schools?",
+     "options": [
+      "Schools should continue to introduce coding without replacing other subjects",
+      "Coding should be the only subject taught",
+      "Coding is not useful for most students"
+     ]
+    },
+    "zh": {
+     "question": "What is the author's overall opinion about coding in schools?",
+     "options": [
+      "Schools should continue to introduce coding without replacing other subjects",
+      "Coding should be the only subject taught",
+      "Coding is not useful for most students"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "How Coffee Reaches Your Cup",
+   "position": 0,
+   "es_question": "Why are coffee cherries usually harvested by hand?",
+   "translations": {
+    "en": {
+     "question": "Why are coffee cherries usually harvested by hand?",
+     "options": [
+      "Because they ripen at different times, even on the same branch",
+      "Because machines cannot reach coffee farms",
+      "Because hand-picked coffee is always cheaper"
+     ]
+    },
+    "fr": {
+     "question": "Why are coffee cherries usually harvested by hand?",
+     "options": [
+      "Because they ripen at different times, even on the same branch",
+      "Because machines cannot reach coffee farms",
+      "Because hand-picked coffee is always cheaper"
+     ]
+    },
+    "de": {
+     "question": "Why are coffee cherries usually harvested by hand?",
+     "options": [
+      "Because they ripen at different times, even on the same branch",
+      "Because machines cannot reach coffee farms",
+      "Because hand-picked coffee is always cheaper"
+     ]
+    },
+    "zh": {
+     "question": "Why are coffee cherries usually harvested by hand?",
+     "options": [
+      "Because they ripen at different times, even on the same branch",
+      "Because machines cannot reach coffee farms",
+      "Because hand-picked coffee is always cheaper"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "How Coffee Reaches Your Cup",
+   "position": 1,
+   "es_question": "According to the text, what is one of the most controversial stages of the coffee industry?",
+   "translations": {
+    "en": {
+     "question": "According to the text, what is one of the most controversial stages of the coffee industry?",
+     "options": [
+      "Exporting, since farmers often receive only a small fraction of the retail price",
+      "Roasting, because it takes too long",
+      "Harvesting, because it is dangerous"
+     ]
+    },
+    "fr": {
+     "question": "According to the text, what is one of the most controversial stages of the coffee industry?",
+     "options": [
+      "Exporting, since farmers often receive only a small fraction of the retail price",
+      "Roasting, because it takes too long",
+      "Harvesting, because it is dangerous"
+     ]
+    },
+    "de": {
+     "question": "According to the text, what is one of the most controversial stages of the coffee industry?",
+     "options": [
+      "Exporting, since farmers often receive only a small fraction of the retail price",
+      "Roasting, because it takes too long",
+      "Harvesting, because it is dangerous"
+     ]
+    },
+    "zh": {
+     "question": "According to the text, what is one of the most controversial stages of the coffee industry?",
+     "options": [
+      "Exporting, since farmers often receive only a small fraction of the retail price",
+      "Roasting, because it takes too long",
+      "Harvesting, because it is dangerous"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "How Coffee Reaches Your Cup",
+   "position": 2,
+   "es_question": "What can even a few seconds of difference in roasting cause?",
+   "translations": {
+    "en": {
+     "question": "What can even a few seconds of difference in roasting cause?",
+     "options": [
+      "The difference between a balanced cup and a burnt, bitter one",
+      "No difference at all",
+      "A change in the coffee's country of origin"
+     ]
+    },
+    "fr": {
+     "question": "What can even a few seconds of difference in roasting cause?",
+     "options": [
+      "The difference between a balanced cup and a burnt, bitter one",
+      "No difference at all",
+      "A change in the coffee's country of origin"
+     ]
+    },
+    "de": {
+     "question": "What can even a few seconds of difference in roasting cause?",
+     "options": [
+      "The difference between a balanced cup and a burnt, bitter one",
+      "No difference at all",
+      "A change in the coffee's country of origin"
+     ]
+    },
+    "zh": {
+     "question": "What can even a few seconds of difference in roasting cause?",
+     "options": [
+      "The difference between a balanced cup and a burnt, bitter one",
+      "No difference at all",
+      "A change in the coffee's country of origin"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Un día en la playa",
+   "position": 0,
+   "es_question": "¿Qué construyen los niños en la playa?",
+   "translations": {
+    "en": {
+     "question": "What do the children build on the beach?",
+     "options": [
+      "A sandcastle",
+      "A swimming pool",
+      "A paper boat"
+     ]
+    },
+    "fr": {
+     "question": "Que construisent les enfants sur la plage ?",
+     "options": [
+      "Un château de sable",
+      "Une piscine",
+      "Un bateau en papier"
+     ]
+    },
+    "de": {
+     "question": "Was bauen die Kinder am Strand?",
+     "options": [
+      "Eine Sandburg",
+      "Ein Schwimmbecken",
+      "Ein Papierboot"
+     ]
+    },
+    "zh": {
+     "question": "孩子们在海滩上建了什么？",
+     "options": [
+      "一座沙堡",
+      "一个游泳池",
+      "一艘纸船"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Un día en la playa",
+   "position": 1,
+   "es_question": "¿Qué hace Marta antes de comer?",
+   "translations": {
+    "en": {
+     "question": "What does Marta do before eating?",
+     "options": [
+      "She swims a little and rests under the umbrella",
+      "She sleeps all morning",
+      "She plays a soccer match"
+     ]
+    },
+    "fr": {
+     "question": "Que fait Marta avant de manger ?",
+     "options": [
+      "Elle nage un peu et se repose sous le parasol",
+      "Elle dort toute la matinée",
+      "Elle joue un match de football"
+     ]
+    },
+    "de": {
+     "question": "Was macht Marta vor dem Essen?",
+     "options": [
+      "Sie schwimmt ein wenig und ruht sich unter dem Sonnenschirm aus",
+      "Sie schläft den ganzen Vormittag",
+      "Sie spielt ein Fußballspiel"
+     ]
+    },
+    "zh": {
+     "question": "玛尔塔吃饭前做了什么？",
+     "options": [
+      "游了一会儿泳，然后在遮阳伞下休息",
+      "睡了一上午",
+      "踢了一场足球赛"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "Un día en la playa",
+   "position": 2,
+   "es_question": "¿De qué color se pone el cielo por la tarde?",
+   "translations": {
+    "en": {
+     "question": "What color does the sky turn in the afternoon?",
+     "options": [
+      "Orange and pink",
+      "Gray and black",
+      "Green"
+     ]
+    },
+    "fr": {
+     "question": "De quelle couleur le ciel devient-il l'après-midi ?",
+     "options": [
+      "Orange et rose",
+      "Gris et noir",
+      "Vert"
+     ]
+    },
+    "de": {
+     "question": "Welche Farbe nimmt der Himmel am Nachmittag an?",
+     "options": [
+      "Orange und Rosa",
+      "Grau und Schwarz",
+      "Grün"
+     ]
+    },
+    "zh": {
+     "question": "下午的天空变成了什么颜色？",
+     "options": [
+      "橙色和粉红色",
+      "灰色和黑色",
+      "绿色"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "El tapeo: una tradición española",
+   "position": 0,
+   "es_question": "Según una de las leyendas, ¿para qué cubrían los taberneros los vasos de vino?",
+   "translations": {
+    "en": {
+     "question": "According to one of the legends, why did tavern keepers cover wine glasses?",
+     "options": [
+      "To keep flies from getting in",
+      "So the wine would cool down faster",
+      "To decorate the bar counter"
+     ]
+    },
+    "fr": {
+     "question": "Selon l'une des légendes, pourquoi les taverniers couvraient-ils les verres de vin ?",
+     "options": [
+      "Pour empêcher les mouches d'entrer",
+      "Pour que le vin refroidisse plus vite",
+      "Pour décorer le comptoir du bar"
+     ]
+    },
+    "de": {
+     "question": "Warum deckten die Wirte laut einer der Legenden die Weingläser ab?",
+     "options": [
+      "Damit keine Fliegen hineinkamen",
+      "Damit der Wein schneller abkühlte",
+      "Um die Theke zu dekorieren"
+     ]
+    },
+    "zh": {
+     "question": "根据其中一个传说，酒馆老板为什么要给酒杯盖上盖子？",
+     "options": [
+      "为了不让苍蝇飞进去",
+      "为了让酒冷却得更快",
+      "为了装饰吧台"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "El tapeo: una tradición española",
+   "position": 1,
+   "es_question": "¿Qué es lo que más fomenta el tapeo, según el texto?",
+   "translations": {
+    "en": {
+     "question": "According to the text, what does tapeo encourage most?",
+     "options": [
+      "Conversation and togetherness",
+      "Eating silently and quickly",
+      "Eating as cheaply as possible"
+     ]
+    },
+    "fr": {
+     "question": "Selon le texte, qu'est-ce que le tapeo favorise le plus ?",
+     "options": [
+      "La conversation et la convivialité",
+      "Manger en silence et vite",
+      "Manger au moindre coût"
+     ]
+    },
+    "de": {
+     "question": "Was fördert das Tapeo laut dem Text am meisten?",
+     "options": [
+      "Gespräch und Geselligkeit",
+      "Schweigend und schnell essen",
+      "So billig wie möglich essen"
+     ]
+    },
+    "zh": {
+     "question": "根据文章，“tapeo”最能促进什么？",
+     "options": [
+      "交谈和相聚",
+      "默默地、快速地吃饭",
+      "尽可能吃得便宜"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "El tapeo: una tradición española",
+   "position": 2,
+   "es_question": "¿Dónde insisten muchos españoles que se vive la experiencia auténtica del tapeo?",
+   "translations": {
+    "en": {
+     "question": "Where do many Spaniards insist the authentic tapeo experience is found?",
+     "options": [
+      "Walking the streets of a Spanish city",
+      "Only in luxury restaurants",
+      "Only by cooking at home"
+     ]
+    },
+    "fr": {
+     "question": "Où de nombreux Espagnols affirment-ils que l'on vit l'expérience authentique du tapeo ?",
+     "options": [
+      "En parcourant les rues d'une ville espagnole",
+      "Uniquement dans des restaurants de luxe",
+      "Uniquement en cuisinant chez soi"
+     ]
+    },
+    "de": {
+     "question": "Wo, betonen viele Spanier, erlebt man das authentische Tapeo?",
+     "options": [
+      "Beim Streifen durch die Straßen einer spanischen Stadt",
+      "Nur in Luxusrestaurants",
+      "Nur beim Kochen zu Hause"
+     ]
+    },
+    "zh": {
+     "question": "许多西班牙人坚持认为，在哪里才能体验到真正的“tapeo”？",
+     "options": [
+      "漫步在西班牙城市的街头",
+      "只有在豪华餐厅",
+      "只能在家里做饭"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "El teletrabajo, ¿libertad o aislamiento?",
+   "position": 0,
+   "es_question": "Según el texto, ¿qué grupo suele experimentar más soledad con el teletrabajo?",
+   "translations": {
+    "en": {
+     "question": "According to the text, which group tends to feel more lonely when working from home?",
+     "options": [
+      "People who live alone",
+      "People with young children",
+      "People who work in very large offices"
+     ]
+    },
+    "fr": {
+     "question": "Selon le texte, quel groupe ressent le plus de solitude avec le télétravail ?",
+     "options": [
+      "Les personnes qui vivent seules",
+      "Les personnes qui ont de jeunes enfants",
+      "Les personnes qui travaillent dans de très grands bureaux"
+     ]
+    },
+    "de": {
+     "question": "Welche Gruppe fühlt sich laut dem Text im Homeoffice am häufigsten einsam?",
+     "options": [
+      "Menschen, die allein leben",
+      "Menschen mit kleinen Kindern",
+      "Menschen, die in sehr großen Büros arbeiten"
+     ]
+    },
+    "zh": {
+     "question": "根据文章，哪一类人在远程办公时最容易感到孤独？",
+     "options": [
+      "独居的人",
+      "有年幼孩子的人",
+      "在大型办公室工作的人"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "El teletrabajo, ¿libertad o aislamiento?",
+   "position": 1,
+   "es_question": "¿Qué distingue el autor entre dos formas distintas de teletrabajo?",
+   "translations": {
+    "en": {
+     "question": "Which two different forms of remote work does the author distinguish?",
+     "options": [
+      "Remote work imposed abruptly and a well-planned hybrid model",
+      "Legal remote work and illegal remote work",
+      "Paid remote work and unpaid remote work"
+     ]
+    },
+    "fr": {
+     "question": "Quelles deux formes différentes de télétravail l'auteur distingue-t-il ?",
+     "options": [
+      "Le télétravail imposé brutalement et un modèle hybride bien planifié",
+      "Le télétravail légal et le télétravail illégal",
+      "Le télétravail rémunéré et le télétravail non rémunéré"
+     ]
+    },
+    "de": {
+     "question": "Welche zwei verschiedenen Formen von Homeoffice unterscheidet der Autor?",
+     "options": [
+      "Abrupt verordnetes Homeoffice und ein gut geplantes Hybridmodell",
+      "Legales und illegales Homeoffice",
+      "Bezahltes und unbezahltes Homeoffice"
+     ]
+    },
+    "zh": {
+     "question": "作者区分了哪两种不同形式的远程办公？",
+     "options": [
+      "突然被强制实行的远程办公，以及规划良好的混合模式",
+      "合法的远程办公和非法的远程办公",
+      "有薪的远程办公和无薪的远程办公"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "El teletrabajo, ¿libertad o aislamiento?",
+   "position": 2,
+   "es_question": "¿Cuál es la conclusión final del autor sobre el teletrabajo?",
+   "translations": {
+    "en": {
+     "question": "What is the author's final conclusion about remote work?",
+     "options": [
+      "It is neither good nor bad in itself; its success depends on how companies manage it",
+      "It is always better than working on site",
+      "It should be banned in all companies"
+     ]
+    },
+    "fr": {
+     "question": "Quelle est la conclusion finale de l'auteur sur le télétravail ?",
+     "options": [
+      "Il n'est ni bon ni mauvais en soi ; son succès dépend de la façon dont les entreprises le gèrent",
+      "Il est toujours préférable au travail sur site",
+      "Il devrait être interdit dans toutes les entreprises"
+     ]
+    },
+    "de": {
+     "question": "Was ist das abschließende Fazit des Autors zum Homeoffice?",
+     "options": [
+      "Es ist an sich weder gut noch schlecht; sein Erfolg hängt davon ab, wie Unternehmen es gestalten",
+      "Es ist immer besser als Präsenzarbeit",
+      "Es sollte in allen Unternehmen verboten werden"
+     ]
+    },
+    "zh": {
+     "question": "作者对远程办公的最终结论是什么？",
+     "options": [
+      "它本身无所谓好坏，成败取决于企业如何管理",
+      "它总是比到岗办公更好",
+      "应该在所有企业中禁止"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "在商店",
+   "position": 0,
+   "es_question": "¿Qué quiere comprar Xiaoming en la tienda?",
+   "translations": {
+    "en": {
+     "question": "What does Xiaoming want to buy at the store?",
+     "options": [
+      "A pen and a notebook",
+      "A book and a pencil",
+      "A pair of shoes"
+     ]
+    },
+    "fr": {
+     "question": "Qu'est-ce que Xiaoming veut acheter dans la boutique ?",
+     "options": [
+      "Un stylo et un cahier",
+      "Un livre et un crayon",
+      "Une paire de chaussures"
+     ]
+    },
+    "de": {
+     "question": "Was möchte Xiaoming im Laden kaufen?",
+     "options": [
+      "Einen Stift und ein Heft",
+      "Ein Buch und einen Bleistift",
+      "Ein Paar Schuhe"
+     ]
+    },
+    "zh": {
+     "question": "小明想在商店里买什么？",
+     "options": [
+      "一支笔和一个本子",
+      "一本书和一支铅笔",
+      "一双鞋"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "在商店",
+   "position": 1,
+   "es_question": "¿De qué color es la pluma que elige Xiaoming?",
+   "translations": {
+    "en": {
+     "question": "What color is the pen Xiaoming chooses?",
+     "options": [
+      "Blue",
+      "Red",
+      "Black"
+     ]
+    },
+    "fr": {
+     "question": "De quelle couleur est le stylo que choisit Xiaoming ?",
+     "options": [
+      "Bleu",
+      "Rouge",
+      "Noir"
+     ]
+    },
+    "de": {
+     "question": "Welche Farbe hat der Stift, den Xiaoming auswählt?",
+     "options": [
+      "Blau",
+      "Rot",
+      "Schwarz"
+     ]
+    },
+    "zh": {
+     "question": "小明选的笔是什么颜色的？",
+     "options": [
+      "蓝色",
+      "红色",
+      "黑色"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "在商店",
+   "position": 2,
+   "es_question": "¿Cuánto paga Xiaoming en total?",
+   "translations": {
+    "en": {
+     "question": "How much does Xiaoming pay in total?",
+     "options": [
+      "Eight yuan",
+      "Five yuan",
+      "Ten yuan"
+     ]
+    },
+    "fr": {
+     "question": "Combien Xiaoming paie-t-il au total ?",
+     "options": [
+      "Huit yuans",
+      "Cinq yuans",
+      "Dix yuans"
+     ]
+    },
+    "de": {
+     "question": "Wie viel bezahlt Xiaoming insgesamt?",
+     "options": [
+      "Acht Yuan",
+      "Fünf Yuan",
+      "Zehn Yuan"
+     ]
+    },
+    "zh": {
+     "question": "小明一共付了多少钱？",
+     "options": [
+      "八块钱",
+      "五块钱",
+      "十块钱"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "第一次骑自行车",
+   "position": 0,
+   "es_question": "小美今年几岁？",
+   "translations": {
+    "en": {
+     "question": "小美今年几岁？",
+     "options": [
+      "八岁",
+      "十岁",
+      "六岁"
+     ]
+    },
+    "fr": {
+     "question": "小美今年几岁？",
+     "options": [
+      "八岁",
+      "十岁",
+      "六岁"
+     ]
+    },
+    "de": {
+     "question": "小美今年几岁？",
+     "options": [
+      "八岁",
+      "十岁",
+      "六岁"
+     ]
+    },
+    "zh": {
+     "question": "小美今年几岁？",
+     "options": [
+      "八岁",
+      "十岁",
+      "六岁"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "第一次骑自行车",
+   "position": 1,
+   "es_question": "爸爸带小美去哪儿学骑自行车？",
+   "translations": {
+    "en": {
+     "question": "爸爸带小美去哪儿学骑自行车？",
+     "options": [
+      "公园",
+      "学校",
+      "家里的院子"
+     ]
+    },
+    "fr": {
+     "question": "爸爸带小美去哪儿学骑自行车？",
+     "options": [
+      "公园",
+      "学校",
+      "家里的院子"
+     ]
+    },
+    "de": {
+     "question": "爸爸带小美去哪儿学骑自行车？",
+     "options": [
+      "公园",
+      "学校",
+      "家里的院子"
+     ]
+    },
+    "zh": {
+     "question": "爸爸带小美去哪儿学骑自行车？",
+     "options": [
+      "公园",
+      "学校",
+      "家里的院子"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "第一次骑自行车",
+   "position": 2,
+   "es_question": "小美学会骑自行车以后有什么感觉？",
+   "translations": {
+    "en": {
+     "question": "小美学会骑自行车以后有什么感觉？",
+     "options": [
+      "很惊讶也很高兴",
+      "很害怕也很生气",
+      "很累也很难过"
+     ]
+    },
+    "fr": {
+     "question": "小美学会骑自行车以后有什么感觉？",
+     "options": [
+      "很惊讶也很高兴",
+      "很害怕也很生气",
+      "很累也很难过"
+     ]
+    },
+    "de": {
+     "question": "小美学会骑自行车以后有什么感觉？",
+     "options": [
+      "很惊讶也很高兴",
+      "很害怕也很生气",
+      "很累也很难过"
+     ]
+    },
+    "zh": {
+     "question": "小美学会骑自行车以后有什么感觉？",
+     "options": [
+      "很惊讶也很高兴",
+      "很害怕也很生气",
+      "很累也很难过"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "手机应该怎么用？",
+   "position": 0,
+   "es_question": "作者认为手机本身是不是问题？",
+   "translations": {
+    "en": {
+     "question": "作者认为手机本身是不是问题？",
+     "options": [
+      "不是，关键在于我们怎么使用它",
+      "是，手机本身就是问题",
+      "手机应该被完全禁止"
+     ]
+    },
+    "fr": {
+     "question": "作者认为手机本身是不是问题？",
+     "options": [
+      "不是，关键在于我们怎么使用它",
+      "是，手机本身就是问题",
+      "手机应该被完全禁止"
+     ]
+    },
+    "de": {
+     "question": "作者认为手机本身是不是问题？",
+     "options": [
+      "不是，关键在于我们怎么使用它",
+      "是，手机本身就是问题",
+      "手机应该被完全禁止"
+     ]
+    },
+    "zh": {
+     "question": "作者认为手机本身是不是问题？",
+     "options": [
+      "不是，关键在于我们怎么使用它",
+      "是，手机本身就是问题",
+      "手机应该被完全禁止"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "手机应该怎么用？",
+   "position": 1,
+   "es_question": "如果每天花很多时间看短视频，却没有时间陪家人，会怎么样？",
+   "translations": {
+    "en": {
+     "question": "如果每天花很多时间看短视频，却没有时间陪家人，会怎么样？",
+     "options": [
+      "手机就变成了一种负担",
+      "手机会变得更聪明",
+      "什么都不会改变"
+     ]
+    },
+    "fr": {
+     "question": "如果每天花很多时间看短视频，却没有时间陪家人，会怎么样？",
+     "options": [
+      "手机就变成了一种负担",
+      "手机会变得更聪明",
+      "什么都不会改变"
+     ]
+    },
+    "de": {
+     "question": "如果每天花很多时间看短视频，却没有时间陪家人，会怎么样？",
+     "options": [
+      "手机就变成了一种负担",
+      "手机会变得更聪明",
+      "什么都不会改变"
+     ]
+    },
+    "zh": {
+     "question": "如果每天花很多时间看短视频，却没有时间陪家人，会怎么样？",
+     "options": [
+      "手机就变成了一种负担",
+      "手机会变得更聪明",
+      "什么都不会改变"
+     ]
+    }
+   }
+  },
+  {
+   "text_title": "手机应该怎么用？",
+   "position": 2,
+   "es_question": "作者建议家长和孩子一起做什么？",
+   "translations": {
+    "en": {
+     "question": "作者建议家长和孩子一起做什么？",
+     "options": [
+      "制定使用手机的规则，比如每天只能用一个小时",
+      "完全不让孩子用手机",
+      "让孩子随便用手机，没有规则"
+     ]
+    },
+    "fr": {
+     "question": "作者建议家长和孩子一起做什么？",
+     "options": [
+      "制定使用手机的规则，比如每天只能用一个小时",
+      "完全不让孩子用手机",
+      "让孩子随便用手机，没有规则"
+     ]
+    },
+    "de": {
+     "question": "作者建议家长和孩子一起做什么？",
+     "options": [
+      "制定使用手机的规则，比如每天只能用一个小时",
+      "完全不让孩子用手机",
+      "让孩子随便用手机，没有规则"
+     ]
+    },
+    "zh": {
+     "question": "作者建议家长和孩子一起做什么？",
+     "options": [
+      "制定使用手机的规则，比如每天只能用一个小时",
+      "完全不让孩子用手机",
+      "让孩子随便用手机，没有规则"
+     ]
+    }
+   }
+  }
+ ]
+}

@@ -4,19 +4,24 @@ import { useState, useTransition } from 'react'
 import Link from 'next/link'
 import { reviewWord } from '@/app/actions/vocabulary'
 import { schedule } from '@/lib/srs'
+import { CoverScene, coverSceneFor } from '@/components/Library/CoverScenes'
 import { COLORS, CARD_RADIUS, accentBase } from '@/lib/theme'
 import { useT } from '@/components/i18n/I18nProvider'
-import type { DictKey } from '@/lib/i18n/dict'
+import { blank } from '@/lib/cloze'
+import { checkAnswer, type Verdict } from '@/lib/answer'
+import type { DictKey, ErrorKey } from '@/lib/i18n/dict'
 import type { Grade, Language } from '@/types'
 
 interface Card {
   id: string
   word: string
   translation: string
+  pinyin?: string
   context?: string
   ease_factor: number
   interval_days: number
   repetitions: number
+  last_reviewed_at?: string | null
 }
 
 const GRADES: { grade: Grade; labelKey: DictKey; color: string }[] = [
@@ -26,29 +31,26 @@ const GRADES: { grade: Grade; labelKey: DictKey; color: string }[] = [
   { grade: 'easy', labelKey: 'grade_easy', color: COLORS.mossMid },
 ]
 
-function formatInterval(days: number, t: (key: DictKey) => string): string {
+function formatInterval(days: number, t: (key: DictKey, vars?: Record<string, string | number>) => string): string {
   if (days <= 0) return t('time_today')
   if (days === 1) return t('time_tomorrow')
-  if (days < 30) return `${days} d`
+  if (days < 30) return t('time_days', { n: days })
   const months = Math.round(days / 30)
-  return months === 1 ? t('time_month') : `${months} ${t('time_months')}`
-}
-
-function blankContext(context: string, word: string): string {
-  const escaped = word.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')
-  const re = new RegExp(`\\b${escaped}\\b`, 'i')
-  return re.test(context) ? context.replace(re, '____') : context
+  return months === 1 ? t('time_month') : t('time_months', { n: months })
 }
 
 // AC US6.2/US6.3: el frente muestra la oración con la palabra oculta (estilo Anki), y el
 // intervalo resultante de cada botón se ve ANTES de elegir — nada de memorizar el algoritmo.
 export function ReviewSession({ cards, language }: { cards: Card[]; language: Language }) {
   const t = useT()
-  const [queue] = useState(cards)
+  const [queue, setQueue] = useState(cards)
   const [index, setIndex] = useState(0)
   const [revealed, setRevealed] = useState(false)
   const [reviewedCount, setReviewedCount] = useState(0)
   const [isPending, startTransition] = useTransition()
+  const [answer, setAnswer] = useState('')
+  const [verdict, setVerdict] = useState<Verdict>('wrong')
+  const [error, setError] = useState<ErrorKey | null>(null)
   const accent = accentBase(language)
 
   const current = queue[index]
@@ -57,6 +59,17 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
   if (!current) {
     return (
       <div className="text-center">
+        {reviewedCount === 0 && (
+          <div
+            className="mx-auto mb-5 h-[100px] w-[154px] overflow-hidden"
+            style={{ borderRadius: 16, transform: 'rotate(-3deg)', boxShadow: '0 8px 20px rgba(20,24,28,0.16)', border: '4px solid #fff' }}
+          >
+            {(() => {
+              const art = coverSceneFor('coffee')
+              return art ? <CoverScene art={art} /> : null
+            })()}
+          </div>
+        )}
         {reviewedCount > 0 && (
           <svg
             className="lf-completion-icon mx-auto mb-3"
@@ -107,12 +120,31 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
   // no pierde nada de lo ya calificado — no hay estado "pendiente de guardar" que perder.
   function handleGrade(grade: Grade) {
     startTransition(async () => {
-      await reviewWord(current.id, grade)
+      const result = await reviewWord(current.id, grade)
+      if (result.error) {
+        setError(result.error)
+        return
+      }
+      // "Otra vez": la tarjeta vuelve al final de esta misma sesión.
+      if (grade === 'again') {
+        const next = schedule(current, grade)
+        setQueue((q) => [...q, { ...current, ...next, last_reviewed_at: new Date().toISOString() }])
+      }
+      setError(null)
       setReviewedCount((c) => c + 1)
       setRevealed(false)
+      setAnswer('')
       setIndex((i) => i + 1)
     })
   }
+
+  function reveal(value: string) {
+    setVerdict(checkAnswer(value, current.word, current.pinyin))
+    setRevealed(true)
+  }
+
+  const hidden = current.context ? blank(current.context, current.word) : null
+  const suggested: Grade = verdict === 'wrong' ? 'again' : verdict === 'accent' ? 'hard' : 'good'
 
   return (
     <div>
@@ -129,55 +161,90 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
           padding: '40px 32px',
         }}
       >
-        {current.context ? (
+        {revealed && current.context ? (
           <p className="text-lg leading-relaxed" style={{ color: COLORS.ink }}>
-            {revealed ? current.context : blankContext(current.context, current.word)}
+            {current.context}
           </p>
-        ) : (
-          <p className="text-lg" style={{ color: COLORS.ink }}>
-            {revealed ? current.word : t('review_question')}
+        ) : hidden ? (
+          <p className="text-lg leading-relaxed" style={{ color: COLORS.ink }}>
+            {hidden}
+          </p>
+        ) : null}
+
+        {!revealed && (
+          <p className="mt-3 text-sm" style={{ color: COLORS.muted }}>
+            {current.translation}
           </p>
         )}
 
         {revealed && (
           <div className="mt-4 border-t pt-4" style={{ borderColor: 'rgba(20,24,28,0.1)' }}>
-            <p className="font-jakarta" style={{ fontSize: 20, fontWeight: 800, color: accent }}>
+            <p role="status" className="mb-2 text-sm font-bold" style={{ color: verdict === 'wrong' ? COLORS.stateNew : verdict === 'accent' ? COLORS.stateLearning : COLORS.stateKnown }}>
+              {t(verdict === 'wrong' ? 'review_wrong' : verdict === 'accent' ? 'review_accent' : 'review_right')}
+            </p>
+            <p className="font-jakarta" style={{ fontSize: 22, fontWeight: 800, color: accent }}>
               {current.word}
             </p>
+            {current.pinyin && <p style={{ color: COLORS.ink }}>{current.pinyin}</p>}
             <p className="mt-1 text-sm" style={{ color: COLORS.muted }}>
               {current.translation}
             </p>
           </div>
         )}
 
+        {error && (
+          <p role="alert" className="mt-3 text-sm" style={{ color: COLORS.stateNew }}>
+            {t(error)}
+          </p>
+        )}
+
         {!revealed ? (
-          <button
-            type="button"
-            onClick={() => setRevealed(true)}
-            className="font-jakarta mt-6 rounded-full px-6 py-3 text-sm font-bold text-white"
-            style={{ background: accent }}
+          <form
+            className="mt-6 flex flex-col items-center gap-3"
+            onSubmit={(e) => {
+              e.preventDefault()
+              reveal(answer)
+            }}
           >
-            {t('review_show_answer')}
-          </button>
+            <input
+              key={index}
+              autoFocus
+              value={answer}
+              onChange={(e) => setAnswer(e.target.value)}
+              placeholder={t('review_type_ph')}
+              aria-label={t('review_type_ph')}
+              lang={language}
+              autoComplete="off"
+              autoCapitalize="off"
+              spellCheck={false}
+              className="w-full max-w-[320px] rounded-full px-4 py-2.5 text-center"
+              style={{ border: '1px solid rgba(20,24,28,0.2)', background: '#fff', color: COLORS.ink }}
+            />
+            <button type="submit" className="rounded-full px-6 py-2.5 text-sm font-bold text-white" style={{ background: accent }}>
+              {t('review_check')}
+            </button>
+            <button type="button" onClick={() => reveal('')} className="text-sm underline" style={{ color: COLORS.muted }}>
+              {t('review_dont_know')}
+            </button>
+          </form>
         ) : (
           <div className="mt-6 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
             {GRADES.map(({ grade, labelKey, color }) => {
-              const preview = schedule(
-                { ease_factor: current.ease_factor, interval_days: current.interval_days, repetitions: current.repetitions },
-                grade
-              )
+              const preview = schedule(current, grade)
               return (
                 <button
                   key={grade}
                   type="button"
+                  autoFocus={grade === suggested}
+                  data-suggested={grade === suggested || undefined}
                   disabled={isPending}
                   onClick={() => handleGrade(grade)}
-                  className="font-jakarta rounded-xl px-2 py-3 text-sm font-bold text-white disabled:opacity-60"
-                  style={{ background: color }}
+                  className="lf-tap font-jakarta rounded-xl px-2 py-3 text-sm font-bold disabled:opacity-60"
+                  style={{ background: '#fff', color: COLORS.ink, border: '1px solid rgba(20,24,28,0.14)', borderTop: `3px solid ${color}` }}
                 >
                   {t(labelKey)}
-                  <span className="mt-1 block text-[15px] font-extrabold opacity-95">
-                    {formatInterval(preview.interval_days, t)}
+                  <span className="mt-0.5 block text-[12.5px] font-semibold" style={{ color: COLORS.muted }}>
+                    {grade === 'again' ? t('time_today') : formatInterval(preview.interval_days, t)}
                   </span>
                 </button>
               )

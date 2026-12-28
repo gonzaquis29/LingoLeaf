@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react'
-import { COLORS, CARD_RADIUS } from '@/lib/theme'
+import { COLORS, CARD_RADIUS, accentSoft } from '@/lib/theme'
 
 export function AuthCard({
   children,
@@ -12,27 +12,23 @@ export function AuthCard({
 }) {
   return (
     <main
-      className="relative flex min-h-screen flex-1 items-center justify-center overflow-hidden"
-      style={{ background: '#FFFFFF' }}
+      className="relative flex min-h-screen flex-1 flex-col items-center justify-center gap-6 overflow-hidden px-4 py-10"
+      style={{ background: `radial-gradient(90% 55% at 50% 0%, ${accentSoft()} 0%, #FFFFFF 75%)` }}
     >
+      <div className="relative z-10 flex items-center gap-2.5">
+        <svg width="30" height="30" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 4C25 8 27 18 16 28C5 18 7 8 16 4Z" fill="#14181C" />
+          <path d="M16 9V24M16 15L11 11M16 21L21 17" stroke="#FFFFFF" strokeWidth="1.4" strokeLinecap="round" />
+        </svg>
+        <span className="font-jakarta text-[22px] font-extrabold" style={{ color: COLORS.ink }}>
+          Lingoleaf
+        </span>
+      </div>
       <div
-        className="absolute rounded-full"
-        style={{
-          top: -60,
-          left: '50%',
-          transform: 'translateX(-50%)',
-          width: 280,
-          height: 280,
-          background: COLORS.mossSoft,
-          zIndex: 0,
-        }}
-      />
-      <div
-        className="relative z-10 w-[440px] max-w-[92vw]"
+        className="relative z-10 w-[440px] max-w-full px-6 py-8 sm:px-9 sm:py-10"
         style={{
           background: COLORS.creamCard,
           borderRadius: CARD_RADIUS,
-          padding: '40px 36px',
           boxShadow: '0 20px 50px rgba(20,24,28,0.12)',
         }}
       >

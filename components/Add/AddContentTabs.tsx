@@ -47,7 +47,7 @@ export function AddContentTabs({ activeLang, catalogTexts }: { activeLang: Langu
 
   return (
     <div>
-      <div className="mb-8 grid grid-cols-1 gap-4 sm:grid-cols-3">
+      <div className="mb-6 grid grid-cols-3 gap-2 sm:mb-8 sm:gap-4">
         {options.map((o) => {
           const active = tab === o.id
           return (
@@ -55,7 +55,7 @@ export function AddContentTabs({ activeLang, catalogTexts }: { activeLang: Langu
               key={o.id}
               type="button"
               onClick={() => setTab(o.id)}
-              className="lf-tap flex items-start gap-3.5 p-4 text-left"
+              className="lf-tap flex flex-col items-center gap-2 p-3 text-center sm:flex-row sm:items-start sm:gap-3.5 sm:p-4 sm:text-left"
               style={{
                 borderRadius: CARD_RADIUS,
                 background: active ? accentSoft(activeLang) : COLORS.creamCard,
@@ -63,7 +63,7 @@ export function AddContentTabs({ activeLang, catalogTexts }: { activeLang: Langu
               }}
             >
               <span
-                className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full"
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full sm:h-11 sm:w-11"
                 style={{ background: active ? accent : accentSoft(activeLang), color: active ? '#fff' : accentStrong(activeLang) }}
               >
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
@@ -71,10 +71,10 @@ export function AddContentTabs({ activeLang, catalogTexts }: { activeLang: Langu
                 </svg>
               </span>
               <span>
-                <span className="font-jakarta block text-[15px] font-extrabold" style={{ color: COLORS.ink }}>
+                <span className="font-jakarta block text-[12.5px] font-extrabold leading-tight sm:text-[15px]" style={{ color: COLORS.ink }}>
                   {o.label}
                 </span>
-                <span className="mt-0.5 block text-[12.5px] leading-snug" style={{ color: COLORS.muted }}>
+                <span className="mt-0.5 hidden text-[12.5px] leading-snug sm:block" style={{ color: COLORS.muted }}>
                   {o.desc}
                 </span>
               </span>
