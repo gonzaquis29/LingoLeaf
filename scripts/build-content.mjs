@@ -27,7 +27,7 @@ function parse(source, onHeader) {
     else if (line.startsWith('== ')) unit.grammar.push((block = { kind: 'grammar', title: rest, body: '', examples: [], questions: [] }))
     else if (line.startsWith('- ')) block.examples.push(rest.split(' | '))
     else if (line.startsWith('? ')) block.questions.push(question(rest, unit.title))
-    else if (line.startsWith('W ')) unit.words = rest.split('; ').map((pair) => pair.split('='))
+    else if (line.startsWith('W ')) unit.words = [...unit.words, ...rest.split('; ').map((pair) => pair.split('='))]
     else if (/^[DRL] /.test(line)) {
       const kind = { D: 'dialogue', R: 'reading', L: 'listening' }[line[0]]
       unit.sections.push((block = { kind, title: rest, text: '', lines: [], questions: [] }))
@@ -46,6 +46,17 @@ function parse(source, onHeader) {
 const units = ['fr', 'zh', 'en'].flatMap((language) =>
   parse(read(`${language}.txt`), ([title, level], n) => ({ id: `${language}-${n}`, language, title, level }))
 )
+// Ampliaciones (<idioma>-extra.txt): mismo formato; el "# título" dice a qué lección se suman.
+for (const language of ['fr', 'zh']) {
+  for (const extra of parse(read(`${language}-extra.txt`), ([title]) => ({ language, title }))) {
+    const unit = units.find((u) => u.language === language && u.title === extra.title)
+    if (!unit) throw new Error(`Ampliación sin lección: ${extra.title}`)
+    unit.grammar.push(...extra.grammar)
+    unit.words.push(...extra.words)
+    unit.sections.push(...extra.sections)
+  }
+}
+
 // Material real descargado: frases de Tatoeba (fetch-sentences.mjs) y Wikipedia (fetch-wiki.mjs).
 const optional = (name) => (existsSync(new URL(`../content/course/${name}`, import.meta.url)) ? JSON.parse(read(name)) : {})
 const sentences = optional('sentences.json')

@@ -983,38 +983,7 @@
    "license": "CC BY-SA 4.0"
   }
  ],
- "zh-0": [
-  {
-   "id": 10457912,
-   "text": "汤姆遇上麻烦了。",
-   "translation": "Tom got into trouble.",
-   "language": "en",
-   "by": "GlossaMatik",
-   "audio": "https://tatoeba.org/audio/download/992928",
-   "voice": "GlossaMatik",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 429322,
-   "text": "恐怕不行。",
-   "translation": "Me temo que no.",
-   "language": "es",
-   "by": "GlossaMatik",
-   "audio": "https://tatoeba.org/audio/download/988891",
-   "voice": "GlossaMatik",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 10570094,
-   "text": "别吃太多。",
-   "translation": "No comas demasiado.",
-   "language": "es",
-   "by": "GlossaMatik",
-   "audio": "https://tatoeba.org/audio/download/992963",
-   "voice": "GlossaMatik",
-   "license": "CC BY-NC 4.0"
-  }
- ],
+ "zh-0": [],
  "zh-1": [
   {
    "id": 426430,
@@ -2682,6 +2651,56 @@
    "audio": "https://tatoeba.org/audio/download/1095590",
    "voice": "Adrien_FR",
    "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1683228,
+   "text": "Ils courent maintenant.",
+   "translation": "Ahora están corriendo.",
+   "language": "es",
+   "by": "belgavox",
+   "audio": "https://tatoeba.org/audio/download/76908",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3561773,
+   "text": "Chaque minute compte.",
+   "translation": "Cada minuto cuenta.",
+   "language": "es",
+   "by": "GB3",
+   "audio": "https://tatoeba.org/audio/download/217540",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 2799237,
+   "text": "J'ai entendu un bruit.",
+   "translation": "Escuché un ruido.",
+   "language": "es",
+   "by": "Rockaround",
+   "audio": "https://tatoeba.org/audio/download/166866",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1226571,
+   "text": "Tu me fais peur.",
+   "translation": "Me das miedo.",
+   "language": "es",
+   "by": "rene1596",
+   "audio": "https://tatoeba.org/audio/download/67843",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5364435,
+   "text": "Tom est heureux.",
+   "translation": "Tom es feliz.",
+   "language": "es",
+   "by": "pititnatole",
+   "audio": "https://tatoeba.org/audio/download/473940",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
   }
  ],
  "fr-13": [
@@ -2733,6 +2752,36 @@
    "by": "hortusdei",
    "audio": "https://tatoeba.org/audio/download/25394",
    "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4805504,
+   "text": "Nous ne pouvons nous y rendre.",
+   "translation": "No podemos ir.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/474805",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 135530,
+   "text": "Venez nous aider.",
+   "translation": "Venga a ayudarnos, por favor.",
+   "language": "es",
+   "by": "Cocorico",
+   "audio": "https://tatoeba.org/audio/download/12466",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 7414644,
+   "text": "Laisse-moi appeler Tom.",
+   "translation": "Déjame llamar a Tom.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1095694",
+   "voice": "Adrien_FR",
    "license": "CC BY-NC 4.0"
   }
  ],
@@ -2786,6 +2835,36 @@
    "audio": "https://tatoeba.org/audio/download/473153",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 3794687,
+   "text": "Je vais en choisir un.",
+   "translation": "Elegiré uno.",
+   "language": "es",
+   "by": "Danquebec",
+   "audio": "https://tatoeba.org/audio/download/230593",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3326846,
+   "text": "Quel est le salaire minimum en Islande ?",
+   "translation": "¿Cuál es el sueldo mínimo en Islandia?",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/653709",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 15735,
+   "text": "J'étudie à l'étranger.",
+   "translation": "Estudio en el extranjero.",
+   "language": "es",
+   "by": "Scott",
+   "audio": "https://tatoeba.org/audio/download/334170",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
   }
  ],
  "fr-15": [
@@ -2797,6 +2876,76 @@
    "by": "lbdx",
    "audio": "https://tatoeba.org/audio/download/1102817",
    "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 2415946,
+   "text": "Je vous envie.",
+   "translation": "Te envidio.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/472845",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 338203,
+   "text": "J'ai sommeil !",
+   "translation": "¡Tengo sueño!",
+   "language": "es",
+   "by": "TRANG",
+   "audio": "https://tatoeba.org/audio/download/472623",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 10672824,
+   "text": "Le football est un sport.",
+   "translation": "El fútbol es un deporte.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1097970",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6465508,
+   "text": "Apportez de la nourriture.",
+   "translation": "Traed comida.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/473158",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 10670756,
+   "text": "C'est devenu une habitude.",
+   "translation": "Se hizo un hábito.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1095566",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5390523,
+   "text": "J'ai un rendez-vous à 14:30.",
+   "translation": "Tengo una cita a las dos y media.",
+   "language": "es",
+   "by": "pititnatole",
+   "audio": "https://tatoeba.org/audio/download/472281",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 658819,
+   "text": "Tu parais fatigué.",
+   "translation": "Pareces cansado.",
+   "language": "es",
+   "by": "U2FS",
+   "audio": "https://tatoeba.org/audio/download/42231",
+   "voice": "Phoenix",
    "license": "CC BY-NC 4.0"
   }
  ],
@@ -2820,6 +2969,56 @@
    "audio": "https://tatoeba.org/audio/download/472244",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 1188273,
+   "text": "Nous avons obéi au règlement.",
+   "translation": "Nosotros obedecimos las reglas.",
+   "language": "es",
+   "by": "rene1596",
+   "audio": "https://tatoeba.org/audio/download/67141",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4681740,
+   "text": "J'étais en retard.",
+   "translation": "Llegué tarde.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/472921",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 4253337,
+   "text": "Je suis ton chef.",
+   "translation": "Soy tu jefa.",
+   "language": "es",
+   "by": "LaghmanC",
+   "audio": "https://tatoeba.org/audio/download/249998",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4860608,
+   "text": "Ce n'est pas dans le dossier.",
+   "translation": "Eso no está en el archivo.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/271413",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 9079698,
+   "text": "Je ne pouvais pas refuser.",
+   "translation": "No me pude rehusar.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1097919",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
   }
  ],
  "fr-17": [

@@ -1,0 +1,71 @@
+# Acciones en curso y experiencia
+W 准备=prepararse; 旅行=viaje; 机票=boleto de avión; 宾馆=hotel; 照片=foto; 地方=lugar; 听说=he oído que; 希望=esperar; 第一次=primera vez; 问=preguntar; 告诉=contar; 帮助=ayudar; 一起=juntos; 可能=quizá
+D 你去过西安吗
+小丽: 你在做什么呢？ | ¿Qué estás haciendo?
+阿强: 我正在看机票呢。 | Estoy mirando boletos de avión.
+小丽: 你要去哪儿？ | ¿Adónde vas?
+阿强: 西安。你去过吗？ | A Xi'an. ¿Has estado?
+小丽: 去过两次。那儿很好玩儿。 | He estado dos veces. Es muy divertido.
+阿强: 我还没去过。住哪个宾馆好？ | Yo aún no. ¿En qué hotel conviene quedarse?
+小丽: 我住过火车站旁边的宾馆，很便宜。 | Me quedé en uno junto a la estación, muy barato.
+阿强: 太好了，谢谢你告诉我。 | Genial, gracias por contármelo.
+R 第一次一个人旅行
+今年夏天，我第一次一个人去旅行。以前我没坐过飞机，所以有点儿紧张。到了机场，很多人正在排队，我不知道应该去哪儿。一位阿姨看见我，问我是不是需要帮助。她已经坐过很多次飞机了，告诉我怎么办。在飞机上，她一直在看书，我一直在看窗外。到北京以后，我去了长城。那天天气很好，很多人在那儿照相。我也请别人帮我照了一张。晚上我给妈妈打电话，她正在做饭呢。我说：“妈妈，我一个人也可以！”
+q 作者以前坐过飞机吗？ | 坐过很多次 | *没坐过 | 坐过一次
+q 谁帮助了作者？ | *一位阿姨 | 妈妈 | 服务员
+q 作者在北京去了哪儿？ | 西安 | 商店 | *长城
+q 打电话的时候妈妈在做什么？ | *做饭 | 看书 | 照相
+
+# Comparar
+W 公斤=kilogramo; 米=metro; 高=alto; 矮=bajo; 新=nuevo; 旧=viejo; 房子=casa; 附近=cerca, alrededores; 方便=cómodo, práctico; 安静=tranquilo; 热闹=animado; 价格=precio; 地铁=metro (transporte); 公共汽车=autobús
+D 租房子
+中介: 这两个房子您都看过了，喜欢哪个？ | Ya vio las dos casas, ¿cuál le gusta?
+王兰: 第一个比第二个大。 | La primera es más grande que la segunda.
+中介: 对，可是价格也更贵。 | Sí, pero también es más cara.
+王兰: 第二个离地铁站近吗？ | ¿La segunda está cerca del metro?
+中介: 很近，走路五分钟，比第一个方便得多。 | Muy cerca, cinco minutos a pie, mucho más práctica.
+王兰: 两个房间一样安静吗？ | ¿Las dos son igual de tranquilas?
+中介: 第二个没有第一个安静。 | La segunda no es tan tranquila como la primera.
+王兰: 我想一想，明天告诉您。 | Lo pensaré y le digo mañana.
+R 南方和北方
+我家在北方，现在在南方上大学。这两个地方很不一样。北方的冬天比南方冷得多，可是房间里很暖和。南方的冬天没有北方那么冷，可是房间里常常很冷。北方人喜欢吃面条和饺子，南方人更喜欢吃米饭。我觉得南方的菜比北方的甜。天气方面，南方下雨下得最多，我每天都要带伞。说话也不一样，刚来的时候，我听不懂同学们的方言。现在习惯了。如果你问我最喜欢哪儿，我还是最喜欢自己的家。
+q 作者现在在哪儿上学？ | 北方 | *南方 | 国外
+q 哪儿的冬天更冷？ | *北方 | 南方 | 一样冷
+q 南方人更喜欢吃什么？ | 面条 | 饺子 | *米饭
+q 作者最喜欢哪儿？ | 大学 | *自己的家 | 南方
+
+# Complementos de resultado
+W 洗=lavar; 干净=limpio; 做完=terminar de hacer; 听懂=entender al oír; 看见=ver; 记住=memorizar; 忘记=olvidar; 钥匙=llave; 护照=pasaporte; 行李箱=maleta; 搬=mover, mudar; 拿=tomar, llevar; 检查=revisar; 清楚=claro
+D 我的护照呢
+丈夫: 你看见我的护照了吗？ | ¿Has visto mi pasaporte?
+妻子: 没看见。你把它放在哪儿了？ | No. ¿Dónde lo pusiste?
+丈夫: 我记不清楚了。 | No lo recuerdo bien.
+妻子: 行李箱你收拾好了吗？ | ¿Terminaste de hacer la maleta?
+丈夫: 收拾好了，衣服也洗干净了。 | Sí, y la ropa ya está lavada.
+妻子: 把行李箱打开看看。 | Abre la maleta y mira.
+丈夫: 找到了！我把护照放在裤子里了。 | ¡Lo encontré! Lo dejé en el pantalón.
+妻子: 下次一定要检查好。 | La próxima vez revisa bien.
+R 搬家
+上个星期我搬家了。搬家以前，我以为一天就能做完，没想到用了三天。第一天，我把书都放进箱子里，可是箱子太少，只好出去买。第二天，朋友开车来帮我。我们把大桌子搬到车上，发现门太小，差一点儿搬不出去。到了新家，我找不到钥匙，找了半个小时，最后在自己的口袋里找到了。第三天我打扫房间，把窗户擦干净了。累是很累，可是看见干净的新房间，我很高兴。晚上我请朋友吃饭，他说：“下次搬家别叫我！”
+q 搬家用了几天？ | 一天 | 两天 | *三天
+q 第一天缺什么？ | *箱子 | 车 | 钥匙
+q 钥匙在哪儿？ | 桌子上 | 车里 | *作者的口袋里
+q 朋友最后说什么？ | *下次搬家别叫他 | 新房间很漂亮 | 他很高兴
+
+# Si, aunque y porque
+W 健康=salud; 锻炼=ejercitarse; 感冒=resfriado; 发烧=fiebre; 舒服=cómodo, bien; 睡着=quedarse dormido; 压力=presión; 成绩=calificación; 努力=esforzarse; 进步=progreso; 机会=oportunidad; 邻居=vecino; 关心=preocuparse por; 放心=tranquilizarse
+D 看医生
+医生: 你哪儿不舒服？ | ¿Qué molestia tiene?
+小张: 因为最近工作很忙，所以我睡不着。 | Como el trabajo está muy pesado, no puedo dormir.
+医生: 发烧吗？ | ¿Tiene fiebre?
+小张: 不发烧，但是头很疼。 | No, pero me duele mucho la cabeza.
+医生: 你平时锻炼身体吗？ | ¿Suele hacer ejercicio?
+小张: 虽然想锻炼，但是没有时间。 | Aunque quiero, no tengo tiempo.
+医生: 如果你每天走路半个小时，就会好很多。 | Si camina media hora al día, mejorará mucho.
+小张: 好的，我一边走路一边听音乐。 | Bien, caminaré escuchando música.
+R 我的邻居
+我的邻居刘爷爷今年七十五岁。虽然年纪大了，但是他的身体很健康。因为他每天早上都去公园锻炼，所以很少生病。他一边打太极拳，一边跟朋友们聊天儿。去年我因为考试压力大，常常睡不着。刘爷爷知道了，就叫我跟他一起去公园。开始的时候我起不来，后来慢慢习惯了。一个月以后，我觉得舒服多了，学习成绩也有了进步。妈妈很放心，还做了很多饺子送给他。刘爷爷说：“如果你想健康，就别总是坐着。”
+q 刘爷爷为什么很少生病？ | *因为他每天锻炼 | 因为他很年轻 | 因为他常吃药
+q 作者为什么睡不着？ | 工作太忙 | *考试压力大 | 感冒了
+q 妈妈送给刘爷爷什么？ | 水果 | 茶 | *饺子
+q 刘爷爷的建议是什么？ | 多吃饭 | *别总是坐着 | 早点儿考试
