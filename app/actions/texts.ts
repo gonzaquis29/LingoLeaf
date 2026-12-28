@@ -1,6 +1,7 @@
 'use server'
 
 import { redirect } from 'next/navigation'
+import { revalidatePath } from 'next/cache'
 import { createClient } from '@/lib/supabase/server'
 import { tokenizeText } from '@/lib/tokenize'
 import { detectLevel } from '@/lib/level'
@@ -64,4 +65,20 @@ export async function addText(_prev: AddTextState, formData: FormData): Promise<
 
   if (error) return { error: 'err_text_save_failed' }
   redirect('/library')
+}
+
+// Solo borra textos propios; las palabras que guardaste desde él se quedan en tu repaso.
+export async function deleteText(textId: string): Promise<{ ok: boolean }> {
+  const supabase = await createClient()
+  const {
+    data: { user },
+  } = await supabase.auth.getUser()
+  if (!user) redirect('/login')
+
+  const { data: own } = await supabase.from('texts').select('id').eq('id', textId).eq('owner_id', user.id).maybeSingle()
+  if (!own) return { ok: false }
+  await supabase.from('vocabulary').update({ text_id: null }).eq('user_id', user.id).eq('text_id', textId)
+  const { data } = await supabase.from('texts').delete().eq('id', textId).eq('owner_id', user.id).select('id')
+  revalidatePath('/library')
+  return { ok: !!data?.length }
 }

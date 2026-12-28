@@ -6,5 +6,5 @@ export default async function Home() {
   const supabase = await createClient()
   const userId = await getUserId(supabase)
 
-  redirect(userId ? '/library' : '/login')
+  redirect(userId ? '/today' : '/login')
 }

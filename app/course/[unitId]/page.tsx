@@ -12,7 +12,8 @@ import { ItemQuiz } from '@/components/Course/Items'
 import { Exam, type ExamPart } from '@/components/Course/Exam'
 import { listeningItems } from '@/lib/practice'
 import { Lines, ListenAndChoose, RealSentences, WordList } from '@/components/Course/Spoken'
-import { DoneButton } from '@/components/Course/Done'
+import { FinishLesson } from '@/components/Course/Done'
+import { BuildSentence, Dictation, type Phrase } from '@/components/Course/Exercises'
 import { COLORS } from '@/lib/theme'
 import type { WordStatus } from '@/types'
 
@@ -71,6 +72,30 @@ export default async function UnitPage({ params }: { params: Promise<{ unitId: s
     )
   }
 
+  // Frases de la lección (ejemplos y diálogos) para armarlas pieza por pieza.
+  const segmenter = new Intl.Segmenter('zh', { granularity: 'word' })
+  const phrases: Phrase[] = [
+    ...unit.grammar.flatMap((g) => g.examples),
+    ...unit.sections.flatMap((s) => s.lines.map(([, said, meaning]) => [said, meaning])),
+  ]
+    .map(([text, meaning]) => ({
+      text,
+      meaning,
+      parts: unit.language === 'zh' ? [...segmenter.segment(text ?? '')].filter((p) => p.isWordLike).map((p) => p.segment) : (text ?? '').split(' ').filter((p) => !/^[?!:;.]+$/.test(p)),
+    }))
+    .filter((p) => p.meaning && !p.text.includes('=') && p.parts.length >= 3 && p.parts.length <= 9)
+    .slice(0, 8)
+  const lessons = COURSE.filter((u) => u.language === unit.language && !u.minutes)
+  const nextId = lessons[lessons.findIndex((u) => u.id === unit.id) + 1]?.id
+  const links = [
+    ['#gramatica', 'Gramática', unit.grammar.length],
+    ['#palabras', 'Palabras', words.length],
+    ['#armar', 'Ordenar frases', phrases.length],
+    ['#dictado', 'Dictado', words.length],
+    ['#reales', 'Voces reales', unit.real?.length],
+    ['#textos', 'Diálogos y lecturas', unit.sections.length],
+  ] as const
+
   const sections = await Promise.all(
     unit.sections.map(async (section, n) => (
       <section key={n} className="mt-10">
@@ -91,14 +116,22 @@ export default async function UnitPage({ params }: { params: Promise<{ unitId: s
   return (
     <>
       <Header {...header} />
-      <main className="mx-auto w-full max-w-[720px] flex-1 px-5 pb-24 pt-8">
-        <Link href="/course" className="text-sm underline">← Curso</Link>
-        <p className="mt-4 text-xs font-bold" style={{ color: COLORS.muted }}>{unit.level}</p>
-        <h1 className="font-jakarta mb-2 text-2xl font-extrabold">{unit.title}</h1>
-        <p className="text-[15px]">{unit.intro}</p>
+      <main className="lf-lesson mx-auto w-full max-w-[720px] flex-1 px-4 pb-24 pt-5">
+        <div className="lf-hero">
+          <Link href="/course" className="text-sm font-bold opacity-90">← Curso</Link>
+          <p className="mt-3 text-xs font-extrabold uppercase tracking-wide opacity-80">{unit.level.replace('HSK', 'HSK ')}</p>
+          <h1 className="font-jakarta text-[26px] font-extrabold leading-tight">{unit.title}</h1>
+          <p className="mt-1 text-[15px] opacity-95">{unit.intro}</p>
+        </div>
+        <nav aria-label="Partes de la lección" className="lf-scroll-x sticky top-[68px] z-20 -mx-4 flex gap-2 px-4 py-3" style={{ background: 'var(--background)' }}>
+          {links.filter(([, , n]) => n).map(([href, label]) => (
+            <a key={href} href={href} className="lf-option shrink-0 px-3 py-1.5 text-sm font-bold">{label}</a>
+          ))}
+        </nav>
+        <span id="gramatica" className="block scroll-mt-32" />
 
         {unit.grammar.map((g, n) => (
-          <section key={n} className="mt-9">
+          <section key={n} className="lf-panel mt-4">
             <h2 className="font-jakarta mb-1 text-lg font-bold">{g.title}</h2>
             <p className="text-[15px]">{g.body}</p>
             <ul className="mt-2 flex flex-col gap-1">
@@ -112,7 +145,7 @@ export default async function UnitPage({ params }: { params: Promise<{ unitId: s
 
         {words.length > 0 && (
           <>
-            <section className="mt-10">
+            <section id="palabras" className="mt-10 scroll-mt-32">
               <h2 className="font-jakarta mb-3 text-lg font-bold">Vocabulario</h2>
               <WordList words={words} language={unit.language} />
             </section>
@@ -120,11 +153,22 @@ export default async function UnitPage({ params }: { params: Promise<{ unitId: s
               <h2 className="font-jakarta mb-3 text-lg font-bold">Escucha y elige</h2>
               <ListenAndChoose id={unit.id} words={words} language={unit.language} />
             </section>
+            <section id="dictado" className="mt-10 scroll-mt-32">
+              <h2 className="font-jakarta mb-3 text-lg font-bold">Dictado</h2>
+              <Dictation id={unit.id} words={words} language={unit.language} />
+            </section>
           </>
         )}
 
+        {phrases.length > 0 && (
+          <section id="armar" className="mt-10 scroll-mt-32">
+            <h2 className="font-jakarta mb-3 text-lg font-bold">Ordena la frase</h2>
+            <BuildSentence phrases={phrases} language={unit.language} />
+          </section>
+        )}
+
         {unit.real && (
-          <section className="mt-10">
+          <section id="reales" className="mt-10 scroll-mt-32">
             <h2 className="font-jakarta mb-3 text-lg font-bold">Escucha a hablantes reales</h2>
             <RealSentences sentences={unit.real} />
             <h3 className="font-jakarta mt-6 font-bold">Escucha y responde</h3>
@@ -132,9 +176,9 @@ export default async function UnitPage({ params }: { params: Promise<{ unitId: s
           </section>
         )}
 
-        {sections}
+        <div id="textos" className="scroll-mt-32">{sections}</div>
 
-        <div className="mt-12 text-center"><DoneButton id={unit.id} /></div>
+        <FinishLesson id={unit.id} language={unit.language} words={words.map(({ word, meaning }) => ({ word, meaning }))} nextId={nextId} />
       </main>
     </>
   )

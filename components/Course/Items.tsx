@@ -43,11 +43,11 @@ export function Choices({ item, chosen, reveal, onChoose }: { item: Item; chosen
               disabled={reveal}
               aria-pressed={chosen === i}
               onClick={() => onChoose(i)}
-              className="rounded-lg px-3 py-2.5 text-left text-sm"
+              className="lf-option px-4 py-3 text-left text-[15px] font-semibold"
               style={{
-                background: mark === '✓ ' ? COLORS.stateKnownSoft : mark === '✗ ' ? COLORS.stateNewSoft : COLORS.mossSoft,
+                background: mark === '✓ ' ? COLORS.stateKnownSoft : mark === '✗ ' ? COLORS.stateNewSoft : !reveal && chosen === i ? 'var(--accent-soft)' : '#fff',
                 color: COLORS.ink,
-                boxShadow: !reveal && chosen === i ? `inset 0 0 0 2px ${COLORS.ink}` : undefined,
+                borderColor: mark === '✓ ' ? COLORS.stateKnown : mark === '✗ ' ? COLORS.stateNew : !reveal && chosen === i ? 'var(--accent)' : undefined,
               }}
             >
               {mark}

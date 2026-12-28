@@ -30,7 +30,7 @@ export default async function LibraryPage() {
   const [{ data: texts }, { data: knownRows }, dueCount, { count: savedCount }] = await Promise.all([
     supabase
       .from('texts')
-      .select('id, title, content, level, word_count, cover_url')
+      .select('id, title, content, level, word_count, cover_url, owner_id')
       .eq('language', activeLang)
       .order('created_at', { ascending: true }),
     supabase.from('vocabulary').select('word').eq('user_id', userId).eq('language', activeLang).eq('status', 'known'),
@@ -95,6 +95,7 @@ export default async function LibraryPage() {
               level: text.level,
               word_count: text.word_count,
               cover_url: text.cover_url,
+              own: text.owner_id === userId,
               knownPct,
               // Sin palabras conocidas todavía no hay dato de dificultad: decirlo en neutro, no en rojo.
               pctLabel: [

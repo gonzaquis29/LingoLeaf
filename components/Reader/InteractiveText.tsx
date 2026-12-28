@@ -336,6 +336,9 @@ export function InteractiveText({
           const lower = token.text.toLowerCase()
           const entry = vocab[lower]
           const isActive = activeKey === key
+          // En francés, «J’» y «ai» van pegados: sin margen entre ellos.
+          const elided = /['’]$/.test(token.text)
+          const afterElision = /['’]$/.test(tokens[i - 1]?.text ?? '')
           const translation = entry?.translation || translations[lower]
 
           // Nueva = resaltado rojizo con subrayado; aprendiendo = degradado que se aclara con cada nivel;
@@ -367,6 +370,8 @@ export function InteractiveText({
                 className="lf-word"
                 style={{
                   background: highlight,
+                  ...(elided && { paddingRight: 0 }),
+                  ...(afterElision && { paddingLeft: 0 }),
                   boxShadow: isActive
                     ? `0 0 0 2px ${accentStrong}`
                     : underline

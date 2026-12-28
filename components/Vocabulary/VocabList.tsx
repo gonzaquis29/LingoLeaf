@@ -171,7 +171,7 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
                   {row.status === 'learning' ? ` · ${t('vocab_level_short')} ${wordLevel(row.repetitions)}/4` : ''}
                 </span>
                 <p className="mt-0.5 text-[11px]" style={{ color: COLORS.muted }}>
-                  {t('vocab_due')} {new Date(row.due_date).toLocaleDateString()}
+                  {t('vocab_due')} {new Date(row.due_date).toLocaleDateString('es', { timeZone: 'America/Lima' })}
                 </p>
               </div>
             </li>

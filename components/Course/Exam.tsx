@@ -3,6 +3,7 @@
 import { useEffect, useState } from 'react'
 import { Choices } from '@/components/Course/Items'
 import { Lines } from '@/components/Course/Spoken'
+import { recordStudy } from '@/app/actions/course'
 import { recordAnswer, readStore, useStore, writeStore } from '@/lib/localStore'
 import { COLORS } from '@/lib/theme'
 import type { Item } from '@/lib/practice'
@@ -43,6 +44,7 @@ export function Exam({ id, language, minutes, parts }: { id: string; language: L
     }
     writeStore(`lf-exam-${id}`, [...readStore<Result[]>(`lf-exam-${id}`, []), { date: new Date().toLocaleDateString('es'), scores }].slice(-10))
     setFinished(true)
+    void recordStudy(15)
     window.scrollTo({ top: 0 })
   }
 

@@ -1,0 +1,51 @@
+import 'server-only'
+import { entries } from './store'
+import { lookup } from './index'
+import { toneMarks, plainPinyin } from './pinyin'
+import { COURSE } from '@/lib/course'
+import type { Language } from '@/types'
+
+export interface Hit {
+  word: string
+  meaning: string
+  pinyin?: string
+}
+
+const plain = (s: string) => s.toLowerCase().normalize('NFD').replace(/\p{M}/gu, '')
+
+// Busca en los dos sentidos: la palabra del idioma que estudias, o su significado (y el pinyin en chino).
+// Solo en tu computadora recorre el diccionario entero; en Cloudflare queda la búsqueda directa.
+export async function search(query: string, from: Language): Promise<Hit[]> {
+  const q = query.trim().slice(0, 40)
+  if (!q) return []
+  const hits: Hit[] = []
+  const direct = await lookup(q, from)
+  if (direct) hits.push({ word: from === 'zh' ? q : q.toLowerCase(), meaning: direct.translation, pinyin: direct.pinyin })
+  const name = from === 'zh' ? 'zh-en' : from === 'es' ? null : `${from}-es`
+  if (!name) return hits
+  const all = await entries<unknown[]>(name, [])
+  if (!all) return hits
+  const needle = plain(q)
+  // Las palabras del curso van primero: son las más comunes.
+  const common = new Set(COURSE.filter((u) => u.language === from).flatMap((u) => u.words.map(([w]) => w.toLowerCase())))
+  const boost = (w: string) => (common.has(w) ? -1000 : 0)
+  const found: (Hit & { rank: number })[] = []
+  for (const word in all) {
+    if (word === q.toLowerCase()) continue
+    if (from === 'zh') {
+      for (const [py, defs] of all[word] as [string, string[]][]) {
+        const sound = plainPinyin(toneMarks(py)) === plainPinyin(q)
+        const meaning = defs.some((d) => plain(d) === needle || plain(d) === `to ${needle}`)
+        if (sound || meaning) {
+          found.push({ word, meaning: defs.slice(0, 3).join('; '), pinyin: toneMarks(py), rank: boost(word) + word.length * 10 + (/surname|variant|^used in/.test(defs[0]) ? 100 : 0) + (defs.length > 2 ? 0 : 5) })
+          break
+        }
+      }
+    } else {
+      const meanings = (all[word] as [string, string, string[]][]).flatMap(([, , words]) => words)
+      const at = meanings.findIndex((m) => plain(m) === needle)
+      if (at >= 0) found.push({ word, meaning: meanings.slice(0, 4).join(', '), rank: boost(word) + at * 10 + word.length })
+    }
+  }
+  return [...hits, ...found.sort((a, b) => a.rank - b.rank).slice(0, 20)]
+}

@@ -43,6 +43,8 @@ export const dict = {
 
   // ── Navegación ────────────────────────────────────────────────────────────────────────────
   nav_main_aria: { es: 'Principal', en: 'Main', fr: 'Principale', de: 'Hauptnavigation', zh: '主导航' },
+  nav_home: { es: 'Inicio', en: 'Home', fr: 'Accueil', de: 'Start', zh: '首页' },
+  nav_dictionary: { es: 'Diccionario', en: 'Dictionary', fr: 'Dictionnaire', de: 'Wörterbuch', zh: '词典' },
   nav_course: { es: 'Curso', en: 'Course', fr: 'Cours', de: 'Kurs', zh: '课程' },
   nav_library: { es: 'Biblioteca', en: 'Library', fr: 'Bibliothèque', de: 'Bibliothek', zh: '书库' },
   nav_vocabulary: { es: 'Vocabulario', en: 'Vocabulary', fr: 'Vocabulaire', de: 'Wortschatz', zh: '词汇' },

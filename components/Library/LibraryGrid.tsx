@@ -5,6 +5,7 @@ import Link from 'next/link'
 import { TextCoverArt } from '@/components/Library/TextCoverArt'
 import { CoverScene, coverSceneFor } from '@/components/Library/CoverScenes'
 import { COLORS, CARD_RADIUS, pillButtonStyle, accentSoft } from '@/lib/theme'
+import { DeleteText } from '@/components/Library/DeleteText'
 import { useT } from '@/components/i18n/I18nProvider'
 import type { Language, Level } from '@/types'
 
@@ -14,6 +15,7 @@ interface CardText {
   level: Level
   word_count: number
   cover_url?: string | null
+  own?: boolean
   knownPct: number
   pctLabel: string
 }
@@ -150,6 +152,7 @@ export function LibraryGrid({
               >
                 {t('library_read')}
               </Link>
+              {text.own && <DeleteText id={text.id} title={text.title} />}
             </div>
           </div>
         ))}

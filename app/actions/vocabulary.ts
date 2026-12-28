@@ -179,3 +179,21 @@ export async function reviewWord(vocabId: string, grade: Grade): Promise<{ error
   })
   return {}
 }
+
+// Guarda de una vez las palabras de una lección; las que ya tenías no se tocan.
+export async function saveWords(words: { word: string; meaning: string }[], language: Language): Promise<{ added: number }> {
+  const supabase = await createClient()
+  const {
+    data: { user },
+  } = await supabase.auth.getUser()
+  if (!user) redirect('/login')
+
+  const card = newCardState()
+  const rows = words
+    .slice(0, 60)
+    .filter((w) => w.word.trim() && w.meaning.trim())
+    .map((w) => ({ user_id: user.id, word: w.word.trim(), translation: w.meaning.trim(), language, ...card }))
+  if (!rows.length) return { added: 0 }
+  const { data } = await supabase.from('vocabulary').upsert(rows, { onConflict: 'user_id,word,language', ignoreDuplicates: true }).select('id')
+  return { added: data?.length ?? 0 }
+}

@@ -90,7 +90,7 @@ export function WordList({ words, language }: { words: CourseWord[]; language: L
     <div>
       <ul className="grid gap-2 sm:grid-cols-2">
         {words.map((w) => (
-          <li key={w.word} className="flex flex-wrap items-center justify-between gap-2 rounded-lg px-3 py-2" style={{ border: '1px solid rgba(20,24,28,0.1)' }}>
+          <li key={w.word} className="lf-panel flex flex-wrap items-center justify-between gap-2" style={{ padding: '10px 14px' }}>
             <span className="text-sm">
               <b className="text-base">{w.word}</b> {w.pinyin && <i>{w.pinyin}</i>} <span style={{ color: COLORS.muted }}>{w.meaning}</span>
             </span>
@@ -143,8 +143,8 @@ export function ListenAndChoose({ id, words, language }: { id: string; words: Co
             type="button"
             disabled={chosen !== null}
             onClick={() => { setChosen(options[i].word); if (options[i] === target) setRight((r) => r + 1) }}
-            className="rounded-lg px-3 py-2.5 text-sm"
-            style={{ background: chosen === null ? COLORS.mossSoft : options[i] === target ? COLORS.stateKnownSoft : chosen === options[i].word ? COLORS.stateNewSoft : COLORS.mossSoft }}
+            className="lf-option px-3 py-3 text-base font-semibold"
+            style={{ background: chosen === null ? '#fff' : options[i] === target ? COLORS.stateKnownSoft : chosen === options[i].word ? COLORS.stateNewSoft : '#fff' }}
           >
             {options[i].word}
           </button>
@@ -166,7 +166,7 @@ export function RealSentences({ sentences }: { sentences: RealSentence[] }) {
   return (
     <ul className="flex flex-col gap-2">
       {sentences.map((s) => (
-        <li key={s.id} className="rounded-lg px-3 py-2" style={{ border: '1px solid rgba(20,24,28,0.1)' }}>
+        <li key={s.id} className="lf-panel" style={{ padding: '12px 14px' }}>
           <div className="flex items-start gap-3">
             <button type="button" aria-label="Escuchar" className="shrink-0 rounded-full px-3 py-1.5 text-xs font-bold" style={pill} onClick={() => void new Audio(s.audio).play().catch(() => {})}>
               ▶

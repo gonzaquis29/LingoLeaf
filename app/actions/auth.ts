@@ -71,7 +71,7 @@ export async function signIn(
   // El idioma de la interfaz se calcula en el layout raíz; sin esto sigue mostrando el idioma anterior
   // después de la redirección.
   revalidatePath('/', 'layout')
-  redirect('/library')
+  redirect('/today')
 }
 
 // La respuesta es la misma exista o no la cuenta, para no revelar correos registrados.

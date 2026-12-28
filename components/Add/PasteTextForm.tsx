@@ -57,7 +57,12 @@ export function PasteTextForm({ defaultLanguage }: { defaultLanguage: Language }
             name="cover"
             accept="image/*"
             className="sr-only"
-            onChange={(e) => setCoverName(e.target.files?.[0]?.name ?? null)}
+            onChange={(e) => {
+              const file = e.target.files?.[0]
+              const big = !!file && file.size > 2 * 1024 * 1024
+              if (big) e.target.value = ''
+              setCoverName(big ? 'La imagen pesa más de 2 MB, elige otra' : (file?.name ?? null))
+            }}
           />
           <span className="flex shrink-0 items-center gap-1.5 rounded-full px-4 py-1.5 text-xs font-bold text-white" style={{ background: COLORS.ink }}>
             <Icon name="image" size={14} />

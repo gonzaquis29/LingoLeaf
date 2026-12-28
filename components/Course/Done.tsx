@@ -1,29 +1,54 @@
 'use client'
 
-import { useSyncExternalStore } from 'react'
-import { COLORS } from '@/lib/theme'
+import { useState, useTransition } from 'react'
+import Link from 'next/link'
+import { useRaw, writeRaw } from '@/lib/localStore'
+import { recordStudy } from '@/app/actions/course'
+import { saveWords } from '@/app/actions/vocabulary'
 
-// Lecciones terminadas, guardadas en este navegador.
+// Lecciones terminadas (se guardan en el navegador y en tu cuenta).
 const KEY = 'lf-course-done'
-const listeners = new Set<() => void>()
-const subscribe = (cb: () => void) => (listeners.add(cb), () => void listeners.delete(cb))
-export const useDone = () => useSyncExternalStore(subscribe, () => localStorage.getItem(KEY) ?? '', () => '').split(',')
+export const useDone = () => useRaw(KEY).split(',')
 
 export function DoneMark({ id }: { id: string }) {
   return useDone().includes(id) ? <span aria-label="terminada">✓ </span> : null
 }
 
-export function DoneButton({ id }: { id: string }) {
+// Terminar una lección la marca, manda sus palabras al repaso y suma a la meta del día.
+export function FinishLesson({ id, language, words, nextId }: { id: string; language: import('@/types').Language; words: { word: string; meaning: string }[]; nextId?: string }) {
   const done = useDone()
   const isDone = done.includes(id)
-  function toggle() {
-    const next = isDone ? done.filter((x) => x !== id) : [...done, id]
-    localStorage.setItem(KEY, next.filter(Boolean).join(','))
-    listeners.forEach((cb) => cb())
+  const [added, setAdded] = useState<number | null>(null)
+  const [pending, start] = useTransition()
+
+  function finish() {
+    writeRaw(KEY, [...done, id].filter(Boolean).join(','))
+    start(async () => {
+      const result = await saveWords(words, language)
+      await recordStudy(10)
+      setAdded(result.added)
+    })
   }
+
   return (
-    <button type="button" onClick={toggle} className="rounded-full px-5 py-2.5 text-sm font-bold" style={{ background: isDone ? COLORS.stateKnownSoft : COLORS.mossSoft }}>
-      {isDone ? '✓ Terminada' : 'Marcar como terminada'}
-    </button>
+    <div className="lf-panel mt-12 text-center">
+      {isDone ? (
+        <>
+          <p className="lf-completion-icon text-4xl" aria-hidden="true">🎉</p>
+          <p className="font-jakarta text-lg font-extrabold">Lección terminada</p>
+          {added !== null && added > 0 && <p className="mt-1 text-sm">{added} {added === 1 ? 'palabra nueva' : 'palabras nuevas'} en tu repaso.</p>}
+          <div className="mt-4 flex flex-wrap justify-center gap-3">
+            {nextId && <Link href={`/course/${nextId}`} className="lf-btn">Siguiente lección</Link>}
+            <Link href="/review" className="lf-btn lf-btn-soft">Repasar</Link>
+            <button type="button" className="text-sm underline" onClick={() => writeRaw(KEY, done.filter((x) => x && x !== id).join(','))}>Desmarcar</button>
+          </div>
+        </>
+      ) : (
+        <>
+          <p className="mb-3 text-sm">Al terminar, sus palabras pasan a tu repaso.</p>
+          <button type="button" className="lf-btn" disabled={pending} onClick={finish}>Terminar lección</button>
+        </>
+      )}
+    </div>
   )
 }

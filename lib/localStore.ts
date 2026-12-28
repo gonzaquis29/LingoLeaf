@@ -1,6 +1,7 @@
 'use client'
 
 import { useMemo, useSyncExternalStore } from 'react'
+import { saveProgressKey } from '@/app/actions/course'
 
 // Progreso del curso guardado en este navegador (errores, resultados, lecciones terminadas).
 const listeners = new Set<() => void>()
@@ -14,13 +15,20 @@ export function readStore<T>(key: string, fallback: T): T {
   }
 }
 
-export function writeStore(key: string, value: unknown) {
-  localStorage.setItem(key, JSON.stringify(value))
+export function writeRaw(key: string, raw: string, sync = true) {
+  localStorage.setItem(key, raw)
   listeners.forEach((cb) => cb())
+  if (sync) void saveProgressKey(key, raw).catch(() => {})
+}
+
+export const writeStore = (key: string, value: unknown) => writeRaw(key, JSON.stringify(value))
+
+export function useRaw(key: string): string {
+  return useSyncExternalStore(subscribe, () => localStorage.getItem(key) ?? '', () => '')
 }
 
 export function useStore<T>(key: string, fallback: T): T {
-  const raw = useSyncExternalStore(subscribe, () => localStorage.getItem(key) ?? '', () => '')
+  const raw = useRaw(key)
   return useMemo(() => {
     try {
       return raw ? (JSON.parse(raw) as T) : fallback

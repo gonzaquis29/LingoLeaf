@@ -16,7 +16,11 @@
 /* Tokens portados de LingoLeaf-vf.html — ver lib/theme.ts para los equivalentes en TS
    (colores de estado, acentos por idioma) que no pueden ser CSS estático. */
 :root {
-  --background: #ffffff;
+  --background: #faf7f2;
+  --accent: oklch(58% 0.19 264);
+  --accent-soft: oklch(95% 0.05 264);
+  --accent-strong: oklch(40% 0.15 264);
+  --line: #e8e3da;
   --foreground: #14181c;
   --ink: #14181c;
   --muted: #6b6e76;
@@ -206,5 +210,44 @@ button:not(:disabled):active {
     padding-bottom: calc(68px + env(safe-area-inset-bottom));
   }
 }
+
+/* Piezas del diseño: tarjeta, botón con relieve y franja de color del idioma activo. */
+.lf-panel {
+  background: #fff;
+  border: 2px solid var(--line);
+  border-radius: 22px;
+  padding: 18px;
+}
+.lf-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  border-radius: 16px;
+  padding: 12px 22px;
+  font-weight: 800;
+  font-size: 15px;
+  background: var(--accent);
+  color: #fff;
+  box-shadow: 0 4px 0 var(--accent-strong);
+}
+.lf-btn:active { translate: 0 3px; box-shadow: 0 1px 0 var(--accent-strong); }
+.lf-btn:disabled { opacity: 0.45; }
+.lf-btn-soft { background: #fff; color: var(--accent-strong); border: 2px solid var(--line); box-shadow: 0 4px 0 var(--line); }
+.lf-btn-soft:active { box-shadow: 0 1px 0 var(--line); }
+.lf-hero {
+  border-radius: 28px;
+  padding: 22px;
+  color: #fff;
+  background: linear-gradient(135deg, var(--accent) 0%, var(--accent-strong) 100%);
+}
+.lf-option {
+  border-radius: 14px;
+  border: 2px solid var(--line);
+  box-shadow: 0 3px 0 var(--line);
+  background: #fff;
+}
+.lf-lesson > section > h2 { display: flex; align-items: center; gap: 10px; }
+.lf-lesson > section > h2::before { content: ''; width: 6px; height: 20px; border-radius: 9px; background: var(--accent); flex-shrink: 0; }
 
 button[data-suggested] { outline: 2px solid currentColor; outline-offset: 2px; }

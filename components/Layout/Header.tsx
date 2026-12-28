@@ -6,7 +6,7 @@ import { usePathname, useRouter } from 'next/navigation'
 import { signOut } from '@/app/actions/auth'
 import { setActiveLang } from '@/app/actions/profile'
 import { languageInfo, languageName } from '@/lib/languages'
-import { COLORS, accentBase } from '@/lib/theme'
+import { COLORS, accentBase, accentSoft, accentStrong } from '@/lib/theme'
 import { useT, useUiLang, useUserInitial } from '@/components/i18n/I18nProvider'
 import { Icon } from '@/components/Shared/Icon'
 import type { Language } from '@/types'
@@ -62,14 +62,15 @@ export function Header({
 
   return (
     <>
+    {activeLang && <style>{`:root{--accent:${accentBase(activeLang)};--accent-soft:${accentSoft(activeLang)};--accent-strong:${accentStrong(activeLang)}}`}</style>}
     <header
       ref={headerRef}
       className="sticky top-0 z-30 flex h-[68px] items-center justify-between gap-3 px-4 sm:px-8"
-      style={{ background: '#FAFAFB', borderBottom: '1px solid rgba(20,24,28,0.12)' }}
+      style={{ background: '#fff', borderBottom: '2px solid var(--line)' }}
     >
-      <Link href="/library" className="flex shrink-0 items-center gap-2.5">
+      <Link href="/today" className="flex shrink-0 items-center gap-2.5">
         <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
-          <path d="M16 4C25 8 27 18 16 28C5 18 7 8 16 4Z" fill="#14181C" />
+          <path d="M16 4C25 8 27 18 16 28C5 18 7 8 16 4Z" fill="var(--accent)" />
           <path d="M16 9V24M16 15L11 11M16 21L21 17" stroke="#FFFFFF" strokeWidth="1.4" strokeLinecap="round" />
         </svg>
         <span className="font-jakarta hidden text-[19px] font-extrabold sm:inline" style={{ color: '#14181C' }}>
@@ -77,12 +78,14 @@ export function Header({
         </span>
       </Link>
 
-      <nav className="hidden items-center gap-[26px] md:flex">
+      <nav className="hidden items-center gap-5 md:flex">
         {[
-          { href: '/library', label: t('nav_library'), badge: undefined as number | undefined },
+          { href: '/today', label: t('nav_home'), badge: undefined as number | undefined },
           { href: '/course', label: t('nav_course'), badge: undefined },
+          { href: '/library', label: t('nav_library'), badge: undefined },
           { href: '/vocabulary', label: t('nav_vocabulary'), badge: undefined },
           { href: '/review', label: t('nav_review'), badge: dueCount },
+          { href: '/dictionary', label: t('nav_dictionary'), badge: undefined },
           { href: '/practice', label: t('nav_practice'), badge: undefined },
           { href: '/videos', label: t('nav_videos'), badge: undefined },
         ].map((item) => {
@@ -206,7 +209,7 @@ export function Header({
             <Link href="/stats" className="block rounded-lg px-3 py-2.5 text-left text-sm" style={{ color: '#14181C' }}>
               {t('nav_stats')}
             </Link>
-            {[['/review', t('nav_review')], ['/practice', t('nav_practice')], ['/videos', t('nav_videos')]].map(([href, label]) => (
+            {[['/vocabulary', t('nav_vocabulary')], ['/dictionary', t('nav_dictionary')], ['/practice', t('nav_practice')], ['/videos', t('nav_videos')]].map(([href, label]) => (
               <Link key={href} href={href} className="block rounded-lg px-3 py-2.5 text-left text-sm md:hidden" style={{ color: '#14181C' }}>
                 {label}
               </Link>
@@ -234,22 +237,22 @@ export function Header({
 }
 
 const NAV_ICONS = {
+  home: <path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1v-9Z" />,
   library: <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15ZM4 20.5A2.5 2.5 0 0 0 6.5 23H20" />,
   vocabulary: <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z" />,
   review: <path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 3v5h5M4 13a8 8 0 0 0 14.5 4.5L20 16m0 5v-5h-5" />,
   course: <path d="M12 4 2 9l10 5 10-5-10-5ZM6 11.5V17c3 2.5 9 2.5 12 0v-5.5" />,
-  profile: <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21a8 8 0 0 1 16 0" />,
 }
 
 // Navegación inferior fija para móvil (en escritorio la navegación vive en el header).
 function BottomNav({ pathname, activeLang, dueCount }: { pathname: string; activeLang?: Language; dueCount?: number }) {
   const t = useT()
   const items = [
+    { href: '/today', icon: NAV_ICONS.home, label: t('nav_home'), match: (p: string) => p === '/today' || p === '/game' },
+    { href: '/course', icon: NAV_ICONS.course, label: t('nav_course'), match: (p: string) => p.startsWith('/course') || p === '/level' || p === '/mistakes' },
     { href: '/library', icon: NAV_ICONS.library, label: t('nav_library'), match: (p: string) => p === '/library' || p.startsWith('/reader') },
-    { href: '/course', icon: NAV_ICONS.course, label: t('nav_course'), match: (p: string) => p.startsWith('/course') },
-    { href: '/vocabulary', icon: NAV_ICONS.vocabulary, label: t('nav_vocabulary'), match: (p: string) => p === '/vocabulary' },
     { href: '/review', icon: NAV_ICONS.review, label: t('nav_review'), match: (p: string) => p === '/review', badge: dueCount },
-    { href: '/profile', icon: NAV_ICONS.profile, label: t('nav_profile'), match: (p: string) => p === '/profile' },
+    { href: '/vocabulary', icon: NAV_ICONS.vocabulary, label: t('nav_vocabulary'), match: (p: string) => p === '/vocabulary' },
   ]
   const accent = accentBase(activeLang)
   return (

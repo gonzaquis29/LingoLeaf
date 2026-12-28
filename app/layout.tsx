@@ -6,6 +6,7 @@ import { t, uiLangFromAcceptLanguage, uiLangFromNative } from "@/lib/i18n/t";
 import { headers } from "next/headers";
 import { createClient } from "@/lib/supabase/server";
 import { getUserIdentity } from "@/lib/supabase/auth";
+import { CloudSync } from "@/components/CloudSync";
 import "./globals.css";
 
 const figtree = Figtree({
@@ -61,6 +62,7 @@ export default async function RootLayout({
     >
       <body className="min-h-full flex flex-col">
         <I18nProvider uiLang={uiLang} userInitial={userInitial}>{children}</I18nProvider>
+        {userId && <CloudSync />}
         <RegisterServiceWorker />
       </body>
     </html>
