@@ -1,7 +1,6 @@
 'use client'
 
 import Link from 'next/link'
-import { useDone } from '@/components/Course/Done'
 import { useStore } from '@/lib/localStore'
 import { useNext, type PathUnit } from '@/components/Home/Path'
 
@@ -11,25 +10,26 @@ export interface Reading {
   id: string
   title: string
   detail: string
+  level: string
 }
 
-// Portada del día: la lección que sigue, el plan con un solo siguiente paso y las lecciones del nivel.
+// Portada del día: la lección que sigue.
 export function TodayHero({ language, lessons, langName, photo }: { language: string; lessons: Unit[]; langName: string; photo: string }) {
   const { next } = useNext(language, lessons)
   const lesson = lessons.find((l) => l.id === next?.id)
   return (
-    <section className="lf-hero min-h-[430px] md:min-h-[360px]">
+    <section className="lf-hero min-h-[360px] md:min-h-[320px]">
       {/* eslint-disable-next-line @next/next/no-img-element */}
       <img src={photo} alt="" />
       <div className="p-6 md:p-9">
         {lesson ? (
           <>
             <p className="text-[13px] font-bold" style={{ color: 'var(--lime)' }}>
-              {langName} {lesson.level.replace('HSK', 'HSK ')} · Lección {lessons.filter((l) => l.level === lesson.level).indexOf(lesson) + 1} de {lessons.filter((l) => l.level === lesson.level).length}
+              Sigue · {langName} {lesson.level.replace('HSK', 'HSK ')} · Lección {lessons.filter((l) => l.level === lesson.level).indexOf(lesson) + 1} de {lessons.filter((l) => l.level === lesson.level).length}
             </p>
             <h1 className="mt-2 max-w-[12ch] text-[40px] font-extrabold leading-[1.04] md:text-[46px]">{lesson.title}</h1>
             <p className="mt-2 max-w-[46ch] text-[15px] opacity-90">{lesson.intro}</p>
-            <Link href={`/course/${lesson.id}`} className="lf-btn lf-btn-lime lf-tap mt-4">Continuar →</Link>
+            <Link href={`/course/${lesson.id}`} className="lf-btn lf-btn-lime lf-tap mt-4">Empezar →</Link>
           </>
         ) : (
           <>
@@ -42,14 +42,22 @@ export function TodayHero({ language, lessons, langName, photo }: { language: st
   )
 }
 
-export function TodayPlan({ language, lessons, due, reviewed, reading }: { language: string; lessons: Unit[]; due: number; reviewed: number; reading?: Reading }) {
+const RANK: Record<string, number> = { A1: 1, A2: 2, B1: 3, B2: 4, C1: 5, C2: 6, HSK1: 1, HSK2: 2, HSK3: 3 }
+
+// El plan: repaso, la lección ya hecha hoy (la que sigue está en la portada) y una lectura de tu nivel.
+export function TodayPlan({ language, lessons, due, reviewed, readings }: { language: string; lessons: Unit[]; due: number; reviewed: number; readings: Reading[] }) {
   const { next } = useNext(language, lessons)
-  const done = useDone()
-  const lessonToday = useStore<string>('lf-lesson-day', '') === new Date().toLocaleDateString('en-CA')
+  const stored = useStore<{ day: string; id: string } | null>(`lf-lesson-day-${language}`, null)
+  const doneToday = stored?.day === new Date().toLocaleDateString('en-CA') ? lessons.find((l) => l.id === stored.id) : undefined
+  // Nunca por encima de tu nivel.
+  const mine = RANK[next?.level ?? lessons.at(-1)?.level ?? 'A1'] ?? 1
+  const reading = readings.filter((r) => (RANK[r.level] ?? 1) <= mine).sort((a, b) => (RANK[b.level] ?? 1) - (RANK[a.level] ?? 1))[0]
   const steps = [
-    { key: 'review', done: due === 0, href: '/review', title: 'Repaso', detail: due === 0 ? (reviewed ? `${reviewed} ${reviewed === 1 ? 'palabra' : 'palabras'} · hecho` : 'No hay tarjetas pendientes') : `${due} ${due === 1 ? 'palabra' : 'palabras'}`, action: 'Repasar' },
-    ...(next ? [{ key: 'lesson', done: lessonToday, href: `/course/${next.id}`, title: next.title, detail: done.length > 1 ? 'Lección · sigue donde vas' : 'Lección', action: 'Seguir' }] : []),
-    ...(reading ? [{ key: 'read', done: false, href: `/reader/${reading.id}`, title: reading.title, detail: reading.detail, action: 'Leer' }] : []),
+    { key: 'review', done: due === 0, href: '/review', title: 'Repaso', detail: due === 0 ? (reviewed ? `${reviewed} ${reviewed === 1 ? 'palabra' : 'palabras'} · hecho` : 'No hay tarjetas pendientes') : `${due} ${due === 1 ? 'tarjeta' : 'tarjetas'}`, action: 'Repasar' },
+    ...(doneToday ? [{ key: 'lesson', done: true, href: `/course/${doneToday.id}`, title: doneToday.title, detail: 'Lección · hecha hoy', action: 'Ver' }] : []),
+    reading
+      ? { key: 'read', done: false, href: `/reader/${reading.id}`, title: reading.title, detail: reading.detail, action: 'Leer' }
+      : { key: 'read', done: false, href: '/library', title: 'Elige una lectura', detail: 'En Leer', action: 'Ver textos' },
   ]
   const current = steps.find((s) => !s.done)
   return (
@@ -70,41 +78,6 @@ export function TodayPlan({ language, lessons, due, reviewed, reading }: { langu
           </li>
         ))}
       </ol>
-    </section>
-  )
-}
-
-export function LessonTiles({ language, lessons }: { language: string; lessons: Unit[] }) {
-  const { done, next } = useNext(language, lessons)
-  const level = lessons.find((l) => l.id === next?.id)?.level ?? lessons[0]?.level
-  const stored = useStore<string>(`lf-level-${language}`, '')
-  const shown = lessons.filter((l) => l.level === (level ?? stored))
-  if (!shown.length) return null
-  return (
-    <section className="mt-8">
-      <div className="mb-3 flex items-baseline justify-between">
-        <h2 className="text-[22px] font-extrabold">Tu curso</h2>
-        <Link href="/course" className="text-[15px] font-bold" style={{ color: 'var(--accent)' }}>Ver todo</Link>
-      </div>
-      <ul className="lf-scroll-x -mx-4 flex snap-x gap-3.5 px-4 pb-2 lg:mx-0 lg:grid lg:grid-cols-4 lg:overflow-visible lg:px-0 xl:grid-cols-5">
-        {shown.map((u) => (
-          <li key={u.id} className="w-[160px] shrink-0 snap-start lg:w-auto">
-            <Link href={`/course/${u.id}`} className="lf-tap block">
-              <span className="relative mb-2 block aspect-[4/5] overflow-hidden rounded-[18px]">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                <img src={u.photo} alt="" loading="lazy" className="h-full w-full object-cover" />
-                {done.includes(u.id) ? (
-                  <i className="absolute left-2.5 top-2.5 rounded-full bg-white px-2.5 py-1 text-xs font-extrabold not-italic" style={{ color: 'var(--accent)' }}>✓ Terminada</i>
-                ) : next?.id === u.id ? (
-                  <i className="absolute left-2.5 top-2.5 rounded-full px-2.5 py-1 text-xs font-extrabold not-italic" style={{ background: 'var(--lime)', color: 'var(--accent-strong)' }}>Sigues aquí</i>
-                ) : null}
-              </span>
-              <small className="block text-xs" style={{ color: 'var(--muted)' }}>{u.words} palabras</small>
-              <b className="block text-[15px] leading-tight">{u.title}</b>
-            </Link>
-          </li>
-        ))}
-      </ul>
     </section>
   )
 }

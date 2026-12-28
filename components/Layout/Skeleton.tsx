@@ -23,7 +23,7 @@ export function HeaderSkeleton() {
           <path d="M16 9V24M16 15L11 11M16 21L21 17" stroke="#FFFFFF" strokeWidth="1.4" strokeLinecap="round" />
         </svg>
         <span className="font-jakarta hidden text-[19px] font-extrabold sm:inline" style={{ color: '#14181C' }}>
-          Lingoleaf
+          LingoLeaf
         </span>
       </div>
       <div className="hidden items-center gap-[26px] md:flex">

@@ -1,11 +1,22 @@
 // Palabras muy frecuentes cuya entrada de diccionario confunde más de lo que ayuda (artículos,
 // contracciones, partículas). Revisadas a mano.
 export const FRENCH_COMMON: Record<string, string> = {
-  le: 'el', la: 'la', les: 'los, las', "l'": 'el, la (ante vocal)', un: 'un', une: 'una', des: 'unos, unas; de los, de las',
-  du: 'del; algo de', au: 'al', aux: 'a los, a las', de: 'de', "d'": 'de', 'à': 'a, en', et: 'y', ou: 'o', 'où': 'donde',
-  je: 'yo', "j'": 'yo', tu: 'tú', il: 'él', elle: 'ella', on: 'uno, se, nosotros', nous: 'nosotros', vous: 'usted, ustedes, vosotros',
-  ils: 'ellos', elles: 'ellas', ne: 'no (negación)', "n'": 'no (negación)', pas: 'no (con ne); paso', que: 'que', "qu'": 'que', qui: 'quien, que',
-  ce: 'este, eso', "c'": 'esto, eso', 'ça': 'eso', se: 'se', "s'": 'se; si', dans: 'en, dentro de', avec: 'con', pour: 'para, por', sur: 'sobre', en: 'en; de ello',
+  ma: 'mi (femenino)', mon: 'mi', mes: 'mis', ta: 'tu (femenino)', ton: 'tu; tono', tes: 'tus',
+  sa: 'su (femenino)', son: 'su; sonido', ses: 'sus', notre: 'nuestro, nuestra', nos: 'nuestros, nuestras', votre: 'su, vuestro',
+  vos: 'sus, vuestros', leur: 'su (de ellos); les', leurs: 'sus (de ellos)', cette: 'esta, esa', ces: 'estos, esos', cet: 'este, ese',
+  tout: 'todo', toute: 'toda', tous: 'todos', toutes: 'todas', me: 'me', te: 'te',
+  lui: 'le; él', moi: 'yo, mí', toi: 'tú, ti', quel: 'qué, cuál', quelle: 'qué, cuál (femenino)', quels: 'qué, cuáles',
+  quelles: 'qué, cuáles (femenino)', avoir: 'tener; haber', a: 'tiene; ha (avoir)', as: 'tienes; has (avoir)', ai: 'tengo; he (avoir)', avons: 'tenemos; hemos (avoir)',
+  avez: 'tienen, tenéis; han (avoir)', ont: 'tienen; han (avoir)', 'être': 'ser; estar', suis: 'soy, estoy (être); sigo (suivre)', es: 'eres, estás (être)', est: 'es, está (être); este',
+  sommes: 'somos, estamos (être)', 'êtes': 'son, están; sois (être)', sont: 'son, están (être)', aller: 'ir', vais: 'voy (aller)', vas: 'vas (aller)',
+  va: 'va (aller)', allons: 'vamos (aller)', allez: 'van, vais (aller)', vont: 'van (aller)', soeur: 'hermana', 'sœur': 'hermana',
+  le: 'el', la: 'la', les: 'los, las', "l'": 'el, la (ante vocal)', un: 'un', une: 'una',
+  des: 'unos, unas; de los, de las', du: 'del; algo de', au: 'al', aux: 'a los, a las', de: 'de', "d'": 'de',
+  'à': 'a, en', et: 'y', ou: 'o', 'où': 'donde', je: 'yo', "j'": 'yo',
+  tu: 'tú', il: 'él', elle: 'ella', on: 'uno, se, nosotros', nous: 'nosotros', vous: 'usted, ustedes, vosotros',
+  ils: 'ellos', elles: 'ellas', ne: 'no (negación)', "n'": 'no (negación)', pas: 'no (con ne); paso', que: 'que',
+  "qu'": 'que', qui: 'quien, que', ce: 'este, eso', "c'": 'esto, eso', 'ça': 'eso', se: 'se',
+  "s'": 'se; si', dans: 'en, dentro de', avec: 'con', pour: 'para, por', sur: 'sobre', en: 'en; de ello',
 }
 
 export const CHINESE_COMMON: Record<string, [pinyin: string, meaning: string]> = {

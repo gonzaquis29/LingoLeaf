@@ -21,7 +21,7 @@ export function AuthCard({
           <path d="M16 9V24M16 15L11 11M16 21L21 17" stroke="#FFFFFF" strokeWidth="1.4" strokeLinecap="round" />
         </svg>
         <span className="font-jakarta text-[22px] font-extrabold" style={{ color: COLORS.ink }}>
-          Lingoleaf
+          LingoLeaf
         </span>
       </div>
       <div

@@ -33,9 +33,16 @@ export function CoursePath({ language, lessons }: { language: string; lessons: (
   const units = lessons.filter((l) => l.level === level)
   const finished = units.filter((u) => done.includes(u.id)).length
   const pct = units.length ? Math.round((100 * finished) / units.length) : 0
+  const tested = useStore<string>(`lf-level-${language}`, '')
   if (!level) return null
   return (
     <section className="mb-8">
+      {!tested && done.filter(Boolean).every((id) => !lessons.some((l) => l.id === id)) && levels.length > 1 && (
+        <Link href="/level" className="lf-panel lf-card mb-4 flex items-center justify-between gap-3">
+          <span><b className="block">¿Ya sabes algo?</b><small style={{ color: 'var(--muted)' }}>Haz la prueba de nivel y empieza donde te toca.</small></span>
+          <span className="lf-round">→</span>
+        </Link>
+      )}
       <div className="lf-scroll-x -mx-4 mb-6 flex gap-2.5 px-4" role="tablist" aria-label="Nivel">
         {levels.map((l) => {
           const all = lessons.filter((x) => x.level === l)

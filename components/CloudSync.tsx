@@ -4,7 +4,7 @@ import { useEffect } from 'react'
 import { loadProgress, saveProgressKey } from '@/app/actions/course'
 import { writeRaw } from '@/lib/localStore'
 
-const isProgress = (key: string) => /^lf-(mistakes|course-done|level-|exam-)/.test(key)
+const isProgress = (key: string) => /^lf-(mistakes|course-done|level-|exam|step-|lesson-day|best-)/.test(key)
 const OWNER = 'lf-owner'
 
 // Al entrar, junta el progreso del curso de este navegador con el de la cuenta.

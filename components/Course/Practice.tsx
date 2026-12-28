@@ -16,7 +16,7 @@ export type PracticeItem = Item & { rule?: { title: string; example?: string } }
 export interface Finish {
   id: string
   language: Language
-  words: { word: string; meaning: string }[]
+  words: { word: string; meaning: string; context?: string }[]
   goal: string
   photo: string
   streak: number
@@ -47,7 +47,7 @@ export function Practice({ items, finish, onRule, children }: { items: PracticeI
   function complete() {
     if (!finish) return
     writeRaw('lf-course-done', [...new Set([...done, finish.id])].filter(Boolean).join(','))
-    writeStore('lf-lesson-day', new Date().toLocaleDateString('en-CA'))
+    writeStore(`lf-lesson-day-${finish.language}`, { day: new Date().toLocaleDateString('en-CA'), id: finish.id })
     start(async () => {
       const result = await saveWords(finish.words, finish.language)
       await recordStudy(10)

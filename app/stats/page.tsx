@@ -3,7 +3,7 @@ import { createClient } from '@/lib/supabase/server'
 import { getUserId } from '@/lib/supabase/auth'
 import { getDueCount } from '@/lib/dueCount'
 import { currentStreak, today } from '@/lib/streak'
-import { DAILY_REVIEW_GOAL } from '@/lib/limits'
+import { DAILY_GOAL } from '@/lib/limits'
 import { t, uiLangFromNative } from '@/lib/i18n/t'
 import { Header } from '@/components/Layout/Header'
 
@@ -33,7 +33,7 @@ export default async function StatsPage() {
     getDueCount(supabase, userId, lang),
   ])
   const reviews = days.map((date) => history?.find((h) => h.date === date)?.words_seen ?? 0)
-  const max = Math.max(DAILY_REVIEW_GOAL, ...reviews)
+  const max = Math.max(DAILY_GOAL, ...reviews)
 
   return (
     <>
@@ -41,9 +41,9 @@ export default async function StatsPage() {
       <main className="mx-auto w-full max-w-[640px] flex-1 px-5 pb-24 pt-8">
         <h1 className="font-jakarta mb-6 text-2xl font-extrabold">{t('nav_stats', uiLang)}</h1>
         <p className="mb-2 font-semibold">
-          {t('stats_goal', uiLang, { n: reviews[6], goal: DAILY_REVIEW_GOAL })}
+          {t('stats_goal', uiLang, { n: reviews[6], goal: DAILY_GOAL })}
         </p>
-        <progress className="mb-8 w-full" value={Math.min(reviews[6], DAILY_REVIEW_GOAL)} max={DAILY_REVIEW_GOAL} />
+        <progress className="mb-8 w-full" value={Math.min(reviews[6], DAILY_GOAL)} max={DAILY_GOAL} />
         <dl className="mb-8 grid grid-cols-2 gap-3 sm:grid-cols-3">
           {([
             ['stats_known', known.count],

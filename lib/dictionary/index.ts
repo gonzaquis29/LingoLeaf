@@ -49,6 +49,7 @@ async function lookupFrench(word: string): Promise<Gloss | null> {
   // se muestran las dos en vez de adivinar.
   const used = lemmas.filter((l) => l !== base && dict[l]).slice(0, 2)
   const inflected = used.map((lemma) => {
+    if (Object.hasOwn(FRENCH_COMMON, lemma)) return `← ${lemma}: ${FRENCH_COMMON[lemma]}`
     const verbs = dict[lemma].filter(([pos]) => pos === 'v')
     return `← ${lemma}: ${frEntryText(verbs.length ? verbs : dict[lemma])}`
   })

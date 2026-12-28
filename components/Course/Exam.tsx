@@ -24,10 +24,18 @@ interface Result {
 
 // Simulacro con reloj: no se corrige nada hasta entregar o hasta que se acabe el tiempo.
 export function Exam({ id, language, minutes, parts }: { id: string; language: Language; minutes: number; parts: ExamPart[] }) {
-  const [end, setEnd] = useState<number | null>(null)
+  // El intento en curso se guarda: recargar o salir no lo pierde, y el reloj sigue corriendo.
+  const runKey = `lf-examrun-${id}`
+  const run = useStore<{ end: number; answers: Record<string, number> } | null>(runKey, null)
+  const [result, setResult] = useState<Record<string, number> | null>(null)
   const [left, setLeft] = useState(minutes * 60)
-  const [answers, setAnswers] = useState<Record<string, number>>({})
-  const [finished, setFinished] = useState(false)
+  const [asking, setAsking] = useState(false)
+  const finished = result !== null
+  const end = run?.end ?? null
+  const answers = result ?? run?.answers ?? {}
+  const started = finished || end !== null
+  const total = parts.reduce((n, p) => n + p.items.length, 0)
+  const blanks = total - Object.keys(answers).length
   const history = useStore<Result[]>(`lf-exam-${id}`, [])
   const running = end !== null && !finished
 
@@ -39,23 +47,31 @@ export function Exam({ id, language, minutes, parts }: { id: string; language: L
         const right = answers[item.key] === item.correct_index
         score[0] += right ? 1 : 0
         score[1] += 1
-        recordAnswer(item, right)
+        // Lo que se dejó en blanco cuenta en el puntaje, pero no entra en «Mis errores».
+        if (item.key in answers) recordAnswer(item, right)
       }
     }
     writeStore(`lf-exam-${id}`, [...readStore<Result[]>(`lf-exam-${id}`, []), { date: new Date().toLocaleDateString('es'), scores }].slice(-10))
-    setFinished(true)
+    setResult(answers)
+    setAsking(false)
+    writeStore(runKey, null)
     void recordStudy(15)
     window.scrollTo({ top: 0 })
   }
 
   useEffect(() => {
     if (!running) return
-    const timer = setInterval(() => {
+    const tick = () => {
       const seconds = Math.max(0, Math.round((end - Date.now()) / 1000))
       setLeft(seconds)
       if (seconds === 0) finish()
-    }, 1000)
-    return () => clearInterval(timer)
+    }
+    const first = setTimeout(tick, 0)
+    const timer = setInterval(tick, 1000)
+    return () => {
+      clearTimeout(first)
+      clearInterval(timer)
+    }
   })
 
   const summary = (result: Result) =>
@@ -73,8 +89,8 @@ export function Exam({ id, language, minutes, parts }: { id: string; language: L
           </ul>
         </div>
       )}
-      {end === null ? (
-        <button type="button" className="rounded-full px-6 py-3 text-sm font-bold text-white" style={{ background: COLORS.ink }} onClick={() => setEnd(Date.now() + minutes * 60000)}>
+      {!started ? (
+        <button type="button" className="rounded-full px-6 py-3 text-sm font-bold text-white" style={{ background: COLORS.ink }} onClick={() => { setLeft(minutes * 60); writeStore(runKey, { end: Date.now() + minutes * 60000, answers: {} }) }}>
           Empezar ({minutes} minutos)
         </button>
       ) : (
@@ -91,18 +107,26 @@ export function Exam({ id, language, minutes, parts }: { id: string; language: L
               {part.lines && <Lines lines={part.lines} language={language} hidden locked={!finished} />}
               <div className="mt-4 flex flex-col gap-4">
                 {part.items.map((item) => (
-                  <Choices key={item.key} item={item} chosen={answers[item.key]} reveal={finished} onChoose={(i) => setAnswers((a) => ({ ...a, [item.key]: i }))} />
+                  <Choices key={item.key} item={item} chosen={answers[item.key]} reveal={finished} onChoose={(i) => end !== null && writeStore(runKey, { end, answers: { ...answers, [item.key]: i } })} />
                 ))}
               </div>
             </section>
           ))}
           <div className="mt-8 text-center">
             {finished ? (
-              <button type="button" className="text-sm underline" onClick={() => { setEnd(null); setFinished(false); setAnswers({}); setLeft(minutes * 60) }}>
+              <button type="button" className="text-sm underline" onClick={() => { setResult(null); setLeft(minutes * 60) }}>
                 Volver a empezar
               </button>
+            ) : asking ? (
+              <div role="alertdialog" aria-label="Confirmar entrega" className="lf-panel">
+                <p className="mb-3 font-bold">{blanks === 1 ? 'Te falta 1 pregunta sin responder.' : `Te faltan ${blanks} preguntas sin responder.`} ¿Entregar así?</p>
+                <div className="flex justify-center gap-3">
+                  <button type="button" className="lf-btn lf-btn-soft" onClick={() => setAsking(false)}>Seguir respondiendo</button>
+                  <button type="button" className="lf-btn" onClick={finish}>Entregar</button>
+                </div>
+              </div>
             ) : (
-              <button type="button" className="rounded-full px-6 py-3 text-sm font-bold text-white" style={{ background: COLORS.ink }} onClick={finish}>
+              <button type="button" className="lf-btn" onClick={() => (blanks ? setAsking(true) : finish())}>
                 Entregar
               </button>
             )}

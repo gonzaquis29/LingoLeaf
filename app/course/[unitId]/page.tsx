@@ -4,6 +4,7 @@ import { COURSE, type Section } from '@/lib/course'
 import { courseProfile } from '@/lib/courseProfile'
 import { lookup } from '@/lib/dictionary'
 import { knownTranslations } from '@/lib/translate'
+import { blank } from '@/lib/cloze'
 import { tokenizeText } from '@/lib/tokenize'
 import { Header } from '@/components/Layout/Header'
 import { InteractiveText } from '@/components/Reader/InteractiveText'
@@ -88,6 +89,16 @@ export default async function UnitPage({ params }: { params: Promise<{ unitId: s
     .filter((p) => p.meaning && !p.text.includes('=') && p.parts.length >= 3 && p.parts.length <= 9)
     .slice(0, 8)
   const lessons = COURSE.filter((u) => u.language === unit.language && !u.minutes)
+  // Cada tarjeta lleva una frase donde aparece la palabra: de esta lección o, si no, del resto del curso.
+  const sentencesOf = (u: typeof unit) => [
+    ...u.grammar.flatMap((g) => g.examples.map(([example]) => example)),
+    ...u.sections.flatMap((x) => [...x.lines.map(([, said]) => said), ...(x.text ? tokenizeText(x.text, u.language).sentences : [])]),
+    ...(u.real ?? []).map((r) => r.text),
+  ]
+  const examples = [unit, ...COURSE.filter((u) => u.language === unit.language && u.id !== unit.id)]
+    .flatMap(sentencesOf)
+    .filter((x): x is string => !!x && !x.includes('='))
+
   const nextUnit = lessons[lessons.findIndex((u) => u.id === unit.id) + 1]
   const items: PracticeItem[] = unit.grammar.flatMap((g, n) =>
     g.questions.map((q, i) => ({ ...q, key: `${unit.id}-g${n}-${i}`, language: unit.language, rule: { title: g.title, example: g.examples[0]?.join(' · ') } }))
@@ -220,7 +231,7 @@ export default async function UnitPage({ params }: { params: Promise<{ unitId: s
           finish={{
             id: unit.id,
             language: unit.language,
-            words: words.map(({ word, meaning }) => ({ word, meaning })),
+            words: words.map(({ word, meaning }) => ({ word, meaning, context: examples.find((x) => x.trim() !== word && blank(x, word)) })),
             goal: unit.title,
             photo: END_PHOTO[unit.language] ?? END_PHOTO.fr,
             streak: header.streakDays,

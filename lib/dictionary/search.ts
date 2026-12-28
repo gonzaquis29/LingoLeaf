@@ -35,7 +35,8 @@ export async function search(query: string, from: Language): Promise<Hit[]> {
     if (from === 'zh') {
       for (const [py, defs] of all[word] as [string, string[]][]) {
         const sound = plainPinyin(toneMarks(py)) === plainPinyin(q)
-        const meaning = defs.some((d) => plain(d) === needle || plain(d) === `to ${needle}`)
+        // «hello; hi» o «to feed (an animal)» también valen: se compara cada sentido sin paréntesis.
+        const meaning = defs.some((d) => plain(d.replace(/\([^)]*\)/g, '')).split(/[;,]/).some((part) => part.trim() === needle || part.trim() === `to ${needle}`))
         if (sound || meaning) {
           found.push({ word, meaning: defs.slice(0, 3).join('; '), pinyin: toneMarks(py), rank: boost(word) + word.length * 10 + (/surname|variant|^used in/.test(defs[0]) ? 100 : 0) + (defs.length > 2 ? 0 : 5) })
           break

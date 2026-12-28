@@ -25,9 +25,9 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
   if (!profile?.onboarding_completed || !profile.active_lang) redirect('/onboarding')
   const uiLang = uiLangFromNative(profile.native_language)
 
-  const { data: due, count: dueTotal } = await supabase
+  const { data: due } = await supabase
     .from('vocabulary')
-    .select('id, word, translation, context, ease_factor, interval_days, repetitions, last_reviewed_at', { count: 'exact' })
+    .select('id, word, translation, context, ease_factor, interval_days, repetitions, last_reviewed_at')
     .eq('user_id', userId)
     .eq('language', profile.active_lang)
     .lte('due_date', new Date().toISOString())
@@ -50,7 +50,7 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
         activeLang={profile.active_lang}
         learningLanguages={profile.learning_languages}
         streakDays={currentStreak(profile)}
-        dueCount={dueTotal ?? 0}
+        dueCount={cards.length}
       />
       <main className="mx-auto w-full max-w-[1180px] flex-1 pb-20">
         <PageBanner
@@ -67,13 +67,13 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
         <div className="mx-auto w-full max-w-[1000px] px-5 sm:px-8">
           {waiting > 0 && (
             <p className="mb-4 text-center text-sm">
-              {t('review_waiting', uiLang, { n: waiting })}{' '}
+              {waiting === 1 ? t('review_waiting_one', uiLang) : t('review_waiting', uiLang, { n: waiting })}{' '}
               <Link href="/review?all=1" className="underline">
                 {t('review_all', uiLang)}
               </Link>
             </p>
           )}
-          <ReviewSession key={cards.length} cards={await Promise.all(cards.map(async (c) => (profile.active_lang === 'zh' ? { ...c, pinyin: (await lookup(c.word, 'zh'))?.pinyin } : c)))} language={profile.active_lang} />
+          <ReviewSession key={`${profile.active_lang}-${all ?? ''}`} cards={await Promise.all(cards.map(async (c) => (profile.active_lang === 'zh' ? { ...c, pinyin: (await lookup(c.word, 'zh'))?.pinyin } : c)))} language={profile.active_lang} />
         </div>
       </main>
     </>

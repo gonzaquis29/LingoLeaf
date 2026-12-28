@@ -11,7 +11,7 @@ export async function loadProgress(): Promise<{ userId: string; rows: Record<str
   const userId = await getUserId(supabase)
   if (!userId) return null
   const { data, error } = await supabase.from('course_progress').select('key, value').eq('user_id', userId)
-  if (error) return null
+  if (error) return { userId, rows: {} }
   return { userId, rows: Object.fromEntries(data.map((r) => [r.key, r.value])) }
 }
 

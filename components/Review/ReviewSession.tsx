@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useTransition } from 'react'
+import { useRouter } from 'next/navigation'
 import Link from 'next/link'
 import { reviewWord } from '@/app/actions/vocabulary'
 import { schedule } from '@/lib/srs'
@@ -8,7 +9,7 @@ import { REVIEW_PHOTO } from '@/lib/photos'
 import { COLORS, accentBase } from '@/lib/theme'
 import { ListenButton } from '@/components/Audio/ListenButton'
 import { useT } from '@/components/i18n/I18nProvider'
-import { blank } from '@/lib/cloze'
+import { blank, hint } from '@/lib/cloze'
 import { checkAnswer, type Verdict } from '@/lib/answer'
 import type { DictKey, ErrorKey } from '@/lib/i18n/dict'
 import type { Grade, Language } from '@/types'
@@ -44,6 +45,7 @@ function formatInterval(days: number, t: (key: DictKey, vars?: Record<string, st
 // intervalo resultante de cada botón se ve ANTES de elegir — nada de memorizar el algoritmo.
 export function ReviewSession({ cards, language }: { cards: Card[]; language: Language }) {
   const t = useT()
+  const router = useRouter()
   const [queue, setQueue] = useState(cards)
   const [index, setIndex] = useState(0)
   const [revealed, setRevealed] = useState(false)
@@ -129,6 +131,8 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
       setRevealed(false)
       setAnswer('')
       setIndex((i) => i + 1)
+      // La insignia y el encabezado se ponen al día.
+      router.refresh()
     })
   }
 
@@ -164,7 +168,7 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
 
         {!revealed && (
           <p className="mt-2 text-[28px] font-extrabold leading-tight">
-            {current.translation}
+            {hint(current.translation, current.word)}
           </p>
         )}
 
@@ -205,8 +209,8 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
               autoFocus
               value={answer}
               onChange={(e) => setAnswer(e.target.value)}
-              placeholder={t('review_type_ph')}
-              aria-label={t('review_type_ph')}
+              placeholder={hidden ? t('review_type_ph') : t('review_type_word')}
+              aria-label={hidden ? t('review_type_ph') : t('review_type_word')}
               lang={language}
               autoComplete="off"
               autoCapitalize="off"

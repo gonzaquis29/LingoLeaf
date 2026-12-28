@@ -72,6 +72,11 @@ export default async function LibraryPage() {
           ]}
         />
 
+        <nav className="mb-5 flex flex-wrap gap-3 px-5 sm:px-8">
+          <Link href="/add" className="lf-btn">+ Agregar texto</Link>
+          <Link href="/videos" className="lf-btn lf-btn-soft">Videos</Link>
+        </nav>
+
         {resume && (
           <p className="mb-4 px-5 sm:px-8">
             <Link href={`/reader/${resume.id}`} className="font-semibold underline" style={{ color: accentStrongColor }}>

@@ -55,7 +55,7 @@ export function VocabList({ words, language }: { words: VocabRow[]; language: La
 
   function handleExportAnki() {
     setExportOpen(false)
-    downloadAnki(filtered, `Lingoleaf-${language}`)
+    downloadAnki(filtered, `LingoLeaf-${language}`)
   }
 
   return (

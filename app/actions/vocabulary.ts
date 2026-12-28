@@ -181,7 +181,7 @@ export async function reviewWord(vocabId: string, grade: Grade): Promise<{ error
 }
 
 // Guarda de una vez las palabras de una lección; las que ya tenías no se tocan.
-export async function saveWords(words: { word: string; meaning: string }[], language: Language): Promise<{ added: number }> {
+export async function saveWords(words: { word: string; meaning: string; context?: string }[], language: Language): Promise<{ added: number }> {
   const supabase = await createClient()
   const {
     data: { user },
@@ -192,7 +192,7 @@ export async function saveWords(words: { word: string; meaning: string }[], lang
   const rows = words
     .slice(0, 60)
     .filter((w) => w.word.trim() && w.meaning.trim())
-    .map((w) => ({ user_id: user.id, word: w.word.trim(), translation: w.meaning.trim(), language, ...card }))
+    .map((w) => ({ user_id: user.id, word: w.word.trim(), translation: w.meaning.trim(), context: w.context?.slice(0, 300), language, ...card }))
   if (!rows.length) return { added: 0 }
   const { data } = await supabase.from('vocabulary').upsert(rows, { onConflict: 'user_id,word,language', ignoreDuplicates: true }).select('id')
   return { added: data?.length ?? 0 }

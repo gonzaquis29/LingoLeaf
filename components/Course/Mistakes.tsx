@@ -1,6 +1,7 @@
 'use client'
 
 import { useState } from 'react'
+import Link from 'next/link'
 import { Choices } from '@/components/Course/Items'
 import { recordAnswer, useMistakes, type Mistake } from '@/lib/localStore'
 import type { Item } from '@/lib/practice'
@@ -13,7 +14,13 @@ export function Mistakes({ language }: { language: string }) {
   const all = useMistakes().filter((m) => m.language === language)
   const [current, setCurrent] = useState<{ item: Mistake; chosen: number } | null>(null)
   const item = current?.item ?? all[0]
-  if (!item) return <p>No tienes errores pendientes. Aquí aparecen las preguntas que falles en lecciones y simulacros.</p>
+  if (!item)
+    return (
+      <div className="lf-panel text-center">
+        <p className="mb-4">No tienes errores pendientes. Aquí aparecen las preguntas que falles en lecciones y simulacros.</p>
+        <Link href="/course" className="lf-btn">Ir al curso</Link>
+      </div>
+    )
   return (
     <div>
       <p className="mb-4 text-sm">Pendientes: {all.length}. Cada una sale de la lista al acertarla dos veces seguidas.</p>

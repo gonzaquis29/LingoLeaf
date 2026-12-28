@@ -11,7 +11,7 @@ export function Logo({ accent = '#14181C' }: { accent?: string }) {
         />
       </svg>
       <span className="font-jakarta text-[19px] font-extrabold" style={{ color: '#14181C' }}>
-        Lingoleaf
+        LingoLeaf
       </span>
     </div>
   )

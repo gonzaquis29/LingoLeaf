@@ -23,7 +23,7 @@ export async function generateMetadata(): Promise<Metadata> {
   // Misma regla que el layout cuando no hay sesión: el idioma del navegador.
   const uiLang = uiLangFromAcceptLanguage((await headers()).get("accept-language"));
   return {
-    title: "Lingoleaf",
+    title: "LingoLeaf",
     description: t("auth_register_sub", uiLang),
     manifest: "/manifest.json",
   };

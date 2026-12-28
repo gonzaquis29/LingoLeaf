@@ -1,7 +1,7 @@
 import type { SupabaseClient } from '@supabase/supabase-js'
 import { today } from '@/lib/streak'
 
-// daily_stats.words_seen guarda cuántos repasos se hicieron cada día.
+// daily_stats.words_seen guarda los puntos de cada día (repasos, lecciones, juegos y simulacros).
 export async function countReview(supabase: SupabaseClient, userId: string) {
   const date = today()
   const { data } = await supabase.from('daily_stats').select('words_seen').eq('user_id', userId).eq('date', date).maybeSingle()

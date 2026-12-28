@@ -22,7 +22,12 @@ export default async function GamePage() {
       <main className="mx-auto w-full max-w-[560px] flex-1 px-4 pb-24 pt-6">
         <h1 className="font-jakarta text-[28px] font-extrabold">Parejas</h1>
         <p className="mb-5 text-sm opacity-70">Une cada palabra con su significado lo más rápido que puedas.</p>
-        {pairs.length < 6 ? <p>Todavía no hay palabras suficientes para este idioma.</p> : <MatchGame language={language} pairs={pairs.slice(0, 90)} />}
+        {pairs.length < 6 ? (
+          <div className="lf-panel text-center">
+            <p className="mb-4">Todavía no hay palabras suficientes para este idioma.</p>
+            <a href="/library" className="lf-btn">Ir a Leer</a>
+          </div>
+        ) : <MatchGame language={language} pairs={pairs.slice(0, 90)} />}
       </main>
     </>
   )

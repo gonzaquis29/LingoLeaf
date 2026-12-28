@@ -1,5 +1,6 @@
 export const NEW_CARDS_PER_DAY = 20
-export const DAILY_REVIEW_GOAL = 20
+// Un repaso suma 1 punto; una lección, 10; un simulacro, 15.
+export const DAILY_GOAL = 30
 
 // Deja pasar todos los repasos y solo las tarjetas nuevas que caben en el cupo del día.
 export function limitNewCards<T extends { repetitions: number; last_reviewed_at?: string | null }>(cards: T[], startedToday: number): T[] {

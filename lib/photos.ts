@@ -27,7 +27,39 @@ export function unitPhoto(id: string, language: Language): string {
   return src(UNIT[id] ?? list[n % list.length])
 }
 
+// Las lecturas del catálogo tienen foto propia, para distinguirlas de un vistazo.
+const TEXT: Record<string, number> = {
+  'Le marché du samedi': 32615777,
+  'La journée de Léa': 27177745,
+  'Mon petit appartement': 12788471,
+  'Le nouveau voisin': 36765309,
+  'Un week-end à la mer': 2464452,
+  'Au restaurant': 32761789,
+  'Apprendre à ralentir': 30811019,
+  'La bibliothèque des objets': 37758971,
+  'Le petit Chaperon rouge': 38205220,
+  'La Cigale et la Fourmi': 29286450,
+  'Le Corbeau et le Renard': 5773238,
+  'Faut-il apprendre plusieurs langues étrangères ?': 13290852,
+  '在商店': 16677234,
+  '我的房间': 37411382,
+  '我的一天': 27109033,
+  '第一次骑自行车': 4567143,
+  '我的家庭 — Mi familia': 4262174,
+  '周末去爬山': 35580921,
+  '学做饺子': 5591173,
+  '一个人旅行': 12788471,
+  '手机应该怎么用？': 7156294,
+  '慢慢来的咖啡馆': 39405352,
+  '一件小事': 27177745,
+  'A Day at the Park': 27177745,
+  'Booking a Hotel Room': 3215519,
+  'Should Schools Teach Coding?': 12593610,
+  'How Coffee Reaches Your Cup': 36765309,
+}
+
 export function textPhoto(title: string, language: Language): string {
+  if (TEXT[title]) return src(TEXT[title])
   const list = pool(language)
   return src(list[shuffledOrder(title, list.length)[0]])
 }

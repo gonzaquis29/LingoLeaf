@@ -1,6 +1,6 @@
 {
-  "name": "Lingoleaf",
-  "short_name": "Lingoleaf",
+  "name": "LingoLeaf",
+  "short_name": "LingoLeaf",
   "description": "Lectura interactiva y vocabulario con repetición espaciada, gratis.",
   "start_url": "/library",
   "display": "standalone",

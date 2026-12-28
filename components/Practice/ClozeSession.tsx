@@ -3,6 +3,7 @@
 import { useState } from 'react'
 import { useT } from '@/components/i18n/I18nProvider'
 import { checkAnswer, type Verdict } from '@/lib/answer'
+import { hint } from '@/lib/cloze'
 import { COLORS, accentBase } from '@/lib/theme'
 import type { Language } from '@/types'
 
@@ -43,7 +44,7 @@ export function ClozeSession({ items, language }: { items: Item[]; language: Lan
         {verdict ? item.sentence : item.hidden}
       </p>
       <p className="mt-2 text-sm" style={{ color: COLORS.muted }}>
-        {item.translation}
+        {hint(item.translation, item.word)}
       </p>
       <form
         className="mt-5 flex gap-2"

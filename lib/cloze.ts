@@ -9,3 +9,9 @@ export function blank(sentence: string, word: string): string | null {
   const out = sentence.replace(re, '____')
   return out === sentence ? null : out
 }
+
+// El significado como pista: sin «← infinitivo:», que casi dice la respuesta, y sin la propia palabra.
+export function hint(translation: string, word: string): string {
+  const meaning = translation.replace(/←\s*[^:|]+:\s*/g, '')
+  return blank(meaning, word) ?? meaning
+}
