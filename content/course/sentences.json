@@ -1,0 +1,1131 @@
+{
+ "fr-0": [
+  {
+   "id": 3557547,
+   "text": "Bonjour.",
+   "es": "Hola.",
+   "by": "fleur74",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/217454/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5364359,
+   "text": "Dis bonjour.",
+   "es": "Decí hola.",
+   "by": "pititnatole",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/473001/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 5960,
+   "text": "Bonjour, comment allez-vous ?",
+   "es": "Buenos días, ¿cómo está usted?",
+   "by": "TRANG",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/334134/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6463385,
+   "text": "Dis au revoir.",
+   "es": "Decí adiós.",
+   "by": "Aiji",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474940/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 6463386,
+   "text": "Dites au revoir.",
+   "es": "Decí adiós.",
+   "by": "Aiji",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474941/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 10460667,
+   "text": "Merci, Tom.",
+   "es": "Gracias, Tom.",
+   "by": "felix63",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/1092547/file",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10807,
+   "text": "Ça va, merci.",
+   "es": "Estoy bien, gracias.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/334152/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10147597,
+   "text": "Merci, docteur.",
+   "es": "Gracias, doctor.",
+   "by": "felix63",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/1092519/file",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10892041,
+   "text": "Merci d'avance !",
+   "es": "Muchas gracias de antemano.",
+   "by": "felix63",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/1092557/file",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5364381,
+   "text": "Merci d'arrêter.",
+   "es": "Párate un momento.",
+   "by": "pititnatole",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474881/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 10510831,
+   "text": "Merci d'être là.",
+   "es": "Gracias por haber venido.",
+   "by": "lbdx",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/1102723/file",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 9637640,
+   "text": "Merci mille fois.",
+   "es": "Muchas gracias.",
+   "by": "felix63",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/1092617/file",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6463144,
+   "text": "Restez, s'il vous plaît.",
+   "es": "Por favor quédate.",
+   "by": "Aiji",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474936/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 427647,
+   "text": "Entrez, s'il vous plaît.",
+   "es": "Entre, por favor.",
+   "by": "Archibald",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/33738/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5364369,
+   "text": "Arrêtez, s'il vous plaît.",
+   "es": "Párate un momento.",
+   "by": "pititnatole",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474878/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 5364368,
+   "text": "S'il vous plaît, arrêtez.",
+   "es": "Párate un momento.",
+   "by": "pititnatole",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474877/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 11131,
+   "text": "Un coca, s'il vous plaît.",
+   "es": "Una Coca-Cola por favor.",
+   "by": "Elliv",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/724757/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1942214,
+   "text": "S'il vous plaît, chantez !",
+   "es": "Canta por favor.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474497/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 5820511,
+   "text": "Dites-moi, s'il vous plaît.",
+   "es": "Dime, por favor.",
+   "by": "Aiji",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/351793/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-1": [
+  {
+   "id": 536091,
+   "text": "Je m'appelle Henri.",
+   "es": "Mi nombre es Henry.",
+   "by": "nekouma",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/334231/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 14871,
+   "text": "Je m'appelle Hisashi.",
+   "es": "Mi nombre es Hisashi",
+   "by": "Aiji",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/334166/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4678986,
+   "text": "Je suis fort.",
+   "es": "Gozo de buena salud.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/268472/file",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4678848,
+   "text": "Je suis armé.",
+   "es": "Estoy armado.",
+   "by": "sacredceltic",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/268455/file",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4592158,
+   "text": "Je suis seul.",
+   "es": "Estoy solo.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/262975/file",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4426371,
+   "text": "Je suis laid.",
+   "es": "Soy fea.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/472889/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 3642157,
+   "text": "Je suis flic.",
+   "es": "Soy policía.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/221398/file",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10751019,
+   "text": "Je suis bègue.",
+   "es": "Soy tartamudo.",
+   "by": "lbdx",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/1095576/file",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6468786,
+   "text": "Je suis piégé.",
+   "es": "Estoy atrapado.",
+   "by": "Aiji",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/474957/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 1121176,
+   "text": "Tu es bon.",
+   "es": "Eres bueno.",
+   "by": "sacredceltic",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/474375/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 4655489,
+   "text": "Tu es sauf.",
+   "es": "Estás a salvo.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474713/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 829101,
+   "text": "Tu es fou !",
+   "es": "¡Estás loco!",
+   "by": "Cocorico",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474340/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 56701,
+   "text": "Tu es viré.",
+   "es": "Estás despedido.",
+   "by": "TRANG",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/9286/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4655548,
+   "text": "Tu es mince.",
+   "es": "Eres delgada.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474719/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 4655494,
+   "text": "Tu es sauve.",
+   "es": "Estás a salvo.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474718/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 4655473,
+   "text": "Tu es riche.",
+   "es": "Eres rico.",
+   "by": "sacredceltic",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/474703/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 688710,
+   "text": "J'ai 24 ans.",
+   "es": "Tengo 24 años.",
+   "by": "TRANG",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/334246/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 2069123,
+   "text": "J'ai douze ans.",
+   "es": "Tengo doce años.",
+   "by": "Eldad",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/334332/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1148020,
+   "text": "J'ai trente ans.",
+   "es": "Tengo treinta años.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/472712/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 129841,
+   "text": "J'ai dix-huit ans.",
+   "es": "Tengo dieciocho años.",
+   "by": "nimfeo",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/334179/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 8742,
+   "text": "Comment vas-tu ?",
+   "es": "¿Cómo te va?",
+   "by": "sacredceltic",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/473638/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "fr-2": [
+  {
+   "id": 11141130,
+   "text": "Il y a quelqu'un ?",
+   "es": "¿Hay alguien en casa?",
+   "by": "lbdx",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/1093622/file",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3693045,
+   "text": "Il y a du nouveau ?",
+   "es": "¿Qué hay de nuevo?",
+   "by": "Elliv",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474631/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 728152,
+   "text": "Il y a un problème ?",
+   "es": "¿Hay algún problema?",
+   "by": "Sebastien",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/44191/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4767878,
+   "text": "Il y a quelqu'un dehors.",
+   "es": "Hay alguien afuera.",
+   "by": "Doremi391",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/269869/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3597358,
+   "text": "Il y a une fuite de gaz.",
+   "es": "Hay un escape de gas.",
+   "by": "Littleben",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/219097/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 12353,
+   "text": "C'était il y a des années.",
+   "es": "Eso fue hace años.",
+   "by": "engone",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/2581/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4244453,
+   "text": "As-tu une maison ?",
+   "es": "¿Tienes hogar?",
+   "by": "mouche",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/249950/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 485330,
+   "text": "Où est ta maison ?",
+   "es": "¿Dónde está tu casa?",
+   "by": "Hel",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/36667/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1250766,
+   "text": "Es-tu à la maison ?",
+   "es": "¿Estás en casa?",
+   "by": "sacredceltic",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/474411/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 5364426,
+   "text": "Tom est à la maison.",
+   "es": "Tom está en casa.",
+   "by": "pititnatole",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/473938/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 13849,
+   "text": "Je suis à la maison.",
+   "es": "Estoy en casa.",
+   "by": "sacredceltic",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/474301/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 10476,
+   "text": "Regarde cette maison.",
+   "es": "Mira esta casa.",
+   "by": "Dreamk33",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/2439/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1958824,
+   "text": "Appelle à la maison !",
+   "es": "¡Llama a casa!",
+   "by": "Sbgodin",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/472781/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 372133,
+   "text": "Où est ta chambre ?",
+   "es": "¿Dónde está tu habitación?",
+   "by": "nimfeo",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/29339/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 461785,
+   "text": "Nettoyez votre chambre.",
+   "es": "Limpia tu habitación.",
+   "by": "Bruno",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/35449/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 835240,
+   "text": "Nettoyons notre chambre.",
+   "es": "Limpiemos nuestra habitación.",
+   "by": "U2FS",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/45800/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 516032,
+   "text": "C'est la chambre de qui ?",
+   "es": "¿De quién es esta habitación?",
+   "by": "Goofy",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/38724/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 127797,
+   "text": "Je lui ai montré ma chambre.",
+   "es": "Le mostré mi habitación.",
+   "by": "dominiko",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/12271/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1314735,
+   "text": "Il dispose de sa propre chambre.",
+   "es": "Él tiene su habitación propia.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/69521/file",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 181306,
+   "text": "C'est une table.",
+   "es": "Esta es una mesa.",
+   "by": "felix63",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/12603/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-3": [
+  {
+   "id": 797786,
+   "text": "Je voudrais être riche.",
+   "es": "Ojalá fuera rico.",
+   "by": "RaspaKrusto",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/45426/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5391239,
+   "text": "Je voudrais étudier le français.",
+   "es": "Quiero estudiar francés.",
+   "by": "Aiji",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/472285/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 139756,
+   "text": "Je voudrais un plan de la ville.",
+   "es": "Me gustaría un mapa de la ciudad.",
+   "by": "hortusdei",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/12533/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 392085,
+   "text": "Je voudrais manger quelque chose.",
+   "es": "Quiero algo para comer.",
+   "by": "Sushiman",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/334206/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5281900,
+   "text": "C’est combien ?",
+   "es": "¿Cuánto cuesta?",
+   "by": "tras",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/837691/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 439117,
+   "text": "Combien ça coûte ?",
+   "es": "¿Cuánto cuesta eso?",
+   "by": "franzmimm",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/334214/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 11281,
+   "text": "Combien coûte ce stylo ?",
+   "es": "¿Cuánto cuesta este bolígrafo?",
+   "by": "Archibald",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/2508/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 576481,
+   "text": "Combien de temps ça prend ?",
+   "es": "¿Cuánto tiempo dura?",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/334239/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5461555,
+   "text": "Combien d'enfants y a-t-il ?",
+   "es": "¿Cuántos niños hay?",
+   "by": "Aiji",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/334548/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 883817,
+   "text": "Combien est-ce que ça coûte ?",
+   "es": "¿Cuánto cuesta?",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/334255/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4122191,
+   "text": "Combien d'années a cette télé ?",
+   "es": "¿Cuántos años tiene este televisor?",
+   "by": "GB3",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/248061/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 2723492,
+   "text": "Je mange du pain.",
+   "es": "Estoy comiendo pan.",
+   "by": "Aiji",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/473843/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 5829932,
+   "text": "Le pain français est délicieux.",
+   "es": "El pan francés está delicioso.",
+   "by": "Aiji",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/472402/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 14411,
+   "text": "Je veux de l'eau.",
+   "es": "Quiero agua.",
+   "by": "gillux",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/2748/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 332239,
+   "text": "Voici un peu d'eau.",
+   "es": "Aquí hay un poco de agua.",
+   "by": "TRANG",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/25382/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 120006,
+   "text": "Nous avons assez d'eau.",
+   "es": "Tenemos suficiente agua.",
+   "by": "TRANG",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/12230/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 15719,
+   "text": "Le coton absorbe l'eau.",
+   "es": "El algodón absorbe agua.",
+   "by": "nimfeo",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/2768/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 332240,
+   "text": "Fais bouillir un peu d'eau.",
+   "es": "Hierve un poco de agua.",
+   "by": "TRANG",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/25383/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 609944,
+   "text": "Un peu d'eau, s'il vous plaît.",
+   "es": "Un poco de agua, por favor.",
+   "by": "qdii",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/41053/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4080784,
+   "text": "Je sens le café.",
+   "es": "Huelo café.",
+   "by": "GB3",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/247521/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 589163,
+   "text": "Ce café sent bon.",
+   "es": "Ese café huele bien.",
+   "by": "sacredceltic",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/653630/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 15237,
+   "text": "J'aime mieux le café.",
+   "es": "Prefiero el café.",
+   "by": "Barbiche0",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/2763/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 432872,
+   "text": "Je n'aime pas le café.",
+   "es": "Odio el café.",
+   "by": "jerom",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/33873/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1216915,
+   "text": "J'ai déjà pris un café.",
+   "es": "Ya me he tomado un café.",
+   "by": "rene1596",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/334290/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 134349,
+   "text": "Elle m'a servi un café.",
+   "es": "Ella me sirvió café.",
+   "by": "Cocorico",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/12424/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 497607,
+   "text": "Je n'apprécie pas le café.",
+   "es": "No me gusta el café.",
+   "by": "Bruno",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/38008/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-4": [
+  {
+   "id": 4693432,
+   "text": "Je me lèverai.",
+   "es": "Me levantaré.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/474757/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 135148,
+   "text": "Je me lève à 6 heures.",
+   "es": "Me levanto a las seis.",
+   "by": "sysko",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/12448/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 333598,
+   "text": "Je travaille.",
+   "es": "Yo trabajo.",
+   "by": "al",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/334196/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1188061,
+   "text": "Je travaillerai.",
+   "es": "Voy a trabajar.",
+   "by": "sacredceltic",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/472721/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 3081621,
+   "text": "Je travaille ici.",
+   "es": "Trabajo aquí.",
+   "by": "Aiji",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/334362/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 14262,
+   "text": "Travaillez-vous ?",
+   "es": "¿Estás trabajando?",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/334160/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 430396,
+   "text": "Tu travailles dur.",
+   "es": "Trabajas duro.",
+   "by": "slist",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/33818/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 332340,
+   "text": "Où travailles-tu ?",
+   "es": "¿Dónde trabajas?",
+   "by": "TRANG",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/25392/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 2206183,
+   "text": "Nous travaillerons.",
+   "es": "Trabajaremos.",
+   "by": "sacredceltic",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/106524/file",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 488439,
+   "text": "Je vais bien.",
+   "es": "Estoy bien.",
+   "by": "Anthaus",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/37190/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1220847,
+   "text": "Je vais mieux.",
+   "es": "Estoy mejor.",
+   "by": "sacredceltic",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/67743/file",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6463099,
+   "text": "Je vais parler.",
+   "es": "Voy a hablar.",
+   "by": "Aiji",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/473107/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 1579819,
+   "text": "Je vais dormir.",
+   "es": "Voy a dormir.",
+   "by": "sacredceltic",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/334307/file",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 889608,
+   "text": "Je vais au lit.",
+   "es": "Me voy a la cama.",
+   "by": "U2FS",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/47438/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 127898,
+   "text": "Je vais étudier.",
+   "es": "Voy a estudiar.",
+   "by": "zmoo",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/12275/file",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 15441,
+   "text": "Je vais essayer.",
+   "es": "Probaré.",
+   "by": "Aiji",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/472611/file",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "zh-0": [
+  {
+   "id": 10449481,
+   "text": "好吧，你赢了。",
+   "es": "Vale, tú ganas.",
+   "by": "GlossaMatik",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/992924/file",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-1": [
+  {
+   "id": 13827604,
+   "text": "我是这么想象出来它的。",
+   "es": "Así es como me lo imagino.",
+   "by": "zhoucantd",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/1284514/file",
+   "voice": "zhoucantd",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-2": [],
+ "zh-3": [
+  {
+   "id": 10457866,
+   "text": "完成你的工作。",
+   "es": "¡Termina tu trabajo!",
+   "by": "GlossaMatik",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/992927/file",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-4": [
+  {
+   "id": 457644,
+   "text": "门票多少钱？",
+   "es": "¿Cuánto cuesta el billete de entrada?",
+   "by": "GlossaMatik",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/988895/file",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10269029,
+   "text": "我想去滑冰场。",
+   "es": "Quiero ir a la pista de patinaje sobre hielo.",
+   "by": "GlossaMatik",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/992919/file",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 423156,
+   "text": "我要买什么？",
+   "es": "¿Qué debería comprar?",
+   "by": "GlossaMatik",
+   "direct": false,
+   "audio": "https://api.tatoeba.org/unstable/audio/988884/file",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10570094,
+   "text": "别吃太多。",
+   "es": "No comas demasiado.",
+   "by": "GlossaMatik",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/992963/file",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 427989,
+   "text": "您吃不吃肉？",
+   "es": "¿Come usted carne?",
+   "by": "GlossaMatik",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/988889/file",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 419672,
+   "text": "你想吃什么？",
+   "es": "¿Qué quieres comer?",
+   "by": "GlossaMatik",
+   "direct": true,
+   "audio": "https://api.tatoeba.org/unstable/audio/988881/file",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ]
+}
