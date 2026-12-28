@@ -3,7 +3,7 @@
 import { useState } from 'react'
 import { COLORS } from '@/lib/theme'
 import { useT } from '@/components/i18n/I18nProvider'
-import { Icon } from '@/components/Shared/Icon'
+import { ListenButton } from '@/components/Audio/ListenButton'
 import type { WordStatus } from '@/types'
 
 export function WordBubble({
@@ -15,7 +15,7 @@ export function WordBubble({
   loading,
   level,
   status,
-  onSpeak,
+  language,
   onSave,
   onMarkKnown,
   onRemove,
@@ -31,7 +31,7 @@ export function WordBubble({
   loading?: boolean
   level?: number
   status?: WordStatus
-  onSpeak?: () => void
+  language: string
   onSave?: () => void
   onMarkKnown?: () => void
   onRemove?: () => void
@@ -119,17 +119,7 @@ export function WordBubble({
         </span>
       )}
       <span className="mt-2.5 flex flex-wrap items-center gap-2">
-        {onSpeak && (
-          <button
-            type="button"
-            onClick={onSpeak}
-            className="flex items-center rounded-full px-2.5 py-1.5 text-xs"
-            aria-label={t('bubble_listen')}
-            style={{ background: COLORS.mossSoft, color: COLORS.ink }}
-          >
-            <Icon name="speaker" size={15} />
-          </button>
-        )}
+        <ListenButton word={word} language={language} />
         {onSave && (
           <button
             type="button"

@@ -2,7 +2,6 @@
 
 import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from 'react'
 import { saveWord, markWordKnown, removeWord, updateTranslation } from '@/app/actions/vocabulary'
-import { speak, speechSupported } from '@/lib/speech'
 import { wordLevel } from '@/lib/srs'
 import { COLORS, accentBase, accentSoft, learningHighlight } from '@/lib/theme'
 import { WordBubble } from '@/components/Reader/WordBubble'
@@ -388,6 +387,7 @@ export function InteractiveText({
               {isActive && (
                 <WordBubble
                   word={token.text}
+                  language={language}
                   translation={translation}
                   pinyin={glosses[lower]?.pinyin}
                   dictionary={entry && glosses[lower] && glosses[lower].translation !== entry.translation ? glosses[lower].translation : undefined}
@@ -395,7 +395,6 @@ export function InteractiveText({
                   loading={loadingKey === key}
                   level={entry?.status === 'learning' ? wordLevel(entry.repetitions) : undefined}
                   status={entry?.status}
-                  onSpeak={speechSupported() ? () => speak(token.text, language) : undefined}
                   onSave={!entry && translation ? () => persist(token, 'new', saveWord) : undefined}
                   onMarkKnown={entry?.status !== 'known' && translation ? () => persist(token, 'known', markWordKnown) : undefined}
                   onRemove={entry ? () => handleRemove(token, key) : undefined}

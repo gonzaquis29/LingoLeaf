@@ -467,6 +467,10 @@ export const dict = {
   pinyin_off: {"es":"Oculto","en":"Hidden","fr":"Masqué","de":"Aus","zh":"隐藏"},
   pinyin_new: {"es":"En lo que no sé","en":"On unknown words","fr":"Mots inconnus","de":"Unbekannte Wörter","zh":"仅生词"},
   pinyin_all: {"es":"En todo","en":"Everywhere","fr":"Partout","de":"Überall","zh":"全部"},
+  audio_slow: {"es":"Lento","en":"Slow","fr":"Lent","de":"Langsam","zh":"慢速"},
+  audio_none: {"es":"Sin grabación","en":"No recording","fr":"Pas d’enregistrement","de":"Keine Aufnahme","zh":"没有录音"},
+  audio_error: {"es":"No se pudo reproducir","en":"Could not play","fr":"Lecture impossible","de":"Wiedergabe nicht möglich","zh":"无法播放"},
+  audio_credit: {"es":"Voz: voluntario de LibriVox (dominio público)","en":"Voice: LibriVox volunteer (public domain)","fr":"Voix : bénévole LibriVox (domaine public)","de":"Stimme: LibriVox-Freiwillige (gemeinfrei)","zh":"朗读：LibriVox 志愿者（公有领域）"},
 } as const satisfies Record<string, Entry>
 
 export type DictKey = keyof typeof dict

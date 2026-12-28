@@ -6,6 +6,7 @@ import { reviewWord } from '@/app/actions/vocabulary'
 import { schedule } from '@/lib/srs'
 import { CoverScene, coverSceneFor } from '@/components/Library/CoverScenes'
 import { COLORS, CARD_RADIUS, accentBase } from '@/lib/theme'
+import { ListenButton } from '@/components/Audio/ListenButton'
 import { useT } from '@/components/i18n/I18nProvider'
 import { blank } from '@/lib/cloze'
 import { checkAnswer, type Verdict } from '@/lib/answer'
@@ -186,6 +187,9 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
               {current.word}
             </p>
             {current.pinyin && <p style={{ color: COLORS.ink }}>{current.pinyin}</p>}
+            <p className="mt-1">
+              <ListenButton word={current.word} language={language} />
+            </p>
             <p className="mt-1 text-sm" style={{ color: COLORS.muted }}>
               {current.translation}
             </p>

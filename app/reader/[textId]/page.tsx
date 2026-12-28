@@ -1,4 +1,5 @@
 import { knownTranslations } from '@/lib/translate'
+import { TextPlayer } from '@/components/Audio/TextPlayer'
 import { ReadingTracker } from '@/components/Reader/ReadingTracker'
 import { redirect, notFound } from 'next/navigation'
 import { currentStreak } from '@/lib/streak'
@@ -97,6 +98,7 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
           >
             {text.title}
           </h1>
+          <TextPlayer title={text.title} />
           <InteractiveText
             sentences={sentences}
             tokens={tokens}
