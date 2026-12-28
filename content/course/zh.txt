@@ -207,3 +207,49 @@ D 打电话
 儿子: 我坐出租车回去。 | Vuelvo en taxi.
 妈妈: 好。回来吃饭吗？ | Bien. ¿Vienes a comer?
 儿子: 回来，妈妈做的菜很好吃。 | Sí, tu comida es muy rica.
+
+# Acciones en curso y experiencia | HSK2
+> 正在, 着 y 过.
+== 正在…呢
+正在 + verbo indica que la acción ocurre ahora.
+- 我正在吃饭呢。 | Estoy comiendo.
+? «Está durmiendo» es: | *他正在睡觉 | 他睡觉正在 | 他睡过觉
+== 过
+Verbo + 过 expresa experiencia; se niega con 没…过.
+- 我去过北京。 | He estado en Pekín.
+? «Nunca he bebido esto» es: | *我没喝过这个 | 我不喝过这个 | 我喝没过这个
+W 正在=estar (haciendo); 过=haber (experiencia); 旅游=viajar; 次=vez; 已经=ya; 还=todavía; 跑步=correr; 唱歌=cantar; 跳舞=bailar; 游泳=nadar; 休息=descansar; 运动=hacer deporte
+
+# Comparar | HSK2
+> 比, 更, 最 y 跟…一样.
+== 比
+A 比 B + adjetivo. No se usa 很; sí 更 o 得多.
+- 今天比昨天热。 | Hoy hace más calor que ayer.
+? «Él es más alto que yo» es: | *他比我高 | 他比我很高 | 他高比我
+== 一样
+A 跟 B 一样 + adjetivo: igual de.
+- 我跟他一样大。 | Tengo la misma edad que él.
+? «Igual de caro» es: | *一样贵 | 贵一样 | 比一样贵
+W 比=que (comparación); 更=aún más; 最=el más; 一样=igual; 便宜=barato; 贵=caro; 长=largo; 快=rápido; 慢=lento; 远=lejos; 近=cerca; 颜色=color
+
+# Complementos de resultado | HSK3
+> Decir en qué acabó la acción: 完, 到, 懂, 见.
+== Verbo + resultado
+看完 (terminar de leer), 听懂 (entender al oír), 找到 (encontrar). Se niega con 没.
+- 我没听懂。 | No entendí.
+? «Terminé la tarea» es: | *我做完作业了 | 我完做作业了 | 我做作业完过
+== 把
+S + 把 + objeto + verbo + resultado: qué le haces a algo concreto.
+- 请把门关上。 | Cierra la puerta, por favor.
+? «Pon el libro en la mesa» es: | *把书放在桌子上 | 放把书在桌子上 | 书放把在桌子上
+W 完=terminar; 懂=entender; 找=buscar; 放=poner; 关=cerrar; 打扫=limpiar; 作业=tarea; 会议=reunión; 准备=preparar; 解决=resolver; 问题=problema; 办法=manera
+
+# Si, aunque y porque | HSK3
+> Conectores que aparecen en todo el examen.
+== Parejas
+因为…所以 (porque), 虽然…但是 (aunque), 如果…就 (si), 一边…一边 (a la vez).
+- 虽然很累，但是很高兴。 | Aunque estoy cansado, estoy contento.
+- 如果下雨，我就不去。 | Si llueve, no voy.
+? 因为他病了，___ 没来。 | *所以 | 但是 | 如果
+? 他一边吃饭，一边___。 | *看电视 | 了电视 | 电视看
+W 因为=porque; 所以=por eso; 虽然=aunque; 但是=pero; 如果=si; 一边=a la vez; 环境=entorno; 习惯=costumbre; 经常=a menudo; 影响=influir; 重要=importante; 决定=decidir

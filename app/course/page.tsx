@@ -6,7 +6,7 @@ import { DoneMark } from '@/components/Course/Done'
 import { MistakeCount } from '@/components/Course/Mistakes'
 import { COLORS } from '@/lib/theme'
 
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'B2-C1', 'C1', 'C2', 'HSK1']
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'B2-C1', 'C1', 'C2', 'HSK1', 'HSK2', 'HSK3']
 
 function List({ units }: { units: Unit[] }) {
   return (
@@ -42,7 +42,7 @@ export default async function CoursePage() {
         {mine.length === 0 && <p>Todavía no hay curso para este idioma. Cambia a francés, chino o inglés arriba.</p>}
         {LEVELS.filter((level) => lessons.some((u) => u.level === level)).map((level) => (
           <section key={level} className="mb-7">
-            <h2 className="font-jakarta mb-3 text-lg font-bold">{level === 'HSK1' ? 'HSK 1' : level}</h2>
+            <h2 className="font-jakarta mb-3 text-lg font-bold">{level.replace('HSK', 'HSK ')}</h2>
             <List units={lessons.filter((u) => u.level === level)} />
           </section>
         ))}

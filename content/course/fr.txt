@@ -237,3 +237,74 @@ Sara: Tu as marché beaucoup ? | ¿Caminaste mucho?
 Omar: Cinq heures ! Et toi, qu'est-ce que tu as fait ? | ¡Cinco horas! ¿Y tú qué hiciste?
 Sara: Moi, je suis restée à la maison. J'ai dormi et j'ai lu. | Yo me quedé en casa. Dormí y leí.
 Omar: C'est bien aussi. | También está bien.
+
+# Imparfait y passé composé | A2
+> Describir cómo era algo y contar qué pasó.
+== Fondo y suceso
+Imparfait (-ais, -ais, -ait, -ions, -iez, -aient) para situación y costumbre; passé composé para el hecho puntual.
+- Il pleuvait quand je suis sorti. | Llovía cuando salí.
+- Enfant, je jouais dehors. | De niño jugaba fuera.
+? Quand il est arrivé, je ___. | *dormais | ai dormi | dors
+? Hier, tout à coup, le téléphone ___. | *a sonné | sonnait | sonne
+W enfance=niñez; quartier=barrio; soudain=de repente; pendant=durante; autrefois=antiguamente; jouet=juguete; voisin=vecino; grandir=crecer; souvenir=recuerdo; raconter=contar
+
+# Pronombres COD y COI | A2
+> Evitar repetir: le, la, les, lui, leur.
+== Directo e indirecto
+le/la/les sustituyen al objeto directo; lui/leur a «à + persona». Van antes del verbo.
+- Je la vois. | La veo.
+- Je lui téléphone. | Le llamo.
+? Tu connais Paul ? — Oui, je ___ connais. | *le | lui | leur
+? J'écris à mes parents : je ___ écris. | *leur | les | lui
+W offrir=regalar; prêter=prestar; emprunter=pedir prestado; envoyer=enviar; répondre=responder; demander=preguntar, pedir; montrer=mostrar; cadeau=regalo; colis=paquete; courrier=correo
+
+# Futur simple y si | A2
+> Planes, predicciones y condiciones posibles.
+== Formación
+Infinitivo + -ai, -as, -a, -ons, -ez, -ont. Irregulares: serai, aurai, irai, ferai, viendrai.
+- Demain, nous irons à la mer. | Mañana iremos al mar.
+- S'il fait beau, je sortirai. | Si hace buen tiempo, saldré.
+? Si tu viens, je ___ un gâteau. | *ferai | ferais | faisais
+? L'année prochaine, elle ___ trente ans. | *aura | sera | avoir
+W avenir=futuro; prochain=próximo; bientôt=pronto; projet=proyecto; espérer=esperar; réussir=lograr; économiser=ahorrar; déménager=mudarse; emploi=empleo; rêve=sueño
+
+# Le conditionnel | B1
+> Pedir con cortesía, aconsejar e imaginar.
+== Usos
+Raíz del futuro + terminaciones del imparfait. Cortesía: je voudrais; consejo: tu devrais; hipótesis: si + imparfait, conditionnel.
+- Pourriez-vous m'aider ? | ¿Podría ayudarme?
+- Si j'avais le temps, je voyagerais. | Si tuviera tiempo, viajaría.
+? Tu ___ consulter un médecin. | *devrais | devais | devras
+? Si j'étais riche, j'___ une maison. | *achèterais | achèterai | achetais
+W conseil=consejo; santé=salud; loisirs=tiempo libre; bénévole=voluntario; association=asociación; environnement=medio ambiente; déchet=residuo; gaspiller=desperdiciar; protéger=proteger; améliorer=mejorar
+
+# Le subjonctif présent | B1
+> Obligación, deseo y emoción.
+== Cuándo
+Tras il faut que, je veux que, je suis content que, pour que.
+- Il faut que tu viennes. | Hace falta que vengas.
+- Je veux qu'il soit là. | Quiero que esté.
+? Il faut que je ___ mes devoirs. | *fasse | fais | ferai
+? Je suis content que vous ___ ici. | *soyez | êtes | serez
+W exiger=exigir; souhaiter=desear; craindre=temer; douter=dudar; nécessaire=necesario; urgent=urgente; réunion=reunión; délai=plazo; entreprise=empresa; congé=permiso, vacaciones
+
+# Pronombres relativos | B2
+> Unir ideas con qui, que, où, dont, lequel.
+== Cuál usar
+qui (sujeto), que (objeto), où (lugar/tiempo), dont (de…), lequel tras preposición.
+- Le livre dont je parle. | El libro del que hablo.
+- La raison pour laquelle je pars. | La razón por la que me voy.
+? L'homme ___ parle est mon oncle. | *qui | que | dont
+? C'est un film ___ je me souviens. | *dont | que | où
+? La chaise sur ___ tu es assis. | *laquelle | lequel | dont
+W enjeu=lo que está en juego; croissance=crecimiento; chômage=desempleo; pouvoir d'achat=poder adquisitivo; loi=ley; débat=debate; sondage=encuesta; réforme=reforma; manifester=manifestarse; remettre en cause=cuestionar
+
+# Discurso indirecto y pasiva | B2
+> Lo necesario para resumir noticias, típico del DELF B2.
+== Concordancia
+Con verbo introductor en pasado: présent→imparfait, passé composé→plus-que-parfait, futur→conditionnel.
+- Il a dit qu'il viendrait. | Dijo que vendría.
+- La loi a été votée. | La ley fue votada.
+? Elle a dit qu'elle ___ fatiguée. | *était | sera | soit
+? Les résultats ___ publiés demain. | *seront | ont | vont
+W affirmer=afirmar; nier=negar; prétendre=pretender, alegar; selon=según; cependant=sin embargo; pourtant=no obstante; d'ailleurs=por cierto; en revanche=en cambio; à condition que=a condición de que; quoique=aunque

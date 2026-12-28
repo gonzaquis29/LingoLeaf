@@ -5,7 +5,7 @@ import { shuffledOrder } from '@/lib/shuffle'
 import { Header } from '@/components/Layout/Header'
 import { LevelTest, type Stage } from '@/components/Course/LevelTest'
 
-const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'HSK1']
+const LEVELS = ['A1', 'A2', 'B1', 'B2', 'C1', 'C2', 'HSK1', 'HSK2', 'HSK3']
 
 export default async function LevelPage() {
   const { header } = await courseProfile()

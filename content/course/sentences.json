@@ -2651,5 +2651,267 @@
    "voice": "CK",
    "license": "CC BY-NC-ND 3.0"
   }
+ ],
+ "fr-12": [
+  {
+   "id": 12614,
+   "text": "Calmez-vous pendant un moment.",
+   "translation": "Quédate quieto un momento.",
+   "language": "es",
+   "by": "mkacfr",
+   "audio": "https://tatoeba.org/audio/download/2607",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3466465,
+   "text": "Je suis votre voisin.",
+   "translation": "Yo soy tu vecino.",
+   "language": "es",
+   "by": "Lulantis",
+   "audio": "https://tatoeba.org/audio/download/214357",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 7415063,
+   "text": "Essaie de te souvenir !",
+   "translation": "Trata de recordar.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1095590",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-13": [
+  {
+   "id": 11378996,
+   "text": "Je peux vous offrir un verre ?",
+   "translation": "¿Puedo comprarte una bebida?",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1102766",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3269292,
+   "text": "Puis-je emprunter une règle ?",
+   "translation": "¿Puedo tomar una regla?",
+   "language": "es",
+   "by": "nimfeo",
+   "audio": "https://tatoeba.org/audio/download/195831",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1549293,
+   "text": "Allons lui demander.",
+   "translation": "Vamos a preguntarle.",
+   "language": "es",
+   "by": "Rovo",
+   "audio": "https://tatoeba.org/audio/download/74731",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5600039,
+   "text": "Je peux vous montrer les photos.",
+   "translation": "Puedo mostrarte las fotos.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/334582",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 332369,
+   "text": "Le courrier est arrivé.",
+   "translation": "Ha llegado el correo.",
+   "language": "es",
+   "by": "hortusdei",
+   "audio": "https://tatoeba.org/audio/download/25394",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-14": [
+  {
+   "id": 1317161,
+   "text": "Il prend sa retraite au printemps prochain.",
+   "translation": "Él se retira la próxima primavera.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/69672",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1973445,
+   "text": "Venez bientôt !",
+   "translation": "¡Ven rápido!",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/472794",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 852672,
+   "text": "Je viens juste de déménager.",
+   "translation": "Acabo de mudarme.",
+   "language": "es",
+   "by": "U2FS",
+   "audio": "https://tatoeba.org/audio/download/45996",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1313561,
+   "text": "C'est mon emploi.",
+   "translation": "Es mi trabajo.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/474422",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 6465337,
+   "text": "Je rêve en français.",
+   "translation": "Yo sueño en francés.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/473153",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "fr-15": [
+  {
+   "id": 11182511,
+   "text": "Ma santé est très mauvaise.",
+   "translation": "Estoy muy mal de salud.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1102817",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-16": [
+  {
+   "id": 584682,
+   "text": "Ce n'est pas nécessaire.",
+   "translation": "No es necesario.",
+   "language": "es",
+   "by": "qdii",
+   "audio": "https://tatoeba.org/audio/download/40320",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5350872,
+   "text": "J'ai une réunion à 2h30.",
+   "translation": "Tengo una reunión a las dos y media.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/472244",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  }
+ ],
+ "fr-17": [
+  {
+   "id": 740372,
+   "text": "C'est la loi.",
+   "translation": "Es la ley.",
+   "language": "es",
+   "by": "gillux",
+   "audio": "https://tatoeba.org/audio/download/44289",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-18": [
+  {
+   "id": 9729924,
+   "text": "Je ne peux pas le nier.",
+   "translation": "No puedo negarlo.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1095612",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-11": [
+  {
+   "id": 10537113,
+   "text": "汤姆再次致歉。",
+   "translation": "Tom se volvió a disculpar.",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/992947",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 13829046,
+   "text": "它还开着吗？",
+   "translation": "Is it still open?",
+   "language": "en",
+   "by": "zhoucantd",
+   "audio": "https://tatoeba.org/audio/download/1284520",
+   "voice": "zhoucantd",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-12": [
+  {
+   "id": 13827607,
+   "text": "附近有一家花店。",
+   "translation": "Hay una tienda de flores cerca.",
+   "language": "es",
+   "by": "zhoucantd",
+   "audio": "https://tatoeba.org/audio/download/1284515",
+   "voice": "zhoucantd",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-13": [
+  {
+   "id": 10457866,
+   "text": "完成你的工作。",
+   "translation": "¡Termina tu trabajo!",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/992927",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 443619,
+   "text": "有个办法。",
+   "translation": "Hay una manera.",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988894",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-14": [
+  {
+   "id": 10367180,
+   "text": "细节决定成败。",
+   "translation": "El diablo está en los detalles.",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/992921",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
  ]
 }
