@@ -3,7 +3,6 @@
 import { useMemo, useState } from 'react'
 import Link from 'next/link'
 import { TextCoverArt } from '@/components/Library/TextCoverArt'
-import { CoverScene, coverSceneFor } from '@/components/Library/CoverScenes'
 import { COLORS, CARD_RADIUS, pillButtonStyle, accentSoft } from '@/lib/theme'
 import { DeleteText } from '@/components/Library/DeleteText'
 import { useT } from '@/components/i18n/I18nProvider'
@@ -67,34 +66,9 @@ export function LibraryGrid({
             border: `2px dashed ${accent}`,
           }}
         >
-          <div className="pointer-events-none absolute left-1/2 top-5 hidden -translate-x-1/2 items-end sm:flex">
-            {[
-              { title: 'coffee', rot: -9, dy: 6 },
-              { title: 'playa', rot: 0, dy: 0 },
-              { title: 'mountain', rot: 9, dy: 6 },
-            ].map((c, i) => (
-              <div
-                key={c.title}
-                className="h-[62px] w-[88px] overflow-hidden"
-                style={{
-                  borderRadius: 12,
-                  transform: `rotate(${c.rot}deg) translateY(${c.dy}px)`,
-                  marginLeft: i ? -14 : 0,
-                  boxShadow: '0 6px 16px rgba(20,24,28,0.18)',
-                  border: '3px solid #fff',
-                  zIndex: i === 1 ? 2 : 1,
-                }}
-              >
-                {(() => {
-                  const art = coverSceneFor(c.title)
-                  return art ? <CoverScene art={art} /> : null
-                })()}
-              </div>
-            ))}
-          </div>
           <span
             className="flex h-12 w-12 shrink-0 items-center justify-center rounded-full text-2xl font-light text-white"
-            style={{ background: accent, boxShadow: `0 6px 16px ${accent}` }}
+            style={{ background: accent, }}
           >
             +
           </span>
@@ -117,7 +91,7 @@ export function LibraryGrid({
             {/* Enlace que cubre la tarjeta entera; vive aparte del botón "Leer" para que su efecto de
                 presionado (transform) no encoja el área clicable. */}
             <Link href={`/reader/${text.id}`} aria-hidden="true" tabIndex={-1} className="absolute inset-0 z-0" />
-            <div className="w-[104px] shrink-0 overflow-hidden sm:h-[130px] sm:w-auto">
+            <div className="w-[104px] shrink-0 overflow-hidden sm:h-[170px] sm:w-auto">
               <TextCoverArt textId={text.id} language={language} coverUrl={text.cover_url} title={text.title} />
             </div>
             <div className="flex min-w-0 flex-1 flex-col gap-1.5 px-3.5 py-3 sm:gap-2.5 sm:px-[18px] sm:pb-5 sm:pt-[18px]">

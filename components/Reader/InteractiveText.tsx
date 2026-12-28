@@ -40,7 +40,15 @@ export function InteractiveText({
   initialVocab,
   glosses,
   prefetch,
+  playing,
+  only,
+  size,
 }: {
+  /** Frase que está sonando, para resaltarla. */
+  playing?: number | null
+  /** Modo «por frases»: muestra solo esa. */
+  only?: number
+  size?: number
   prefetch: boolean
   glosses: Record<string, { translation: string; pinyin?: string }>
   sentences: string[]
@@ -58,7 +66,6 @@ export function InteractiveText({
   )
   const [loadingKey, setLoadingKey] = useState<string | null>(null)
   const [sessionWords, setSessionWords] = useState<SessionChip[]>([])
-  const [bubblePos, setBubblePos] = useState({ above: false, shift: 0 })
   const [isPending, startTransition] = useTransition()
   const pinyinMode = useSyncExternalStore(
     subscribePinyin,
@@ -114,27 +121,11 @@ export function InteractiveText({
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, [textId])
 
-  // La burbuja se abre hacia arriba si abajo no entra, y se desplaza para no salirse de la pantalla.
-  function placeBubble(el: HTMLElement) {
-    const BUBBLE_W = 208
-    const BUBBLE_H = 230
-    const MARGIN = 12
-    const r = el.getBoundingClientRect()
-    const center = r.left + r.width / 2
-    const overflowLeft = Math.max(MARGIN - (center - BUBBLE_W / 2), 0)
-    const overflowRight = Math.max(center + BUBBLE_W / 2 - (window.innerWidth - MARGIN), 0)
-    setBubblePos({
-      above: r.bottom + BUBBLE_H > window.innerHeight && r.top > BUBBLE_H,
-      shift: overflowLeft - overflowRight,
-    })
-  }
-
-  async function handleTap(token: Token, key: string, el: HTMLElement) {
+  async function handleTap(token: Token, key: string) {
     if (activeKey === key) {
       setActiveKey(null)
       return
     }
-    placeBubble(el)
     setActiveKey(key)
     const lower = token.text.toLowerCase()
 
@@ -248,7 +239,7 @@ export function InteractiveText({
           sola franja compacta para que el texto empiece pronto. Cada contador lleva una muestra de cómo
           se ve esa marca en el texto, así que no hace falta una leyenda aparte. */}
       <div
-        className="mb-4 flex flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl px-4 py-3 text-[13.5px]"
+        className={`mb-4 flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl px-4 py-3 text-[13.5px] ${only === undefined ? 'flex' : 'hidden'}`}
         style={{ background: accent, color: COLORS.ink }}
       >
         {[
@@ -267,7 +258,7 @@ export function InteractiveText({
         </span>
       </div>
 
-      {sessionWords.length > 0 && (
+      {sessionWords.length > 0 && only === undefined && (
         <div className="mb-4 flex flex-wrap items-center gap-2 px-1">
           <span className="text-[13px]" style={{ color: COLORS.muted }}>
             {t('reader_session_label')}
@@ -318,20 +309,13 @@ export function InteractiveText({
 
       <p
         lang={language}
-        className="px-5 py-6 text-[19px] leading-[2.05] sm:px-11 sm:py-10 sm:text-[22px] sm:leading-[2.15]"
-        style={{
-          color: COLORS.ink,
-          background: COLORS.creamCard,
-          borderRadius: 24,
-          borderLeft: '1px solid rgba(20,24,28,0.08)',
-          borderRight: '1px solid rgba(20,24,28,0.08)',
-          borderBottom: '1px solid rgba(20,24,28,0.08)',
-          borderTop: `5px solid ${accentStrong}`,
-        }}
+        className={only === undefined ? 'leading-[2.1]' : 'text-center font-bold leading-[1.6]'}
+        style={{ color: COLORS.ink, fontSize: size ?? 20 }}
       >
         {tokens.map((token, i) => {
+          if (only !== undefined && token.sentenceIndex !== only) return null
           const key = `${token.sentenceIndex}-${i}`
-          if (!token.isWordLike) return <span key={key}>{token.text}</span>
+          if (!token.isWordLike) return <span key={key} className={playing === token.sentenceIndex && token.text.trim() ? 'lf-playing' : undefined}>{token.text}</span>
 
           const lower = token.text.toLowerCase()
           const entry = vocab[lower]
@@ -354,17 +338,17 @@ export function InteractiveText({
           }
 
           return (
-            <span key={key} className="relative" data-word-key={key}>
+            <span key={key} className={playing === token.sentenceIndex ? 'lf-playing' : undefined} data-word-key={key}>
               <span
                 role="button"
                 tabIndex={0}
                 aria-expanded={isActive}
                 data-marked={highlight ? '' : undefined}
-                onClick={(e) => handleTap(token, key, e.currentTarget)}
+                onClick={() => handleTap(token, key)}
                 onKeyDown={(e) => {
                   if (e.key === 'Enter' || e.key === ' ') {
                     e.preventDefault()
-                    handleTap(token, key, e.currentTarget)
+                    handleTap(token, key)
                   }
                 }}
                 className="lf-word"
@@ -404,8 +388,6 @@ export function InteractiveText({
                   onMarkKnown={entry?.status !== 'known' && translation ? () => persist(token, 'known', markWordKnown) : undefined}
                   onRemove={entry ? () => handleRemove(token, key) : undefined}
                   saving={isPending}
-                  above={bubblePos.above}
-                  shift={bubblePos.shift}
                 />
               )}
             </span>

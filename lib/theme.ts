@@ -3,13 +3,13 @@ import type { Language } from '@/types'
 // Portado 1:1 desde LingoLeaf-vf.html (el prototipo validado) — misma identidad visual,
 // no una reinterpretación. Cualquier cambio de color debe hacerse ahí primero.
 export const COLORS = {
-  ink: '#14181C',
-  moss900: '#14181C',
-  mossMid: 'oklch(55% 0.15 145)',
+  ink: '#14213a',
+  moss900: '#14213a',
+  mossMid: '#0e5a45',
   mossSoft: '#F1F2F4',
   cream: '#FFFFFF',
   creamCard: '#FAFAFB',
-  muted: '#6B6E76',
+  muted: '#667085',
   stateNew: 'oklch(58% 0.20 25)',
   stateLearning: 'oklch(68% 0.16 70)',
   stateKnown: 'oklch(55% 0.15 145)',
@@ -18,32 +18,23 @@ export const COLORS = {
   stateKnownSoft: 'oklch(93% 0.045 145)',
 } as const
 
-// Un color por idioma, alusivo a su bandera y bien separado de los demás en el círculo cromático:
-// fr azul, zh rojo, es amarillo/ámbar, de verde, en violeta. El amarillo es claro por naturaleza,
-// así que `baseL` lo oscurece un poco para que el texto blanco sobre botones siga legible.
-const ACCENTS: Record<Language, { hue: number; baseL: number }> = {
-  fr: { hue: 264, baseL: 58 },
-  zh: { hue: 22, baseL: 58 },
-  es: { hue: 80, baseL: 62 },
-  de: { hue: 150, baseL: 56 },
-  en: { hue: 305, baseL: 56 },
+// Color de marca único (verde hoja). Las funciones reciben el idioma porque así las llama la app.
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export function accentBase(_code?: Language): string {
+  return '#0e5a45'
 }
-const DEFAULT_ACCENT = ACCENTS.fr
-
-export function accentBase(code?: Language): string {
-  const { hue, baseL } = code ? ACCENTS[code] : DEFAULT_ACCENT
-  return `oklch(${baseL}% 0.19 ${hue})`
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export function accentSoft(_code?: Language): string {
+  return '#f2f5f3'
 }
-export function accentSoft(code?: Language): string {
-  return `oklch(95% 0.05 ${(code ? ACCENTS[code] : DEFAULT_ACCENT).hue})`
-}
-export function accentStrong(code?: Language): string {
-  return `oklch(40% 0.15 ${(code ? ACCENTS[code] : DEFAULT_ACCENT).hue})`
+// eslint-disable-next-line @typescript-eslint/no-unused-vars
+export function accentStrong(_code?: Language): string {
+  return '#093a2d'
 }
 
 // Radio asimétrico (una esquina recta) — la firma "menos rectangular" del prototipo,
 // usada en tarjetas y paneles flotantes.
-export const CARD_RADIUS = '28px 28px 28px 10px'
+export const CARD_RADIUS = '22px'
 
 // Fórmula exacta de LingoLeaf-vf.html: el subrayado de una palabra "aprendiendo" se hace
 // más oscuro a medida que sube de nivel (1-4).

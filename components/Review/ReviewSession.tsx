@@ -4,8 +4,8 @@ import { useState, useTransition } from 'react'
 import Link from 'next/link'
 import { reviewWord } from '@/app/actions/vocabulary'
 import { schedule } from '@/lib/srs'
-import { CoverScene, coverSceneFor } from '@/components/Library/CoverScenes'
-import { COLORS, CARD_RADIUS, accentBase } from '@/lib/theme'
+import { REVIEW_PHOTO } from '@/lib/photos'
+import { COLORS, accentBase } from '@/lib/theme'
 import { ListenButton } from '@/components/Audio/ListenButton'
 import { useT } from '@/components/i18n/I18nProvider'
 import { blank } from '@/lib/cloze'
@@ -61,15 +61,8 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
     return (
       <div className="text-center">
         {reviewedCount === 0 && (
-          <div
-            className="mx-auto mb-5 h-[100px] w-[154px] overflow-hidden"
-            style={{ borderRadius: 16, transform: 'rotate(-3deg)', boxShadow: '0 8px 20px rgba(20,24,28,0.16)', border: '4px solid #fff' }}
-          >
-            {(() => {
-              const art = coverSceneFor('coffee')
-              return art ? <CoverScene art={art} /> : null
-            })()}
-          </div>
+          // eslint-disable-next-line @next/next/no-img-element
+          <img src={REVIEW_PHOTO[language] ?? REVIEW_PHOTO.fr} alt="" className="mx-auto mb-5 h-[170px] w-full max-w-[420px] rounded-3xl object-cover" />
         )}
         {reviewedCount > 0 && (
           <svg
@@ -148,20 +141,17 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
   const suggested: Grade = verdict === 'wrong' ? 'again' : verdict === 'accent' ? 'hard' : 'good'
 
   return (
-    <div>
-      <p className="mb-4 text-center text-xs font-semibold" style={{ color: COLORS.muted }}>
-        {index + 1} / {queue.length}
-      </p>
-      <div
-        className="mx-auto text-center"
-        style={{
-          maxWidth: 480,
-          background: COLORS.creamCard,
-          borderRadius: CARD_RADIUS,
-          border: '1px solid rgba(20,24,28,0.08)',
-          padding: '40px 32px',
-        }}
-      >
+    <div className="mx-auto max-w-[520px] lg:max-w-none">
+      <div className="mb-4 flex items-center gap-3">
+        <div className="lf-meter flex-1"><i style={{ width: `${(100 * index) / queue.length}%` }} /></div>
+        <b className="text-sm">{index + 1}/{queue.length}</b>
+      </div>
+      <div className="overflow-hidden rounded-[26px] border lg:grid lg:grid-cols-2" style={{ borderColor: 'var(--line)' }}>
+        <div className="relative h-[180px] lg:h-auto lg:min-h-[420px]">
+          {/* eslint-disable-next-line @next/next/no-img-element */}
+          <img src={REVIEW_PHOTO[language] ?? REVIEW_PHOTO.fr} alt="" className="absolute inset-0 h-full w-full object-cover" />
+        </div>
+        <div className="px-6 py-7 text-center lg:self-center lg:px-10">
         {revealed && current.context ? (
           <p className="text-lg leading-relaxed" style={{ color: COLORS.ink }}>
             {current.context}
@@ -173,7 +163,7 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
         ) : null}
 
         {!revealed && (
-          <p className="mt-3 text-sm" style={{ color: COLORS.muted }}>
+          <p className="mt-2 text-[28px] font-extrabold leading-tight">
             {current.translation}
           </p>
         )}
@@ -221,10 +211,9 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
               autoComplete="off"
               autoCapitalize="off"
               spellCheck={false}
-              className="w-full max-w-[320px] rounded-full px-4 py-2.5 text-center"
-              style={{ border: '1px solid rgba(20,24,28,0.2)', background: '#fff', color: COLORS.ink }}
+              className="lf-option w-full max-w-[320px] px-4 py-3 text-center text-lg font-bold"
             />
-            <button type="submit" className="rounded-full px-6 py-2.5 text-sm font-bold text-white" style={{ background: accent }}>
+            <button type="submit" className="lf-btn w-full max-w-[320px]">
               {t('review_check')}
             </button>
             <button type="button" onClick={() => reveal('')} className="text-sm underline" style={{ color: COLORS.muted }}>
@@ -232,7 +221,7 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
             </button>
           </form>
         ) : (
-          <div className="mt-6 grid grid-cols-2 gap-2.5 sm:grid-cols-4">
+          <div className="mt-6 grid grid-cols-2 gap-2.5 sm:grid-cols-4 lg:grid-cols-2 xl:grid-cols-4">
             {GRADES.map(({ grade, labelKey, color }) => {
               const preview = schedule(current, grade)
               return (
@@ -255,6 +244,7 @@ export function ReviewSession({ cards, language }: { cards: Card[]; language: La
             })}
           </div>
         )}
+        </div>
       </div>
 
       <div className="mt-6 text-center">

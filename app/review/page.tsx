@@ -64,7 +64,7 @@ export default async function ReviewPage({ searchParams }: { searchParams: Promi
             { icon: 'flame', text: tn('stat_streak', currentStreak(profile), uiLang) },
           ]}
         />
-        <div className="mx-auto w-full max-w-[860px] px-5 sm:px-8">
+        <div className="mx-auto w-full max-w-[1000px] px-5 sm:px-8">
           {waiting > 0 && (
             <p className="mb-4 text-center text-sm">
               {t('review_waiting', uiLang, { n: waiting })}{' '}

@@ -6,7 +6,8 @@ import { currentStreak } from '@/lib/streak'
 import { createClient } from '@/lib/supabase/server'
 import { getUserId } from '@/lib/supabase/auth'
 import { Header } from '@/components/Layout/Header'
-import { InteractiveText } from '@/components/Reader/InteractiveText'
+import { ReadingView } from '@/components/Reader/ReadingView'
+import { textPhoto } from '@/lib/photos'
 import { GrammarPanel } from '@/components/Reader/GrammarPanel'
 import { ComprehensionQuiz } from '@/components/Reader/ComprehensionQuiz'
 import { tokenizeText } from '@/lib/tokenize'
@@ -28,7 +29,7 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
       .select('active_lang, native_language, learning_languages, streak_days, last_active_date, onboarding_completed')
       .eq('id', userId)
       .single(),
-    supabase.from('texts').select('id, title, content, language, level, source_type').eq('id', textId).maybeSingle(),
+    supabase.from('texts').select('id, title, content, language, level, source_type, cover_url').eq('id', textId).maybeSingle(),
   ])
   if (!profile?.onboarding_completed) redirect('/onboarding')
   if (!text) notFound()
@@ -83,37 +84,41 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
         learningLanguages={profile.learning_languages}
         streakDays={currentStreak(profile)}
         dueCount={dueCount}
+        focus
       />
-      <main className="mx-auto flex w-full max-w-[1180px] flex-1 flex-col gap-6 px-4 pb-16 pt-6 sm:px-8 sm:pt-8 lg:flex-row lg:gap-10 lg:pb-20">
-        <div className="min-w-0 flex-1">
-          <p
-            className="font-jakarta mb-1.5 text-[11px] font-bold uppercase"
-            style={{ letterSpacing: '0.08em', color: accentBase(text.language) }}
-          >
-            {t('reader_level', uiLang)} {text.level}
-          </p>
-          <h1
-            className="font-jakarta mb-5 text-[28px] sm:mb-7 sm:text-[38px]"
-            style={{ fontWeight: 800, letterSpacing: '-0.02em', lineHeight: 1.05, color: COLORS.ink }}
-          >
-            {text.title}
-          </h1>
-          <TextPlayer title={text.title} />
-          <InteractiveText
-            sentences={sentences}
-            tokens={tokens}
-            language={text.language}
-            nativeLanguage={profile.native_language}
-            textId={text.id}
-            initialVocab={initialVocab}
-            glosses={glosses}
-            // Solo lecturas del catálogo: las tuyas no se mandan a un servicio externo sin que toques la palabra.
-            prefetch={text.source_type === 'curated' && text.language !== profile.native_language}
-          />
+      <main className="mx-auto flex w-full max-w-[720px] flex-1 flex-col px-4 pb-6 lg:max-w-[1180px] lg:flex-row lg:items-start lg:gap-8 lg:px-8">
+        <ReadingView
+          key={text.id}
+          sentences={sentences}
+          tokens={tokens}
+          language={text.language}
+          nativeLanguage={profile.native_language}
+          textId={text.id}
+          initialVocab={initialVocab}
+          glosses={glosses}
+          // Solo lecturas del catálogo: las tuyas no se mandan a un servicio externo sin que toques la palabra.
+          prefetch={text.source_type === 'curated' && text.language !== profile.native_language}
+          cover={text.cover_url || textPhoto(text.title, text.language)}
+          header={
+            <>
+              <p className="text-[13px] font-bold" style={{ color: accentBase(text.language) }}>
+                {t('reader_level', uiLang)} {text.level}
+              </p>
+              <h1 className="mb-4 text-[28px] font-extrabold leading-tight lg:text-[36px]" style={{ color: COLORS.ink }}>{text.title}</h1>
+            </>
+          }
+          audio={<TextPlayer title={text.title} />}
+        >
           <ReadingTracker textId={text.id} />
           <ComprehensionQuiz questions={comprehensionQuestions ?? []} language={text.language} />
+        </ReadingView>
+        <div className="mt-6 flex flex-col gap-4 lg:sticky lg:top-6 lg:w-[320px] lg:shrink-0">
+          <div className="lf-panel hidden text-sm lg:block">
+            <b className="block text-base">Toca una palabra</b>
+            <span style={{ color: COLORS.muted }}>Aquí verás qué significa, cómo suena y podrás guardarla para repasar.</span>
+          </div>
+          {grammarPoints && grammarPoints.length > 0 && <GrammarPanel points={grammarPoints} sentences={sentences} />}
         </div>
-        {grammarPoints && grammarPoints.length > 0 && <GrammarPanel points={grammarPoints} sentences={sentences} />}
       </main>
     </>
   )

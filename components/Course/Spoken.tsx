@@ -5,6 +5,8 @@ import { saveWord } from '@/app/actions/vocabulary'
 import { ListenButton } from '@/components/Audio/ListenButton'
 import { speak } from '@/lib/speech'
 import { findRecording } from '@/lib/audio'
+import { useSpeechQueue } from '@/lib/useSpeechQueue'
+import { Icon } from '@/components/Shared/Icon'
 import { shuffledOrder } from '@/lib/shuffle'
 import { COLORS } from '@/lib/theme'
 import type { Language } from '@/types'
@@ -15,26 +17,15 @@ const pill = { background: COLORS.mossSoft, color: COLORS.ink }
 // Diálogo o audio de escucha. La voz es la del navegador (sintética), no una grabación.
 export function Lines({ lines, language, hidden, locked }: { lines: string[][]; language: Language; hidden?: boolean; locked?: boolean }) {
   const [show, setShow] = useState(!hidden)
-  const [translate, setTranslate] = useState(false)
-
-  function playAll() {
-    window.speechSynthesis?.cancel()
-    for (const [, said] of lines) {
-      const utterance = new SpeechSynthesisUtterance(said)
-      utterance.lang = { fr: 'fr-FR', zh: 'zh-CN', en: 'en-GB', de: 'de-DE', es: 'es-ES' }[language]
-      utterance.rate = 0.9
-      window.speechSynthesis?.speak(utterance)
-    }
-  }
+  const [translate, setTranslate] = useState(!hidden)
+  const player = useSpeechQueue(lines.map(([, said]) => said), language)
+  const people = [...new Set(lines.map(([who]) => who))]
 
   return (
     <div>
-      <div className="flex flex-wrap items-center gap-2 text-xs font-semibold">
-        <button type="button" className="rounded-full px-3 py-1.5" style={pill} onClick={playAll}>
-          ▶ Escuchar todo
-        </button>
-        <button type="button" className="rounded-full px-3 py-1.5" style={pill} onClick={() => window.speechSynthesis?.cancel()}>
-          ■ Parar
+      <div className="flex flex-wrap items-center gap-2 text-sm font-bold">
+        <button type="button" className="lf-btn lf-btn-soft !px-4 !py-2 !text-sm" onClick={() => (player.playing ? player.stop() : player.play(0))}>
+          {player.playing ? '■ Parar' : '▶ Escuchar todo'}
         </button>
         {!locked && (
           <button type="button" className="underline" onClick={() => setShow((s) => !s)}>
@@ -49,14 +40,20 @@ export function Lines({ lines, language, hidden, locked }: { lines: string[][]; 
       </div>
       <p className="mt-1 text-[11px]" style={{ color: COLORS.muted }}>Voz sintética de tu navegador.</p>
       {show && (
-        <ul className="mt-3 flex flex-col gap-2">
+        <ul className="mt-2 flex flex-col">
           {lines.map(([who, said, translation], i) => (
-            <li key={i} className="text-[15px]">
-              <button type="button" onClick={() => speak(said, language)} className="text-left">
-                <b>{who}: </b>
-                {said}
+            <li key={i} className="flex items-start gap-3 rounded-2xl p-3" style={{ background: player.index === i ? 'var(--accent-soft)' : undefined }}>
+              <span aria-hidden="true" className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full font-extrabold" style={people.indexOf(who) % 2 ? { background: 'var(--lime)', color: 'var(--accent-strong)' } : { background: 'var(--accent)', color: '#fff' }}>
+                {who.charAt(0)}
+              </span>
+              <div className="min-w-0 flex-1">
+                <small className="block text-xs font-bold" style={{ color: COLORS.muted }}>{who}</small>
+                <p className="text-lg font-semibold leading-snug" lang={language}>{said}</p>
+                {translate && <p className="text-sm" style={{ color: COLORS.muted }}>{translation}</p>}
+              </div>
+              <button type="button" aria-label="Escuchar" className="lf-round" onClick={() => player.play(i, true)}>
+                <Icon name="speaker" size={18} />
               </button>
-              {translate && <span className="block text-xs" style={{ color: COLORS.muted }}>{translation}</span>}
             </li>
           ))}
         </ul>

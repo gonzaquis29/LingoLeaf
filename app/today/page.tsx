@@ -3,88 +3,128 @@ import { COURSE } from '@/lib/course'
 import { courseProfile } from '@/lib/courseProfile'
 import { listeningItems } from '@/lib/practice'
 import { today } from '@/lib/streak'
-import { languageInfo } from '@/lib/languages'
+import { languageName } from '@/lib/languages'
+import { uiLangFromNative } from '@/lib/i18n/t'
+import { textWords } from '@/lib/textWords'
+import { shuffledOrder } from '@/lib/shuffle'
+import { HERO, unitPhoto } from '@/lib/photos'
 import { Header } from '@/components/Layout/Header'
-import { NextLesson } from '@/components/Home/Path'
+import { LessonTiles, TodayHero, TodayPlan } from '@/components/Home/Today'
 import { MistakeCount } from '@/components/Course/Mistakes'
-import { ItemQuiz } from '@/components/Course/Items'
+import { ItemQuiz, PlayButton } from '@/components/Course/Items'
 import type { Language } from '@/types'
 
 const GOAL = 30
-const HELLO: Record<Language, string> = { fr: 'Salut !', zh: '你好！', en: 'Hello!', de: 'Hallo!', es: '¡Hola!' }
+const ZONE_DAY = (ago: number) => new Intl.DateTimeFormat('en-CA', { timeZone: process.env.APP_TIMEZONE ?? 'America/Lima' }).format(new Date(Date.now() - ago * 86400000))
 
 export default async function TodayPage() {
-  const { supabase, userId, header } = await courseProfile()
+  const { supabase, userId, profile, header } = await courseProfile()
   const language = header.activeLang as Language
-  const lessons = COURSE.filter((u) => u.language === language && !u.minutes)
+  const lessons = COURSE.filter((u) => u.language === language && !u.minutes).map((u) => ({ id: u.id, title: u.title, level: u.level, words: u.words.length, intro: u.intro, photo: unitPhoto(u.id, language) }))
+  const sentences = COURSE.filter((u) => u.language === language && !u.minutes).flatMap((u) => u.real ?? [])
   const date = today()
-  const { data: stats } = await supabase.from('daily_stats').select('words_seen').eq('user_id', userId).eq('date', date).maybeSingle()
-  const points = stats?.words_seen ?? 0
-  const due = header.dueCount ?? 0
-  // Las grabaciones cambian cada día (hora de Lima).
-  const listening = listeningItems(language, lessons.flatMap((u) => u.real ?? []), `${date}-${language}`, 4)
+  const week = Array.from({ length: 7 }, (_, i) => ZONE_DAY(6 - i))
+
+  const [{ data: stats }, { data: texts }, { data: progress }, { data: known }, { count: reviewed }] = await Promise.all([
+    supabase.from('daily_stats').select('date, words_seen').eq('user_id', userId).gte('date', week[0]),
+    supabase.from('texts').select('id, title, content, word_count').eq('language', language).order('created_at', { ascending: true }).limit(30),
+    supabase.from('reading_progress').select('text_id, completed').eq('user_id', userId),
+    supabase.from('vocabulary').select('word').eq('user_id', userId).eq('language', language).eq('status', 'known'),
+    supabase.from('vocabulary').select('id', { count: 'exact', head: true }).eq('user_id', userId).eq('language', language).gte('last_reviewed_at', `${date}T00:00:00${process.env.APP_UTC_OFFSET ?? '-05:00'}`),
+  ])
+  const byDay = new Map((stats ?? []).map((s) => [s.date as string, s.words_seen as number]))
+  const points = byDay.get(date) ?? 0
+
+  // Una lectura sin terminar, con cuánto de ella ya se conoce.
+  const read = new Set((progress ?? []).filter((p) => p.completed).map((p) => p.text_id))
+  const text = texts?.find((t) => !read.has(t.id))
+  let reading
+  if (text) {
+    const words = [...textWords(text.id, text.content, language)]
+    const knownSet = new Set((known ?? []).map((k) => k.word.toLowerCase()))
+    const tenths = words.length ? Math.round((10 * words.filter((w) => knownSet.has(w)).length) / words.length) : 0
+    reading = { id: text.id as string, title: text.title as string, detail: `Lectura · ${text.word_count} palabras${tenths ? ` · conoces ${tenths} de cada 10` : ''}` }
+  }
+
+  // Frase y grabaciones cambian cada día (hora de Lima).
+  const phrase = sentences.length ? sentences[shuffledOrder(`${date}-phrase-${language}`, sentences.length)[0]] : undefined
+  const listening = listeningItems(language, sentences, `${date}-${language}`, 4)
   const tools = [
-    ['/game', '🧩', 'Parejas', 'Juego rápido contra el reloj'],
-    ['/dictionary', '📖', 'Diccionario', 'Busca y guarda palabras'],
-    ['/practice', '✍️', 'Practicar', 'Completa frases de tus textos'],
-    ['/library', '📚', 'Leer', 'Textos con ayuda al tocar'],
-    ['/videos', '🎬', 'Videos', 'Escucha y mira'],
-    ['/level', '🎯', 'Prueba de nivel', 'Para saber por dónde empezar'],
+    ['/game', 'Parejas', 'Juego rápido contra el reloj'],
+    ['/dictionary', 'Diccionario', 'Busca y guarda palabras'],
+    ['/practice', 'Practicar', 'Completa frases de tus textos'],
+    ['/vocabulary', 'Vocabulario', 'Tus palabras guardadas'],
+    ['/videos', 'Videos', 'Escucha y mira'],
+    ['/level', 'Prueba de nivel', 'Para saber por dónde empezar'],
   ]
 
   return (
     <>
       <Header {...header} />
-      <main className="mx-auto w-full max-w-[720px] flex-1 px-4 pb-24 pt-5">
-        <div className="lf-hero flex items-center justify-between gap-4">
-          <div>
-            <p className="text-sm font-bold opacity-85">{languageInfo(language)?.flag} {header.streakDays ? `🔥 ${header.streakDays} ${header.streakDays === 1 ? 'día' : 'días'} de racha` : 'Empieza tu racha hoy'}</p>
-            <h1 className="font-jakarta text-[30px] font-extrabold leading-tight">{HELLO[language]}</h1>
-            <p className="text-sm opacity-90">{points >= GOAL ? '¡Meta de hoy cumplida!' : `Te faltan ${GOAL - points} puntos para tu meta de hoy.`}</p>
-          </div>
-          <div
-            className="flex h-[92px] w-[92px] shrink-0 items-center justify-center rounded-full"
-            style={{ background: `conic-gradient(#ffd25e ${Math.min(100, (100 * points) / GOAL)}%, rgba(255,255,255,0.25) 0)` }}
-            role="img"
-            aria-label={`${points} de ${GOAL} puntos hoy`}
-          >
-            <div className="flex h-[72px] w-[72px] flex-col items-center justify-center rounded-full" style={{ background: 'var(--accent-strong)' }}>
-              <b className="text-2xl leading-none">{points}</b>
-              <span className="text-[11px] opacity-80">de {GOAL}</span>
-            </div>
-          </div>
-        </div>
-
-        <div className="mt-4 grid gap-4 sm:grid-cols-2">
-          <NextLesson language={language} lessons={lessons.map((u) => ({ id: u.id, title: u.title, level: u.level, words: u.words.length }))} />
-          <div className="lf-panel flex flex-col">
-            <p className="text-xs font-extrabold uppercase tracking-wide" style={{ color: 'var(--accent)' }}>Repaso</p>
-            <p className="font-jakarta mt-1 text-xl font-extrabold">{due === 0 ? 'Estás al día' : due === 1 ? '1 tarjeta pendiente' : `${due} tarjetas pendientes`}</p>
-            <p className="mb-3 text-sm opacity-70"><MistakeCount language={language} /> errores del curso por corregir</p>
-            <Link href="/review" className="lf-btn mt-auto">Repasar</Link>
-            <Link href="/mistakes" className="lf-btn lf-btn-soft mt-3">Corregir errores</Link>
-          </div>
-        </div>
-
-        <h2 className="font-jakarta mb-3 mt-8 text-lg font-extrabold">Más para hacer</h2>
-        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3">
-          {tools.map(([href, icon, name, hint]) => (
-            <li key={href}>
-              <Link href={href} className="lf-panel lf-card block h-full">
-                <span className="text-3xl" aria-hidden="true">{icon}</span>
-                <b className="mt-1 block">{name}</b>
-                <span className="text-xs opacity-60">{hint}</span>
-              </Link>
-            </li>
-          ))}
-        </ul>
-
+      <main className="mx-auto flex w-full max-w-[1320px] flex-1 flex-col gap-7 px-4 pb-24 pt-2 lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:items-start lg:gap-8 lg:px-8 lg:pt-7">
+        <div className="contents lg:flex lg:min-w-0 lg:flex-col lg:gap-8">
+          <div className="order-1"><TodayHero language={language} lessons={lessons} photo={HERO[language] ?? HERO.fr} langName={languageName(language, uiLangFromNative(profile.native_language))} /></div>
+          <div className="order-2"><TodayPlan language={language} lessons={lessons} due={header.dueCount ?? 0} reviewed={reviewed ?? 0} reading={reading} /></div>
+          <div className="order-4 min-w-0 [&>section]:mt-0"><LessonTiles language={language} lessons={lessons} /></div>
         {listening.length > 0 && (
-          <section className="lf-panel mt-8">
-            <h2 className="font-jakarta text-lg font-extrabold">Escucha del día</h2>
+          <section className="lf-panel order-5 lg:[&>div]:grid lg:[&>div]:grid-cols-2 lg:[&>div]:gap-6 lg:[&>div>p]:col-span-2">
+            <h2 className="text-lg font-extrabold">Escucha del día</h2>
             <ItemQuiz items={listening} />
           </section>
         )}
+        </div>
+        <div className="contents lg:flex lg:flex-col lg:gap-6">
+          <div className="order-3">
+          <section className="lf-panel">
+            <div className="mb-2 flex items-baseline justify-between gap-2">
+              <h3 className="text-[17px] font-extrabold">{header.streakDays ? `${header.streakDays} ${header.streakDays === 1 ? 'día seguido' : 'días seguidos'}` : 'Empieza tu racha hoy'}</h3>
+              <small style={{ color: 'var(--muted)' }}>{points} de {GOAL} puntos hoy</small>
+            </div>
+            <div className="lf-meter"><i style={{ width: `${Math.min(100, (100 * points) / GOAL)}%` }} /></div>
+            <ul className="mt-4 flex justify-between">
+              {week.map((d) => {
+                const active = (byDay.get(d) ?? 0) > 0
+                return (
+                  <li key={d} className="flex flex-col items-center gap-1 text-xs font-bold" style={{ color: d === date ? undefined : 'var(--muted)' }}>
+                    <span className="flex h-[34px] w-[34px] items-center justify-center rounded-full" style={active ? { background: 'var(--accent)', color: 'var(--lime)' } : d === date ? { border: '2px dashed var(--accent)' } : { background: 'var(--accent-soft)' }}>
+                      {active ? '✓' : ''}
+                    </span>
+                    {'DLMMJVS'[new Date(`${d}T12:00:00Z`).getUTCDay()]}
+                  </li>
+                )
+              })}
+            </ul>
+            {phrase && (
+              <div className="mt-4 rounded-2xl p-4 text-white" style={{ background: 'var(--accent-strong)' }}>
+                <small className="font-bold" style={{ color: 'var(--lime)' }}>Frase del día</small>
+                <p className="text-[19px] font-bold" lang={language}>{phrase.text}</p>
+                <p className="mb-2 text-[13px] opacity-75">{phrase.translation}</p>
+                <PlayButton src={phrase.audio} />
+                <a className="mt-1 block text-[10.5px] underline opacity-70" href={`https://tatoeba.org/sentences/show/${phrase.id}`} target="_blank" rel="noreferrer">Voz: {phrase.voice} ({phrase.license}) · texto: {phrase.by}, Tatoeba (CC BY 2.0 FR)</a>
+              </div>
+            )}
+          </section>
+          </div>
+          <div className="order-6">
+        <h2 className="mb-3  text-[22px] font-extrabold">Más para hacer</h2>
+        <ul className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-2">
+          {tools.map(([href, name, hint]) => (
+            <li key={href}>
+              <Link href={href} className="lf-panel lf-card block h-full">
+                <b className="block">{name}</b>
+                <span className="text-xs" style={{ color: 'var(--muted)' }}>{hint}</span>
+              </Link>
+            </li>
+          ))}
+          <li>
+            <Link href="/mistakes" className="lf-panel lf-card block h-full">
+              <b className="block">Mis errores</b>
+              <span className="text-xs" style={{ color: 'var(--muted)' }}><MistakeCount language={language} /> por corregir</span>
+            </Link>
+          </li>
+        </ul>
+          </div>
+        </div>
       </main>
     </>
   )

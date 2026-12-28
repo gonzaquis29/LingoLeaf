@@ -20,8 +20,6 @@ export function WordBubble({
   onMarkKnown,
   onRemove,
   saving,
-  above = false,
-  shift = 0,
 }: {
   word: string
   translation?: string
@@ -36,30 +34,12 @@ export function WordBubble({
   onMarkKnown?: () => void
   onRemove?: () => void
   saving?: boolean
-  above?: boolean
-  shift?: number
 }) {
   const t = useT()
   const [draft, setDraft] = useState<string | null>(null)
   return (
-    <span
-      className={`lf-word-bubble absolute left-1/2 z-20 w-52 rounded-xl p-3.5 text-left text-sm normal-case ${above ? 'bottom-full mb-2.5' : 'top-full mt-2.5'}`}
-      style={{
-        background: '#fff',
-        boxShadow: '0 12px 30px rgba(20,24,28,0.18)',
-        transform: `translateX(calc(-50% + ${shift}px))`,
-      }}
-    >
-      <span
-        className={`absolute h-3 w-3 -translate-x-1/2 rotate-45 ${above ? '-bottom-1.5' : '-top-1.5'}`}
-        style={{
-          left: `calc(50% - ${shift}px)`,
-          background: '#fff',
-          boxShadow: above ? '3px 3px 4px -3px rgba(20,24,28,0.12)' : '-3px -3px 4px -3px rgba(20,24,28,0.12)',
-        }}
-        aria-hidden="true"
-      />
-      <strong className="font-jakarta block" style={{ color: COLORS.ink, fontSize: 14.5 }}>
+    <span role="dialog" aria-label={word} className="lf-sheet lf-word-bubble block cursor-auto text-left font-sans text-[15px] font-normal normal-case leading-normal">
+      <strong className="font-jakarta block" style={{ color: COLORS.ink, fontSize: 22 }}>
         {word}
       </strong>
       {pinyin && (
