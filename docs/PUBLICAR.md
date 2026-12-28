@@ -15,7 +15,7 @@ No hace falta pasar claves a nadie: se escriben en el panel de Cloudflare.
    Avísame y subo un cambio para que se publique. La dirección será https://lingoleaf.portalpre.workers.dev
 7. En Supabase → **Authentication** → **URL Configuration**: pon esa dirección en **Site URL** y agrega
    `https://lingoleaf.portalpre.workers.dev/**` en **Redirect URLs**.
-8. En Supabase → **SQL Editor**, pega y ejecuta `supabase/aplicar_en_supabase.sql` si aún no lo hiciste:
+8. En Supabase → **SQL Editor**, pega y ejecuta `supabase/aplicar_en_supabase.sql` si aún no lo hiciste (es el único archivo SQL, se puede repetir sin duplicar):
    cierra permisos que estaban demasiado abiertos.
 
 Cada cambio que se suba a esa rama se publica solo.

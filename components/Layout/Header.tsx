@@ -80,6 +80,7 @@ export function Header({
       <nav className="hidden items-center gap-[26px] md:flex">
         {[
           { href: '/library', label: t('nav_library'), badge: undefined as number | undefined },
+          { href: '/course', label: t('nav_course'), badge: undefined },
           { href: '/vocabulary', label: t('nav_vocabulary'), badge: undefined },
           { href: '/review', label: t('nav_review'), badge: dueCount },
           { href: '/practice', label: t('nav_practice'), badge: undefined },
@@ -205,7 +206,7 @@ export function Header({
             <Link href="/stats" className="block rounded-lg px-3 py-2.5 text-left text-sm" style={{ color: '#14181C' }}>
               {t('nav_stats')}
             </Link>
-            {[['/practice', t('nav_practice')], ['/videos', t('nav_videos')]].map(([href, label]) => (
+            {[['/review', t('nav_review')], ['/practice', t('nav_practice')], ['/videos', t('nav_videos')]].map(([href, label]) => (
               <Link key={href} href={href} className="block rounded-lg px-3 py-2.5 text-left text-sm md:hidden" style={{ color: '#14181C' }}>
                 {label}
               </Link>
@@ -236,7 +237,7 @@ const NAV_ICONS = {
   library: <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15ZM4 20.5A2.5 2.5 0 0 0 6.5 23H20" />,
   vocabulary: <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z" />,
   review: <path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 3v5h5M4 13a8 8 0 0 0 14.5 4.5L20 16m0 5v-5h-5" />,
-  add: <path d="M12 5v14M5 12h14" />,
+  course: <path d="M12 4 2 9l10 5 10-5-10-5ZM6 11.5V17c3 2.5 9 2.5 12 0v-5.5" />,
   profile: <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21a8 8 0 0 1 16 0" />,
 }
 
@@ -245,9 +246,9 @@ function BottomNav({ pathname, activeLang, dueCount }: { pathname: string; activ
   const t = useT()
   const items = [
     { href: '/library', icon: NAV_ICONS.library, label: t('nav_library'), match: (p: string) => p === '/library' || p.startsWith('/reader') },
+    { href: '/course', icon: NAV_ICONS.course, label: t('nav_course'), match: (p: string) => p.startsWith('/course') },
     { href: '/vocabulary', icon: NAV_ICONS.vocabulary, label: t('nav_vocabulary'), match: (p: string) => p === '/vocabulary' },
     { href: '/review', icon: NAV_ICONS.review, label: t('nav_review'), match: (p: string) => p === '/review', badge: dueCount },
-    { href: '/add', icon: NAV_ICONS.add, label: t('nav_add_short'), match: (p: string) => p === '/add' },
     { href: '/profile', icon: NAV_ICONS.profile, label: t('nav_profile'), match: (p: string) => p === '/profile' },
   ]
   const accent = accentBase(activeLang)

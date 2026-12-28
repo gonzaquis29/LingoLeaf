@@ -47,7 +47,7 @@ export function InteractiveText({
   tokens: Token[]
   language: Language
   nativeLanguage: Language
-  textId: string
+  textId?: string
   initialVocab: Record<string, VocabEntry>
 }) {
   const t = useT()

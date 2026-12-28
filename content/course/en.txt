@@ -261,3 +261,96 @@ Jo: Did he say why? | ¿Dijo por qué?
 Ben: He told me he had found something closer to home. | Me contó que había encontrado algo más cerca de casa.
 Jo: And did he ask about the project? | ¿Y preguntó por el proyecto?
 Ben: He asked whether you could take it over. | Preguntó si tú podrías encargarte.
+
+# Inversion and emphasis | C1
+> Alterar el orden para dar énfasis: típico de ensayos y de las secciones de gramática avanzada.
+== Negative adverbials
+Never, rarely, not only, no sooner, under no circumstances al inicio exigen orden de pregunta.
+- Rarely have I seen such a result. | Rara vez he visto un resultado así.
+- Not only did he lie, but he also blamed others. | No solo mintió, sino que además culpó a otros.
+? Under no circumstances ___ this door. | *should you open | you should open | you open should
+? No sooner ___ than the phone rang. | *had I sat down | I had sat down | did I sat down
+== Cleft sentences
+It is/was X that…; What I need is… para enfocar un elemento.
+- What worries me is the timing. | Lo que me preocupa es el momento.
+? ___ Maria who solved it. | *It was | What was | There was
+W hardly=apenas; scarcely=casi no; thereby=con lo cual; notwithstanding=no obstante; albeit=aunque; compelling=convincente; overlook=pasar por alto; undermine=socavar; foster=fomentar; stem from=originarse en; bring about=provocar; in light of=a la luz de
+R The myth of multitasking
+Seldom has an idea been so widely accepted and so poorly supported as the belief that capable people can attend to several demanding tasks at once. What the laboratory evidence suggests is rather different: the mind does not divide its attention so much as move it, and each move carries a cost. Only when one of the tasks has become automatic, as walking has for most adults, can two activities proceed side by side without noticeable loss. Not only do frequent switchers tend to work more slowly, but they are also inclined to overestimate how well they have performed. It is this second finding that deserves attention. A habit that merely wasted time would be easy to abandon; one that leaves its owner feeling productive is far harder to give up. Employers who reward instant replies may therefore be fostering precisely the behaviour that undermines the work they value.
+q What does the author claim the mind does with attention? | *Moves it, at a cost | Splits it evenly | Expands it with practice
+q When can two activities proceed together without noticeable loss? | When both are demanding | *When one has become automatic | When the person switches often
+q Why is the habit hard to give up? | *It makes people feel productive | Employers forbid it | It saves time
+q The author's tone towards rewarding instant replies is: | enthusiastic | *critical | indifferent
+
+# Hedging and academic stance | C1
+> Matizar afirmaciones como se hace en textos académicos y en IELTS Writing y Reading.
+== Hedging
+may, might, appear to, tend to, it could be argued that, to some extent.
+- The data appear to support this view. | Los datos parecen respaldar esta postura.
+? Which is the most cautious? | *This may suggest a link. | This proves a link. | This is a link.
+== Nominalisation
+El estilo formal convierte verbos en sustantivos: decide → decision, grow → growth.
+- The rapid growth of cities… | El rápido crecimiento de las ciudades…
+? "They failed to agree" → Their ___ to agree… | *failure | fail | failing of
+W evidence=pruebas; assumption=supuesto; findings=hallazgos; framework=marco; bias=sesgo; reliable=fiable; widespread=generalizado; plausible=verosímil; yield=arrojar, producir; account for=explicar; to some extent=en cierta medida; outweigh=pesar más que
+R Do green roofs cool cities?
+Planting vegetation on roofs is often presented as a straightforward remedy for urban heat. The reasoning appears sound: plants shade the surface beneath them and release water, and both processes lower the temperature of the roof itself. The difficulty lies in moving from the roof to the street. Measurements taken directly above planted surfaces tend to show clear reductions, yet the effect at pedestrian level may be slight, particularly where buildings are tall. It could be argued, then, that the benefit is to some extent a matter of scale and location. A district of low buildings with many planted roofs might plausibly become more comfortable, whereas a single garden on a skyscraper is unlikely to be noticed by anyone below. None of this implies that such roofs are pointless. They reduce the energy needed to cool the rooms underneath and slow the flow of rainwater into drains. The mistake would be to assume that one measure can account for all the advantages claimed for it.
+q According to the text, where is the cooling effect most clearly measured? | *Directly above the planted surface | At street level | Inside drains
+q A single garden on a skyscraper would probably: | cool the whole district | *not be noticed below | increase flooding
+q Which benefit is mentioned apart from cooling the air? | *Slowing rainwater | Producing food | Reducing noise
+q The writer's overall position is: | green roofs are useless | *they help, but claims should be measured | they solve urban heat
+
+# Participle clauses and mixed conditionals | C1
+> Frases compactas y condicionales que mezclan tiempos.
+== Participle clauses
+Having + participio (antes), -ing (simultáneo), participio pasado (sentido pasivo). El sujeto debe ser el mismo.
+- Having finished the report, she left. | Tras terminar el informe, se fue.
+- Built in haste, the bridge soon cracked. | Construido con prisa, el puente pronto se agrietó.
+? ___ the instructions, he started. | *Having read | Having been read | To reading
+== Mixed conditionals
+Causa pasada, efecto presente: If I had studied medicine, I would be a doctor now.
+? If she hadn't moved abroad, she ___ here today. | *would be | would have | will be
+W hitherto=hasta ahora; whereby=por el cual; drawback=inconveniente; leverage=aprovechar; scrutiny=escrutinio; reluctant=reacio; inevitable=inevitable; sustain=sostener; curtail=recortar; prompt=provocar; wary=cauteloso; shortfall=déficit
+R The library that lends tools
+Faced with shrinking visitor numbers, a small town library tried something its staff had hitherto considered outside their job: lending objects. Drills, sewing machines and a single, much requested ladder were added to the catalogue. Having expected modest interest, the librarians were unprepared for the waiting lists that followed. Borrowers, many of whom had not set foot in the building for years, came for a saw and left with a novel. The scheme had drawbacks. Tools broke, insurance proved expensive and one volunteer was reluctant to take responsibility for anything with a blade. Had the council judged the project solely by its cost per loan, it would probably not exist today. What persuaded them instead was a less measurable change: people who had borrowed from one another's donations began, occasionally, to stay and talk.
+q Why did the library start lending objects? | *Visitor numbers were falling | The council ordered it | Books were too expensive
+q What surprised the librarians? | The lack of interest | *The waiting lists | The number of donations
+q What persuaded the council? | Cost per loan | *A social change that was hard to measure | The insurance terms
+q "Hitherto" means: | *until then | from then on | reluctantly
+
+# Nuance, register and idiom | C2
+> Diferencias finas entre casi sinónimos y registro. Es lo que separa un C1 de un C2.
+== Connotation
+thrifty (positivo) / frugal (neutro) / stingy (negativo). insist / maintain / allege: allege implica que no está probado.
+- She alleges that the firm knew. | Sostiene (sin prueba aún) que la empresa lo sabía.
+? Which word is a compliment? | *thrifty | stingy | miserly
+? A newspaper reports an unproven accusation: He ___ took the money. | *allegedly | evidently | admittedly
+== Subjunctive and formal would-be
+It is essential that he be present. Were it not for… Lest + verbo base.
+- Were it not for her, we would have failed. | De no ser por ella, habríamos fracasado.
+? The board insisted that he ___ immediately. | *resign | resigns | would resigned
+W equivocate=hablar con ambigüedad; obfuscate=ofuscar; tacit=tácito; spurious=espurio; ostensibly=en apariencia; disingenuous=poco sincero; ubiquitous=omnipresente; laconic=lacónico; sanguine=optimista; mitigate=mitigar; exacerbate=agravar; nonetheless=aun así
+R In praise of the unfinished
+We are apt to treat a finished argument as a sign of a serious mind. The speaker who concedes nothing, who has an answer ready for every objection, is ostensibly the one who has thought hardest. I have come to suspect the opposite. A position without loose ends is frequently one from which the inconvenient threads have been quietly snipped. This is not a plea for equivocation. To refuse to say anything definite, lest one be shown to be wrong, is merely cowardice in scholarly dress. What I have in mind is rarer: the willingness to state a view plainly and then to indicate, without being asked, where it is weakest. Such candour costs something. It hands opponents their ammunition and disappoints those who came for certainty. Yet it is the only practice I know that allows a reader to judge not merely what an author believes but how much the belief can bear. Were it more common, our disputes might be no less fierce, but they would at least be about the right things.
+q What does the author suspect about arguments with no loose ends? | *Inconvenient points may have been removed | They show the deepest thought | They are always false
+q "Cowardice in scholarly dress" refers to: | honest doubt | *avoiding definite claims to escape being wrong | attacking opponents
+q What is the main benefit of pointing out one's weak spots? | It wins debates | *Readers can judge how much the belief can bear | It ends disputes
+q "Ostensibly" suggests the author: | fully agrees | *doubts that appearance | is unsure what was said
+
+# Rhetoric and inference | C2
+> Leer entre líneas: ironía, concesión y postura implícita.
+== Concession
+Much as, however much, for all + sustantivo, while admittedly…
+- Much as I admire the plan, I doubt it will work. | Por mucho que admire el plan, dudo que funcione.
+? ___ its flaws, the novel is remarkable. | *For all | Despite of | However
+? ___ hard he tried, he couldn't convince them. | *However | Whatever | Despite
+== Understatement and irony
+"not entirely unexpected" = muy previsible. "hardly a triumph" = un fracaso.
+? "The launch was not an unqualified success" means: | *it had serious problems | it was perfect | it did not happen
+W irony=ironía; understatement=atenuación; concede=conceder; refute=refutar; contend=sostener; tenable=defendible; fallacy=falacia; dismiss=descartar; endorse=respaldar; conversely=a la inversa; insofar as=en la medida en que; far-fetched=rebuscado
+R A modest proposal for meetings
+Our organisation, I am pleased to report, has solved the problem of too many meetings. After a series of meetings, it was agreed that meetings would in future be shorter. A committee, which meets fortnightly, now monitors their length. Its first report, not entirely unexpectedly, recommended a further committee. There are those who contend that the simplest remedy would be to cancel anything without a purpose. This view, while admittedly tempting, overlooks how many of us would then be left alone with our work, a prospect that nobody has yet had the courage to examine. For all its flaws, the present system offers something no empty calendar can: the warm and entirely unfounded sensation of progress.
+q The author's attitude to the solution is: | proud | *ironic | neutral
+q What did the first report recommend? | *Another committee | Fewer meetings | Cancelling the fortnightly meeting
+q The "prospect that nobody has had the courage to examine" is: | *being left to do the actual work | losing one's job | having longer meetings
+q What does "entirely unfounded" tell us? | the sense of progress is deserved | *there is no real progress | progress cannot be measured

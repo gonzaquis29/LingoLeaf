@@ -1,0 +1,106 @@
+# TOEFL-style practice: Reading and Listening | en | B2-C1 | 30
+> Formato inspirado en el examen; textos y preguntas propios, no oficiales. No da una puntuación TOEFL.
+R Why some cities sink
+Coastal cities are usually discussed in terms of rising seas, yet in many of them the more urgent problem is that the ground itself is going down. This process, known as subsidence, has several causes. Soft sediments compress under the weight of buildings, and natural settling continues for thousands of years after a river delta forms. The fastest rates, however, are generally associated with the pumping of groundwater. Water held between grains of clay helps to support them; when it is removed, the grains pack more tightly and the surface above drops. Much of this compaction is permanent. Refilling the aquifer may stop further sinking, but it rarely raises the land to its former level. Cities that have limited pumping and supplied water from elsewhere have often slowed subsidence dramatically, which suggests that the problem, unlike global sea level, can be addressed largely by local decisions.
+q What is the passage mainly about? | *A cause of coastal risk that local action can address | The rise of global sea levels | How river deltas form
+q According to the passage, the fastest sinking is usually linked to: | the weight of buildings | *groundwater pumping | natural settling
+q "Compaction" is closest in meaning to: | *pressing together | washing away | breaking apart
+q What can be inferred about refilling an aquifer? | It restores the old ground level | *It does not undo most of the damage | It speeds up sinking
+q Why does the author mention global sea level at the end? | *To contrast it with a problem that can be managed locally | To argue it is not rising | To explain how aquifers refill
+L A student and an advisor
+Student: Hi, I wanted to ask about dropping my statistics course.
+Advisor: Sure. The deadline to drop without a mark on your record is this Friday. What's going on?
+Student: I failed the first test, and I'm not sure I can catch up.
+Advisor: How much is that test worth?
+Student: Only fifteen percent. But I didn't really understand the material.
+Advisor: Have you been to the tutoring centre? They run sessions for that course on Tuesday evenings.
+Student: I didn't know that. I work on Tuesdays until six.
+Advisor: The sessions start at seven. My suggestion is to go once before Friday and then decide. Keep in mind that your scholarship requires twelve credits, and you're registered for exactly twelve.
+Student: Oh. So if I drop it, I'd be under.
+Advisor: You would. That's worth thinking about first.
+q Why does the student visit the advisor? | *To ask about leaving a course | To apply for a scholarship | To change a test date
+q What does the advisor suggest? | Dropping the course today | *Trying a tutoring session before deciding | Quitting the job
+q What problem would dropping the course cause? | *The student would have too few credits for the scholarship | The student would get a failing mark | The student would lose the job
+q Can the student attend the Tuesday session? | No, work clashes with it | *Yes, it starts after work ends | Only every other week
+
+# IELTS-style practice: Reading and Listening | en | B2-C1 | 30
+> Formato inspirado en el módulo académico; textos y preguntas propios, no oficiales. No da una banda IELTS.
+R The second life of railway lines
+When a railway closes, the track is often lifted within a few years, but the narrow strip of land it occupied tends to survive. Because trains cannot climb steep slopes, these corridors are unusually level, which makes them attractive to cyclists and walkers. Many have been converted into trails. Supporters point to benefits for health and for small businesses along the route, and some studies report that visitors spend noticeably more where accommodation is available within a day's ride of the start. The picture is not uniformly positive. Farmers whose land was divided by the line have sometimes objected to public access, and maintaining old bridges can cost far more than building the path itself. There is also a quieter argument among transport planners: once a corridor has become a popular trail, restoring trains to it becomes politically difficult, even if demand returns. For this reason some authorities now design new trails to leave room for a track alongside.
+q Why are old railway corridors suited to cycling? | *They are unusually flat | They are wide | They are close to towns
+q TRUE, FALSE or NOT GIVEN: Visitors spend more when lodging is within a day's ride. | *TRUE | FALSE | NOT GIVEN
+q TRUE, FALSE or NOT GIVEN: Most farmers support the trails. | TRUE | FALSE | *NOT GIVEN
+q TRUE, FALSE or NOT GIVEN: Repairing bridges is always cheaper than making the path. | TRUE | *FALSE | NOT GIVEN
+q Why do some authorities leave room beside new trails? | *So trains could return one day | For car parking | For farm vehicles
+L A museum announcement
+Guide: Good morning, and welcome to the harbour museum. Before we start, a few changes. The lighthouse gallery on the second floor is closed for repairs until next month, so our tour will finish in the boat hall instead. The boat hall can be cold, so you may want to keep your coats with you. Lockers by the entrance are free, but they take a one-pound coin, which is returned when you open them. Photographs are welcome everywhere except in the map room, because the older charts are damaged by flash. The café normally closes at five, but today, because of a private event, it will stop serving at three thirty.
+q Which area is closed? | The boat hall | *The lighthouse gallery | The map room
+q Where will the tour end? | *In the boat hall | At the café | On the second floor
+q Why is photography banned in the map room? | *Flash damages old charts | The room is private | It is being repaired
+q When does the café stop serving today? | At five | *At three thirty | At three
+
+# Práctica estilo DELF B1: lectura y comprensión oral | fr | B1 | 25
+> Formato inspirado en el DELF; textos y preguntas propios, no oficiales.
+R Un jardin partagé
+Depuis deux ans, les habitants de notre rue cultivent ensemble un terrain que la mairie laissait à l'abandon. Au début, nous n'étions que cinq. Aujourd'hui, une trentaine de personnes viennent régulièrement. Chacun apporte ce qu'il peut : des graines, des outils ou simplement du temps. Les légumes sont partagés, et le surplus est donné à une association. Tout n'a pas été facile. Le premier été, la sécheresse a détruit presque toutes les tomates, et certains voisins se plaignaient du bruit le dimanche matin. Nous avons installé des récupérateurs d'eau de pluie et fixé des horaires. Ce qui me surprend le plus, ce n'est pas la récolte, qui reste modeste, mais les rencontres : des gens qui habitaient à vingt mètres les uns des autres se parlent enfin.
+q Qu'était le terrain avant ? | *Un terrain abandonné | Un parc public | Un parking
+q Que fait-on des légumes en trop ? | On les vend | *On les donne à une association | On les jette
+q Quel problème y a-t-il eu le premier été ? | Des vols | *La sécheresse | Des insectes
+q Qu'est-ce qui surprend le plus l'auteur ? | La quantité récoltée | L'aide de la mairie | *Les liens entre voisins
+L Au guichet
+Employé: Bonjour, je vous écoute.
+Cliente: Bonjour. Je voudrais aller à Bordeaux vendredi, dans l'après-midi.
+Employé: Il y a un train à quatorze heures dix et un autre à dix-sept heures.
+Cliente: Le premier arrive à quelle heure ?
+Employé: À seize heures vingt. Mais il est complet en seconde classe. Il reste des places en première, à soixante-douze euros.
+Cliente: C'est trop cher. Et celui de dix-sept heures ?
+Employé: Quarante-cinq euros en seconde. Avec votre carte jeune, trente-deux.
+Cliente: Très bien, je prends celui-là. Aller simple, s'il vous plaît.
+q Où va la cliente ? | À Paris | *À Bordeaux | À Lyon
+q Pourquoi ne prend-elle pas le premier train ? | *La place disponible est trop chère | Il arrive trop tard | Il est annulé
+q Combien paie-t-elle ? | 45 euros | 72 euros | *32 euros
+
+# Práctica estilo DALF C1: lectura | fr | C1 | 20
+> Formato inspirado en el DALF; texto y preguntas propios, no oficiales.
+R Éloge de la lenteur administrative
+Il est de bon ton de railler la lenteur des administrations. Qui n'a pas pesté contre un formulaire exigé en trois exemplaires ou un délai que rien ne semble justifier ? Je ne prétends pas que ces griefs soient sans fondement. Toutefois, à force de réclamer l'instantanéité, on oublie que certaines lenteurs remplissent une fonction. Un permis accordé en quelques secondes est aussi un permis que personne n'a relu. Le délai offre au voisin le temps de s'opposer, à l'expert celui de douter, et à l'élu celui de changer d'avis. Il ne s'agit évidemment pas de défendre l'inertie : un dossier qui dort six mois sur un bureau ne protège personne. La question n'est donc pas de savoir s'il faut aller vite, mais de distinguer l'attente qui permet d'examiner de celle qui n'est que négligence. Or nos réformes, obsédées par les chiffres, mesurent parfaitement la durée et fort mal l'usage qu'on en fait.
+q Quelle est la thèse de l'auteur ? | *Certains délais sont utiles, d'autres relèvent de la négligence | L'administration doit toujours être lente | Les plaintes sont sans fondement
+q « Il est de bon ton de railler » signifie : | il est interdit de critiquer | *il est à la mode de se moquer | il est utile d'étudier
+q Que reproche l'auteur aux réformes ? | *Elles mesurent la durée mais pas son utilité | Elles coûtent trop cher | Elles ignorent les experts
+q Quel est le rôle de la phrase « Il ne s'agit évidemment pas de défendre l'inertie » ? | *Prévenir une objection | Changer de sujet | Conclure le texte
+
+# HSK 1 模拟 (práctica estilo HSK 1) | zh | A1 | 15
+> Formato inspirado en el HSK; contenido propio, no oficial.
+L 听对话
+女: 你好，请问现在几点？
+男: 现在两点四十。
+女: 火车几点开？
+男: 三点。你还有二十分钟。
+女: 太好了，谢谢你！
+男: 不客气。
+q 现在几点？ | *两点四十 | 三点 | 两点二十
+q 火车几点开？ | 两点四十 | *三点 | 四点
+R 我的一天
+我叫李明，是一个学生。我每天七点起床，八点去学校。中午我和同学在学校吃饭。下午四点我回家。晚上我喜欢看书，不太喜欢看电视。我十点睡觉。
+q 李明是做什么的？ | 老师 | *学生 | 医生
+q 他在哪儿吃午饭？ | *在学校 | 在家 | 在饭馆
+q 他晚上喜欢做什么？ | 看电视 | 睡觉 | *看书
+
+# HSK 3 模拟 (práctica estilo HSK 3) | zh | B1 | 20
+> Formato inspirado en el HSK; contenido propio, no oficial.
+L 听对话
+男: 周末你打算做什么？
+女: 我本来想去爬山，可是天气预报说要下雨。
+男: 那我们去图书馆吧，下个星期不是有考试吗？
+女: 对，我的数学还没复习完呢。
+男: 我可以帮你。星期六上午九点，图书馆门口见，怎么样？
+女: 九点太早了，十点吧。
+男: 行，别忘了带你的笔记。
+q 女的为什么不去爬山？ | 她生病了 | *可能会下雨 | 她要工作
+q 他们几点见面？ | 九点 | *十点 | 十一点
+q 女的要带什么？ | *笔记 | 雨伞 | 电脑
+R 学做饭
+来中国以前，我从来没做过饭。刚到北京的时候，我每天都在外面吃，花了很多钱。后来我的邻居王阿姨知道了，就教我做饭。第一次做的时候，我把盐当成了糖，菜难吃极了。王阿姨笑着说没关系，多做几次就会了。现在我不但会做好几个中国菜，而且经常请朋友们来家里吃。我觉得学做饭让我认识了很多人。
+q 作者以前会做饭吗？ | 会 | *不会 | 会一点儿
+q 第一次做饭为什么不好吃？ | *把盐当成了糖 | 时间太长了 | 菜不新鲜
+q 学做饭给作者带来了什么？ | 很多钱 | 一份工作 | *很多朋友

@@ -65,6 +65,8 @@ for (const [id, [index, text]] of Object.entries(distractors)) {
   sql.push(`update comprehension_questions set options[${index + 1}] = ${q(text)} where id = ${q(id)};`)
 }
 
+sql.push('\n-- Lecturas de dominio público con audio de LibriVox', file('audio_lecturas.sql').replace(/^(begin|commit);$/gm, ''))
+
 sql.push(`
 -- 5) "Le Petit Prince" sale del catálogo (no se borra): sigue protegido en Francia y Estados Unidos.
 update texts set source_type = 'archived', is_public = false where title = 'Le Petit Prince — Chapitre I';
