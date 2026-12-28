@@ -8,11 +8,12 @@ import { findRecording } from '@/lib/audio'
 import { shuffledOrder } from '@/lib/shuffle'
 import { COLORS } from '@/lib/theme'
 import type { Language } from '@/types'
+import type { RealSentence } from '@/lib/course'
 
 const pill = { background: COLORS.mossSoft, color: COLORS.ink }
 
 // Diálogo o audio de escucha. La voz es la del navegador (sintética), no una grabación.
-export function Lines({ lines, language, hidden }: { lines: string[][]; language: Language; hidden?: boolean }) {
+export function Lines({ lines, language, hidden, locked }: { lines: string[][]; language: Language; hidden?: boolean; locked?: boolean }) {
   const [show, setShow] = useState(!hidden)
   const [translate, setTranslate] = useState(false)
 
@@ -35,9 +36,11 @@ export function Lines({ lines, language, hidden }: { lines: string[][]; language
         <button type="button" className="rounded-full px-3 py-1.5" style={pill} onClick={() => window.speechSynthesis?.cancel()}>
           ■ Parar
         </button>
-        <button type="button" className="underline" onClick={() => setShow((s) => !s)}>
-          {show ? 'Ocultar texto' : 'Ver transcripción'}
-        </button>
+        {!locked && (
+          <button type="button" className="underline" onClick={() => setShow((s) => !s)}>
+            {show ? 'Ocultar texto' : 'Ver transcripción'}
+          </button>
+        )}
         {show && lines.some((l) => l[2]) && (
           <button type="button" className="underline" onClick={() => setTranslate((s) => !s)}>
             {translate ? 'Ocultar traducción' : 'Ver traducción'}
@@ -154,5 +157,34 @@ export function ListenAndChoose({ id, words, language }: { id: string; words: Co
         </p>
       )}
     </div>
+  )
+}
+
+// Frases de Tatoeba leídas por personas. Cada una lleva su autor y su licencia.
+export function RealSentences({ sentences }: { sentences: RealSentence[] }) {
+  const [shown, setShown] = useState<number[]>([])
+  return (
+    <ul className="flex flex-col gap-2">
+      {sentences.map((s) => (
+        <li key={s.id} className="rounded-lg px-3 py-2" style={{ border: '1px solid rgba(20,24,28,0.1)' }}>
+          <div className="flex items-start gap-3">
+            <button type="button" aria-label="Escuchar" className="shrink-0 rounded-full px-3 py-1.5 text-xs font-bold" style={pill} onClick={() => void new Audio(s.audio).play().catch(() => {})}>
+              ▶
+            </button>
+            <div>
+              <p className="text-[15px]">{s.text}</p>
+              {shown.includes(s.id) ? (
+                <p className="text-xs" style={{ color: COLORS.muted }}>{s.translation}{s.language === 'en' && ' (en inglés)'}</p>
+              ) : (
+                <button type="button" className="text-xs underline" onClick={() => setShown((x) => [...x, s.id])}>Ver traducción</button>
+              )}
+              <a className="block text-[10.5px] underline" style={{ color: COLORS.muted }} href={`https://tatoeba.org/sentences/show/${s.id}`} target="_blank" rel="noreferrer">
+                Voz: {s.voice} ({s.license}) · texto: {s.by}, Tatoeba (CC BY 2.0 FR)
+              </a>
+            </div>
+          </div>
+        </li>
+      ))}
+    </ul>
   )
 }

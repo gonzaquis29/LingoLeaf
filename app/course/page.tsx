@@ -3,6 +3,7 @@ import { COURSE, type Unit } from '@/lib/course'
 import { courseProfile } from '@/lib/courseProfile'
 import { Header } from '@/components/Layout/Header'
 import { DoneMark } from '@/components/Course/Done'
+import { MistakeCount } from '@/components/Course/Mistakes'
 import { COLORS } from '@/lib/theme'
 
 const LEVELS = ['A1', 'A2', 'B1', 'B2', 'B2-C1', 'C1', 'C2', 'HSK1']
@@ -32,7 +33,12 @@ export default async function CoursePage() {
       <Header {...header} />
       <main className="mx-auto w-full max-w-[720px] flex-1 px-5 pb-24 pt-8">
         <h1 className="font-jakarta mb-2 text-2xl font-extrabold">Curso</h1>
-        <p className="mb-6 text-sm" style={{ color: COLORS.muted }}>Lecciones y prácticas redactadas por Claude (IA) para LingoLeaf. No son material oficial de ningún examen.</p>
+        <p className="mb-4 text-sm" style={{ color: COLORS.muted }}>Las evaluaciones no son material oficial de ningún examen.</p>
+        <nav className="mb-7 flex flex-wrap gap-2 text-sm font-bold">
+          <Link href="/today" className="rounded-full px-4 py-2 text-white" style={{ background: COLORS.ink }}>Estudiar hoy</Link>
+          <Link href="/level" className="rounded-full px-4 py-2" style={{ background: COLORS.mossSoft }}>Prueba de nivel</Link>
+          <Link href="/mistakes" className="rounded-full px-4 py-2" style={{ background: COLORS.mossSoft }}>Mis errores (<MistakeCount language={header.activeLang} />)</Link>
+        </nav>
         {mine.length === 0 && <p>Todavía no hay curso para este idioma. Cambia a francés, chino o inglés arriba.</p>}
         {LEVELS.filter((level) => lessons.some((u) => u.level === level)).map((level) => (
           <section key={level} className="mb-7">

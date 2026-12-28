@@ -13,6 +13,18 @@ export interface Section {
   text: string
   lines: string[][]
   questions: Question[]
+  source?: string
+}
+
+export interface RealSentence {
+  id: number
+  text: string
+  translation: string
+  language: string
+  by: string
+  audio: string
+  voice: string
+  license: string
 }
 
 export interface Unit {
@@ -25,6 +37,7 @@ export interface Unit {
   grammar: { title: string; body: string; examples: string[][]; questions: Question[] }[]
   words: string[][]
   sections: Section[]
+  real?: RealSentence[]
 }
 
 export const COURSE = data as unknown as Unit[]

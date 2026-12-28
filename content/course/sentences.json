@@ -1,1131 +1,2655 @@
 {
  "fr-0": [
   {
-   "id": 3557547,
-   "text": "Bonjour.",
-   "es": "Hola.",
-   "by": "fleur74",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/217454/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 5364359,
-   "text": "Dis bonjour.",
-   "es": "Decí hola.",
-   "by": "pititnatole",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/473001/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 5960,
-   "text": "Bonjour, comment allez-vous ?",
-   "es": "Buenos días, ¿cómo está usted?",
-   "by": "TRANG",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/334134/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 6463385,
-   "text": "Dis au revoir.",
-   "es": "Decí adiós.",
-   "by": "Aiji",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474940/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 6463386,
-   "text": "Dites au revoir.",
-   "es": "Decí adiós.",
-   "by": "Aiji",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474941/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 10460667,
-   "text": "Merci, Tom.",
-   "es": "Gracias, Tom.",
+   "id": 8248656,
+   "text": "Tu débloques !",
+   "translation": "¡Estás loco!",
+   "language": "es",
    "by": "felix63",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/1092547/file",
+   "audio": "https://tatoeba.org/audio/download/1092586",
    "voice": "Adrien_FR",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 10807,
-   "text": "Ça va, merci.",
-   "es": "Estoy bien, gracias.",
+   "id": 1331440,
+   "text": "Tout juste !",
+   "translation": "Justo a tiempo.",
+   "language": "es",
    "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/334152/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 10147597,
-   "text": "Merci, docteur.",
-   "es": "Gracias, doctor.",
-   "by": "felix63",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/1092519/file",
-   "voice": "Adrien_FR",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 10892041,
-   "text": "Merci d'avance !",
-   "es": "Muchas gracias de antemano.",
-   "by": "felix63",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/1092557/file",
-   "voice": "Adrien_FR",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 5364381,
-   "text": "Merci d'arrêter.",
-   "es": "Párate un momento.",
-   "by": "pititnatole",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474881/file",
+   "audio": "https://tatoeba.org/audio/download/474434",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": 10510831,
-   "text": "Merci d'être là.",
-   "es": "Gracias por haber venido.",
-   "by": "lbdx",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/1102723/file",
-   "voice": "Adrien_FR",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 9637640,
-   "text": "Merci mille fois.",
-   "es": "Muchas gracias.",
-   "by": "felix63",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/1092617/file",
-   "voice": "Adrien_FR",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 6463144,
-   "text": "Restez, s'il vous plaît.",
-   "es": "Por favor quédate.",
-   "by": "Aiji",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474936/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 427647,
-   "text": "Entrez, s'il vous plaît.",
-   "es": "Entre, por favor.",
-   "by": "Archibald",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/33738/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 5364369,
-   "text": "Arrêtez, s'il vous plaît.",
-   "es": "Párate un momento.",
-   "by": "pititnatole",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474878/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 5364368,
-   "text": "S'il vous plaît, arrêtez.",
-   "es": "Párate un momento.",
-   "by": "pititnatole",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474877/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 11131,
-   "text": "Un coca, s'il vous plaît.",
-   "es": "Una Coca-Cola por favor.",
-   "by": "Elliv",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/724757/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 1942214,
-   "text": "S'il vous plaît, chantez !",
-   "es": "Canta por favor.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474497/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 5820511,
-   "text": "Dites-moi, s'il vous plaît.",
-   "es": "Dime, por favor.",
-   "by": "Aiji",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/351793/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  }
- ],
- "fr-1": [
-  {
-   "id": 536091,
-   "text": "Je m'appelle Henri.",
-   "es": "Mi nombre es Henry.",
-   "by": "nekouma",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/334231/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 14871,
-   "text": "Je m'appelle Hisashi.",
-   "es": "Mi nombre es Hisashi",
-   "by": "Aiji",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/334166/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 4678986,
-   "text": "Je suis fort.",
-   "es": "Gozo de buena salud.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/268472/file",
-   "voice": "sacredceltic",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 4678848,
-   "text": "Je suis armé.",
-   "es": "Estoy armado.",
-   "by": "sacredceltic",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/268455/file",
-   "voice": "sacredceltic",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 4592158,
-   "text": "Je suis seul.",
-   "es": "Estoy solo.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/262975/file",
-   "voice": "sacredceltic",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 4426371,
-   "text": "Je suis laid.",
-   "es": "Soy fea.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/472889/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 3642157,
-   "text": "Je suis flic.",
-   "es": "Soy policía.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/221398/file",
-   "voice": "sacredceltic",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 10751019,
-   "text": "Je suis bègue.",
-   "es": "Soy tartamudo.",
-   "by": "lbdx",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/1095576/file",
-   "voice": "Adrien_FR",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 6468786,
-   "text": "Je suis piégé.",
-   "es": "Estoy atrapado.",
-   "by": "Aiji",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/474957/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 1121176,
-   "text": "Tu es bon.",
-   "es": "Eres bueno.",
-   "by": "sacredceltic",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/474375/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 4655489,
-   "text": "Tu es sauf.",
-   "es": "Estás a salvo.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474713/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 829101,
-   "text": "Tu es fou !",
-   "es": "¡Estás loco!",
-   "by": "Cocorico",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474340/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 56701,
-   "text": "Tu es viré.",
-   "es": "Estás despedido.",
-   "by": "TRANG",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/9286/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 4655548,
-   "text": "Tu es mince.",
-   "es": "Eres delgada.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474719/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 4655494,
-   "text": "Tu es sauve.",
-   "es": "Estás a salvo.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474718/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 4655473,
-   "text": "Tu es riche.",
-   "es": "Eres rico.",
-   "by": "sacredceltic",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/474703/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 688710,
-   "text": "J'ai 24 ans.",
-   "es": "Tengo 24 años.",
-   "by": "TRANG",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/334246/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 2069123,
-   "text": "J'ai douze ans.",
-   "es": "Tengo doce años.",
-   "by": "Eldad",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/334332/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 1148020,
-   "text": "J'ai trente ans.",
-   "es": "Tengo treinta años.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/472712/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 129841,
-   "text": "J'ai dix-huit ans.",
-   "es": "Tengo dieciocho años.",
-   "by": "nimfeo",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/334179/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 8742,
-   "text": "Comment vas-tu ?",
-   "es": "¿Cómo te va?",
-   "by": "sacredceltic",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/473638/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  }
- ],
- "fr-2": [
-  {
-   "id": 11141130,
-   "text": "Il y a quelqu'un ?",
-   "es": "¿Hay alguien en casa?",
-   "by": "lbdx",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/1093622/file",
-   "voice": "Adrien_FR",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 3693045,
-   "text": "Il y a du nouveau ?",
-   "es": "¿Qué hay de nuevo?",
-   "by": "Elliv",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474631/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 728152,
-   "text": "Il y a un problème ?",
-   "es": "¿Hay algún problema?",
-   "by": "Sebastien",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/44191/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 4767878,
-   "text": "Il y a quelqu'un dehors.",
-   "es": "Hay alguien afuera.",
+   "id": 4767913,
+   "text": "Les deux rirent.",
+   "translation": "Las dos chicas se rieron.",
+   "language": "es",
    "by": "Doremi391",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/269869/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 3597358,
-   "text": "Il y a une fuite de gaz.",
-   "es": "Hay un escape de gas.",
-   "by": "Littleben",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/219097/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 12353,
-   "text": "C'était il y a des années.",
-   "es": "Eso fue hace años.",
-   "by": "engone",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/2581/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 4244453,
-   "text": "As-tu une maison ?",
-   "es": "¿Tienes hogar?",
-   "by": "mouche",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/249950/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 485330,
-   "text": "Où est ta maison ?",
-   "es": "¿Dónde está tu casa?",
-   "by": "Hel",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/36667/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 1250766,
-   "text": "Es-tu à la maison ?",
-   "es": "¿Estás en casa?",
-   "by": "sacredceltic",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/474411/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 5364426,
-   "text": "Tom est à la maison.",
-   "es": "Tom está en casa.",
-   "by": "pititnatole",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/473938/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 13849,
-   "text": "Je suis à la maison.",
-   "es": "Estoy en casa.",
-   "by": "sacredceltic",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/474301/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 10476,
-   "text": "Regarde cette maison.",
-   "es": "Mira esta casa.",
-   "by": "Dreamk33",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/2439/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 1958824,
-   "text": "Appelle à la maison !",
-   "es": "¡Llama a casa!",
-   "by": "Sbgodin",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/472781/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 372133,
-   "text": "Où est ta chambre ?",
-   "es": "¿Dónde está tu habitación?",
-   "by": "nimfeo",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/29339/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 461785,
-   "text": "Nettoyez votre chambre.",
-   "es": "Limpia tu habitación.",
-   "by": "Bruno",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/35449/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 835240,
-   "text": "Nettoyons notre chambre.",
-   "es": "Limpiemos nuestra habitación.",
-   "by": "U2FS",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/45800/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 516032,
-   "text": "C'est la chambre de qui ?",
-   "es": "¿De quién es esta habitación?",
-   "by": "Goofy",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/38724/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 127797,
-   "text": "Je lui ai montré ma chambre.",
-   "es": "Le mostré mi habitación.",
-   "by": "dominiko",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/12271/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 1314735,
-   "text": "Il dispose de sa propre chambre.",
-   "es": "Él tiene su habitación propia.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/69521/file",
-   "voice": "sacredceltic",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 181306,
-   "text": "C'est une table.",
-   "es": "Esta es una mesa.",
-   "by": "felix63",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/12603/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  }
- ],
- "fr-3": [
-  {
-   "id": 797786,
-   "text": "Je voudrais être riche.",
-   "es": "Ojalá fuera rico.",
-   "by": "RaspaKrusto",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/45426/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 5391239,
-   "text": "Je voudrais étudier le français.",
-   "es": "Quiero estudiar francés.",
-   "by": "Aiji",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/472285/file",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0"
-  },
-  {
-   "id": 139756,
-   "text": "Je voudrais un plan de la ville.",
-   "es": "Me gustaría un mapa de la ciudad.",
-   "by": "hortusdei",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/12533/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 392085,
-   "text": "Je voudrais manger quelque chose.",
-   "es": "Quiero algo para comer.",
-   "by": "Sushiman",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/334206/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 5281900,
-   "text": "C’est combien ?",
-   "es": "¿Cuánto cuesta?",
-   "by": "tras",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/837691/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 439117,
-   "text": "Combien ça coûte ?",
-   "es": "¿Cuánto cuesta eso?",
-   "by": "franzmimm",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/334214/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 11281,
-   "text": "Combien coûte ce stylo ?",
-   "es": "¿Cuánto cuesta este bolígrafo?",
-   "by": "Archibald",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/2508/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 576481,
-   "text": "Combien de temps ça prend ?",
-   "es": "¿Cuánto tiempo dura?",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/334239/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 5461555,
-   "text": "Combien d'enfants y a-t-il ?",
-   "es": "¿Cuántos niños hay?",
-   "by": "Aiji",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/334548/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 883817,
-   "text": "Combien est-ce que ça coûte ?",
-   "es": "¿Cuánto cuesta?",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/334255/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 4122191,
-   "text": "Combien d'années a cette télé ?",
-   "es": "¿Cuántos años tiene este televisor?",
-   "by": "GB3",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/248061/file",
+   "audio": "https://tatoeba.org/audio/download/269887",
    "voice": "Phoenix",
    "license": "CC BY-NC 4.0"
   },
   {
    "id": 2723492,
    "text": "Je mange du pain.",
-   "es": "Estoy comiendo pan.",
+   "translation": "Estoy comiendo pan.",
+   "language": "es",
    "by": "Aiji",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/473843/file",
+   "audio": "https://tatoeba.org/audio/download/473843",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": 5829932,
-   "text": "Le pain français est délicieux.",
-   "es": "El pan francés está delicioso.",
-   "by": "Aiji",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/472402/file",
+   "id": 5262088,
+   "text": "Apportez du vin.",
+   "translation": "Trae vino.",
+   "language": "es",
+   "by": "martin9",
+   "audio": "https://tatoeba.org/audio/download/472991",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": 14411,
-   "text": "Je veux de l'eau.",
-   "es": "Quiero agua.",
-   "by": "gillux",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/2748/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 332239,
-   "text": "Voici un peu d'eau.",
-   "es": "Aquí hay un poco de agua.",
-   "by": "TRANG",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/25382/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 120006,
-   "text": "Nous avons assez d'eau.",
-   "es": "Tenemos suficiente agua.",
-   "by": "TRANG",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/12230/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 15719,
-   "text": "Le coton absorbe l'eau.",
-   "es": "El algodón absorbe agua.",
-   "by": "nimfeo",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/2768/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 332240,
-   "text": "Fais bouillir un peu d'eau.",
-   "es": "Hierve un poco de agua.",
-   "by": "TRANG",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/25383/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 609944,
-   "text": "Un peu d'eau, s'il vous plaît.",
-   "es": "Un poco de agua, por favor.",
-   "by": "qdii",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/41053/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 4080784,
-   "text": "Je sens le café.",
-   "es": "Huelo café.",
-   "by": "GB3",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/247521/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 589163,
-   "text": "Ce café sent bon.",
-   "es": "Ese café huele bien.",
+   "id": 1973295,
+   "text": "Tenez bon !",
+   "translation": "¡Agárrate fuerte!",
+   "language": "es",
    "by": "sacredceltic",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/653630/file",
+   "audio": "https://tatoeba.org/audio/download/472786",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 7414751,
+   "text": "Ma voiture est rouge.",
+   "translation": "Mi coche es rojo.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1093523",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4655907,
+   "text": "J'étais trop petit.",
+   "translation": "Yo era demasiado pequeño.",
+   "language": "es",
+   "by": "thowas",
+   "audio": "https://tatoeba.org/audio/download/263783",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-1": [
+  {
+   "id": 5960,
+   "text": "Bonjour, comment allez-vous ?",
+   "translation": "Buenos días, ¿cómo está usted?",
+   "language": "es",
+   "by": "TRANG",
+   "audio": "https://tatoeba.org/audio/download/334134",
    "voice": "Aiji",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 15237,
-   "text": "J'aime mieux le café.",
-   "es": "Prefiero el café.",
-   "by": "Barbiche0",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/2763/file",
-   "voice": "Phoenix",
+   "id": 5050011,
+   "text": "Salut, les mecs !",
+   "translation": "Hola, ¿qué tal?",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/472959",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 6463386,
+   "text": "Dites au revoir.",
+   "translation": "Decí adiós.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/474941",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 10892041,
+   "text": "Merci d'avance !",
+   "translation": "Muchas gracias de antemano.",
+   "language": "es",
+   "by": "felix63",
+   "audio": "https://tatoeba.org/audio/download/1092557",
+   "voice": "Adrien_FR",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 432872,
-   "text": "Je n'aime pas le café.",
-   "es": "Odio el café.",
-   "by": "jerom",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/33873/file",
-   "voice": "Phoenix",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 1216915,
-   "text": "J'ai déjà pris un café.",
-   "es": "Ya me he tomado un café.",
-   "by": "rene1596",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/334290/file",
+   "id": 4595440,
+   "text": "Oui, ça me plaît.",
+   "translation": "Sí, me gusta.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/334406",
    "voice": "Aiji",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 134349,
-   "text": "Elle m'a servi un café.",
-   "es": "Ella me sirvió café.",
-   "by": "Cocorico",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/12424/file",
+   "id": 1299284,
+   "text": "Oh non !",
+   "translation": "¡Oh, no!",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/69002",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 11247356,
+   "text": "Par ici, monsieur.",
+   "translation": "Por aquí, señor.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1093674",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1097924,
+   "text": "Quel est ton nom ?",
+   "translation": "¿Cuál es tu nombre?",
+   "language": "es",
+   "by": "nimfeo",
+   "audio": "https://tatoeba.org/audio/download/63446",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-2": [
+  {
+   "id": 1640662,
+   "text": "J'ai le mal du pays.",
+   "translation": "Extraño mi hogar.",
+   "language": "es",
+   "by": "belgavox",
+   "audio": "https://tatoeba.org/audio/download/76106",
    "voice": "Phoenix",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 497607,
-   "text": "Je n'apprécie pas le café.",
-   "es": "No me gusta el café.",
+   "id": 4811790,
+   "text": "Boston est une grande ville.",
+   "translation": "Boston es una ciudad grande.",
+   "language": "es",
+   "by": "sicerabibax",
+   "audio": "https://tatoeba.org/audio/download/270630",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5829978,
+   "text": "Parlons en français.",
+   "translation": "Hablemos en francés.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/472418",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 461776,
+   "text": "Il est Anglais.",
+   "translation": "Él es un inglés.",
+   "language": "es",
    "by": "Bruno",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/38008/file",
+   "audio": "https://tatoeba.org/audio/download/35447",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3307504,
+   "text": "Il est étudiant.",
+   "translation": "Él es estudiante.",
+   "language": "es",
+   "by": "Malape",
+   "audio": "https://tatoeba.org/audio/download/334368",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6641,
+   "text": "Je suis professeur.",
+   "translation": "Yo soy profesor.",
+   "language": "es",
+   "by": "Cocorico",
+   "audio": "https://tatoeba.org/audio/download/2120",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 448675,
+   "text": "Je suis médecin.",
+   "translation": "Soy médico.",
+   "language": "es",
+   "by": "nimfeo",
+   "audio": "https://tatoeba.org/audio/download/34573",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5347898,
+   "text": "Je vais être votre avocat.",
+   "translation": "Voy a ser tu abogado.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/334463",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-3": [
+  {
+   "id": 4479383,
+   "text": "C'est ma famille.",
+   "translation": "Esta es mi familia.",
+   "language": "es",
+   "by": "mouche",
+   "audio": "https://tatoeba.org/audio/download/251836",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 788136,
+   "text": "Votre père est grand.",
+   "translation": "Su padre es alto.",
+   "language": "es",
+   "by": "nimfeo",
+   "audio": "https://tatoeba.org/audio/download/45245",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6329977,
+   "text": "Marie est ma mère.",
+   "translation": "Mary es mi madre.",
+   "language": "es",
+   "by": "felix63",
+   "audio": "https://tatoeba.org/audio/download/1092953",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6219296,
+   "text": "J'habite avec mes parents.",
+   "translation": "Yo vivo con mis padres.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/334709",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 7415196,
+   "text": "Appelle ton frère.",
+   "translation": "Llamad a vuestro hermano.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1095712",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1447098,
+   "text": "J'ai une sœur.",
+   "translation": "Tengo una hermana.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/334299",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 684480,
+   "text": "Nous sommes ses fils.",
+   "translation": "Nosotros somos sus hijos.",
+   "language": "es",
+   "by": "Paiooooo",
+   "audio": "https://tatoeba.org/audio/download/43054",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4655923,
+   "text": "Cette fille, c'est Mary.",
+   "translation": "Esa chica es María.",
+   "language": "es",
+   "by": "thowas",
+   "audio": "https://tatoeba.org/audio/download/263784",
    "voice": "Phoenix",
    "license": "CC BY-NC 4.0"
   }
  ],
  "fr-4": [
   {
-   "id": 4693432,
-   "text": "Je me lèverai.",
-   "es": "Me levantaré.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/474757/file",
+   "id": 5156530,
+   "text": "Attends un peu.",
+   "translation": "Espere un momento.",
+   "language": "es",
+   "by": "nbrr",
+   "audio": "https://tatoeba.org/audio/download/473918",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": 135148,
-   "text": "Je me lève à 6 heures.",
-   "es": "Me levanto a las seis.",
-   "by": "sysko",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/12448/file",
+   "id": 6673239,
+   "text": "Tom parle trois langues.",
+   "translation": "Tom habla tres idiomas.",
+   "language": "es",
+   "by": "felix63",
+   "audio": "https://tatoeba.org/audio/download/1092943",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3227370,
+   "text": "Le bébé marche à quatre pattes.",
+   "translation": "El bebé está gateando.",
+   "language": "es",
+   "by": "Dreamk33",
+   "audio": "https://tatoeba.org/audio/download/194808",
    "voice": "Phoenix",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 333598,
-   "text": "Je travaille.",
-   "es": "Yo trabajo.",
-   "by": "al",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/334196/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 1188061,
-   "text": "Je travaillerai.",
-   "es": "Voy a trabajar.",
-   "by": "sacredceltic",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/472721/file",
+   "id": 181335,
+   "text": "Voilà cinq dollars.",
+   "translation": "Te doy 5 dólares.",
+   "language": "es",
+   "by": "hortusdei",
+   "audio": "https://tatoeba.org/audio/download/472620",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": 3081621,
-   "text": "Je travaille ici.",
-   "es": "Trabajo aquí.",
-   "by": "Aiji",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/334362/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 14262,
-   "text": "Travaillez-vous ?",
-   "es": "¿Estás trabajando?",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/334160/file",
-   "voice": "Aiji",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 430396,
-   "text": "Tu travailles dur.",
-   "es": "Trabajas duro.",
-   "by": "slist",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/33818/file",
+   "id": 431368,
+   "text": "Tu te lèves à six heures ?",
+   "translation": "¿Te levantas a las seis?",
+   "language": "es",
+   "by": "qdii",
+   "audio": "https://tatoeba.org/audio/download/33846",
    "voice": "Phoenix",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 332340,
-   "text": "Où travailles-tu ?",
-   "es": "¿Dónde trabajas?",
+   "id": 130651,
+   "text": "Il a huit ans.",
+   "translation": "Él tiene ocho años.",
+   "language": "es",
+   "by": "gillux",
+   "audio": "https://tatoeba.org/audio/download/334180",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1073660,
+   "text": "Ouvrez le livre à la page neuf.",
+   "translation": "Abran el libro en la página nueve.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/653648",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 354787,
+   "text": "Elle a dix enfants.",
+   "translation": "Ella tiene diez hijos.",
+   "language": "es",
+   "by": "bourdu",
+   "audio": "https://tatoeba.org/audio/download/28832",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-5": [
+  {
+   "id": 332239,
+   "text": "Voici un peu d'eau.",
+   "translation": "Aquí hay un poco de agua.",
+   "language": "es",
    "by": "TRANG",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/25392/file",
+   "audio": "https://tatoeba.org/audio/download/25382",
    "voice": "Phoenix",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 2206183,
-   "text": "Nous travaillerons.",
-   "es": "Trabajaremos.",
-   "by": "sacredceltic",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/106524/file",
-   "voice": "sacredceltic",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 488439,
-   "text": "Je vais bien.",
-   "es": "Estoy bien.",
-   "by": "Anthaus",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/37190/file",
+   "id": 4080784,
+   "text": "Je sens le café.",
+   "translation": "Huelo café.",
+   "language": "es",
+   "by": "GB3",
+   "audio": "https://tatoeba.org/audio/download/247521",
    "voice": "Phoenix",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 1220847,
-   "text": "Je vais mieux.",
-   "es": "Estoy mejor.",
+   "id": 3641693,
+   "text": "J'adore le thé.",
+   "translation": "Me encanta el té.",
+   "language": "es",
    "by": "sacredceltic",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/67743/file",
-   "voice": "sacredceltic",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 6463099,
-   "text": "Je vais parler.",
-   "es": "Voy a hablar.",
-   "by": "Aiji",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/473107/file",
+   "audio": "https://tatoeba.org/audio/download/472877",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0"
   },
   {
-   "id": 1579819,
-   "text": "Je vais dormir.",
-   "es": "Voy a dormir.",
-   "by": "sacredceltic",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/334307/file",
+   "id": 5311665,
+   "text": "J'aime le lait.",
+   "translation": "Me gusta la leche.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/474868",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 5829932,
+   "text": "Le pain français est délicieux.",
+   "translation": "El pan francés está delicioso.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/472402",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 3627763,
+   "text": "Où est le beurre ?",
+   "translation": "¿Dónde está la mantequilla?",
+   "language": "es",
+   "by": "fleur74",
+   "audio": "https://tatoeba.org/audio/download/220654",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 7406,
+   "text": "Je n'aime pas beaucoup le fromage.",
+   "translation": "No me gusta mucho el queso.",
+   "language": "es",
+   "by": "Scott",
+   "audio": "https://tatoeba.org/audio/download/334144",
    "voice": "Aiji",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 889608,
-   "text": "Je vais au lit.",
-   "es": "Me voy a la cama.",
-   "by": "U2FS",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/47438/file",
+   "id": 714418,
+   "text": "Cette viande sent mauvais.",
+   "translation": "Esta carne huele mal.",
+   "language": "es",
+   "by": "qdii",
+   "audio": "https://tatoeba.org/audio/download/44043",
    "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-6": [
+  {
+   "id": 835240,
+   "text": "Nettoyons notre chambre.",
+   "translation": "Limpiemos nuestra habitación.",
+   "language": "es",
+   "by": "U2FS",
+   "audio": "https://tatoeba.org/audio/download/45800",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1134692,
+   "text": "Cuisine pour moi.",
+   "translation": "Cocina para mí.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/473691",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 1186226,
+   "text": "Déverrouille la porte.",
+   "translation": "Destraba la puerta.",
+   "language": "es",
+   "by": "rene1596",
+   "audio": "https://tatoeba.org/audio/download/67091",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 129048,
+   "text": "Ferme la fenêtre.",
+   "translation": "Cierra la ventana.",
+   "language": "es",
+   "by": "Archibald",
+   "audio": "https://tatoeba.org/audio/download/12299",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 181306,
+   "text": "C'est une table.",
+   "translation": "Esta es una mesa.",
+   "language": "es",
+   "by": "felix63",
+   "audio": "https://tatoeba.org/audio/download/12603",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4198638,
+   "text": "La chaise est cassée.",
+   "translation": "La silla está rota.",
+   "language": "es",
+   "by": "olivier",
+   "audio": "https://tatoeba.org/audio/download/249631",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3640835,
+   "text": "Au lit !",
+   "translation": "Vete a la cama.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/221392",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 11489927,
+   "text": "Je vais m'asseoir sur le canapé.",
+   "translation": "Yo me sentaré en el sillón.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1102986",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-7": [
+  {
+   "id": 135360,
+   "text": "Venez demain matin.",
+   "translation": "Venid mañana por la mañana.",
+   "language": "es",
+   "by": "nimfeo",
+   "audio": "https://tatoeba.org/audio/download/12459",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 9764646,
+   "text": "À ce soir.",
+   "translation": "Nos vemos esta noche.",
+   "language": "es",
+   "by": "felix63",
+   "audio": "https://tatoeba.org/audio/download/1092485",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1188039,
+   "text": "Je vais travailler.",
+   "translation": "Voy a trabajar.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/67137",
+   "voice": "sacredceltic",
    "license": "CC BY-NC 4.0"
   },
   {
    "id": 127898,
    "text": "Je vais étudier.",
-   "es": "Voy a estudiar.",
+   "translation": "Voy a estudiar.",
+   "language": "es",
    "by": "zmoo",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/12275/file",
+   "audio": "https://tatoeba.org/audio/download/12275",
    "voice": "Phoenix",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 15441,
-   "text": "Je vais essayer.",
-   "es": "Probaré.",
+   "id": 7412076,
+   "text": "Tom va parler.",
+   "translation": "Tom hablará.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1093517",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3470468,
+   "text": "Tu peux regarder, maintenant.",
+   "translation": "Ahora puedes mirar.",
+   "language": "es",
+   "by": "Lulantis",
+   "audio": "https://tatoeba.org/audio/download/214461",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5366565,
+   "text": "Tom ne va pas m'écouter.",
+   "translation": "Tomás no me va a escuchar.",
+   "language": "es",
    "by": "Aiji",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/472611/file",
+   "audio": "https://tatoeba.org/audio/download/334478",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 3931644,
+   "text": "Ça peut arriver.",
+   "translation": "Puede pasar.",
+   "language": "es",
+   "by": "nimfeo",
+   "audio": "https://tatoeba.org/audio/download/240276",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-8": [
+  {
+   "id": 4099413,
+   "text": "Où est la pharmacie ?",
+   "translation": "¿Dónde está la farmacia?",
+   "language": "es",
+   "by": "GB3",
+   "audio": "https://tatoeba.org/audio/download/247784",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6379890,
+   "text": "La boulangerie est fermée.",
+   "translation": "La panadería está cerrada.",
+   "language": "es",
+   "by": "felix63",
+   "audio": "https://tatoeba.org/audio/download/1092947",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 2285398,
+   "text": "Ça a marché.",
+   "translation": "Eso funcionó.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/123129",
+   "voice": "sacredceltic",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6633,
+   "text": "Je suis employé de banque.",
+   "translation": "Soy empleado de un banco.",
+   "language": "es",
+   "by": "Cocorico",
+   "audio": "https://tatoeba.org/audio/download/2119",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 11154051,
+   "text": "Je suis à l'hôpital.",
+   "translation": "Estoy en el hospital.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1097804",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1793176,
+   "text": "Prends place !",
+   "translation": "Siéntate.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/474475",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 465012,
+   "text": "Tourne à gauche.",
+   "translation": "Gira a la izquierda.",
+   "language": "es",
+   "by": "mamat",
+   "audio": "https://tatoeba.org/audio/download/472643",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 1241570,
+   "text": "J'ai tourné à droite.",
+   "translation": "Giré a la derecha.",
+   "language": "es",
+   "by": "rene1596",
+   "audio": "https://tatoeba.org/audio/download/68152",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-9": [
+  {
+   "id": 6379909,
+   "text": "Le magasin est fermé.",
+   "translation": "La tienda está cerrada.",
+   "language": "es",
+   "by": "felix63",
+   "audio": "https://tatoeba.org/audio/download/1092985",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10738,
+   "text": "Les prix sont élevés.",
+   "translation": "Los precios están altos.",
+   "language": "es",
+   "by": "Dreamk33",
+   "audio": "https://tatoeba.org/audio/download/2461",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 4551133,
+   "text": "C'est plutôt cher.",
+   "translation": "Es bastante caro.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/334403",
+   "voice": "Aiji",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6562065,
+   "text": "Je suis sans argent.",
+   "translation": "Estoy quebrado.",
+   "language": "es",
+   "by": "felix63",
+   "audio": "https://tatoeba.org/audio/download/1092989",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1845906,
+   "text": "Prenez une carte.",
+   "translation": "Saque una carta.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/474488",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 10758969,
+   "text": "À qui est cette chemise ?",
+   "translation": "¿De quién es esta camisa?",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1102837",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 8944689,
+   "text": "Tu as déchiré ton pantalon.",
+   "translation": "Te rajaste los pantalones.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1103050",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 507773,
+   "text": "Essaie ce pull.",
+   "translation": "Pruébate este suéter.",
+   "language": "es",
+   "by": "Goofy",
+   "audio": "https://tatoeba.org/audio/download/38456",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-10": [
+  {
+   "id": 9033468,
+   "text": "Le temps file.",
+   "translation": "El tiempo vuela.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1093557",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 332414,
+   "text": "Le soleil se lève.",
+   "translation": "El sol está saliendo.",
+   "language": "es",
+   "by": "TRANG",
+   "audio": "https://tatoeba.org/audio/download/25397",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 5382912,
+   "text": "Il neige à Boston.",
+   "translation": "Está nevando en Boston.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/472275",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 3591,
+   "text": "Le vent s'est calmé.",
+   "translation": "El viento se ha calmado.",
+   "language": "es",
+   "by": "le_petit_ane_gris",
+   "audio": "https://tatoeba.org/audio/download/1654",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 468625,
+   "text": "Nous avons chaud.",
+   "translation": "Tenemos calor.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/472644",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 7412090,
+   "text": "Tom a froid.",
+   "translation": "Tom tiene frío.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1093638",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 11595198,
+   "text": "J'ai été sélectionné.",
+   "translation": "Me eligieron.",
+   "language": "es",
+   "by": "Adrien_FR",
+   "audio": "https://tatoeba.org/audio/download/1092415",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 403922,
+   "text": "L'hiver est doux cette année.",
+   "translation": "Este invierno es cálido.",
+   "language": "es",
+   "by": "trotter",
+   "audio": "https://tatoeba.org/audio/download/32212",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "fr-11": [
+  {
+   "id": 8286,
+   "text": "Hier, c'était dimanche.",
+   "translation": "Ayer fue domingo.",
+   "language": "es",
+   "by": "Archibald",
+   "audio": "https://tatoeba.org/audio/download/2252",
+   "voice": "Phoenix",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6637452,
+   "text": "Nous étions à Boston l'hiver dernier.",
+   "translation": "Estuvimos en Boston el invierno pasado.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/473213",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 5458260,
+   "text": "Tom était à Boston le mois dernier.",
+   "translation": "Tom estuvo en Boston el mes pasado.",
+   "language": "es",
+   "by": "Aiji",
+   "audio": "https://tatoeba.org/audio/download/472305",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 7412055,
+   "text": "Tom a à faire.",
+   "translation": "Tom está ocupado.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1093640",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 896705,
+   "text": "Voyons voir !",
+   "translation": "Echemos un vistazo.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/472686",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 7416390,
+   "text": "Va prendre une douche !",
+   "translation": "Ve a ducharte.",
+   "language": "es",
+   "by": "lbdx",
+   "audio": "https://tatoeba.org/audio/download/1093546",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 6567091,
+   "text": "Tu peux venir.",
+   "translation": "Puedes venir.",
+   "language": "es",
+   "by": "felix63",
+   "audio": "https://tatoeba.org/audio/download/1093030",
+   "voice": "Adrien_FR",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 1996330,
+   "text": "Je dois partir.",
+   "translation": "Necesito irme.",
+   "language": "es",
+   "by": "sacredceltic",
+   "audio": "https://tatoeba.org/audio/download/472803",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0"
   }
  ],
  "zh-0": [
   {
-   "id": 10449481,
-   "text": "好吧，你赢了。",
-   "es": "Vale, tú ganas.",
+   "id": 10457912,
+   "text": "汤姆遇上麻烦了。",
+   "translation": "Tom got into trouble.",
+   "language": "en",
    "by": "GlossaMatik",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/992924/file",
-   "voice": "GlossaMatik",
-   "license": "CC BY-NC 4.0"
-  }
- ],
- "zh-1": [
-  {
-   "id": 13827604,
-   "text": "我是这么想象出来它的。",
-   "es": "Así es como me lo imagino.",
-   "by": "zhoucantd",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/1284514/file",
-   "voice": "zhoucantd",
-   "license": "CC BY-NC 4.0"
-  }
- ],
- "zh-2": [],
- "zh-3": [
-  {
-   "id": 10457866,
-   "text": "完成你的工作。",
-   "es": "¡Termina tu trabajo!",
-   "by": "GlossaMatik",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/992927/file",
-   "voice": "GlossaMatik",
-   "license": "CC BY-NC 4.0"
-  }
- ],
- "zh-4": [
-  {
-   "id": 457644,
-   "text": "门票多少钱？",
-   "es": "¿Cuánto cuesta el billete de entrada?",
-   "by": "GlossaMatik",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/988895/file",
+   "audio": "https://tatoeba.org/audio/download/992928",
    "voice": "GlossaMatik",
    "license": "CC BY-NC 4.0"
   },
   {
-   "id": 10269029,
-   "text": "我想去滑冰场。",
-   "es": "Quiero ir a la pista de patinaje sobre hielo.",
+   "id": 429322,
+   "text": "恐怕不行。",
+   "translation": "Me temo que no.",
+   "language": "es",
    "by": "GlossaMatik",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/992919/file",
-   "voice": "GlossaMatik",
-   "license": "CC BY-NC 4.0"
-  },
-  {
-   "id": 423156,
-   "text": "我要买什么？",
-   "es": "¿Qué debería comprar?",
-   "by": "GlossaMatik",
-   "direct": false,
-   "audio": "https://api.tatoeba.org/unstable/audio/988884/file",
+   "audio": "https://tatoeba.org/audio/download/988891",
    "voice": "GlossaMatik",
    "license": "CC BY-NC 4.0"
   },
   {
    "id": 10570094,
    "text": "别吃太多。",
-   "es": "No comas demasiado.",
+   "translation": "No comas demasiado.",
+   "language": "es",
    "by": "GlossaMatik",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/992963/file",
+   "audio": "https://tatoeba.org/audio/download/992963",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-1": [
+  {
+   "id": 426430,
+   "text": "请您原谅。",
+   "translation": "Por favor, perdóname.",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988886",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-2": [
+  {
+   "id": 423156,
+   "text": "我要买什么？",
+   "translation": "¿Qué debería comprar?",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988884",
    "voice": "GlossaMatik",
    "license": "CC BY-NC 4.0"
   },
   {
+   "id": 10457801,
+   "text": "你堂兄叫什么名字？",
+   "translation": "What's your cousin's name?",
+   "language": "en",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/992925",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 427960,
+   "text": "今晚谁上班？",
+   "translation": "¿Quién trabaja esta noche?",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988888",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-3": [
+  {
+   "id": 415599,
+   "text": "请坐一下。",
+   "translation": "Siéntese, por favor.",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988880",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 419685,
+   "text": "你们是几位？",
+   "translation": "¿Cuántos son?",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988882",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 457644,
+   "text": "门票多少钱？",
+   "translation": "¿Cuánto cuesta el billete de entrada?",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988895",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-4": [
+  {
+   "id": 413061,
+   "text": "您成家了吗？",
+   "translation": "¿Está usted casado?",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988877",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 421347,
+   "text": "当然是的。",
+   "translation": "Claro que sí.",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988883",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 443619,
+   "text": "有个办法。",
+   "translation": "Hay una manera.",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988894",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10548822,
+   "text": "汤姆爱慕玛丽。",
+   "translation": "Tom adora a Mary.",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/992954",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-5": [],
+ "zh-6": [
+  {
    "id": 427989,
    "text": "您吃不吃肉？",
-   "es": "¿Come usted carne?",
+   "translation": "¿Come usted carne?",
+   "language": "es",
    "by": "GlossaMatik",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/988889/file",
+   "audio": "https://tatoeba.org/audio/download/988889",
    "voice": "GlossaMatik",
    "license": "CC BY-NC 4.0"
   },
   {
    "id": 419672,
    "text": "你想吃什么？",
-   "es": "¿Qué quieres comer?",
+   "translation": "¿Qué quieres comer?",
+   "language": "es",
    "by": "GlossaMatik",
-   "direct": true,
-   "audio": "https://api.tatoeba.org/unstable/audio/988881/file",
+   "audio": "https://tatoeba.org/audio/download/988881",
    "voice": "GlossaMatik",
    "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10537109,
+   "text": "没那么冷。",
+   "translation": "It wasn't that cold.",
+   "language": "en",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/992946",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-7": [
+  {
+   "id": 428004,
+   "text": "厨师在哪里？",
+   "translation": "¿Dónde está el cocinero?",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988890",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-8": [
+  {
+   "id": 10266087,
+   "text": "这一点用都没。",
+   "translation": "Es completamente inútil.",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/992917",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-9": [
+  {
+   "id": 13843232,
+   "text": "我学习道本语很久了。",
+   "translation": "I've been studying Toki Pona for a long time.",
+   "language": "en",
+   "by": "zhoucantd",
+   "audio": "https://tatoeba.org/audio/download/1284525",
+   "voice": "zhoucantd",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10457866,
+   "text": "完成你的工作。",
+   "translation": "¡Termina tu trabajo!",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/992927",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 426428,
+   "text": "警察会来吗？",
+   "translation": "¿Vendrá la policía?",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988885",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 10540451,
+   "text": "医生，我胃痛。",
+   "translation": "Doctor, me duele mi estómago.",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/992952",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  },
+  {
+   "id": 431126,
+   "text": "生意怎么样？",
+   "translation": "¿Cómo va el negocio?",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/988892",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "zh-10": [
+  {
+   "id": 10552169,
+   "text": "您怎么回答的？",
+   "translation": "¿Qué has respondido?",
+   "language": "es",
+   "by": "GlossaMatik",
+   "audio": "https://tatoeba.org/audio/download/992960",
+   "voice": "GlossaMatik",
+   "license": "CC BY-NC 4.0"
+  }
+ ],
+ "en-0": [
+  {
+   "id": 10097642,
+   "text": "The ship slowly sank.",
+   "translation": "El barco se hundió lentamente.",
+   "language": "es",
+   "by": "ddnktr",
+   "audio": "https://tatoeba.org/audio/download/862289",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 5251744,
+   "text": "Sheep eat grass.",
+   "translation": "Las ovejas comen zacate.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/286483",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 11026414,
+   "text": "It bit me.",
+   "translation": "Me ha mordido.",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/1056455",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 3342879,
+   "text": "You look beat.",
+   "translation": "Pareces muy cansado.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/201964",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2202894,
+   "text": "Tom is full.",
+   "translation": "Tom está lleno.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/105146",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9193081,
+   "text": "What a fool!",
+   "translation": "¡Qué imbécil!",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/842464",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2250091,
+   "text": "Thanks very much.",
+   "translation": "Muchas gracias.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/116181",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-1": [
+  {
+   "id": 4495273,
+   "text": "Family is family.",
+   "translation": "La familia es la familia.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/253644",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 1730012,
+   "text": "Call my husband.",
+   "translation": "¡Llama a mi esposo!",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/605089",
+   "voice": "jendav",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10337049,
+   "text": "My wife smokes.",
+   "translation": "Mi mujer fuma.",
+   "language": "es",
+   "by": "maaster",
+   "audio": "https://tatoeba.org/audio/download/923314",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 4496185,
+   "text": "Bring your daughter.",
+   "translation": "Trae a tu hija.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/254508",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 11026289,
+   "text": "I'm your son.",
+   "translation": "Soy tu hijo.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1056095",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9439937,
+   "text": "Good job, everybody.",
+   "translation": "¡Buen trabajo a todos!",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/803272",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 5828775,
+   "text": "Nobody is hungry.",
+   "translation": "Nadie tiene hambre.",
+   "language": "es",
+   "by": "OsoHombre",
+   "audio": "https://tatoeba.org/audio/download/735416",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 5294551,
+   "text": "I feel thirsty.",
+   "translation": "Tengo sed.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/288085",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-2": [
+  {
+   "id": 2429770,
+   "text": "Wake up, Tom.",
+   "translation": "Despiértate, Tom.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/138066",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 6123271,
+   "text": "Tom ate breakfast.",
+   "translation": "Tom desayunó.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/338847",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10492995,
+   "text": "I ate lunch.",
+   "translation": "Almorcé.",
+   "language": "es",
+   "by": "DJ_Saidez",
+   "audio": "https://tatoeba.org/audio/download/933222",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 11864550,
+   "text": "Stay for dinner.",
+   "translation": "Quédate a cenar.",
+   "language": "es",
+   "by": "sundown",
+   "audio": "https://tatoeba.org/audio/download/1121835",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9888983,
+   "text": "We came early.",
+   "translation": "Venimos temprano.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/836693",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 11866081,
+   "text": "I eat late.",
+   "translation": "Como tarde.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1122398",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9677865,
+   "text": "We always argued.",
+   "translation": "Siempre discutíamos.",
+   "language": "es",
+   "by": "DJ_Saidez",
+   "audio": "https://tatoeba.org/audio/download/822736",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 8007864,
+   "text": "This usually works.",
+   "translation": "Suele funcionar.",
+   "language": "es",
+   "by": "OsoHombre",
+   "audio": "https://tatoeba.org/audio/download/642534",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-3": [
+  {
+   "id": 12421023,
+   "text": "Stop talking right now.",
+   "translation": "Pare de hablar enseguida.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1199904",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 12137507,
+   "text": "Today is cold.",
+   "translation": "Hace frío hoy.",
+   "language": "es",
+   "by": "sundown",
+   "audio": "https://tatoeba.org/audio/download/1157888",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 5752445,
+   "text": "Tom seems down lately.",
+   "translation": "Tom parece deprimido últimamente.",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/630707",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 5195303,
+   "text": "Can you cook?",
+   "translation": "¿Sabes cocinar?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/283984",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 11897829,
+   "text": "I can clean.",
+   "translation": "Yo puedo ayudar.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1126598",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 13561385,
+   "text": "Wait five days.",
+   "translation": "Espera 5 días por favor.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1281954",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 7803987,
+   "text": "Look for him.",
+   "translation": "Busca.",
+   "language": "es",
+   "by": "shekitten",
+   "audio": "https://tatoeba.org/audio/download/1285351",
+   "voice": "rul",
+   "license": "CC BY 4.0"
+  },
+  {
+   "id": 279222,
+   "text": "Wires carry electricity.",
+   "translation": "Los cables transmiten electricidad.",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/994498",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-4": [
+  {
+   "id": 12262411,
+   "text": "We talked yesterday.",
+   "translation": "Hablamos ayer.",
+   "language": "es",
+   "by": "Miktsoanit",
+   "audio": "https://tatoeba.org/audio/download/1178701",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10263776,
+   "text": "This expired months ago.",
+   "translation": "Esto caducó hace meses.",
+   "language": "es",
+   "by": "LimeGreenTeknii",
+   "audio": "https://tatoeba.org/audio/download/896619",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 21287,
+   "text": "Enjoy your trip.",
+   "translation": "Disfrute su viaje.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/3824",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 7071677,
+   "text": "Here's my luggage.",
+   "translation": "Aquí está mi equipaje.",
+   "language": "es",
+   "by": "verymuchso",
+   "audio": "https://tatoeba.org/audio/download/624137",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 1414981,
+   "text": "Your ticket, please.",
+   "translation": "Su billete, por favor.",
+   "language": "es",
+   "by": "enteka",
+   "audio": "https://tatoeba.org/audio/download/346447",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 4498321,
+   "text": "Enjoy the flight.",
+   "translation": "Buen vuelo.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/256560",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2419348,
+   "text": "Sorry for the delay.",
+   "translation": "Perdón por la tardanza.",
+   "language": "es",
+   "by": "erikspen",
+   "audio": "https://tatoeba.org/audio/download/137865",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2549828,
+   "text": "I miss Tom.",
+   "translation": "Echo de menos a Tom.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/151833",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-5": [
+  {
+   "id": 12210298,
+   "text": "I ordered bread.",
+   "translation": "He pedido pan.",
+   "language": "es",
+   "by": "Miktsoanit",
+   "audio": "https://tatoeba.org/audio/download/1166927",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 8953847,
+   "text": "This is rice.",
+   "translation": "Esto es arroz.",
+   "language": "es",
+   "by": "Nylez",
+   "audio": "https://tatoeba.org/audio/download/806683",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10684076,
+   "text": "We drink milk.",
+   "translation": "Bebemos leche.",
+   "language": "es",
+   "by": "quoctrong018",
+   "audio": "https://tatoeba.org/audio/download/1027029",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 325237,
+   "text": "Boil one egg.",
+   "translation": "Hierve un huevo.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/24760",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9501066,
+   "text": "Meat is scarce.",
+   "translation": "La carne está escasa.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/810556",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 11885581,
+   "text": "I want fish.",
+   "translation": "Quiero pescado.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1125695",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 906929,
+   "text": "What's your favorite vegetable?",
+   "translation": "¿Cuál es tu verdura preferida?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/48051",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10455545,
+   "text": "Apples are fruit.",
+   "translation": "Una manzana es una fruta.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/925719",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-6": [
+  {
+   "id": 2244583,
+   "text": "Is Tom big?",
+   "translation": "¿Es grande Tom?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/112604",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2203367,
+   "text": "Tom is small.",
+   "translation": "Tom es pequeño.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/105601",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 4667273,
+   "text": "Is Tom tall?",
+   "translation": "¿Tom es alto?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/268391",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 12319344,
+   "text": "It was short.",
+   "translation": "Fue corto.",
+   "language": "es",
+   "by": "Miktsoanit",
+   "audio": "https://tatoeba.org/audio/download/1192962",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 12046596,
+   "text": "Horses are fast.",
+   "translation": "Los caballos corren rápido.",
+   "language": "es",
+   "by": "shekitten",
+   "audio": "https://tatoeba.org/audio/download/1141997",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9197579,
+   "text": "Slow down, please.",
+   "translation": "Por favor, más despacio.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/792151",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 6196240,
+   "text": "Tom is heavy.",
+   "translation": "Tom es pesado.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/398371",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 6884091,
+   "text": "Black absorbs light.",
+   "translation": "El negro absorbe la luz.",
+   "language": "es",
+   "by": "Hybrid",
+   "audio": "https://tatoeba.org/audio/download/810767",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-7": [
+  {
+   "id": 2255466,
+   "text": "Your plan failed.",
+   "translation": "Tu plan ha fracasado.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/117916",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10819102,
+   "text": "Let me decide.",
+   "translation": "Déjame decidir.",
+   "language": "es",
+   "by": "maaster",
+   "audio": "https://tatoeba.org/audio/download/1037408",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10501800,
+   "text": "Promise me now.",
+   "translation": "Ahora prométemelo.",
+   "language": "es",
+   "by": "DJ_Saidez",
+   "audio": "https://tatoeba.org/audio/download/933287",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 4329722,
+   "text": "Tom lost hope.",
+   "translation": "Tom perdió las esperanzas.",
+   "language": "es",
+   "by": "blu",
+   "audio": "https://tatoeba.org/audio/download/250615",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2249576,
+   "text": "Make an appointment.",
+   "translation": "Pida cita.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/115742",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 12029334,
+   "text": "Where is the schedule?",
+   "translation": "¿Dónde está el horario?",
+   "language": "es",
+   "by": "carlosalberto",
+   "audio": "https://tatoeba.org/audio/download/1140839",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10138404,
+   "text": "The situation will surely improve.",
+   "translation": "La situación seguramente mejorará.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/869845",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 12206677,
+   "text": "Did you achieve anything?",
+   "translation": "¿Lograste algo?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1166196",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-8": [
+  {
+   "id": 11936670,
+   "text": "Have you ever hunted?",
+   "translation": "¿Has cazado alguna vez?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1132606",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 12240398,
+   "text": "I ate already.",
+   "translation": "Ya he comido.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1173080",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 13625662,
+   "text": "Is it done yet?",
+   "translation": "¿Ya está?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1281779",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10160808,
+   "text": "Tom just quit.",
+   "translation": "Tom acaba de renunciar.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/874143",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 4495654,
+   "text": "Tom has since apologized.",
+   "translation": "Tom terminó pidiendo perdón.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/254008",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10741726,
+   "text": "Decide for yourself.",
+   "translation": "Decídete por ti mismo.",
+   "language": "es",
+   "by": "megamanenm",
+   "audio": "https://tatoeba.org/audio/download/1022810",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 7114243,
+   "text": "I lack experience.",
+   "translation": "A mí me falta experiencia.",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/664925",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 6358668,
+   "text": "Tom was abroad.",
+   "translation": "Tom estuvo en el extranjero.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/397700",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-9": [
+  {
+   "id": 2498649,
+   "text": "Health is wealth.",
+   "translation": "La salud es riqueza.",
+   "language": "es",
+   "by": "Hybrid",
+   "audio": "https://tatoeba.org/audio/download/643579",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2727084,
+   "text": "Is your headache gone?",
+   "translation": "¿Se te ha pasado el dolor de cabeza?",
+   "language": "es",
+   "by": "WestofEden",
+   "audio": "https://tatoeba.org/audio/download/164890",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 5840513,
+   "text": "I cough a lot.",
+   "translation": "Toso mucho.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/305548",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 282101,
+   "text": "Fever indicates sickness.",
+   "translation": "La fiebre indica enfermedad.",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/994504",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 12143988,
+   "text": "Medicine is expensive.",
+   "translation": "Los medicamentos son caros.",
+   "language": "es",
+   "by": "shekitten",
+   "audio": "https://tatoeba.org/audio/download/1156582",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10366374,
+   "text": "I should rest.",
+   "translation": "Quiero dormir.",
+   "language": "es",
+   "by": "robot_fury",
+   "audio": "https://tatoeba.org/audio/download/926176",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 3821081,
+   "text": "Remember this rule.",
+   "translation": "Recuerda esta regla.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/233284",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 8385159,
+   "text": "Who allowed that?",
+   "translation": "¿Quién dijo que podías?",
+   "language": "es",
+   "by": "Luiaard",
+   "audio": "https://tatoeba.org/audio/download/810331",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-10": [
+  {
+   "id": 9180143,
+   "text": "Suddenly, Tom stopped.",
+   "translation": "De repente, Tom se detuvo.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/965173",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2253851,
+   "text": "Wait a while.",
+   "translation": "Espere un momento.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/117121",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9495957,
+   "text": "Childhood memories are the sweetest.",
+   "translation": "Los recuerdos de la infancia son los más lindos.",
+   "language": "es",
+   "by": "DJ_Saidez",
+   "audio": "https://tatoeba.org/audio/download/862130",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9990931,
+   "text": "We remember Tom.",
+   "translation": "Nos acordamos de Tom.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/844547",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2254934,
+   "text": "You always forget.",
+   "translation": "Siempre te olvidas.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/117462",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 12046188,
+   "text": "Such things happen.",
+   "translation": "Estas cosas pasan.",
+   "language": "es",
+   "by": "sundown",
+   "audio": "https://tatoeba.org/audio/download/1141993",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 8299841,
+   "text": "Knock it off!",
+   "translation": "¡Ya párale!",
+   "language": "es",
+   "by": "Hybrid",
+   "audio": "https://tatoeba.org/audio/download/1107146",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9149827,
+   "text": "The lights are blinking.",
+   "translation": "Las luces están parpadeando.",
+   "language": "es",
+   "by": "DJ_Saidez",
+   "audio": "https://tatoeba.org/audio/download/783692",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-11": [
+  {
+   "id": 3330411,
+   "text": "I regret it.",
+   "translation": "Lo lamento.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/200953",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10042262,
+   "text": "Seize the opportunity.",
+   "translation": "Aprovecha la ocasión.",
+   "language": "es",
+   "by": "espamatics",
+   "audio": "https://tatoeba.org/audio/download/857727",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2249578,
+   "text": "Make another choice.",
+   "translation": "Haz otra elección.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/115744",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 3821120,
+   "text": "There's no risk.",
+   "translation": "No hay riesgo.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/233313",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 4495519,
+   "text": "Can you afford that?",
+   "translation": "¿Lo puedes costear?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/253879",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 11104756,
+   "text": "Accept your fate.",
+   "translation": "Acepta tu destino.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1068528",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2255149,
+   "text": "You may refuse.",
+   "translation": "Puedes negarte.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/117602",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 3730561,
+   "text": "What was the outcome?",
+   "translation": "¿Cuál fue el resultado?",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/224408",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-12": [
+  {
+   "id": 10241907,
+   "text": "Beavers build dams.",
+   "translation": "Los castores construyen presas.",
+   "language": "es",
+   "by": "Hybrid",
+   "audio": "https://tatoeba.org/audio/download/888898",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10061337,
+   "text": "What did they discover?",
+   "translation": "¿Qué han descubierto?",
+   "language": "es",
+   "by": "ddnktr",
+   "audio": "https://tatoeba.org/audio/download/852784",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 25217,
+   "text": "What did Bell invent?",
+   "translation": "¿Qué inventó Bell?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/596185",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10164856,
+   "text": "I'm hauling produce.",
+   "translation": "Estoy acarreando productos agrícolas.",
+   "language": "es",
+   "by": "ddnktr",
+   "audio": "https://tatoeba.org/audio/download/877728",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 282478,
+   "text": "Can you deliver this?",
+   "translation": "¿Le importaría repartir esto?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/19727",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 987482,
+   "text": "Please repair this.",
+   "translation": "Por favor, repara esto.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/50338",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2698822,
+   "text": "Steal the money.",
+   "translation": "Roba el dinero.",
+   "language": "es",
+   "by": "WestofEden",
+   "audio": "https://tatoeba.org/audio/download/624417",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 11871549,
+   "text": "I intend to publish this.",
+   "translation": "Pretendo publicar esto.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1123334",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-13": [
+  {
+   "id": 10092464,
+   "text": "That's an unsubstantiated claim.",
+   "translation": "Esa es una afirmación sin fundamento.",
+   "language": "es",
+   "by": "ddnktr",
+   "audio": "https://tatoeba.org/audio/download/863986",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9265829,
+   "text": "Admit your mistakes.",
+   "translation": "Reconoce tus errores.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/959528",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2245671,
+   "text": "I deny everything.",
+   "translation": "Niego todo.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/113461",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9687077,
+   "text": "I suggest we leave.",
+   "translation": "Sugiero que nos vayamos.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/818816",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 9854101,
+   "text": "Please explain that.",
+   "translation": "Explícate, por favor.",
+   "language": "es",
+   "by": "anushka",
+   "audio": "https://tatoeba.org/audio/download/849652",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 6645937,
+   "text": "I must warn Tom.",
+   "translation": "Tengo que advertir a Tom.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/615408",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2215653,
+   "text": "Tom will complain.",
+   "translation": "Tom se quejará.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/107548",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 1214923,
+   "text": "Remind me later.",
+   "translation": "Recuérdamelo más tarde.",
+   "language": "es",
+   "by": "eadbannon",
+   "audio": "https://tatoeba.org/audio/download/624463",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-14": [
+  {
+   "id": 292769,
+   "text": "He hardly works.",
+   "translation": "Él apenas trabaja.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/20813",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 11545487,
+   "text": "I could scarcely speak.",
+   "translation": "Casi no podía hablar.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/1090676",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 42841,
+   "text": "This is too important to overlook.",
+   "translation": "Esto es demasiado importante para pasar por alto.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/896300",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 60112,
+   "text": "This song was written by Foster.",
+   "translation": "Esta canción la escribió Foster.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/904595",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 16856,
+   "text": "In the light of what you told us, I think we should revise our plan.",
+   "translation": "A la luz de lo que nos dijo, creo que deberíamos revisar nuestro plan.",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/792478",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-15": [
+  {
+   "id": 8040676,
+   "text": "I want evidence.",
+   "translation": "Quiero evidencias.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/644589",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 4529208,
+   "text": "That seems to be a reasonable assumption.",
+   "translation": "Parece ser una suposición razonable.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/261370",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 2268656,
+   "text": "The whole framework was made of iron.",
+   "translation": "Toda el armazón era de hierro.",
+   "language": "es",
+   "by": "_undertoad",
+   "audio": "https://tatoeba.org/audio/download/914449",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 3455071,
+   "text": "Cut the cloth on the bias.",
+   "translation": "Corte la tela al sesgo.",
+   "language": "es",
+   "by": "AlanF_US",
+   "audio": "https://tatoeba.org/audio/download/783929",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 3172336,
+   "text": "Are you reliable?",
+   "translation": "¿Sois de confianza?",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/188766",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 45135,
+   "text": "The earthquake caused widespread damage.",
+   "translation": "El terremoto causó daños generalizados.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/902885",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10993666,
+   "text": "Tell me if my plan is plausible.",
+   "translation": "Dime si mi plan es viable.",
+   "language": "es",
+   "by": "DJ_Saidez",
+   "audio": "https://tatoeba.org/audio/download/1052746",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 324512,
+   "text": "You must not yield to temptation.",
+   "translation": "No debes caer en la tentación.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/829931",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-16": [
+  {
+   "id": 3728524,
+   "text": "Tom seemed reluctant.",
+   "translation": "Tom parecía reacio.",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/223997",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 3043464,
+   "text": "Death is inevitable.",
+   "translation": "La muerte es inminente.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/180175",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 18981,
+   "text": "The bridge couldn't sustain the force of the strong current and collapsed.",
+   "translation": "El puente no pudo sostener el ímpetu de la fuerte corriente y colapsó.",
+   "language": "es",
+   "by": "Zifre",
+   "audio": "https://tatoeba.org/audio/download/1101809",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 274062,
+   "text": "Prompt action is necessary.",
+   "translation": "Se requieren medidas inmediatas.",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/1001489",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 5725620,
+   "text": "Still, many investors remained wary.",
+   "translation": "Aun así, los inversores se mantuvieron cautelosos.",
+   "language": "es",
+   "by": "CM",
+   "audio": "https://tatoeba.org/audio/download/1021286",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-17": [
+  {
+   "id": 6681212,
+   "text": "There must've been a tacit understanding between them.",
+   "translation": "Tiene que haber existido un acuerdo tácito entre ellos.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/768612",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10164654,
+   "text": "Don't exacerbate the problem.",
+   "translation": "No agraves el problema.",
+   "language": "es",
+   "by": "ddnktr",
+   "audio": "https://tatoeba.org/audio/download/877946",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 11301244,
+   "text": "It is nonetheless true.",
+   "translation": "Es sin embargo cierto.",
+   "language": "es",
+   "by": "kremel",
+   "audio": "https://tatoeba.org/audio/download/1087686",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  }
+ ],
+ "en-18": [
+  {
+   "id": 7927703,
+   "text": "To call this kitten cute would be an understatement.",
+   "translation": "Decir que este gatito es mono es quedarse corto.",
+   "language": "es",
+   "by": "Seael",
+   "audio": "https://tatoeba.org/audio/download/614983",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 329321,
+   "text": "The scientific truth of evolution is so overwhelmingly established, that it is virtually impossible to refute.",
+   "translation": "La teoría científica de la evolución de las especies está muy bien establecida, por lo que es realmente imposible refutarla.",
+   "language": "es",
+   "by": "fcbond",
+   "audio": "https://tatoeba.org/audio/download/1042433",
+   "voice": "Auride",
+   "license": "CC BY-SA 4.0"
+  },
+  {
+   "id": 58496,
+   "text": "Endorse this check.",
+   "translation": "Endosa este cheque.",
+   "language": "es",
+   "by": "CK",
+   "audio": "https://tatoeba.org/audio/download/9567",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
+  },
+  {
+   "id": 10203289,
+   "text": "Don't you think that's a bit far-fetched?",
+   "translation": "¿No piensas que eso es un poco desatinado?",
+   "language": "es",
+   "by": "sundown",
+   "audio": "https://tatoeba.org/audio/download/886942",
+   "voice": "CK",
+   "license": "CC BY-NC-ND 3.0"
   }
  ]
 }

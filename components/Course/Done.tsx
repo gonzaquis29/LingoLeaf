@@ -7,7 +7,7 @@ import { COLORS } from '@/lib/theme'
 const KEY = 'lf-course-done'
 const listeners = new Set<() => void>()
 const subscribe = (cb: () => void) => (listeners.add(cb), () => void listeners.delete(cb))
-const useDone = () => useSyncExternalStore(subscribe, () => localStorage.getItem(KEY) ?? '', () => '').split(',')
+export const useDone = () => useSyncExternalStore(subscribe, () => localStorage.getItem(KEY) ?? '', () => '').split(',')
 
 export function DoneMark({ id }: { id: string }) {
   return useDone().includes(id) ? <span aria-label="terminada">✓ </span> : null

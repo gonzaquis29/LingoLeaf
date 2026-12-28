@@ -2,7 +2,7 @@
 // Formato: "# título | nivel[ | u]" (o "# título | idioma | nivel | minutos" en exámenes), "> intro",
 // "== gramática", "- ejemplo | traducción", "? pregunta | *correcta | otra", "W palabra=significado; …",
 // "D diálogo" + "Nombre: frase | traducción", "R lectura" + texto, "L escucha" + "Nombre: frase", "q pregunta | …".
-import { readFileSync, writeFileSync } from 'node:fs'
+import { existsSync, readFileSync, writeFileSync } from 'node:fs'
 
 const read = (name) => readFileSync(new URL(`../content/course/${name}`, import.meta.url), 'utf8').replace(/\r\n/g, '\n')
 
@@ -46,6 +46,15 @@ function parse(source, onHeader) {
 const units = ['fr', 'zh', 'en'].flatMap((language) =>
   parse(read(`${language}.txt`), ([title, level], n) => ({ id: `${language}-${n}`, language, title, level }))
 )
+// Material real descargado: frases de Tatoeba (fetch-sentences.mjs) y Wikipedia (fetch-wiki.mjs).
+const optional = (name) => (existsSync(new URL(`../content/course/${name}`, import.meta.url)) ? JSON.parse(read(name)) : {})
+const sentences = optional('sentences.json')
+const wiki = optional('wiki.json')
+for (const unit of units) {
+  if (sentences[unit.id]?.length) unit.real = sentences[unit.id]
+  const page = wiki[unit.id]
+  if (page) unit.sections.push({ kind: 'reading', title: page.title, text: page.text, source: page.url, lines: [], questions: [] })
+}
 const exams = parse(read('exams.txt'), ([title, language, level, minutes], n) => ({ id: `examen-${n}`, language, title, level, minutes: Number(minutes) }))
 writeFileSync(new URL('../content/course/course.json', import.meta.url), JSON.stringify([...units, ...exams]))
 
@@ -63,5 +72,6 @@ for (const language of ['fr', 'zh', 'en']) {
     escuchas: sections.filter((s) => s.kind === 'listening').length,
     preguntas: count([...u, ...e], (x) => count(x.grammar, (g) => g.questions.length) + count(x.sections, (s) => s.questions.length)),
     examenes: e.length,
+    frasesConAudio: count(u, (x) => x.real?.length ?? 0),
   })
 }
