@@ -6,7 +6,7 @@ import { getUserId } from '@/lib/supabase/auth'
 import { Header } from '@/components/Layout/Header'
 import { PageBanner } from '@/components/Layout/LanguageBanner'
 import { LibraryGrid } from '@/components/Library/LibraryGrid'
-import { tokenizeText } from '@/lib/tokenize'
+import { textWords } from '@/lib/textWords'
 import { getDueCount } from '@/lib/dueCount'
 import { accentBase, accentStrong, pctInfo } from '@/lib/theme'
 import { t, tn, uiLangFromNative } from '@/lib/i18n/t'
@@ -82,8 +82,7 @@ export default async function LibraryPage() {
 
         <LibraryGrid
           texts={(texts ?? []).map((text) => {
-            const wordTokens = tokenizeText(text.content, activeLang).tokens.filter((tok) => tok.isWordLike)
-            const uniqueWords = new Set(wordTokens.map((tok) => tok.text.toLowerCase()))
+            const uniqueWords = textWords(text.id, text.content, activeLang)
             const knownCount = [...uniqueWords].filter((w) => knownSet.has(w)).length
             const knownPct = uniqueWords.size ? Math.round((knownCount / uniqueWords.size) * 100) : 0
             const info = pctInfo(knownPct)

@@ -38,6 +38,12 @@ export function LoginForm() {
         style={{ ...authInputStyle, marginBottom: 8 }}
       />
 
+      <p className="mb-2 text-right text-sm">
+        <Link href="/forgot" className="underline" style={{ color: '#6B6E76' }}>
+          {t('auth_forgot')}
+        </Link>
+      </p>
+
       {state?.error && (
         <p role="alert" className="text-sm" style={{ color: 'oklch(58% 0.20 25)' }}>
           {t(state.error)}

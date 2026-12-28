@@ -5,6 +5,7 @@ import { after } from 'next/server'
 import { createClient } from '@/lib/supabase/server'
 import { schedule, newCardState } from '@/lib/srs'
 import { touchStreak } from '@/lib/streak'
+import { countReview } from '@/lib/dailyStats'
 import type { ErrorKey } from '@/lib/i18n/dict'
 import type { Language, Grade } from '@/types'
 
@@ -172,6 +173,9 @@ export async function reviewWord(vocabId: string, grade: Grade): Promise<{ error
     .eq('user_id', user.id)
 
   if (error) return { error: 'err_review_save_failed' }
-  after(() => touchStreak(supabase, user.id))
+  after(async () => {
+    await touchStreak(supabase, user.id)
+    await countReview(supabase, user.id)
+  })
   return {}
 }

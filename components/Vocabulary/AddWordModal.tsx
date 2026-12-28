@@ -1,6 +1,6 @@
 'use client'
 
-import { useState, useTransition, type FormEvent } from 'react'
+import { useEffect, useState, useTransition, type FormEvent } from 'react'
 import { saveWord } from '@/app/actions/vocabulary'
 import { authInputStyle, authButtonStyle } from '@/components/Auth/authStyles'
 import { COLORS, CARD_RADIUS, accentBase } from '@/lib/theme'
@@ -38,6 +38,12 @@ export function AddWordModal({
   const [error, setError] = useState<ErrorKey | null>(null)
   const [isPending, startTransition] = useTransition()
 
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
+    document.addEventListener('keydown', onKey)
+    return () => document.removeEventListener('keydown', onKey)
+  }, [onClose])
+
   function handleSubmit(e: FormEvent) {
     e.preventDefault()
     setError(null)
@@ -68,6 +74,9 @@ export function AddWordModal({
       onClick={onClose}
     >
       <form
+        role="dialog"
+        aria-modal="true"
+        aria-label={t('vocab_add_word')}
         onClick={(e) => e.stopPropagation()}
         onSubmit={handleSubmit}
         className="w-full"
@@ -76,7 +85,7 @@ export function AddWordModal({
         <h2 className="font-jakarta mb-4" style={{ fontSize: 18, fontWeight: 800, color: COLORS.ink }}>
           {t('vocab_add_word')}
         </h2>
-        <input value={word} onChange={(e) => setWord(e.target.value)} placeholder={t('vocab_word')} required style={authInputStyle} />
+        <input autoFocus value={word} onChange={(e) => setWord(e.target.value)} placeholder={t('vocab_word')} required style={authInputStyle} />
         <input
           value={translation}
           onChange={(e) => setTranslation(e.target.value)}

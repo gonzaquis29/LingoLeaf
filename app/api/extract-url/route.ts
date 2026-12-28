@@ -4,6 +4,8 @@ import { getUserId } from '@/lib/supabase/auth'
 import { JSDOM } from 'jsdom'
 import { Readability } from '@mozilla/readability'
 import { detectLanguage } from '@/lib/detectLanguage'
+import { fetchPublicPage } from '@/lib/safeFetch'
+import { tokenizeText } from '@/lib/tokenize'
 
 // AC US3.2: extrae el contenido principal (sin nav/anuncios/comentarios) con Readability —
 // la misma librería detrás de la vista de lectura de Firefox, sin costo ni API key.
@@ -26,12 +28,7 @@ export async function POST(req: NextRequest) {
 
   let html: string
   try {
-    const res = await fetch(parsedUrl.toString(), {
-      headers: { 'User-Agent': 'Mozilla/5.0 (compatible; LingoleafBot/1.0)' },
-      signal: AbortSignal.timeout(10000),
-    })
-    if (!res.ok) throw new Error('fetch failed')
-    html = await res.text()
+    html = await fetchPublicPage(parsedUrl)
   } catch {
     return NextResponse.json({ error: 'err_url_unreachable' }, { status: 422 })
   }
@@ -45,7 +42,9 @@ export async function POST(req: NextRequest) {
   }
 
   const content = article?.textContent?.trim().replace(/\n{3,}/g, '\n\n')
-  const wordCount = content ? content.split(/\s+/).filter(Boolean).length : 0
+  // El chino no separa con espacios: las palabras se cuentan con el segmentador del idioma detectado.
+  const language = content ? detectLanguage(content) : 'en'
+  const wordCount = content ? tokenizeText(content, language).tokens.filter((t) => t.isWordLike).length : 0
 
   if (!content || wordCount < 15) {
     return NextResponse.json(
@@ -57,7 +56,7 @@ export async function POST(req: NextRequest) {
   return NextResponse.json({
     title: article?.title?.trim() || '',
     content,
-    language: detectLanguage(content),
+    language,
     wordCount,
   })
 }

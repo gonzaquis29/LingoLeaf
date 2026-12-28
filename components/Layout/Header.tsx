@@ -202,6 +202,9 @@ export function Header({
             <Link href="/profile" className="block rounded-lg px-3 py-2.5 text-left text-sm" style={{ color: '#14181C' }}>
               {t('nav_profile')}
             </Link>
+            <Link href="/stats" className="block rounded-lg px-3 py-2.5 text-left text-sm" style={{ color: '#14181C' }}>
+              {t('nav_stats')}
+            </Link>
             {[['/practice', t('nav_practice')], ['/videos', t('nav_videos')]].map(([href, label]) => (
               <Link key={href} href={href} className="block rounded-lg px-3 py-2.5 text-left text-sm md:hidden" style={{ color: '#14181C' }}>
                 {label}

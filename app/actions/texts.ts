@@ -36,12 +36,13 @@ export async function addText(_prev: AddTextState, formData: FormData): Promise<
     return { error: 'err_min_words', vars: { min: MIN_WORDS, count: wordCount } }
   }
 
-  const level = (levelInput === 'auto' ? detectLevel(content, wordCount) : levelInput) as Level
+  const level = (levelInput === 'auto' ? detectLevel(content, language) : levelInput) as Level
 
   let coverUrl: string | undefined
   const cover = formData.get('cover')
-  if (cover instanceof File && cover.size > 0) {
-    const path = `${user.id}/${crypto.randomUUID()}-${cover.name}`
+  // Solo imágenes de hasta 2 MB (el almacén aplica el mismo límite con la migración).
+  if (cover instanceof File && cover.size > 0 && cover.size <= 2 * 1024 * 1024 && /^image\/(png|jpeg|webp|gif)$/.test(cover.type)) {
+    const path = `${user.id}/${crypto.randomUUID()}.${cover.type.split('/')[1]}`
     const { error: uploadError } = await supabase.storage.from('text-covers').upload(path, cover)
     if (!uploadError) {
       coverUrl = supabase.storage.from('text-covers').getPublicUrl(path).data.publicUrl

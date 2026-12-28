@@ -48,7 +48,12 @@ export function RegisterForm() {
         style={{ ...authInputStyle, marginBottom: 8 }}
       />
 
-      {state?.error && (
+      {state && 'notice' in state && (
+        <p role="status" className="mb-2 text-sm font-semibold">
+          {t(state.notice)}
+        </p>
+      )}
+      {state && 'error' in state && (
         <p role="alert" className="text-sm" style={{ color: 'oklch(58% 0.20 25)' }}>
           {t(state.error)}
         </p>

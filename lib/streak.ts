@@ -4,6 +4,9 @@ const ZONE = process.env.APP_TIMEZONE ?? 'America/Lima'
 const day = (date: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: ZONE }).format(date)
 const yesterday = () => day(new Date(Date.now() - 86400000))
 
+export const today = () => day(new Date())
+export const startOfToday = () => new Date(`${today()}T00:00:00${process.env.APP_UTC_OFFSET ?? '-05:00'}`).toISOString()
+
 // La racha sube al guardar o repasar una palabra, una vez por día.
 export async function touchStreak(supabase: SupabaseClient, userId: string) {
   const { data } = await supabase.from('profiles').select('streak_days, last_active_date').eq('id', userId).single()

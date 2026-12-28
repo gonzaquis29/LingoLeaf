@@ -111,7 +111,7 @@ export default async function ReaderPage({ params }: { params: Promise<{ textId:
           <ReadingTracker textId={text.id} />
           <ComprehensionQuiz questions={comprehensionQuestions ?? []} language={text.language} />
         </div>
-        {grammarPoints && grammarPoints.length > 0 && <GrammarPanel points={grammarPoints} />}
+        {grammarPoints && grammarPoints.length > 0 && <GrammarPanel points={grammarPoints} sentences={sentences} />}
       </main>
     </>
   )

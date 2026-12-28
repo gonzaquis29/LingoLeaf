@@ -1,6 +1,6 @@
 'use client'
 
-import { useEffect, useMemo, useState, useTransition } from 'react'
+import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from 'react'
 import { saveWord, markWordKnown, removeWord, updateTranslation } from '@/app/actions/vocabulary'
 import { speak, speechSupported } from '@/lib/speech'
 import { wordLevel } from '@/lib/srs'
@@ -20,6 +20,16 @@ interface VocabEntry {
 interface SessionChip {
   key: string
   word: string
+}
+
+// Pinyin sobre el texto: apagado, solo en lo que aún no sabes, o en todo. Se recuerda en este navegador.
+const PINYIN_MODES = ['off', 'new', 'all'] as const
+type PinyinMode = (typeof PINYIN_MODES)[number]
+const PINYIN_KEY = 'lf-pinyin'
+const pinyinListeners = new Set<() => void>()
+function subscribePinyin(cb: () => void) {
+  pinyinListeners.add(cb)
+  return () => void pinyinListeners.delete(cb)
 }
 
 export function InteractiveText({
@@ -51,6 +61,15 @@ export function InteractiveText({
   const [sessionWords, setSessionWords] = useState<SessionChip[]>([])
   const [bubblePos, setBubblePos] = useState({ above: false, shift: 0 })
   const [isPending, startTransition] = useTransition()
+  const pinyinMode = useSyncExternalStore(
+    subscribePinyin,
+    () => (localStorage.getItem(PINYIN_KEY) ?? 'off') as PinyinMode,
+    () => 'off' as PinyinMode
+  )
+  function choosePinyin(mode: PinyinMode) {
+    localStorage.setItem(PINYIN_KEY, mode)
+    pinyinListeners.forEach((cb) => cb())
+  }
   const accent = accentSoft(language)
   const accentStrong = accentBase(language)
 
@@ -280,6 +299,24 @@ export function InteractiveText({
         </div>
       )}
 
+      {language === 'zh' && (
+        <div className="mb-3 flex flex-wrap items-center gap-2 text-sm" role="group" aria-label="Pinyin">
+          <span>Pinyin:</span>
+          {PINYIN_MODES.map((mode) => (
+            <button
+              key={mode}
+              type="button"
+              onClick={() => choosePinyin(mode)}
+              aria-pressed={pinyinMode === mode}
+              className="rounded-full px-3 py-1 font-semibold"
+              style={{ border: '1px solid rgba(20,24,28,0.2)', background: pinyinMode === mode ? accent : '#fff' }}
+            >
+              {t(mode === 'off' ? 'pinyin_off' : mode === 'new' ? 'pinyin_new' : 'pinyin_all')}
+            </button>
+          ))}
+        </div>
+      )}
+
       <p
         lang={language}
         className="px-5 py-6 text-[19px] leading-[2.05] sm:px-11 sm:py-10 sm:text-[22px] sm:leading-[2.15]"
@@ -339,7 +376,14 @@ export function InteractiveText({
                   color: COLORS.ink,
                 }}
               >
-                {token.text}
+                {language === 'zh' && glosses[lower]?.pinyin && (pinyinMode === 'all' || (pinyinMode === 'new' && entry?.status !== 'known')) ? (
+                  <ruby>
+                    {token.text}
+                    <rt style={{ fontSize: '0.5em' }}>{glosses[lower].pinyin!.split(' / ')[0]}</rt>
+                  </ruby>
+                ) : (
+                  token.text
+                )}
               </span>
               {isActive && (
                 <WordBubble

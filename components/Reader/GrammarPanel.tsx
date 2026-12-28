@@ -49,7 +49,7 @@ function GrammarQuiz({ point }: { point: GrammarPoint }) {
 }
 
 // AC US12.1: vive en un panel lateral fijo, separado de la burbuja de traducción de palabra.
-export function GrammarPanel({ points }: { points: GrammarPoint[] }) {
+export function GrammarPanel({ points, sentences }: { points: GrammarPoint[]; sentences: string[] }) {
   const t = useT()
   const [openId, setOpenId] = useState<string | null>(points[0]?.id ?? null)
 
@@ -79,6 +79,11 @@ export function GrammarPanel({ points }: { points: GrammarPoint[] }) {
               </button>
               {open && (
                 <div className="mt-2 text-sm leading-relaxed" style={{ color: COLORS.muted }}>
+                  {sentences[point.sentence_index] && (
+                    <p className="mb-2 rounded-lg px-3 py-2" style={{ background: COLORS.mossSoft, color: COLORS.ink }}>
+                      {sentences[point.sentence_index]}
+                    </p>
+                  )}
                   <p>{point.body}</p>
                   {point.quiz_question && <GrammarQuiz point={point} />}
                 </div>

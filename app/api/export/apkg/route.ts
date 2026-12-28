@@ -12,19 +12,22 @@ interface ExportableCard {
   context?: string
 }
 
+// Anki interpreta HTML: el texto del usuario entra escapado.
+const escapeHtml = (text: string) => String(text).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;')
+
 export async function POST(req: NextRequest) {
   if (!(await getUserId(await createClient()))) return NextResponse.json({ error: 'Unauthorized' }, { status: 401 })
 
   const { deckName, items }: { deckName?: string; items: ExportableCard[] } = await req.json()
 
-  if (!Array.isArray(items) || items.length === 0) {
+  if (!Array.isArray(items) || items.length === 0 || items.length > 5000) {
     return NextResponse.json({ error: 'No hay tarjetas para exportar' }, { status: 400 })
   }
 
   const apkg = new AnkiExport(deckName || 'Lingoleaf')
   for (const item of items) {
-    const front = item.context ? `${item.word}<br><i>${item.context}</i>` : item.word
-    apkg.addCard(front, item.translation)
+    const front = item.context ? `${escapeHtml(item.word)}<br><i>${escapeHtml(item.context)}</i>` : escapeHtml(item.word)
+    apkg.addCard(front, escapeHtml(item.translation))
   }
 
   const zip: Buffer = await apkg.save()
