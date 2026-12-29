@@ -87,7 +87,7 @@ W 一=uno; 二=dos; 三=tres; 四=cuatro; 五=cinco; 六=seis; 七=siete; 八=oc
 ? «Dos amigos» es: | *两个朋友 | 二朋友 | 两朋友个
 W 家=casa, familia; 爸爸=papá; 妈妈=mamá; 哥哥=hermano mayor; 姐姐=hermana mayor; 弟弟=hermano menor; 妹妹=hermana menor; 儿子=hijo; 女儿=hija; 有=tener; 没有=no tener; 的=de (posesión); 个=clasificador general; 口=clasificador de familia; 和=y; 狗=perro; 猫=gato; 爱=amar
 R 我的家
-我叫小明，今年八岁。我家有五口人：爸爸、妈妈、姐姐、弟弟和我。爸爸是医生，妈妈是老师。姐姐今年十二岁，弟弟三岁。我们家没有狗，可是有一个小猫。小猫很可爱。我爱我的家。
+我叫小明，今年八岁。我家有五口人：爸爸、妈妈、姐姐、弟弟和我。爸爸是医生，妈妈是老师。姐姐今年十二岁，弟弟三岁。我们家没有狗，可是有一只小猫。小猫很可爱。我爱我的家。
 q ¿Cuántos son en la familia? | *Cinco | Cuatro | Seis
 q ¿Qué es el padre? | Profesor | *Médico | Estudiante
 q ¿Qué mascota tienen? | Un perro | *Un gatito | Ninguna
@@ -145,7 +145,7 @@ Para decir que en un sitio hay algo: lugar + 有 + cosa. Las posiciones van desp
 ? «Debajo de la silla» es: | *椅子下 | 下椅子 | 椅子里
 W 在=estar en; 哪儿=dónde; 学校=escuela; 医院=hospital; 商店=tienda; 火车站=estación de tren; 上=encima; 下=debajo; 里=dentro; 前面=delante; 后面=detrás; 桌子=mesa; 椅子=silla; 住=vivir en; 这儿=aquí; 那儿=allí
 R 我的房间
-这是我的房间。房间不大。房间里有一张桌子和一个椅子。桌子上有我的电脑和三本书。椅子下有一只猫。房间前面是一个小商店，后面是学校。我很喜欢住在这儿。
+这是我的房间。房间不大。房间里有一张桌子和一把椅子。桌子上有我的电脑和三本书。椅子下有一只猫。房间前面是一个小商店，后面是学校。我很喜欢住在这儿。
 q ¿Cómo es la habitación? | *No es grande | Muy grande | Muy fría
 q ¿Dónde está el gato? | Sobre la mesa | *Debajo de la silla | En la tienda
 q ¿Qué hay detrás de la habitación? | Una tienda | Un hospital | *La escuela

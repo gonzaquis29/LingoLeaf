@@ -1,0 +1,407 @@
+# Hacer preguntas | A1 | tras fr-2
+> Tres formas de preguntar y las palabras que más se usan: quién, dónde, cuándo, por qué.
+== Est-ce que
+Pon «est-ce que» delante de una frase normal y ya es pregunta. En la calle también basta con subir la voz: Tu viens ?
+- Est-ce que tu habites ici ? | ¿Vives aquí?
+- Est-ce qu'il parle espagnol ? | ¿Habla español?
+? ___ vous avez un stylo ? | *Est-ce que | Est-ce qui | C'est que
+? ___ elle travaille demain ? | Est-ce que | *Est-ce qu' | Qu'est-ce
+== Qui, où, quand, pourquoi, comment
+La palabra interrogativa va delante: Où est-ce que tu vas ? Al hablar también va al final: Tu vas où ?
+- Pourquoi est-ce que tu ris ? | ¿Por qué te ríes?
+- Quand est-ce que le train arrive ? | ¿Cuándo llega el tren?
+? — ___ est-ce que tu habites ? — À Lyon. | *Où | Qui | Quand
+? — ___ tu ne manges pas ? — Parce que je n'ai pas faim. | Comment | *Pourquoi | Combien
+== Qu'est-ce que y quel
+«Qu'est-ce que» pregunta por una cosa; «quel, quelle, quels, quelles» acompaña a un nombre.
+- Qu'est-ce que tu fais ? | ¿Qué haces?
+- Quelle est votre adresse ? | ¿Cuál es su dirección?
+? ___ tu cherches ? | *Qu'est-ce que | Quel est-ce | Pourquoi quoi
+? ___ langue parlez-vous ? | Quel | *Quelle | Quels
+W question=pregunta; réponse=respuesta; qui=quién; quoi=qué; où=dónde; quand=cuándo; pourquoi=por qué; parce que=porque; comment=cómo; combien=cuánto; stylo=bolígrafo; langue=idioma; chercher=buscar; comprendre=entender; répéter=repetir; épeler=deletrear; numéro=número; téléphone=teléfono
+D À l'école de langues
+Secrétaire: Bonjour ! Est-ce que vous venez pour un cours ? | ¡Buenos días! ¿Viene por un curso?
+Iván: Oui. Quand est-ce que les cours commencent ? | Sí. ¿Cuándo empiezan los cursos?
+Secrétaire: Lundi, à neuf heures. Quelle langue parlez-vous ? | El lunes, a las nueve. ¿Qué idioma habla?
+Iván: Je parle espagnol et un peu anglais. | Hablo español y un poco de inglés.
+Secrétaire: Comment est-ce que vous épelez votre nom ? | ¿Cómo se deletrea su apellido?
+Iván: Q, U, I, S, P, E. Combien coûte le cours ? | Q, U, I, S, P, E. ¿Cuánto cuesta el curso?
+Secrétaire: Cent vingt euros par mois. | Ciento veinte euros al mes.
+q ¿Cuándo empiezan los cursos? | *El lunes | El martes | El viernes
+q ¿Qué idiomas habla Iván? | Solo español | *Español y algo de inglés | Francés e inglés
+E Escribe tres preguntas para conocer a una persona nueva: su nombre, dónde vive y por qué estudia francés. | Comment tu t'appelles ? Où est-ce que tu habites ? Pourquoi est-ce que tu étudies le français ?
+
+# Querer, poder y deber | A1 | tras fr-8
+> Pedir permiso, invitar y decir lo que tienes que hacer.
+== Pouvoir, vouloir, devoir
+je peux, tu peux, il peut, nous pouvons… · je veux, tu veux, il veut, nous voulons… · je dois, tu dois, il doit, nous devons… Después va un infinitivo.
+- Je peux entrer ? | ¿Puedo entrar?
+- Nous devons partir. | Tenemos que irnos.
+? Tu ___ venir samedi ? | *peux | peut | pouvez
+? Elle ___ finir son travail. | dois | *doit | devons
+? Ils ___ un café. | *veulent | voulons | veut
+== Aceptar y rechazar una invitación
+Aceptar: avec plaisir, d'accord, bonne idée. Rechazar con cortesía: désolé, je ne peux pas.
+- Tu veux dîner chez moi ? — Avec plaisir ! | ¿Quieres cenar en mi casa? — ¡Con gusto!
+? ¿Cuál rechaza una invitación? | *Désolé, je ne peux pas. | D'accord, à demain ! | Avec plaisir, merci !
+W pouvoir=poder; vouloir=querer; devoir=deber; entrer=entrar; sortir=salir; aider=ayudar; attendre=esperar; ouvrir=abrir; fermer=cerrar; libre=libre; occupé=ocupado; d'accord=de acuerdo; désolé=lo siento; plaisir=placer; idée=idea; soirée=velada; ce soir=esta noche; chez=en casa de
+D Une invitation
+Manon: Salut Hugo ! Tu veux aller au cinéma ce soir ? | ¡Hola, Hugo! ¿Quieres ir al cine esta noche?
+Hugo: Je veux bien, mais je dois finir un travail. | Me gustaría, pero tengo que terminar un trabajo.
+Manon: Et demain, tu es libre ? | ¿Y mañana estás libre?
+Hugo: Oui, demain je peux. À quelle heure ? | Sí, mañana puedo. ¿A qué hora?
+Manon: À huit heures, devant le cinéma. | A las ocho, delante del cine.
+Hugo: D'accord. Je peux inviter ma sœur ? | De acuerdo. ¿Puedo invitar a mi hermana?
+Manon: Bien sûr, avec plaisir ! | ¡Claro, con gusto!
+q ¿Por qué Hugo no puede hoy? | Está enfermo | *Tiene trabajo | Visita a su hermana
+q ¿Cuándo se ven? | *Mañana a las ocho | Hoy a las ocho | Mañana a las seis
+E Invita a un amigo a hacer algo este fin de semana. Di qué, cuándo y dónde. | Salut Marc ! Tu veux aller à la plage samedi ? On peut partir à dix heures, devant la gare.
+
+# El cuerpo y el médico | A1 | tras fr-9
+> Decir qué te duele y entender un consejo sencillo.
+== Avoir mal à
+avoir mal + à + parte del cuerpo: au (masc.), à la (fem.), à l' (vocal), aux (plural).
+- J'ai mal à la tête. | Me duele la cabeza.
+- Il a mal au dos. | Le duele la espalda.
+? J'ai mal ___ ventre. | *au | à la | aux
+? Elle a mal ___ dents. | au | à la | *aux
+== Sensaciones con avoir
+El frío, el calor, el hambre, la sed, el sueño y el miedo se dicen con avoir, no con être.
+- J'ai froid et j'ai faim. | Tengo frío y tengo hambre.
+? «Tengo sed» es: | *J'ai soif | Je suis soif | Je fais soif
+? «Tenemos sueño» es: | Nous sommes sommeil | *Nous avons sommeil | Nous faisons sommeil
+W tête=cabeza; dos=espalda; ventre=vientre; dent=diente; gorge=garganta; bras=brazo; jambe=pierna; pied=pie; main=mano; œil=ojo; malade=enfermo; fièvre=fiebre; toux=tos; médicament=medicamento; faim=hambre; soif=sed; santé=salud; se reposer=descansar
+D Chez le médecin
+Médecin: Bonjour. Qu'est-ce qui ne va pas ? | Buenos días. ¿Qué le pasa?
+Rosa: J'ai mal à la gorge et j'ai de la fièvre. | Me duele la garganta y tengo fiebre.
+Médecin: Depuis quand ? | ¿Desde cuándo?
+Rosa: Depuis deux jours. Je suis très fatiguée. | Desde hace dos días. Estoy muy cansada.
+Médecin: Ouvrez la bouche, s'il vous plaît. Ce n'est pas grave. | Abra la boca, por favor. No es grave.
+Rosa: Je dois prendre un médicament ? | ¿Tengo que tomar un medicamento?
+Médecin: Oui, matin et soir. Et vous devez vous reposer. | Sí, mañana y noche. Y debe descansar.
+q ¿Qué le duele a Rosa? | La cabeza | *La garganta | La espalda
+q ¿Desde cuándo está mal? | *Hace dos días | Hace una semana | Desde hoy
+E Escribe un mensaje a tu profesor: hoy no puedes ir a clase, di qué te duele. | Bonjour, je suis malade aujourd'hui. J'ai mal à la tête et j'ai de la fièvre. Je ne peux pas venir en cours.
+
+# Negar mejor: jamais, rien, plus | A1 | tras fr-10
+> Decir nunca, nada, nadie y ya no. Y dos grupos de verbos nuevos.
+== Ne… jamais, rien, personne, plus
+Cambias «pas» por otra palabra: ne… jamais (nunca), ne… rien (nada), ne… personne (nadie), ne… plus (ya no).
+- Je ne fume plus. | Ya no fumo.
+- Il ne mange rien. | No come nada.
+? Je ne vois ___ dans la rue : elle est vide. | *personne | jamais | plus
+? Elle habitait ici, mais elle n'habite ___ ici. | rien | *plus | personne
+? Nous ne buvons ___ d'alcool, même aux fêtes. | *jamais | rien | personne
+== Verbos en -ir y -re
+finir: je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent. vendre: je vends, tu vends, il vend, nous vendons, vous vendez, ils vendent.
+- Nous finissons à midi. | Terminamos al mediodía.
+- Elle vend des fleurs. | Vende flores.
+? Vous ___ votre soupe ? | *finissez | finissent | finis
+? Ils ___ leur voiture. | vend | vendons | *vendent
+W jamais=nunca; rien=nada; personne=nadie; plus=más, ya no; encore=todavía; déjà=ya; vide=vacío; plein=lleno; vendre=vender; attendre=esperar; perdre=perder; choisir=elegir; finir=terminar; fumer=fumar; journal=periódico; chose=cosa; seul=solo; même=incluso, mismo
+R Le village de mon oncle
+Mon oncle habite dans un petit village. Avant, il y avait une école, une banque et trois cafés. Maintenant, il n'y a plus de banque et l'école est fermée. Le soir, il n'y a personne dans les rues. Mon oncle ne va jamais au restaurant, parce qu'il n'y en a pas. Mais il n'est pas triste. Il vend des légumes au marché, il connaît tout le monde et il ne perd rien : ses clés, son chapeau, son temps. « Ici, dit-il, on choisit sa journée. »
+q ¿Qué ya no hay en el pueblo? | Un mercado | *Un banco | Un café
+q ¿Cómo está el tío? | *Contento | Triste | Enfermo
+q ¿Qué vende? | Flores | *Verduras | Sombreros
+E Escribe tres cosas que nunca haces, una que ya no haces y una que todavía haces. | Je ne fume jamais. Je ne mange jamais de viande. Je ne prends jamais le bus. Je ne joue plus au football. Je lis encore le journal.
+
+# Comparar | A2 | tras fr-11
+> Decir qué es mejor, más barato o igual de lejos.
+== Plus, moins, aussi… que
+plus/moins/aussi + adjetivo + que. Con nombres: plus de, moins de, autant de.
+- Le train est plus rapide que le bus. | El tren es más rápido que el autobús.
+- J'ai autant de travail que toi. | Tengo tanto trabajo como tú.
+? Ce café est ___ cher que l'autre : ils coûtent deux euros. | *aussi | plus | autant
+? Il y a ___ voitures le dimanche que le lundi. | moins | *moins de | aussi
+== Meilleur y mieux
+bon se vuelve meilleur (adjetivo); bien se vuelve mieux (adverbio). Superlativo: le meilleur, le mieux.
+- Cette boulangerie est meilleure. | Esta panadería es mejor.
+- Tu cuisines mieux que moi. | Cocinas mejor que yo.
+? Ton gâteau est ___ que le mien. | *meilleur | mieux | plus bon
+? Elle chante ___ que son frère. | meilleure | *mieux | plus bien
+== El superlativo
+le/la/les + plus/moins + adjetivo + de.
+- C'est la plus vieille rue de la ville. | Es la calle más antigua de la ciudad.
+? C'est ___ restaurant du quartier. | *le meilleur | le mieux | meilleur que
+W rapide=rápido; lent=lento; meilleur=mejor (adjetivo); mieux=mejor (adverbio); pire=peor; léger=ligero; lourd=pesado; propre=limpio; sale=sucio; bruyant=ruidoso; pratique=práctico; vieux=viejo; jeune=joven; égal=igual; différence=diferencia; qualité=calidad; choix=elección; autant=tanto
+D Quel hôtel choisir ?
+Pauline: Regarde, l'hôtel du Port est moins cher que l'hôtel Central. | Mira, el hotel del Puerto es más barato que el hotel Central.
+Yann: Oui, mais il est plus loin de la gare. | Sí, pero está más lejos de la estación.
+Pauline: Les chambres sont aussi grandes, et le petit déjeuner est meilleur. | Las habitaciones son igual de grandes y el desayuno es mejor.
+Yann: Et le quartier ? Il est plus bruyant, non ? | ¿Y el barrio? Es más ruidoso, ¿no?
+Pauline: Non, c'est la rue la plus calme du port. | No, es la calle más tranquila del puerto.
+Yann: Alors, c'est décidé. On dormira mieux. | Entonces está decidido. Dormiremos mejor.
+q ¿Qué ventaja tiene el hotel Central? | *Está más cerca de la estación | Es más barato | Tiene mejor desayuno
+q ¿Cómo es la calle del hotel del Puerto? | Ruidosa | *Tranquila | Sucia
+E Compara dos ciudades o dos barrios que conozcas. Usa plus, moins y aussi. | Lima est plus grande que Cusco. Cusco est moins bruyante, mais la nourriture est aussi bonne. Je préfère Cusco parce que la ville est plus calme.
+
+# De viaje: y y en | A2 | tras fr-13
+> Hablar de un viaje sin repetir el lugar ni la cantidad.
+== Y para el lugar
+«y» reemplaza un lugar o «à + cosa». Va antes del verbo.
+- Tu vas à Marseille ? — Oui, j'y vais demain. | ¿Vas a Marsella? — Sí, voy mañana.
+- Je pense à mon voyage : j'y pense souvent. | Pienso en mi viaje: pienso a menudo en él.
+? Le musée ? Nous ___ allons cet après-midi. | *y | en | le
+? Tu penses à tes examens ? — Non, je n'___ pense pas. | en | *y | les
+== En para la cantidad
+«en» reemplaza «de + algo» o una cantidad. Si hay número, se queda al final.
+- Tu as des billets ? — Oui, j'en ai deux. | ¿Tienes boletos? — Sí, tengo dos.
+? Du pain ? Il n'y ___ a plus. | *en | y | le
+? Des valises ? J'___ ai trois. | y | *en | les
+W voyage=viaje; valise=maleta; passeport=pasaporte; vol=vuelo; quai=andén; siège=asiento; bagage=equipaje; frontière=frontera; séjour=estancia; carte=mapa, tarjeta; réserver=reservar; louer=alquilar; annuler=cancelar; atterrir=aterrizar; décoller=despegar; île=isla; paysage=paisaje; étape=etapa
+D Avant le départ
+Lise: Tu as pris les billets pour la Corse ? | ¿Tienes los boletos para Córcega?
+Adam: Oui, j'en ai trois. Ta sœur vient avec nous. | Sí, tengo tres. Tu hermana viene con nosotros.
+Lise: Super. Elle y est déjà allée ? | Genial. ¿Ella ya ha ido?
+Adam: Oui, elle y a passé un mois l'année dernière. | Sí, pasó un mes allí el año pasado.
+Lise: Et des bagages, on peut en prendre combien ? | ¿Y cuántas maletas podemos llevar?
+Adam: Un par personne. On peut en ajouter un, mais il faut payer. | Una por persona. Se puede añadir otra, pero hay que pagar.
+Lise: Alors une petite valise, c'est assez. | Entonces una maleta pequeña es suficiente.
+q ¿Cuántas personas viajan? | Dos | *Tres | Cuatro
+q ¿Quién conoce ya Córcega? | Adam | Lise | *La hermana de Lise
+E Cuenta un viaje que quieres hacer: adónde, con quién y qué llevarás. | Je voudrais aller au Japon. J'y vais au printemps avec ma sœur. Pour la valise, j'en prends une petite.
+
+# El trabajo: depuis, pendant, il y a | A2 | tras fr-12
+> Contar tu experiencia y decir cuánto tiempo llevas en algo.
+== Depuis
+La acción empezó antes y sigue. El verbo va en presente, no en pasado.
+- Je travaille ici depuis trois ans. | Trabajo aquí desde hace tres años.
+? Elle ___ le français depuis six mois. | *apprend | a appris | apprenait
+== Pendant e il y a
+pendant: duración terminada. il y a: hace… (momento en el pasado). Los dos van con passé composé.
+- J'ai vécu à Nice pendant un an. | Viví en Niza durante un año.
+- Il a changé de travail il y a deux mois. | Cambió de trabajo hace dos meses.
+? J'ai fini mes études ___ cinq ans. | *il y a | depuis | pendant
+? Nous avons attendu ___ une heure, puis nous sommes partis. | depuis | *pendant | il y a
+? Il est malade ___ lundi. | *depuis | pendant | il y a
+W poste=puesto; équipe=equipo; patron=jefe; client=cliente; expérience=experiencia; candidat=candidato; embaucher=contratar; démissionner=renunciar; gagner=ganar; usine=fábrica; vendeur=vendedor; infirmier=enfermero; cuisinier=cocinero; temps partiel=media jornada; compétence=competencia; sérieux=serio; ponctuel=puntual; retraite=jubilación
+D Un entretien
+Directrice: Depuis quand travaillez-vous dans la restauration ? | ¿Desde cuándo trabaja en restaurantes?
+Karim: Depuis huit ans. J'ai commencé comme serveur. | Desde hace ocho años. Empecé como camarero.
+Directrice: Et vous êtes cuisinier depuis longtemps ? | ¿Y es cocinero desde hace mucho?
+Karim: Depuis cinq ans. Avant, j'ai étudié pendant deux ans. | Desde hace cinco años. Antes estudié durante dos años.
+Directrice: Pourquoi avez-vous quitté votre dernier poste ? | ¿Por qué dejó su último puesto?
+Karim: Le restaurant a fermé il y a un mois. | El restaurante cerró hace un mes.
+Directrice: Pouvez-vous commencer lundi ? | ¿Puede empezar el lunes?
+q ¿Cuánto tiempo lleva Karim como cocinero? | Ocho años | *Cinco años | Dos años
+q ¿Por qué dejó su puesto? | *El restaurante cerró | Quería estudiar | Lo despidieron
+E Presenta tu experiencia: qué haces, desde cuándo y qué hiciste antes. | Je suis infirmière depuis quatre ans. Avant, j'ai travaillé dans une pharmacie pendant un an. J'ai fini mes études il y a cinq ans.
+
+# Una receta: el imperativo | A2 | tras fr-13
+> Dar instrucciones y seguir una receta.
+== Formación
+Es el presente sin sujeto: finis, prenez, mettons. Los verbos en -er pierden la -s con tu: coupe, mange. Irregulares: sois, aie, va.
+- Coupe les tomates. | Corta los tomates.
+- Ajoutez du sel. | Añada sal.
+? (tu) ___ la porte ! | *Ferme | Fermes | Fermez
+? (vous) ___ patients. | Êtes | *Soyez | Sois
+== Con pronombres
+En afirmativo el pronombre va detrás con guion: Mélange-la. Me y te se vuelven moi y toi. En negativo vuelve delante: Ne la mélange pas.
+- Donne-moi le couteau. | Dame el cuchillo.
+- Ne le touche pas ! | ¡No lo toques!
+? La pâte ? ___ dix minutes. | *Mélangez-la | La mélangez | Mélangez-lui
+? Ce plat est chaud : ne ___ pas ! | touche-le | *le touche | touches-le
+W recette=receta; farine=harina; huile=aceite; ail=ajo; oignon=cebolla; pomme de terre=papa; poivre=pimienta; couteau=cuchillo; cuillère=cuchara; casserole=olla; four=horno; couper=cortar; ajouter=añadir; mélanger=mezclar; cuire=cocer; verser=verter; goûter=probar; cuillerée=cucharada
+R La soupe à l'oignon de Lucie
+Pour quatre personnes, prenez six gros oignons, du beurre, une cuillerée de farine, du pain et du fromage. D'abord, coupez les oignons en morceaux très fins. Faites fondre le beurre dans une casserole et mettez-y les oignons. Laissez-les cuire doucement pendant vingt minutes : ils doivent devenir bruns, mais ne les brûlez pas. Ajoutez la farine, mélangez, puis versez un litre et demi d'eau chaude. Salez, poivrez et attendez encore une demi-heure. Enfin, versez la soupe dans des bols, posez dessus une tranche de pain et beaucoup de fromage, et mettez-les au four cinq minutes. Servez tout de suite. Et surtout, goûtez avant d'ajouter du sel : le fromage est déjà salé !
+q ¿Cuánto tiempo se cocinan primero las cebollas? | Cinco minutos | *Veinte minutos | Media hora
+q ¿Qué se añade justo después de la harina? | *Agua caliente | Queso | Pan
+q ¿Por qué hay que probar antes de salar? | *El queso ya tiene sal | La cebolla es dulce | El pan está salado
+E Explica en cuatro pasos cómo preparar un plato fácil de tu país. | Coupez le poisson en petits morceaux. Ajoutez du sel, des oignons et du jus de citron. Mélangez et attendez dix minutes. Servez avec des pommes de terre.
+
+# Describir a alguien: qui y que | A2 | tras fr-12
+> Contar cómo es una persona y unir dos frases.
+== Qui y que
+qui es sujeto (le sigue un verbo). que es objeto (le sigue otra persona).
+- J'ai un ami qui habite à Québec. | Tengo un amigo que vive en Quebec.
+- C'est la fille que j'ai vue hier. | Es la chica que vi ayer.
+? La femme ___ parle est ma tante. | *qui | que | où
+? Le livre ___ tu lis est long. | qui | *que | dont
+? C'est mon voisin ___ a réparé le vélo. | *qui | que | qu'il
+== Lugar del adjetivo
+La mayoría va detrás: une personne timide. Delante van los cortos y frecuentes: petit, grand, beau, bon, jeune, vieux, nouveau. Ante vocal: un bel homme, un vieil ami, un nouvel appartement.
+- un vieil homme sympathique | un anciano simpático
+? un ___ ami d'enfance | *vieil | vieux | vieille
+? C'est un ___ appartement. | nouveau | *nouvel | nouvelle
+W grand=alto, grande; mince=delgado; fort=fuerte; beau=guapo, hermoso; laid=feo; cheveux=cabello; yeux=ojos; barbe=barba; lunettes=lentes; visage=cara; timide=tímido; drôle=gracioso; gentil=amable; paresseux=perezoso; bavard=hablador; généreux=generoso; caractère=carácter; ressembler=parecerse
+D Qui est-ce ?
+Alice: Tu vois l'homme qui porte un chapeau gris ? | ¿Ves al hombre que lleva un sombrero gris?
+Tom: Celui qui a une barbe ? | ¿El que tiene barba?
+Alice: Oui. C'est le professeur que j'ai eu au lycée. | Sí. Es el profesor que tuve en la secundaria.
+Tom: Il a l'air sévère. | Parece severo.
+Alice: Pas du tout ! C'est l'homme le plus drôle que je connaisse. | ¡Para nada! Es el hombre más gracioso que conozco.
+Tom: Et la femme qui est à côté de lui ? | ¿Y la mujer que está a su lado?
+Alice: C'est sa sœur. Ils se ressemblent beaucoup. | Es su hermana. Se parecen mucho.
+q ¿Quién es el hombre? | *Un antiguo profesor | Un vecino | El padre de Tom
+q ¿Cómo es según Alice? | Severo | *Gracioso | Tímido
+E Describe a un amigo: cómo es por fuera, cómo es su carácter y algo que le gusta. | Mon ami Luis est grand et mince. Il a les cheveux noirs. C'est quelqu'un qui parle beaucoup et qui est très généreux. Il aime cuisiner.
+
+# Contar lo que pasó | A2 | tras fr-12
+> Un día complicado, contado en orden y sin perderse.
+== Pronominales en pasado
+Usan être: je me suis levé, elle s'est réveillée, ils se sont perdus. El participio concuerda con el sujeto.
+- Elle s'est levée en retard. | Se levantó tarde.
+- Nous nous sommes perdus. | Nos perdimos.
+? Marie ___ à minuit. | *s'est couchée | s'a couché | est couché
+? Ils ___ dans le métro. | *se sont rencontrés | se ont rencontré | sont se rencontrés
+== Ordenar el relato
+d'abord (primero), ensuite y puis (después), tout à coup (de repente), finalement (al final), avant de + infinitivo (antes de).
+- D'abord, j'ai pris le bus, puis j'ai marché. | Primero tomé el autobús, luego caminé.
+? Lávate las manos «antes de comer»: | *avant de manger | avant manger | avant que mange
+? ¿Cuál indica una sorpresa? | ensuite | d'abord | *tout à coup
+W se réveiller=despertarse; se dépêcher=apurarse; se perdre=perderse; tomber=caer; casser=romper; courir=correr; rater=perder (un transporte); arriver=llegar; parapluie=paraguas; sac=bolso; montre=reloj; ensuite=después; d'abord=primero; puis=luego; finalement=al final; trottoir=vereda; pluie=lluvia; chance=suerte
+R Une mauvaise journée
+Hier, Clara s'est réveillée à neuf heures. Son téléphone n'a pas sonné. Elle s'est habillée très vite et elle est sortie sans manger. Dans la rue, il pleuvait et elle n'avait pas de parapluie. Elle a couru jusqu'à l'arrêt, mais elle a raté le bus. D'abord, elle a voulu prendre un taxi ; ensuite, elle a vu qu'elle avait oublié son argent. Alors, elle a marché pendant une demi-heure. Tout à coup, elle est tombée sur le trottoir et son sac s'est ouvert. Un jeune homme s'est arrêté et l'a aidée à ramasser ses affaires. « Vous allez au bureau de la rue Monge ? Moi aussi, c'est mon premier jour ! » Finalement, ils sont arrivés ensemble, mouillés et en retard. Personne ne les a grondés : c'était dimanche.
+q ¿Por qué se despertó tarde? | *El teléfono no sonó | Estaba enferma | Era feriado
+q ¿Por qué no tomó un taxi? | No había ninguno | *No tenía dinero | Prefería caminar
+q ¿Por qué nadie los regañó? | Eran nuevos | Llovía mucho | *Era domingo
+E Cuenta qué hiciste ayer en cinco frases. Usa d'abord, ensuite y finalement. | Hier, je me suis levé à sept heures. D'abord, j'ai pris un café. Ensuite, je suis allé au travail. L'après-midi, j'ai vu une amie. Finalement, je me suis couché tard.
+
+# Buscar vivienda | A2 | tras fr-14
+> Leer un anuncio, llamar y preguntar lo importante.
+== Adverbios en -ment
+Del femenino del adjetivo: lent, lente → lentement. Con -ent y -ant: récent → récemment, courant → couramment.
+- Il parle lentement. | Habla lentamente.
+? sérieux → ___ | *sérieusement | sérieuxment | sérieument
+? récent → ___ | récentement | *récemment | récentment
+== Tout, chaque, quelques, plusieurs
+chaque + singular; quelques y plusieurs + plural; tout, toute, tous, toutes concuerdan.
+- Chaque chambre a une fenêtre. | Cada habitación tiene una ventana.
+- Toutes les pièces sont claires. | Todas las habitaciones son luminosas.
+? ___ mois, je paie le loyer. | *Chaque | Quelques | Tous
+? J'ai visité ___ appartements. | chaque | *plusieurs | toute
+W loyer=alquiler; annonce=anuncio; propriétaire=propietario; locataire=inquilino; pièce=habitación; ascenseur=ascensor; chauffage=calefacción; meublé=amueblado; charges=gastos comunes; caution=depósito; surface=superficie; immeuble=edificio; rez-de-chaussée=planta baja; clair=luminoso; quelques=algunos; plusieurs=varios; visite=visita; contrat=contrato
+D Au téléphone
+Sofía: Bonjour, je vous appelle pour l'annonce. L'appartement est libre ? | Buenos días, lo llamo por el anuncio. ¿El departamento está libre?
+M. Leroy: Oui, il est libre immédiatement. C'est un deux-pièces meublé. | Sí, está libre de inmediato. Tiene dos ambientes y está amueblado.
+Sofía: Le loyer est de six cents euros, charges comprises ? | ¿El alquiler es de seiscientos euros con gastos incluidos?
+M. Leroy: Non, il faut compter environ quarante euros de plus chaque mois. | No, calcule unos cuarenta euros más cada mes.
+Sofía: Il y a un ascenseur ? | ¿Hay ascensor?
+M. Leroy: Non, mais c'est seulement au premier étage. | No, pero está solo en el primer piso.
+Sofía: Est-ce que je peux le visiter demain ? | ¿Puedo visitarlo mañana?
+M. Leroy: J'ai déjà plusieurs visites le matin. Venez à quinze heures. | Ya tengo varias visitas en la mañana. Venga a las tres de la tarde.
+q ¿Cuánto se paga al mes en total? | 600 euros | *Unos 640 euros | 540 euros
+q ¿Qué no tiene el edificio? | *Ascensor | Calefacción | Muebles
+q ¿Cuándo lo visita? | Mañana temprano | *Mañana por la tarde | Hoy por la noche
+E Escribe un mensaje para pedir información sobre un departamento: precio, piso y cuándo puedes visitarlo. | Bonjour, votre appartement m'intéresse. Quel est le loyer avec les charges ? Il est à quel étage ? Est-ce que je peux le visiter samedi matin ? Merci.
+
+# Antes del pasado: plus-que-parfait | B1 | tras fr-14
+> Contar lo que ya había ocurrido cuando pasó otra cosa.
+== Formación y uso
+avoir o être en imparfait + participio: j'avais mangé, elle était partie. Señala lo anterior a otro hecho pasado.
+- Quand je suis arrivé, le film avait commencé. | Cuando llegué, la película había empezado.
+- Elle était déjà sortie. | Ya había salido.
+? Il a perdu la montre que je lui ___. | *avais offerte | ai offerte | offrais
+? Quand nous sommes arrivés, ils ___ partis. | *étaient | avaient | ont
+? J'étais fatigué parce que j'___ mal dormi. | ai | *avais | étais
+== Expresar un reproche o un lamento
+Si seulement + plus-que-parfait expresa lo que habría sido mejor.
+- Si seulement j'avais su ! | ¡Si lo hubiera sabido!
+? Si seulement tu m'___ ! | *avais prévenu | as prévenu | préviens
+W auparavant=antes; la veille=la víspera; le lendemain=el día siguiente; disparaître=desaparecer; apercevoir=divisar; reconnaître=reconocer; se rendre compte=darse cuenta; étonnant=sorprendente; mystère=misterio; indice=pista; témoignage=testimonio; voleur=ladrón; serrure=cerradura; cacher=esconder; avouer=confesar; preuve=prueba
+R Le tableau disparu
+Le samedi matin, quand le gardien a ouvert la petite salle, il s'est aussitôt rendu compte que quelque chose avait changé. Un tableau avait disparu. Pourtant, personne n'avait cassé la serrure et l'alarme n'avait pas sonné. La directrice, qu'on avait réveillée, est arrivée très pâle. La veille, elle avait elle-même fermé la porte. On a interrogé tout le monde. Une étudiante a raconté qu'elle avait aperçu un homme âgé devant le tableau, une heure avant la fermeture : il pleurait. Le lendemain, un paquet est arrivé au musée. Il contenait le tableau et une lettre. L'homme expliquait que la jeune femme du portrait était sa mère. Il ne l'avait jamais connue, car elle était morte à sa naissance. « Je voulais seulement passer une nuit avec elle », avait-il écrit. La directrice n'a pas porté plainte. Elle lui a offert une carte d'entrée gratuite, pour toujours.
+q Qu'est-ce qui était étrange ? | *La serrure était intacte | L'alarme avait sonné | La porte était cassée
+q Qui avait fermé la salle la veille ? | Le gardien | *La directrice | L'étudiante
+q Pourquoi l'homme a-t-il pris le tableau ? | Pour le vendre | *C'était le portrait de sa mère | Il l'avait peint
+q Comment réagit la directrice ? | Elle appelle la police | Elle ferme la salle | *Elle lui offre une entrée gratuite
+E Cuenta una sorpresa: qué encontraste y qué había pasado antes de que llegaras. (6 a 8 frases) | Quand je suis rentré, la maison était silencieuse. Mes amis avaient préparé une fête et ils s'étaient cachés dans la cuisine. Ma sœur avait acheté un gâteau. Je n'avais rien deviné. J'ai eu très peur, puis j'ai ri.
+
+# Dar tu opinión | B1 | tras fr-15
+> Defender una idea, matizarla y responder a la contraria.
+== Decir lo que piensas
+je pense que, je trouve que, à mon avis, selon moi + indicativo. En negativo suele ir subjuntivo: je ne pense pas que ce soit vrai.
+- À mon avis, c'est une erreur. | En mi opinión, es un error.
+- Je ne crois pas qu'il ait raison. | No creo que tenga razón.
+? Je pense que tu ___ raison. | *as | aies | avais eu
+? Je ne pense pas que ce ___ possible. | est | *soit | sera
+== Conectar argumentos
+d'une part… d'autre part (por un lado… por otro), en effet (en efecto), par contre (en cambio), donc (así que), de plus (además).
+- Le bus est lent ; par contre, il est moins cher. | El autobús es lento; en cambio, es más barato.
+? Il fait froid ; ___, le soleil brille. | *par contre | donc | en effet
+? La salle est trop petite, ___ nous changerons de lieu. | par contre | *donc | pourtant
+W avis=opinión; être d'accord=estar de acuerdo; avoir raison=tener razón; avoir tort=estar equivocado; argument=argumento; exemple=ejemplo; avantage=ventaja; inconvénient=desventaja; en effet=en efecto; par contre=en cambio; de plus=además; donc=así que; convaincre=convencer; interdire=prohibir; permettre=permitir; efficace=eficaz; inutile=inútil; plutôt=más bien
+D Des téléphones à l'école ?
+Mme Vidal: À mon avis, il faut interdire les téléphones au collège. | En mi opinión, hay que prohibir los teléfonos en la escuela.
+M. Haddad: Je ne suis pas d'accord. Je trouve que c'est un outil utile. | No estoy de acuerdo. Me parece una herramienta útil.
+Mme Vidal: En classe, peut-être. Mais à la récréation, les élèves ne se parlent plus. | En clase, tal vez. Pero en el recreo los alumnos ya no conversan.
+M. Haddad: C'est vrai. Par contre, une interdiction totale serait difficile à contrôler. | Es cierto. En cambio, una prohibición total sería difícil de controlar.
+Mme Vidal: D'autres écoles y arrivent, donc c'est possible. | Otras escuelas lo logran, así que es posible.
+M. Haddad: Je ne pense pas que ce soit la seule solution. On pourrait leur apprendre à s'en servir. | No creo que sea la única solución. Podríamos enseñarles a usarlos.
+Mme Vidal: Vous avez raison sur ce point. L'un n'empêche pas l'autre. | En eso tiene razón. Una cosa no impide la otra.
+q Que propose Mme Vidal ? | *Interdire les téléphones | Acheter des tablettes | Allonger la récréation
+q Quel problème voit M. Haddad ? | Le prix | *Le contrôle | Le bruit
+q Comment finit la discussion ? | Par une dispute | *Par un accord partiel | Par un vote
+E ¿Teletrabajo o oficina? Da tu opinión con dos argumentos y una desventaja. (8 frases) | À mon avis, le télétravail est une bonne solution. D'une part, on perd moins de temps dans les transports. De plus, on peut mieux se concentrer. Par contre, on voit moins ses collègues. Je pense donc que deux jours par semaine suffisent.
+
+# Causa, consecuencia y propósito | B1 | tras fr-16
+> Explicar por qué, para qué y con qué resultado.
+== Causa
+parce que, car, comme (al inicio), grâce à (positivo), à cause de (negativo).
+- Comme il pleuvait, nous sommes restés. | Como llovía, nos quedamos.
+- Grâce à toi, j'ai réussi. | Gracias a ti, lo logré.
+? Le vol est annulé ___ la tempête. | *à cause de | grâce à | parce que
+? ___ il était tard, j'ai pris un taxi. | Car | *Comme | Grâce à
+== Propósito y consecuencia
+pour y afin de + infinitivo (mismo sujeto); pour que y afin que + subjuntivo (sujetos distintos). Resultado: c'est pourquoi, si bien que.
+- Je parle lentement pour que tu comprennes. | Hablo despacio para que entiendas.
+? Il économise afin ___ une maison. | *d'acheter | qu'achète | acheter
+? J'ouvre la fenêtre pour qu'il ___ moins chaud. | fait | *fasse | fera
+W cause=causa; conséquence=consecuencia; but=objetivo; grâce à=gracias a; à cause de=por culpa de; afin de=con el fin de; c'est pourquoi=por eso; provoquer=provocar; empêcher=impedir; réduire=reducir; augmenter=aumentar; pollution=contaminación; énergie=energía; recycler=reciclar; ressource=recurso; climat=clima; sécheresse=sequía; solution=solución
+R Le repas du mercredi
+Dans notre commune, les cantines scolaires jetaient presque un tiers de la nourriture. Comme personne n'était content, ni les cuisiniers ni les parents, la mairie a réuni tout le monde afin de trouver une solution. On a découvert une cause inattendue : les enfants avaient trop peu de temps. À cause du bruit et de la file d'attente, beaucoup finissaient leur entrée puis repartaient jouer. On a donc changé trois choses. Le service a été avancé de dix minutes, les portions sont devenues plus petites, et chaque mercredi une classe choisit le menu pour que les élèves se sentent concernés. Grâce à ces mesures, les déchets ont diminué de moitié en un an. L'argent économisé sert à acheter des légumes à deux fermes voisines. Tout n'est pas réglé : le poisson, dit la cuisinière, revient toujours intact.
+q Quelle était la cause principale du gaspillage ? | La mauvaise qualité | *Le manque de temps | Le prix des repas
+q Pourquoi une classe choisit-elle le menu ? | *Pour que les élèves participent | Pour payer moins cher | Pour aider les fermes
+q À quoi sert l'argent économisé ? | À agrandir la cantine | À payer les cuisiniers | *À acheter des légumes locaux
+q Quel problème reste-t-il ? | Le bruit | *Le poisson n'est pas mangé | Les portions sont trop petites
+E Explica un problema de tu barrio: su causa, una consecuencia y qué harías para solucionarlo. | Dans mon quartier, il y a beaucoup de bruit à cause des voitures. C'est pourquoi les gens dorment mal. Je réduirais la vitesse afin de protéger les enfants. On pourrait aussi planter des arbres pour que la rue soit plus calme.
+
+# El gerundio: en faisant | B1 | tras fr-16
+> Decir cómo o mientras qué, con una sola palabra.
+== En + -ant
+De nous: parlons → en parlant. Irregulares: en étant, en ayant, en sachant. El sujeto es el mismo que el del verbo principal.
+- Il écoute la radio en cuisinant. | Escucha la radio mientras cocina.
+- J'ai appris en regardant des films. | Aprendí viendo películas.
+? Elle est tombée en ___ l'escalier. | *descendant | descendre | descendu
+? On progresse en ___ tous les jours. | lire | *lisant | lu
+== Tout en y sans
+tout en + -ant marca dos cosas a la vez o un contraste. «Sin hacer» es sans + infinitivo, no gerundio.
+- Il travaille tout en étudiant. | Trabaja mientras estudia.
+- Il est parti sans dire un mot. | Se fue sin decir una palabra.
+? Elle est sortie sans ___ la porte. | *fermer | fermant | fermé
+W apprendre=aprender; s'entraîner=practicar; progresser=progresar; mémoire=memoria; erreur=error; effort=esfuerzo; régulier=regular; méthode=método; astuce=truco; se tromper=equivocarse; corriger=corregir; traduire=traducir; prononcer=pronunciar; à voix haute=en voz alta; se concentrer=concentrarse; décourager=desanimar; objectif=meta; atteindre=alcanzar
+D Comment tu as appris ?
+Inès: Ton français est excellent. Tu as vécu en France ? | Tu francés es excelente. ¿Viviste en Francia?
+Mateo: Jamais ! J'ai appris en lisant des bandes dessinées. | ¡Nunca! Aprendí leyendo cómics.
+Inès: Seulement en lisant ? | ¿Solo leyendo?
+Mateo: Non, je répétais aussi les dialogues à voix haute, tout en marchant. | No, también repetía los diálogos en voz alta mientras caminaba.
+Inès: Les gens devaient te regarder bizarrement. | La gente te miraría raro.
+Mateo: Un peu ! Mais on ne progresse pas sans se tromper. | ¡Un poco! Pero no se progresa sin equivocarse.
+Inès: Et aujourd'hui, tu continues ? | ¿Y hoy sigues?
+Mateo: Oui, un quart d'heure chaque matin, en buvant mon café. | Sí, quince minutos cada mañana, tomando mi café.
+q Comment Mateo a-t-il appris ? | En vivant en France | *En lisant et en répétant | En prenant des cours
+q Que faisait-il en marchant ? | Il écoutait la radio | *Il répétait des dialogues | Il traduisait des mots
+q Quand étudie-t-il aujourd'hui ? | *Le matin | Le midi | Le soir
+E Explica a un amigo cómo aprendes francés. Usa tres veces en + -ant. | J'apprends en lisant un petit texte chaque jour. Je mémorise les mots en les écrivant. Je répète les phrases à voix haute en marchant. Je fais des erreurs, mais je progresse.
+
+# Lo que habría pasado | B1 | tras fr-16
+> Imaginar otro pasado: arrepentirse, reprochar, suponer.
+== Conditionnel passé
+avoir o être en conditionnel + participio: j'aurais aimé, elle serait venue.
+- J'aurais préféré rester. | Habría preferido quedarme.
+? Tu ___ me le dire ! | *aurais dû | avais devoir | devrais eu
+? Elle ___ venue, mais elle était malade. | aurait | *serait | était
+== Si + plus-que-parfait
+Si + plus-que-parfait, conditionnel passé: hipótesis sobre algo que ya no se puede cambiar.
+- Si tu m'avais appelé, je serais venu. | Si me hubieras llamado, habría venido.
+? Si j'___ su, je serais parti plus tôt. | *avais | aurais | ai
+? S'il avait plu, nous ___ restés à la maison. | aurions | étions | *serions
+W regretter=arrepentirse; regret=arrepentimiento; hasard=azar; destin=destino; occasion=ocasión; décision=decisión; hésiter=dudar; oser=atreverse; échouer=fracasar; réussite=éxito; conseiller=aconsejar; changer d'avis=cambiar de opinión; à l'époque=en aquella época; se marier=casarse; rencontrer=conocer, encontrarse; carrière=carrera; ailleurs=en otro lugar; malgré=a pesar de
+R Le mauvais train
+Si Mathilde avait mis ses lunettes ce matin-là, elle n'aurait pas pris le train de Rennes. Elle devait aller au Mans, où une entreprise l'attendait pour un entretien. Quand elle a compris son erreur, il était trop tard : le train ne s'arrêtait plus avant deux heures. Elle aurait pu pleurer ; elle a ri. Sa voisine, une dame de soixante-dix ans, lui a demandé pourquoi. En arrivant à Rennes, elles parlaient encore. La dame tenait une librairie et cherchait quelqu'un pour la remplacer. Mathilde n'avait jamais vendu un livre. À l'époque, ses parents lui ont dit qu'elle aurait dû prendre le train suivant et s'excuser auprès de l'entreprise. Douze ans plus tard, la librairie existe toujours. Quand un client lui demande comment on devient libraire, Mathilde répond qu'il faut d'abord perdre ses lunettes.
+q Où Mathilde devait-elle aller ? | À Rennes | *Au Mans | À Paris
+q Pourquoi s'est-elle trompée de train ? | Elle était en retard | *Elle n'avait pas ses lunettes | Le quai avait changé
+q Que cherchait la dame ? | Un livre rare | Un logement | *Quelqu'un pour la remplacer
+q Que pensaient ses parents ? | *Qu'elle aurait dû y aller quand même | Qu'elle avait eu raison | Qu'elle devait étudier
+E Cuenta una decisión de tu vida y qué habría pasado si hubieras elegido otra cosa. | J'ai choisi d'étudier le droit. Si j'avais étudié la musique, j'aurais voyagé davantage, mais j'aurais gagné moins d'argent. Je ne serais pas resté dans ma ville et je n'aurais pas rencontré ma femme.

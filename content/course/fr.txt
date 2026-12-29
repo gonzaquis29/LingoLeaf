@@ -307,4 +307,4 @@ Con verbo introductor en pasado: présent→imparfait, passé composé→plus-qu
 - La loi a été votée. | La ley fue votada.
 ? Elle a dit qu'elle ___ fatiguée. | *était | sera | soit
 ? Les résultats ___ publiés demain. | *seront | ont | vont
-W affirmer=afirmar; nier=negar; prétendre=pretender, alegar; selon=según; cependant=sin embargo; pourtant=no obstante; d'ailleurs=por cierto; en revanche=en cambio; à condition que=a condición de que; quoique=aunque
+W affirmer=afirmar; nier=negar; prétendre=afirmar (sin pruebas); selon=según; cependant=sin embargo; pourtant=no obstante; d'ailleurs=por cierto; en revanche=en cambio; à condition que=a condición de que; quoique=aunque

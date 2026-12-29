@@ -2,8 +2,20 @@ import 'server-only'
 import { entries } from './store'
 import { toneMarks } from './pinyin'
 import { irregularLemmas, guessLemmas } from './french'
-import { FRENCH_COMMON, CHINESE_COMMON, GERMAN_COMMON, ENGLISH_COMMON } from './common'
+import { FRENCH_COMMON, CHINESE_COMMON, GERMAN_COMMON, ENGLISH_COMMON, COURSE_PINYIN } from './common'
+import { COURSE } from '@/lib/course'
 import type { Language } from '@/types'
+
+// Lo que enseña el curso manda sobre el diccionario: así la misma palabra significa lo mismo en toda la app.
+const COURSE_WORDS = new Map<string, string>()
+for (const unit of COURSE)
+  for (const [word, meaning] of unit.words) {
+    const key = `${unit.language}:${word.toLowerCase()}`
+    const known = COURSE_WORDS.get(key)
+    if (!known) COURSE_WORDS.set(key, meaning)
+    else if (!known.split('; ').includes(meaning)) COURSE_WORDS.set(key, `${known}; ${meaning}`)
+  }
+const taught = (language: Language, word: string) => COURSE_WORDS.get(`${language}:${word}`)
 
 // Diccionarios locales y deterministas: sin red, sin IA, la misma respuesta siempre.
 type FrEntry = [pos: string, gender: string, translations: string[]]
@@ -35,7 +47,9 @@ function frEntryText(entries: FrEntry[]): string {
 
 async function lookupFrench(word: string): Promise<Gloss | null> {
   const base = word.toLowerCase().replace(/’/g, "'")
-  if (Object.hasOwn(FRENCH_COMMON, base)) return { translation: FRENCH_COMMON[base] }
+  const simple = (w: string) => (Object.hasOwn(FRENCH_COMMON, w) ? FRENCH_COMMON[w] : taught('fr', w))
+  const direct = simple(base)
+  if (direct) return { translation: direct }
   const forms = await entries<string[]>('fr-lemmas', [base])
   const fromList = forms && Object.hasOwn(forms, base) ? forms[base] : []
   const dict = await entries<FrEntry[]>('fr-es', [base, ...fromList, ...(irregularLemmas(base) ?? []), ...guessLemmas(base)])
@@ -47,9 +61,12 @@ async function lookupFrench(word: string): Promise<Gloss | null> {
   const own = dict[base] ? [frEntryText(dict[base])] : []
   // Una forma puede ser a la vez palabra propia y flexión de otra (été = verano / participio de être):
   // se muestran las dos en vez de adivinar.
-  const used = lemmas.filter((l) => l !== base && dict[l]).slice(0, 2)
+  const candidates = lemmas.filter((l) => l !== base && (dict[l] || simple(l)))
+  // Si alguna forma base es una palabra conocida del curso, basta con ella: las demás suelen ser rarezas.
+  const known = candidates.filter((l) => simple(l))
+  const used = (known.length ? known : candidates).slice(0, 2)
+  if (known.length) return { translation: used.map((l) => `← ${l}: ${simple(l)}`).join(' | '), lemma: used[0] }
   const inflected = used.map((lemma) => {
-    if (Object.hasOwn(FRENCH_COMMON, lemma)) return `← ${lemma}: ${FRENCH_COMMON[lemma]}`
     const verbs = dict[lemma].filter(([pos]) => pos === 'v')
     return `← ${lemma}: ${frEntryText(verbs.length ? verbs : dict[lemma])}`
   })
@@ -63,7 +80,8 @@ async function lookupFrench(word: string): Promise<Gloss | null> {
 async function lookupGermanic(word: string, lang: 'de' | 'en'): Promise<Gloss | null> {
   const base = word.toLowerCase().replace(/’/g, "'").replace(/'s$/, '')
   const common = lang === 'de' ? GERMAN_COMMON : ENGLISH_COMMON
-  if (Object.hasOwn(common, base)) return { translation: common[base] }
+  const direct = Object.hasOwn(common, base) ? common[base] : taught(lang, base)
+  if (direct) return { translation: direct }
   const forms = await entries<string[]>(`${lang}-lemmas`, [base])
   const candidates = [base, ...(forms && Object.hasOwn(forms, base) ? forms[base] : [])]
   // Partes posibles de un compuesto alemán que no esté entero en el diccionario.
@@ -94,6 +112,8 @@ async function lookupChinese(word: string): Promise<Gloss | null> {
     const [pinyin, translation] = CHINESE_COMMON[word]
     return { pinyin, translation }
   }
+  const meaning = taught('zh', word)
+  if (meaning && Object.hasOwn(COURSE_PINYIN, word)) return { pinyin: toneMarks(COURSE_PINYIN[word]), translation: meaning }
   const dict = await entries<ZhEntry[]>('zh-en', [word, ...word])
   if (!dict) return null
   const format = (entries: ZhEntry[]) => {
@@ -105,12 +125,12 @@ async function lookupChinese(word: string): Promise<Gloss | null> {
       translation: shorten(sorted.map(([, defs]) => defs.slice(0, 2).join('; ')).join(' · ')),
     }
   }
-  if (dict[word]) return format(dict[word])
+  if (dict[word]) return meaning ? { pinyin: format(dict[word]).pinyin, translation: meaning } : format(dict[word])
 
   // Palabra que no está entera: se explica carácter por carácter.
   const chars = [...word].filter((c) => dict[c]).map((c) => ({ c, ...format(dict[c].slice(0, 1)) }))
   if (!chars.length) return null
-  return { pinyin: chars.map((c) => c.pinyin).join(' '), translation: chars.map((c) => `${c.c}: ${c.translation}`).join(' · ') }
+  return { pinyin: chars.map((c) => c.pinyin).join(' '), translation: meaning ?? chars.map((c) => `${c.c}: ${c.translation}`).join(' · ') }
 }
 
 export async function lookup(word: string, from: Language): Promise<Gloss | null> {

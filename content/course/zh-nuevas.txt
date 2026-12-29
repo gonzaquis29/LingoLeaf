@@ -1,0 +1,170 @@
+# Contar lo que hiciste | HSK2 | tras zh-10
+> El pasado con 了 y las expresiones de tiempo.
+== Verbo + 了
+Cuando la acción se completó y el objeto lleva cantidad, 了 va detrás del verbo. Se niega con 没 y entonces 了 desaparece.
+- 我买了两件衣服。 | Compré dos prendas.
+- 我没买衣服。 | No compré ropa.
+? «Bebí tres tazas de té» es: | *我喝了三杯茶 | 我喝三了杯茶 | 我三杯茶喝了吗
+? «No fui» es: | *我没去 | 我没去了 | 我不去了吗
+== 从…到…
+从 marca el punto de partida y 到 el de llegada, en el espacio o en el tiempo.
+- 我从八点到十点上课。 | Tengo clase de ocho a diez.
+? «De casa a la escuela» es: | *从家到学校 | 到家从学校 | 家从到学校
+W 从=desde; 到=hasta, llegar; 去年=el año pasado; 以前=antes; 以后=después; 早上=mañana (temprano); 晚上=noche; 起床=levantarse; 玩=divertirse; 考试=examen; 开始=empezar; 生日=cumpleaños; 送=regalar; 件=clasificador de ropa y asuntos
+D 你昨天做什么了
+小文: 你昨天做什么了？ | ¿Qué hiciste ayer?
+大伟: 昨天是我的生日，我和朋友去饭馆了。 | Ayer fue mi cumpleaños, fui a un restaurante con amigos.
+小文: 生日快乐！你们吃了什么？ | ¡Feliz cumpleaños! ¿Qué comieron?
+大伟: 吃了面条和鱼，还喝了一点儿茶。 | Comimos fideos y pescado, y tomamos un poco de té.
+小文: 朋友送了你什么？ | ¿Qué te regalaron?
+大伟: 送了我一本书。你昨天呢？ | Un libro. ¿Y tú ayer?
+小文: 我没出去，我从早上到晚上都在准备考试。 | No salí, preparé el examen desde la mañana hasta la noche.
+q ¿Por qué salió Dawei? | *Era su cumpleaños | Terminó un examen | Llegó un amigo
+q ¿Qué le regalaron? | Ropa | *Un libro | Té
+E Escribe tres cosas que hiciste ayer y una que no hiciste. | 昨天我七点起床。我喝了一杯茶，看了一本书。我没去学校。
+
+# Moverse por la ciudad | HSK2 | tras zh-10
+> Preguntar el camino, tomar el metro y decir a qué distancia está algo.
+== 离
+A 离 B + 远 / 近: qué tan lejos está un lugar de otro.
+- 我家离学校很近。 | Mi casa está cerca de la escuela.
+? «El hospital está lejos de aquí» es: | *医院离这儿很远 | 医院很远离这儿 | 离医院这儿远很
+== 往 y 怎么走
+往 + dirección + verbo indica hacia dónde. 怎么走 pregunta el camino.
+- 往左走。 | Vaya hacia la izquierda.
+- 请问，火车站怎么走？ | Disculpe, ¿cómo se llega a la estación?
+? «Vaya hacia la derecha» es: | *往右走 | 走右往 | 右走往
+W 离=estar a distancia de; 往=hacia; 左边=izquierda; 右边=derecha; 旁边=al lado; 路=camino, calle; 走=caminar; 站=estación, parada; 机场=aeropuerto; 自行车=bicicleta; 票=boleto; 外面=afuera; 到=llegar; 先=primero; 再=luego
+D 地铁站怎么走
+外国人: 请问，地铁站怎么走？ | Disculpe, ¿cómo llego al metro?
+路人: 往前走，到了商店往左走。 | Siga recto y, al llegar a la tienda, a la izquierda.
+外国人: 离这儿远吗？ | ¿Está lejos de aquí?
+路人: 不远，走路十分钟。 | No, diez minutos a pie.
+外国人: 我想去机场，坐地铁可以吗？ | Quiero ir al aeropuerto, ¿se puede en metro?
+路人: 可以。先坐二号线，再坐机场线。 | Sí. Primero la línea 2 y luego la línea del aeropuerto.
+外国人: 太谢谢您了！ | ¡Muchísimas gracias!
+q ¿Dónde se gira a la izquierda? | *En la tienda | En la estación | En el aeropuerto
+q ¿Cuánto se tarda a pie? | Dos minutos | *Diez minutos | Veinte minutos
+E Explica cómo ir de tu casa a tu trabajo o escuela. | 我家离学校不远。我先坐公共汽车，再走路五分钟。学校在医院旁边。
+
+# Cómo se hace algo: 得 | HSK2 | tras zh-12
+> Decir si alguien corre rápido, canta bien o llega tarde.
+== Verbo + 得 + adjetivo
+得 une el verbo con la valoración: 跑得很快. Con objeto se repite el verbo: 说汉语说得很好.
+- 他跑得很快。 | Corre muy rápido.
+- 她唱歌唱得很好。 | Canta muy bien.
+? «Hablas muy bien» es: | *你说得很好 | 你说很好得 | 你得说很好
+? «Se levanta tarde» es: | 他很晚得起 | *他起得很晚 | 他起很晚得
+== Negar y preguntar
+Se niega el adjetivo, no el verbo: 跑得不快. Para preguntar: 跑得怎么样？
+- 我写得不好。 | No escribo bien.
+? «No corre rápido» es: | *他跑得不快 | 他不跑得快 | 他跑不得很快
+W 得=partícula de grado; 踢足球=jugar fútbol; 打篮球=jugar básquet; 晚=tarde; 早=temprano; 错=equivocado; 对=correcto; 真=de verdad; 非常=muchísimo; 有意思=interesante; 课=clase; 教=enseñar; 笑=reír; 懂=entender; 眼睛=ojo
+D 你唱得真好
+小雪: 你唱歌唱得真好！ | ¡Cantas muy bien!
+马克: 哪里哪里，我唱得不好。 | Qué va, no canto bien.
+小雪: 你的汉语也说得非常好。 | También hablas chino muy bien.
+马克: 是王老师教得好。 | Es que el profesor Wang enseña bien.
+小雪: 你会打篮球吗？ | ¿Sabes jugar básquet?
+马克: 会，可是打得不怎么样。你呢？ | Sí, pero no muy bien. ¿Y tú?
+小雪: 我不会打篮球，我跑步跑得很快。 | No sé jugar básquet, pero corro muy rápido.
+q ¿Qué hace muy bien Mark? | *Cantar | Jugar básquet | Correr
+q ¿A quién le agradece su chino? | A Xiaoxue | *Al profesor Wang | A un amigo
+E Di tres cosas que haces y cómo las haces. | 我跑步跑得很快。我说汉语说得不太好。我早上起得很早。
+
+# Planes, permiso y consejos | HSK2 | tras zh-12
+> 要, 可以, 应该 y 别.
+== 要 y 快要…了
+要 + verbo expresa un plan o necesidad. 快要…了 dice que algo está a punto de pasar.
+- 我明天要去医院。 | Mañana voy a ir al hospital.
+- 火车快要开了。 | El tren está por salir.
+? «Está por llover» es: | *快要下雨了 | 下雨快要吗 | 要快了下雨
+== 可以, 应该, 别
+可以 permite, 应该 aconseja y 别 prohíbe: 别 + verbo = «no hagas».
+- 你应该多休息。 | Deberías descansar más.
+- 别说话！ | ¡No hables!
+? «¿Puedo entrar?» es: | *我可以进去吗 | 我应该进去吗 | 别进去吗
+? «No llores» es: | *别哭 | 应该哭 | 可以哭
+W 要=querer, ir a; 可以=poder (permiso); 应该=deber; 别=no (prohibición); 生病=enfermarse; 药=medicina; 进=entrar; 出=salir; 等=esperar; 觉得=opinar, sentir; 累=cansado; 哭=llorar; 门=puerta; 手机=celular; 因为=porque
+D 你应该休息
+同事: 你怎么了？ | ¿Qué te pasa?
+刘明: 我生病了，觉得很累。 | Estoy enfermo, me siento muy cansado.
+同事: 吃药了吗？ | ¿Tomaste medicina?
+刘明: 还没有。我下午要开会。 | Todavía no. Tengo reunión en la tarde.
+同事: 别去了！你应该回家休息。 | ¡No vayas! Deberías ir a casa a descansar.
+刘明: 可以吗？ | ¿Se puede?
+同事: 当然可以。快要下雨了，早点儿走吧。 | Claro. Está por llover, vete temprano.
+q ¿Qué tenía Liu Ming por la tarde? | Un examen | *Una reunión | Una clase
+q ¿Qué le aconseja su colega? | *Ir a casa a descansar | Tomar un té | Ir al hospital
+E Un amigo está cansado y tiene un examen mañana. Dale tres consejos. | 你应该早点儿睡觉。别玩手机了。你可以喝一杯热茶。
+
+# Mover cosas: 把 | HSK3 | tras zh-13
+> Decir qué le pasa a algo y adónde va.
+== 把 con lugar o destinatario
+把 + objeto + verbo + 在 / 到 / 给. El objeto es algo concreto que los dos conocen.
+- 我把书放在桌子上了。 | Puse el libro sobre la mesa.
+- 请把盐给我。 | Pásame la sal, por favor.
+? «Pon la leche en el refrigerador» es: | *把牛奶放在冰箱里 | 放牛奶把冰箱里 | 把冰箱放在牛奶里
+== Dónde van 没 y 别
+La negación va antes de 把: 我没把门关上. Detrás del verbo siempre hay algo: nunca queda solo.
+- 别把手机忘在家里。 | No olvides el celular en casa.
+? ¿Cuál es correcta? | *我没把作业做完 | 我把作业没做完 | 我把作业做
+? ¿Cuál está completa? | 请把门关 | *请把门关上 | 把请门关上
+W 把=introduce el objeto; 冰箱=refrigerador; 盘子=plato; 筷子=palillos; 瓶子=botella; 灯=lámpara; 空调=aire acondicionado; 打开=abrir, encender; 关上=cerrar; 带=llevar consigo; 还=devolver; 借=prestar; 帮忙=ayudar; 客人=invitado; 厨房=cocina
+D 客人快来了
+妻子: 客人六点来，你能帮忙吗？ | Los invitados llegan a las seis, ¿puedes ayudar?
+丈夫: 没问题。做什么？ | Claro. ¿Qué hago?
+妻子: 先把桌子擦干净，再把盘子和筷子放好。 | Primero limpia la mesa y luego pon los platos y los palillos.
+丈夫: 水果呢？ | ¿Y la fruta?
+妻子: 把水果从冰箱里拿出来，洗一洗。 | Sácala del refrigerador y lávala.
+丈夫: 空调要打开吗？ | ¿Enciendo el aire acondicionado?
+妻子: 要，天气太热了。别把厨房的灯关上。 | Sí, hace mucho calor. No apagues la luz de la cocina.
+q ¿Qué se hace primero? | *Limpiar la mesa | Lavar la fruta | Encender el aire
+q ¿Dónde está la fruta? | En la mesa | *En el refrigerador | En un plato
+E Pide a alguien tres cosas para ordenar la casa. Usa 把. | 请把衣服放在椅子上。把窗户打开。把杯子洗干净。
+
+# Subir, bajar, traer | HSK3 | tras zh-13
+> Complementos de dirección: 上来, 下去, 出来…
+== 来 y 去
+来 acerca al que habla; 去 aleja. Se unen a 上, 下, 进, 出, 回, 过: 进来 (entrar hacia aquí), 出去 (salir hacia allá).
+- 请进来！ | ¡Pase!
+- 他跑出去了。 | Salió corriendo.
+? Estás en el segundo piso y llamas a un amigo que está abajo: | *你上来吧 | 你上去吧 | 你下去吧
+? «Volvió caminando (a su casa, lejos de aquí)» es: | *他走回去了 | 他回走去了 | 他去走回了
+== Con lugar u objeto
+El lugar va entre el complemento y 来/去: 走进教室来, 回家去.
+- 他走进教室来了。 | Entró al aula.
+? «Sube a la montaña (alejándote)» es: | *爬上山去 | 爬上去山 | 上山爬去来
+W 上来=subir (hacia aquí); 下去=bajar (hacia allá); 出来=salir (hacia aquí); 进去=entrar (hacia allá); 回来=volver aquí; 爬山=subir montañas; 楼=edificio, piso; 电梯=ascensor; 教室=aula; 跑=correr; 忽然=de repente; 雨伞=paraguas; 船=barco; 过去=pasar, ir allá; 起来=levantarse
+R 忘了带伞
+今天早上我出门的时候，天气很好，所以没带伞。我刚走到楼下，忽然下起雨来了。我只好跑回去拿伞。电梯坏了，我住在八楼，只能走上去。我爬到五楼的时候，看见邻居张奶奶提着很多东西，走得很慢。我把她的东西拿过来，跟她一起走上去。张奶奶让我进去坐一会儿，还给了我一杯热茶。等我拿着伞走下来，雨已经停了。虽然上班迟到了，但是我一点儿也不生气。
+q 他为什么跑回去？ | *拿伞 | 拿手机 | 看奶奶
+q 他住在几楼？ | 五楼 | *八楼 | 一楼
+q 他帮张奶奶做了什么？ | *拿东西 | 买东西 | 修电梯
+q 他下来的时候天气怎么样？ | 下大雨 | 下雪 | *雨停了
+E Cuenta cómo llegaste hoy a un lugar. Usa al menos dos complementos (上来, 进去, 回来…). | 我走进学校去，然后走上楼去。朋友从教室里跑出来。下课以后我们一起走回来。
+
+# Cuando te pasa algo: 被 | HSK3 | tras zh-14
+> La voz pasiva y contar un problema.
+== 被
+Sujeto + 被 + (quién) + verbo + resultado. Suele usarse para algo desagradable o que sorprende.
+- 我的自行车被人骑走了。 | Alguien se llevó mi bicicleta.
+- 蛋糕被弟弟吃完了。 | Mi hermano menor se comió todo el pastel.
+? «El gato se comió el pescado» es: | *鱼被猫吃了 | 猫被鱼吃了 | 鱼吃被猫了
+? ¿Dónde va 没? | *手机没被偷走 | 手机被没偷走 | 手机被偷没走
+== 越来越
+越来越 + adjetivo: cada vez más.
+- 天气越来越冷。 | Hace cada vez más frío.
+? «Cada vez más caro» es: | *越来越贵 | 越贵来越 | 贵越来越很
+W 被=marca la pasiva; 偷=robar; 骑=montar (bicicleta, caballo); 蛋糕=pastel; 坏=roto, malo; 警察=policía; 发现=descubrir; 着急=preocuparse; 生气=enojarse; 害怕=tener miedo; 照顾=cuidar; 奇怪=raro; 终于=por fin; 越来越=cada vez más; 只有=solo
+D 钱包不见了
+小李: 糟糕，我的钱包不见了！ | ¡Rayos, no está mi billetera!
+小周: 别着急。是不是被偷了？ | Tranquilo. ¿Te la habrán robado?
+小李: 不知道。坐地铁的时候还在。 | No sé. En el metro todavía la tenía.
+小周: 地铁站人越来越多，要小心。你打电话问问吧。 | Hay cada vez más gente en el metro, hay que tener cuidado. Llama y pregunta.
+小李: 喂，您好，请问有人看见一个黑色的钱包吗？ | Hola, ¿alguien ha visto una billetera negra?
+工作人员: 有，被一个学生送过来了。 | Sí, la trajo un estudiante.
+小李: 太好了！我马上过去。 | ¡Qué bien! Voy enseguida.
+q ¿Dónde tenía todavía la billetera? | *En el metro | En casa | En la tienda
+q ¿Quién la entregó? | Un policía | *Un estudiante | Xiao Zhou
+E Cuenta un problema que tuviste: qué perdiste o qué se rompió y cómo terminó. | 上个星期我的手机坏了。我很着急，因为里面有很多照片。后来朋友帮我修好了，照片也没被删掉。
