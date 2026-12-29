@@ -15,7 +15,7 @@ an/en, in/ain, on: el aire sale por la nariz y la «n» no se pronuncia.
 - pain | pan
 - bon | bueno
 - enfant | niño
-? ¿Se pronuncia la «n» de «bon»? | *No, nasaliza la vocal | Sí, como en español | Solo en plural
+? ¿Se pronuncia la «n» de «bon»? | *No, nasaliza la vocal | Sí, igual que en «buen» en español | Solo en plural
 W tu=tú; tout=todo; deux=dos; pain=pan; vin=vino; bon=bueno; blanc=blanco; lune=luna; rouge=rojo; fleur=flor; petit=pequeño; enfant=niño; maison=casa; poisson=pescado; rue=calle; roue=rueda; dessus=encima; dessous=debajo
 
 # Saludar y presentarse | A1
@@ -140,8 +140,8 @@ W appartement=departamento; chambre=dormitorio; cuisine=cocina; salon=sala; sall
 R Chez Julien
 Julien habite à Toulouse. Son appartement est au deuxième étage. Il n'est pas grand, mais il est très clair. Il y a un salon, une chambre, une petite cuisine et une salle de bains. Dans le salon, il y a un canapé bleu et une table ronde. Sous la table, il y a souvent son chien. Devant la fenêtre, Julien a des plantes. Il n'y a pas de jardin, mais le parc est à côté de l'immeuble.
 q ¿En qué piso vive Julien? | *Segundo | Primero | Tercero
-q ¿Dónde suele estar el perro? | En el sofá | *Debajo de la mesa | En el parque
-q ¿Tiene jardín? | Sí, pequeño | *No, pero hay un parque al lado | Sí, detrás
+q ¿Dónde suele estar el perro? | En el sofá del salón | *Debajo de la mesa | En el parque
+q ¿Tiene jardín? | Sí, uno pequeño detrás de la casa | *No, pero hay un parque al lado | Sí, y también una terraza
 
 # La rutina y los verbos en -er | A1
 > Contar tu día en presente.
@@ -158,8 +158,8 @@ se lever, se coucher, s'habiller llevan me, te, se, nous, vous, se.
 W matin=mañana (parte del día); soir=noche; nuit=noche (madrugada); travailler=trabajar; étudier=estudiar; habiter=vivir en; parler=hablar; regarder=mirar; écouter=escuchar; arriver=llegar; rentrer=volver a casa; dormir=dormir; se lever=levantarse; se coucher=acostarse; toujours=siempre; souvent=a menudo; parfois=a veces; jamais=nunca; tôt=temprano; tard=tarde
 R Une journée ordinaire
 Le matin, Thomas se lève tôt. Il prend une douche et il boit un café. Il ne mange pas beaucoup. À huit heures, il arrive au bureau. Il travaille avec une petite équipe. À midi, ils déjeunent ensemble. L'après-midi, Thomas téléphone souvent à des clients. Le soir, il rentre à vélo. Il prépare le dîner, il écoute de la musique et il se couche vers onze heures.
-q ¿Cómo vuelve a casa? | En autobús | *En bicicleta | A pie
-q ¿Qué hace por la tarde? | *Llama a clientes | Estudia | Cocina
+q ¿Cómo vuelve a casa? | En autobús o en metro | *En bicicleta | A pie
+q ¿Qué hace por la tarde? | *Llama a clientes | Estudia en la biblioteca | Cocina
 q ¿Come mucho por la mañana? | Sí | *No | No se dice
 
 # La ciudad y pedir direcciones | A1
@@ -215,7 +215,7 @@ W temps=tiempo; soleil=sol; pluie=lluvia; neige=nieve; vent=viento; chaud=calor;
 R Les vacances de Nora
 Cet été, Nora va partir en vacances en Bretagne. Elle adore la mer. Là-bas, il ne fait pas très chaud et il pleut parfois. Le matin, elle va courir sur la plage. L'après-midi, s'il fait beau, elle va nager. S'il pleut, elle va lire au café ou visiter un musée. Le soir, elle va manger des crêpes avec ses cousins. Elle est très contente.
 q ¿Adónde va Nora? | *A Bretaña | A los Alpes | A París
-q ¿Qué hará si llueve? | Nadar | *Leer o visitar un museo | Correr
+q ¿Qué hará si llueve? | Nadar en la piscina cubierta | *Leer o visitar un museo | Correr
 q ¿Con quién comerá crêpes? | Con sus padres | Sola | *Con sus primos
 
 # El pasado: passé composé | A1

@@ -28,7 +28,7 @@ Secrétaire: Comment est-ce que vous épelez votre nom ? | ¿Cómo se deletrea s
 Iván: Q, U, I, S, P, E. Combien coûte le cours ? | Q, U, I, S, P, E. ¿Cuánto cuesta el curso?
 Secrétaire: Cent vingt euros par mois. | Ciento veinte euros al mes.
 q ¿Cuándo empiezan los cursos? | *El lunes | El martes | El viernes
-q ¿Qué idiomas habla Iván? | Solo español | *Español y algo de inglés | Francés e inglés
+q ¿Qué idiomas habla Iván? | Solo español | *Español y algo de inglés | Francés y un poco de inglés
 E Escribe tres preguntas para conocer a una persona nueva: su nombre, dónde vive y por qué estudia francés. | Comment tu t'appelles ? Où est-ce que tu habites ? Pourquoi est-ce que tu étudies le français ?
 
 # Querer, poder y deber | A1 | tras fr-8
@@ -43,7 +43,7 @@ je peux, tu peux, il peut, nous pouvons… · je veux, tu veux, il veut, nous vo
 == Aceptar y rechazar una invitación
 Aceptar: avec plaisir, d'accord, bonne idée. Rechazar con cortesía: désolé, je ne peux pas.
 - Tu veux dîner chez moi ? — Avec plaisir ! | ¿Quieres cenar en mi casa? — ¡Con gusto!
-? ¿Cuál rechaza una invitación? | *Désolé, je ne peux pas. | D'accord, à demain ! | Avec plaisir, merci !
+? ¿Cuál rechaza una invitación? | *Désolé, je ne peux pas. | D'accord, à demain ! | Avec plaisir, merci beaucoup !
 W pouvoir=poder; vouloir=querer; devoir=deber; entrer=entrar; sortir=salir; aider=ayudar; attendre=esperar; ouvrir=abrir; fermer=cerrar; libre=libre; occupé=ocupado; d'accord=de acuerdo; désolé=lo siento; plaisir=placer; idée=idea; soirée=velada; ce soir=esta noche; chez=en casa de
 D Une invitation
 Manon: Salut Hugo ! Tu veux aller au cinéma ce soir ? | ¡Hola, Hugo! ¿Quieres ir al cine esta noche?
@@ -132,7 +132,7 @@ Pauline: Les chambres sont aussi grandes, et le petit déjeuner est meilleur. | 
 Yann: Et le quartier ? Il est plus bruyant, non ? | ¿Y el barrio? Es más ruidoso, ¿no?
 Pauline: Non, c'est la rue la plus calme du port. | No, es la calle más tranquila del puerto.
 Yann: Alors, c'est décidé. On dormira mieux. | Entonces está decidido. Dormiremos mejor.
-q ¿Qué ventaja tiene el hotel Central? | *Está más cerca de la estación | Es más barato | Tiene mejor desayuno
+q ¿Qué ventaja tiene el hotel Central? | *Está más cerca de la estación | Es más barato | Tiene un desayuno más completo
 q ¿Cómo es la calle del hotel del Puerto? | Ruidosa | *Tranquila | Sucia
 E Compara dos ciudades o dos barrios que conozcas. Usa plus, moins y aussi. | Lima est plus grande que Cusco. Cusco est moins bruyante, mais la nourriture est aussi bonne. Je préfère Cusco parce que la ville est plus calme.
 
@@ -159,7 +159,7 @@ Lise: Et des bagages, on peut en prendre combien ? | ¿Y cuántas maletas podemo
 Adam: Un par personne. On peut en ajouter un, mais il faut payer. | Una por persona. Se puede añadir otra, pero hay que pagar.
 Lise: Alors une petite valise, c'est assez. | Entonces una maleta pequeña es suficiente.
 q ¿Cuántas personas viajan? | Dos | *Tres | Cuatro
-q ¿Quién conoce ya Córcega? | Adam | Lise | *La hermana de Lise
+q ¿Quién conoce ya Córcega? | Adam | El hermano de Adam y Lise | *La hermana de Lise
 E Cuenta un viaje que quieres hacer: adónde, con quién y qué llevarás. | Je voudrais aller au Japon. J'y vais au printemps avec ma sœur. Pour la valise, j'en prends une petite.
 
 # El trabajo: depuis, pendant, il y a | A2 | tras fr-12
@@ -185,7 +185,7 @@ Directrice: Pourquoi avez-vous quitté votre dernier poste ? | ¿Por qué dejó 
 Karim: Le restaurant a fermé il y a un mois. | El restaurante cerró hace un mes.
 Directrice: Pouvez-vous commencer lundi ? | ¿Puede empezar el lunes?
 q ¿Cuánto tiempo lleva Karim como cocinero? | Ocho años | *Cinco años | Dos años
-q ¿Por qué dejó su puesto? | *El restaurante cerró | Quería estudiar | Lo despidieron
+q ¿Por qué dejó su puesto? | *El restaurante cerró | Quería volver a estudiar | Lo despidieron
 E Presenta tu experiencia: qué haces, desde cuándo y qué hiciste antes. | Je suis infirmière depuis quatre ans. Avant, j'ai travaillé dans une pharmacie pendant un an. J'ai fini mes études il y a cinq ans.
 
 # Una receta: el imperativo | A2 | tras fr-13
@@ -206,8 +206,8 @@ W recette=receta; farine=harina; huile=aceite; ail=ajo; oignon=cebolla; pomme de
 R La soupe à l'oignon de Lucie
 Pour quatre personnes, prenez six gros oignons, du beurre, une cuillerée de farine, du pain et du fromage. D'abord, coupez les oignons en morceaux très fins. Faites fondre le beurre dans une casserole et mettez-y les oignons. Laissez-les cuire doucement pendant vingt minutes : ils doivent devenir bruns, mais ne les brûlez pas. Ajoutez la farine, mélangez, puis versez un litre et demi d'eau chaude. Salez, poivrez et attendez encore une demi-heure. Enfin, versez la soupe dans des bols, posez dessus une tranche de pain et beaucoup de fromage, et mettez-les au four cinq minutes. Servez tout de suite. Et surtout, goûtez avant d'ajouter du sel : le fromage est déjà salé !
 q ¿Cuánto tiempo se cocinan primero las cebollas? | Cinco minutos | *Veinte minutos | Media hora
-q ¿Qué se añade justo después de la harina? | *Agua caliente | Queso | Pan
-q ¿Por qué hay que probar antes de salar? | *El queso ya tiene sal | La cebolla es dulce | El pan está salado
+q ¿Qué se añade justo después de la harina? | *Agua caliente | Queso rallado | Pan
+q ¿Por qué hay que probar antes de salar? | *El queso ya tiene sal | La cebolla ya es muy dulce | El pan está salado
 E Explica en cuatro pasos cómo preparar un plato fácil de tu país. | Coupez le poisson en petits morceaux. Ajoutez du sel, des oignons et du jus de citron. Mélangez et attendez dix minutes. Servez avec des pommes de terre.
 
 # Describir a alguien: qui y que | A2 | tras fr-12
@@ -233,7 +233,7 @@ Tom: Il a l'air sévère. | Parece severo.
 Alice: Pas du tout ! C'est l'homme le plus drôle que je connaisse. | ¡Para nada! Es el hombre más gracioso que conozco.
 Tom: Et la femme qui est à côté de lui ? | ¿Y la mujer que está a su lado?
 Alice: C'est sa sœur. Ils se ressemblent beaucoup. | Es su hermana. Se parecen mucho.
-q ¿Quién es el hombre? | *Un antiguo profesor | Un vecino | El padre de Tom
+q ¿Quién es el hombre? | *Un antiguo profesor | Un vecino | El padre de su amigo Tom
 q ¿Cómo es según Alice? | Severo | *Gracioso | Tímido
 E Describe a un amigo: cómo es por fuera, cómo es su carácter y algo que le gusta. | Mon ami Luis est grand et mince. Il a les cheveux noirs. C'est quelqu'un qui parle beaucoup et qui est très généreux. Il aime cuisiner.
 
@@ -253,7 +253,7 @@ d'abord (primero), ensuite y puis (después), tout à coup (de repente), finalem
 W se réveiller=despertarse; se dépêcher=apurarse; se perdre=perderse; tomber=caer; casser=romper; courir=correr; rater=perder (un transporte); arriver=llegar; parapluie=paraguas; sac=bolso; montre=reloj; ensuite=después; d'abord=primero; puis=luego; finalement=al final; trottoir=vereda; pluie=lluvia; chance=suerte
 R Une mauvaise journée
 Hier, Clara s'est réveillée à neuf heures. Son téléphone n'a pas sonné. Elle s'est habillée très vite et elle est sortie sans manger. Dans la rue, il pleuvait et elle n'avait pas de parapluie. Elle a couru jusqu'à l'arrêt, mais elle a raté le bus. D'abord, elle a voulu prendre un taxi ; ensuite, elle a vu qu'elle avait oublié son argent. Alors, elle a marché pendant une demi-heure. Tout à coup, elle est tombée sur le trottoir et son sac s'est ouvert. Un jeune homme s'est arrêté et l'a aidée à ramasser ses affaires. « Vous allez au bureau de la rue Monge ? Moi aussi, c'est mon premier jour ! » Finalement, ils sont arrivés ensemble, mouillés et en retard. Personne ne les a grondés : c'était dimanche.
-q ¿Por qué se despertó tarde? | *El teléfono no sonó | Estaba enferma | Era feriado
+q ¿Por qué se despertó tarde? | *El teléfono no sonó | Estaba enferma | Pensaba que era feriado
 q ¿Por qué no tomó un taxi? | No había ninguno | *No tenía dinero | Prefería caminar
 q ¿Por qué nadie los regañó? | Eran nuevos | Llovía mucho | *Era domingo
 E Cuenta qué hiciste ayer en cinco frases. Usa d'abord, ensuite y finalement. | Hier, je me suis levé à sept heures. D'abord, j'ai pris un café. Ensuite, je suis allé au travail. L'après-midi, j'ai vu une amie. Finalement, je me suis couché tard.
@@ -281,9 +281,9 @@ Sofía: Il y a un ascenseur ? | ¿Hay ascensor?
 M. Leroy: Non, mais c'est seulement au premier étage. | No, pero está solo en el primer piso.
 Sofía: Est-ce que je peux le visiter demain ? | ¿Puedo visitarlo mañana?
 M. Leroy: J'ai déjà plusieurs visites le matin. Venez à quinze heures. | Ya tengo varias visitas en la mañana. Venga a las tres de la tarde.
-q ¿Cuánto se paga al mes en total? | 600 euros | *Unos 640 euros | 540 euros
+q ¿Cuánto se paga al mes en total? | 600 euros | *Unos 640 euros | Más de 700 euros
 q ¿Qué no tiene el edificio? | *Ascensor | Calefacción | Muebles
-q ¿Cuándo lo visita? | Mañana temprano | *Mañana por la tarde | Hoy por la noche
+q ¿Cuándo lo visita? | Mañana temprano | *Mañana por la tarde | Hoy mismo por la noche
 E Escribe un mensaje para pedir información sobre un departamento: precio, piso y cuándo puedes visitarlo. | Bonjour, votre appartement m'intéresse. Quel est le loyer avec les charges ? Il est à quel étage ? Est-ce que je peux le visiter samedi matin ? Merci.
 
 # Antes del pasado: plus-que-parfait | B1 | tras fr-14
@@ -302,10 +302,10 @@ Si seulement + plus-que-parfait expresa lo que habría sido mejor.
 W auparavant=antes; la veille=la víspera; le lendemain=el día siguiente; disparaître=desaparecer; apercevoir=divisar; reconnaître=reconocer; se rendre compte=darse cuenta; étonnant=sorprendente; mystère=misterio; indice=pista; témoignage=testimonio; voleur=ladrón; serrure=cerradura; cacher=esconder; avouer=confesar; preuve=prueba
 R Le tableau disparu
 Le samedi matin, quand le gardien a ouvert la petite salle, il s'est aussitôt rendu compte que quelque chose avait changé. Un tableau avait disparu. Pourtant, personne n'avait cassé la serrure et l'alarme n'avait pas sonné. La directrice, qu'on avait réveillée, est arrivée très pâle. La veille, elle avait elle-même fermé la porte. On a interrogé tout le monde. Une étudiante a raconté qu'elle avait aperçu un homme âgé devant le tableau, une heure avant la fermeture : il pleurait. Le lendemain, un paquet est arrivé au musée. Il contenait le tableau et une lettre. L'homme expliquait que la jeune femme du portrait était sa mère. Il ne l'avait jamais connue, car elle était morte à sa naissance. « Je voulais seulement passer une nuit avec elle », avait-il écrit. La directrice n'a pas porté plainte. Elle lui a offert une carte d'entrée gratuite, pour toujours.
-q Qu'est-ce qui était étrange ? | *La serrure était intacte | L'alarme avait sonné | La porte était cassée
+q Qu'est-ce qui était étrange ? | *La serrure était intacte | L'alarme avait sonné | La porte d'entrée était cassée
 q Qui avait fermé la salle la veille ? | Le gardien | *La directrice | L'étudiante
-q Pourquoi l'homme a-t-il pris le tableau ? | Pour le vendre | *C'était le portrait de sa mère | Il l'avait peint
-q Comment réagit la directrice ? | Elle appelle la police | Elle ferme la salle | *Elle lui offre une entrée gratuite
+q Pourquoi l'homme a-t-il pris le tableau ? | Il voulait le vendre très cher | *C'était le portrait de sa mère | Il l'avait peint
+q Comment réagit la directrice ? | Elle appelle tout de suite la police | Elle ferme la salle | *Elle lui offre une entrée gratuite
 E Cuenta una sorpresa: qué encontraste y qué había pasado antes de que llegaras. (6 a 8 frases) | Quand je suis rentré, la maison était silencieuse. Mes amis avaient préparé une fête et ils s'étaient cachés dans la cuisine. Ma sœur avait acheté un gâteau. Je n'avais rien deviné. J'ai eu très peur, puis j'ai ri.
 
 # Dar tu opinión | B1 | tras fr-15
@@ -330,9 +330,9 @@ M. Haddad: C'est vrai. Par contre, une interdiction totale serait difficile à c
 Mme Vidal: D'autres écoles y arrivent, donc c'est possible. | Otras escuelas lo logran, así que es posible.
 M. Haddad: Je ne pense pas que ce soit la seule solution. On pourrait leur apprendre à s'en servir. | No creo que sea la única solución. Podríamos enseñarles a usarlos.
 Mme Vidal: Vous avez raison sur ce point. L'un n'empêche pas l'autre. | En eso tiene razón. Una cosa no impide la otra.
-q Que propose Mme Vidal ? | *Interdire les téléphones | Acheter des tablettes | Allonger la récréation
-q Quel problème voit M. Haddad ? | Le prix | *Le contrôle | Le bruit
-q Comment finit la discussion ? | Par une dispute | *Par un accord partiel | Par un vote
+q Que propose Mme Vidal ? | *Interdire les téléphones | Acheter des tablettes neuves | Allonger la récréation
+q Quel problème voit M. Haddad ? | Le prix trop élevé | *Le contrôle | Le bruit
+q Comment finit la discussion ? | Par une grosse dispute | *Par un accord partiel | Par un vote
 E ¿Teletrabajo o oficina? Da tu opinión con dos argumentos y una desventaja. (8 frases) | À mon avis, le télétravail est une bonne solution. D'une part, on perd moins de temps dans les transports. De plus, on peut mieux se concentrer. Par contre, on voit moins ses collègues. Je pense donc que deux jours par semaine suffisent.
 
 # Causa, consecuencia y propósito | B1 | tras fr-16
@@ -352,8 +352,8 @@ W cause=causa; conséquence=consecuencia; but=objetivo; grâce à=gracias a; à 
 R Le repas du mercredi
 Dans notre commune, les cantines scolaires jetaient presque un tiers de la nourriture. Comme personne n'était content, ni les cuisiniers ni les parents, la mairie a réuni tout le monde afin de trouver une solution. On a découvert une cause inattendue : les enfants avaient trop peu de temps. À cause du bruit et de la file d'attente, beaucoup finissaient leur entrée puis repartaient jouer. On a donc changé trois choses. Le service a été avancé de dix minutes, les portions sont devenues plus petites, et chaque mercredi une classe choisit le menu pour que les élèves se sentent concernés. Grâce à ces mesures, les déchets ont diminué de moitié en un an. L'argent économisé sert à acheter des légumes à deux fermes voisines. Tout n'est pas réglé : le poisson, dit la cuisinière, revient toujours intact.
 q Quelle était la cause principale du gaspillage ? | La mauvaise qualité | *Le manque de temps | Le prix des repas
-q Pourquoi une classe choisit-elle le menu ? | *Pour que les élèves participent | Pour payer moins cher | Pour aider les fermes
-q À quoi sert l'argent économisé ? | À agrandir la cantine | À payer les cuisiniers | *À acheter des légumes locaux
+q Pourquoi une classe choisit-elle le menu ? | *Pour que les élèves participent | Pour que les repas coûtent moins cher | Pour aider les fermes
+q À quoi sert l'argent économisé ? | À agrandir et peindre la cantine | À payer les cuisiniers | *À acheter des légumes locaux
 q Quel problème reste-t-il ? | Le bruit | *Le poisson n'est pas mangé | Les portions sont trop petites
 E Explica un problema de tu barrio: su causa, una consecuencia y qué harías para solucionarlo. | Dans mon quartier, il y a beaucoup de bruit à cause des voitures. C'est pourquoi les gens dorment mal. Je réduirais la vitesse afin de protéger les enfants. On pourrait aussi planter des arbres pour que la rue soit plus calme.
 
@@ -380,8 +380,8 @@ Inès: Les gens devaient te regarder bizarrement. | La gente te miraría raro.
 Mateo: Un peu ! Mais on ne progresse pas sans se tromper. | ¡Un poco! Pero no se progresa sin equivocarse.
 Inès: Et aujourd'hui, tu continues ? | ¿Y hoy sigues?
 Mateo: Oui, un quart d'heure chaque matin, en buvant mon café. | Sí, quince minutos cada mañana, tomando mi café.
-q Comment Mateo a-t-il appris ? | En vivant en France | *En lisant et en répétant | En prenant des cours
-q Que faisait-il en marchant ? | Il écoutait la radio | *Il répétait des dialogues | Il traduisait des mots
+q Comment Mateo a-t-il appris ? | En vivant un an en France | *En lisant et en répétant | En prenant des cours
+q Que faisait-il en marchant ? | Il écoutait la radio en français | *Il répétait des dialogues | Il traduisait des mots
 q Quand étudie-t-il aujourd'hui ? | *Le matin | Le midi | Le soir
 E Explica a un amigo cómo aprendes francés. Usa tres veces en + -ant. | J'apprends en lisant un petit texte chaque jour. Je mémorise les mots en les écrivant. Je répète les phrases à voix haute en marchant. Je fais des erreurs, mais je progresse.
 
@@ -401,7 +401,7 @@ W regretter=arrepentirse; regret=arrepentimiento; hasard=azar; destin=destino; o
 R Le mauvais train
 Si Mathilde avait mis ses lunettes ce matin-là, elle n'aurait pas pris le train de Rennes. Elle devait aller au Mans, où une entreprise l'attendait pour un entretien. Quand elle a compris son erreur, il était trop tard : le train ne s'arrêtait plus avant deux heures. Elle aurait pu pleurer ; elle a ri. Sa voisine, une dame de soixante-dix ans, lui a demandé pourquoi. En arrivant à Rennes, elles parlaient encore. La dame tenait une librairie et cherchait quelqu'un pour la remplacer. Mathilde n'avait jamais vendu un livre. À l'époque, ses parents lui ont dit qu'elle aurait dû prendre le train suivant et s'excuser auprès de l'entreprise. Douze ans plus tard, la librairie existe toujours. Quand un client lui demande comment on devient libraire, Mathilde répond qu'il faut d'abord perdre ses lunettes.
 q Où Mathilde devait-elle aller ? | À Rennes | *Au Mans | À Paris
-q Pourquoi s'est-elle trompée de train ? | Elle était en retard | *Elle n'avait pas ses lunettes | Le quai avait changé
-q Que cherchait la dame ? | Un livre rare | Un logement | *Quelqu'un pour la remplacer
-q Que pensaient ses parents ? | *Qu'elle aurait dû y aller quand même | Qu'elle avait eu raison | Qu'elle devait étudier
+q Pourquoi s'est-elle trompée de train ? | Elle était en retard | *Elle n'avait pas ses lunettes | Le quai avait changé au dernier moment
+q Que cherchait la dame ? | Un livre rare | Un logement près de la gare | *Quelqu'un pour la remplacer
+q Que pensaient ses parents ? | *Qu'elle aurait dû y aller quand même | Qu'elle avait eu raison | Qu'elle devait d'abord finir ses études
 E Cuenta una decisión de tu vida y qué habría pasado si hubieras elegido otra cosa. | J'ai choisi d'étudier le droit. Si j'avais étudié la musique, j'aurais voyagé davantage, mais j'aurais gagné moins d'argent. Je ne serais pas resté dans ma ville et je n'aurais pas rencontré ma femme.

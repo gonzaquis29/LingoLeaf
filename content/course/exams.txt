@@ -2,11 +2,11 @@
 > Formato inspirado en el examen; textos y preguntas propios, no oficiales. No da una puntuación TOEFL.
 R Why some cities sink
 Coastal cities are usually discussed in terms of rising seas, yet in many of them the more urgent problem is that the ground itself is going down. This process, known as subsidence, has several causes. Soft sediments compress under the weight of buildings, and natural settling continues for thousands of years after a river delta forms. The fastest rates, however, are generally associated with the pumping of groundwater. Water held between grains of clay helps to support them; when it is removed, the grains pack more tightly and the surface above drops. Much of this compaction is permanent. Refilling the aquifer may stop further sinking, but it rarely raises the land to its former level. Cities that have limited pumping and supplied water from elsewhere have often slowed subsidence dramatically, which suggests that the problem, unlike global sea level, can be addressed largely by local decisions.
-q What is the passage mainly about? | *A cause of coastal risk that local action can address | The rise of global sea levels | How river deltas form
+q What is the passage mainly about? | *A cause of coastal risk that local action can address | The rise of global sea levels over the last century | How river deltas form
 q According to the passage, the fastest sinking is usually linked to: | the weight of buildings | *groundwater pumping | natural settling
 q "Compaction" is closest in meaning to: | *pressing together | washing away | breaking apart
-q What can be inferred about refilling an aquifer? | It restores the old ground level | *It does not undo most of the damage | It speeds up sinking
-q Why does the author mention global sea level at the end? | *To contrast it with a problem that can be managed locally | To argue it is not rising | To explain how aquifers refill
+q What can be inferred about refilling an aquifer? | It restores the old ground level | *It does not undo most of the damage | It makes the ground sink even faster
+q Why does the author mention global sea level at the end? | *To contrast it with a problem that can be managed locally | To argue that it is not really rising in most places | To explain how aquifers refill
 L A student and an advisor
 Student: Hi, I wanted to ask about dropping my statistics course.
 Advisor: Sure. The deadline to drop without a mark on your record is this Friday. What's going on?
@@ -18,10 +18,10 @@ Student: I didn't know that. I work on Tuesdays until six.
 Advisor: The sessions start at seven. My suggestion is to go once before Friday and then decide. Keep in mind that your scholarship requires twelve credits, and you're registered for exactly twelve.
 Student: Oh. So if I drop it, I'd be under.
 Advisor: You would. That's worth thinking about first.
-q Why does the student visit the advisor? | *To ask about leaving a course | To apply for a scholarship | To change a test date
-q What does the advisor suggest? | Dropping the course today | *Trying a tutoring session before deciding | Quitting the job
-q What problem would dropping the course cause? | *The student would have too few credits for the scholarship | The student would get a failing mark | The student would lose the job
-q Can the student attend the Tuesday session? | No, work clashes with it | *Yes, it starts after work ends | Only every other week
+q Why does the student visit the advisor? | *To ask about leaving a course | To apply for a scholarship | To change the date of a test
+q What does the advisor suggest? | Dropping the course before the end of today | *Trying a tutoring session before deciding | Quitting the job
+q What problem would dropping the course cause? | *The student would have too few credits for the scholarship | The student would get a failing mark on the final transcript | The student would lose the job
+q Can the student attend the Tuesday session? | No, it clashes with work | *Yes, it starts after work ends | Only every other week
 
 # Lectura y escucha, estilo IELTS | en | B2-C1 | 30
 > Formato inspirado en el módulo académico; textos y preguntas propios, no oficiales. No da una banda IELTS.
@@ -31,22 +31,22 @@ q Why are old railway corridors suited to cycling? | *They are unusually flat | 
 q TRUE, FALSE or NOT GIVEN: Visitors spend more when lodging is within a day's ride. | *TRUE | FALSE | NOT GIVEN
 q TRUE, FALSE or NOT GIVEN: Most farmers support the trails. | TRUE | FALSE | *NOT GIVEN
 q TRUE, FALSE or NOT GIVEN: Repairing bridges is always cheaper than making the path. | TRUE | *FALSE | NOT GIVEN
-q Why do some authorities leave room beside new trails? | *So trains could return one day | For car parking | For farm vehicles
+q Why do some authorities leave room beside new trails? | *So trains could return one day | For car parking | To let farm vehicles pass
 L A museum announcement
 Guide: Good morning, and welcome to the harbour museum. Before we start, a few changes. The lighthouse gallery on the second floor is closed for repairs until next month, so our tour will finish in the boat hall instead. The boat hall can be cold, so you may want to keep your coats with you. Lockers by the entrance are free, but they take a one-pound coin, which is returned when you open them. Photographs are welcome everywhere except in the map room, because the older charts are damaged by flash. The café normally closes at five, but today, because of a private event, it will stop serving at three thirty.
-q Which area is closed? | The boat hall | *The lighthouse gallery | The map room
+q Which area is closed? | The boat hall | *The lighthouse gallery | The old map room upstairs
 q Where will the tour end? | *In the boat hall | At the café | On the second floor
-q Why is photography banned in the map room? | *Flash damages old charts | The room is private | It is being repaired
+q Why is photography banned in the map room? | *Flash damages old charts | The room is private | The room is being repaired
 q When does the café stop serving today? | At five | *At three thirty | At three
 
 # Lectura y escucha, estilo DELF B1 | fr | B1 | 25
 > Formato inspirado en el DELF; textos y preguntas propios, no oficiales.
 R Un jardin partagé
 Depuis deux ans, les habitants de notre rue cultivent ensemble un terrain que la mairie laissait à l'abandon. Au début, nous n'étions que cinq. Aujourd'hui, une trentaine de personnes viennent régulièrement. Chacun apporte ce qu'il peut : des graines, des outils ou simplement du temps. Les légumes sont partagés, et le surplus est donné à une association. Tout n'a pas été facile. Le premier été, la sécheresse a détruit presque toutes les tomates, et certains voisins se plaignaient du bruit le dimanche matin. Nous avons installé des récupérateurs d'eau de pluie et fixé des horaires. Ce qui me surprend le plus, ce n'est pas la récolte, qui reste modeste, mais les rencontres : des gens qui habitaient à vingt mètres les uns des autres se parlent enfin.
-q Qu'était le terrain avant ? | *Un terrain abandonné | Un parc public | Un parking
-q Que fait-on des légumes en trop ? | On les vend | *On les donne à une association | On les jette
+q Qu'était le terrain avant ? | *Un terrain abandonné | Un petit parc public | Un parking
+q Que fait-on des légumes en trop ? | On les vend au marché du quartier | *On les donne à une association | On les jette
 q Quel problème y a-t-il eu le premier été ? | Des vols | *La sécheresse | Des insectes
-q Qu'est-ce qui surprend le plus l'auteur ? | La quantité récoltée | L'aide de la mairie | *Les liens entre voisins
+q Qu'est-ce qui surprend le plus l'auteur ? | La quantité de légumes récoltée | L'aide de la mairie | *Les liens entre voisins
 L Au guichet
 Employé: Bonjour, je vous écoute.
 Cliente: Bonjour. Je voudrais aller à Bordeaux vendredi, dans l'après-midi.
@@ -57,17 +57,17 @@ Cliente: C'est trop cher. Et celui de dix-sept heures ?
 Employé: Quarante-cinq euros en seconde. Avec votre carte jeune, trente-deux.
 Cliente: Très bien, je prends celui-là. Aller simple, s'il vous plaît.
 q Où va la cliente ? | À Paris | *À Bordeaux | À Lyon
-q Pourquoi ne prend-elle pas le premier train ? | *La place disponible est trop chère | Il arrive trop tard | Il est annulé
+q Pourquoi ne prend-elle pas le premier train ? | *La place disponible est trop chère | Il arrive trop tard à Bordeaux ce soir-là | Il est annulé
 q Combien paie-t-elle ? | 45 euros | 72 euros | *32 euros
 
 # Lectura, estilo DALF C1 | fr | C1 | 20
 > Formato inspirado en el DALF; texto y preguntas propios, no oficiales.
 R Éloge de la lenteur administrative
 Il est de bon ton de railler la lenteur des administrations. Qui n'a pas pesté contre un formulaire exigé en trois exemplaires ou un délai que rien ne semble justifier ? Je ne prétends pas que ces griefs soient sans fondement. Toutefois, à force de réclamer l'instantanéité, on oublie que certaines lenteurs remplissent une fonction. Un permis accordé en quelques secondes est aussi un permis que personne n'a relu. Le délai offre au voisin le temps de s'opposer, à l'expert celui de douter, et à l'élu celui de changer d'avis. Il ne s'agit évidemment pas de défendre l'inertie : un dossier qui dort six mois sur un bureau ne protège personne. La question n'est donc pas de savoir s'il faut aller vite, mais de distinguer l'attente qui permet d'examiner de celle qui n'est que négligence. Or nos réformes, obsédées par les chiffres, mesurent parfaitement la durée et fort mal l'usage qu'on en fait.
-q Quelle est la thèse de l'auteur ? | *Certains délais sont utiles, d'autres relèvent de la négligence | L'administration doit toujours être lente | Les plaintes sont sans fondement
+q Quelle est la thèse de l'auteur ? | *Certains délais sont utiles, d'autres relèvent de la négligence | L'administration doit toujours être lente, car la rapidité nuit à la qualité | Les plaintes sont sans fondement
 q « Il est de bon ton de railler » signifie : | il est interdit de critiquer | *il est à la mode de se moquer | il est utile d'étudier
-q Que reproche l'auteur aux réformes ? | *Elles mesurent la durée mais pas son utilité | Elles coûtent trop cher | Elles ignorent les experts
-q Quel est le rôle de la phrase « Il ne s'agit évidemment pas de défendre l'inertie » ? | *Prévenir une objection | Changer de sujet | Conclure le texte
+q Que reproche l'auteur aux réformes ? | *Elles mesurent la durée mais pas son utilité | Elles coûtent bien plus cher qu'elles ne rapportent | Elles ignorent les experts
+q Quel est le rôle de la phrase « Il ne s'agit évidemment pas de défendre l'inertie » ? | *Prévenir une objection | Changer complètement de sujet | Conclure le texte
 
 # Lectura y escucha, estilo HSK 1 | zh | A1 | 15
 > Formato inspirado en el HSK; contenido propio, no oficial.

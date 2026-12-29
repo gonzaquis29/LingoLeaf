@@ -47,7 +47,7 @@ W wake up=despertarse; breakfast=desayuno; lunch=almuerzo; dinner=cena; early=te
 R Ana's mornings
 Ana usually wakes up at six. She doesn't like getting up early, but her job starts at eight. She takes a shower, has breakfast and reads the news on her phone. Then she walks to the bus stop. The bus is often late, so she sometimes takes a taxi. At work she answers emails and meets customers. She never eats lunch at her desk: she goes to a small café with two colleagues. In the evening she studies English for thirty minutes.
 q What time does Ana usually wake up? | *At six | At eight | At seven
-q Why does she sometimes take a taxi? | *The bus is often late | She likes taxis | The café is far
+q Why does she sometimes take a taxi? | *The bus is often late | She likes taxis | The café is too far away
 q Where does she have lunch? | At her desk | *At a café | At home
 
 # Present continuous vs present simple | A2
@@ -85,7 +85,7 @@ R A trip that started badly
 Last July, Diego and his sister flew to Madrid. Their flight left two hours late, and when they arrived, one suitcase was missing. They waited at the airport for a long time and filled in a form. The hotel they booked was small but clean. The next morning the airline called: the suitcase was on its way. They spent the day walking around the old centre, ate too much and bought a few cheap souvenirs. In the end, it was one of their best trips.
 q What was the problem at the airport? | *A suitcase was missing | They missed the flight | The hotel was closed
 q Who called the next morning? | The hotel | *The airline | Their mother
-q How did Diego feel about the trip in the end? | It was a disaster | It was boring | *It was one of the best
+q How did Diego feel about the trip in the end? | It was a complete disaster | It was boring | *It was one of the best
 
 # Contables, incontables y cantidad | A2
 > some, any, much, many, a few, a little.
@@ -146,8 +146,8 @@ W plan=planear; decide=decidir; promise=prometer; hope=esperar (desear); appoint
 R New year, small steps
 This year Carmen is not going to make a long list of promises. Last time she wrote twelve goals and forgot all of them by February. Now she has only two. First, she is going to practise English every day, even if it is only for ten minutes. If she is busy, she will listen to a short story on the bus. Second, she is meeting a friend every Saturday to talk in English. She knows it won't always be easy, but she thinks small steps will take her further than big plans.
 q How many goals does she have now? | *Two | Twelve | Ten
-q What will she do if she is busy? | Skip the day | *Listen to a story on the bus | Call her friend
-q What is arranged for Saturdays? | A class at school | *Meeting a friend to talk | A bus trip
+q What will she do if she is busy? | Skip the day and start again later | *Listen to a story on the bus | Call her friend
+q What is arranged for Saturdays? | An English class at school | *Meeting a friend to talk | A bus trip
 
 # Present perfect | B1
 > Experiencias y acciones que siguen afectando al presente.
@@ -202,8 +202,8 @@ W suddenly=de repente; while=mientras; childhood=niñez; remember=recordar; forg
 R The night the lights went out
 When I was a child, we used to live in a small house near the river. One evening I was doing my homework while my mother was making soup. Suddenly there was a loud noise and all the lights went out. A storm was coming. My little brother started to cry because he was afraid of the dark. My grandmother found some candles and began to tell us stories. We laughed so much that we forgot about the storm. I don't live there anymore, but I still remember that night.
 q What was the mother doing? | *Making soup | Doing homework | Reading
-q Why did the brother cry? | He was hungry | *He was afraid of the dark | He broke a candle
-q Who told stories? | The mother | The narrator | *The grandmother
+q Why did the brother cry? | He was hungry and very tired | *He was afraid of the dark | He broke a candle
+q Who told stories? | The mother | The older brother | *The grandmother
 
 # Condicionales 2 y 3 | B2
 > Hipótesis sobre el presente y sobre el pasado.
@@ -220,8 +220,8 @@ W regret=arrepentirse; opportunity=oportunidad; choice=elección; risk=riesgo; a
 R The job she didn't take
 Five years ago, Nadia was offered a position in Toronto. The salary was good, but she refused because her father was ill. For a long time she wondered what would have happened if she had gone. She would probably have earned more, and she might have bought a flat by now. However, if she had left, she would not have spent those last months with her father, and she would never have started her own small business. These days, when friends ask whether she regrets it, she says that if she had to choose again, she would do exactly the same.
 q Why did she refuse? | The salary was low | *Her father was ill | She disliked Toronto
-q What would she probably not have done if she had left? | *Started her business | Bought a flat | Earned more
-q Does she regret it? | Yes, deeply | *No, she would choose the same | She doesn't say
+q What would she probably not have done if she had left? | *Started her business | Bought a flat in Lima | Earned more
+q Does she regret it? | Yes, she thinks about it every day | *No, she would choose the same | She doesn't say
 
 # La voz pasiva | B2
 > Cuando importa lo que pasó más que quién lo hizo.
@@ -238,9 +238,9 @@ Encargar un servicio a otro.
 W build=construir; discover=descubrir; invent=inventar; produce=producir; deliver=entregar; repair=reparar; steal=robar; publish=publicar; law=ley; government=gobierno; research=investigación; factory=fábrica; bridge=puente; environment=medio ambiente; waste=residuos
 R What happens to a plastic bottle
 Millions of plastic bottles are thrown away every day. What happens to yours? If it is put in the right bin, it is collected and taken to a sorting centre. There the bottles are separated by colour and type. They are then washed, and the labels are removed. After that, the plastic is cut into small pieces and melted. New products, such as clothes or new containers, can be made from it. A lot of waste, however, is never recycled. It is buried or ends up in rivers, where it can stay for hundreds of years.
-q Where is the bottle taken first? | To a factory | *To a sorting centre | To a river
-q What happens before the plastic is cut? | *It is washed and labels removed | It is melted | It is coloured
-q What happens to waste that is not recycled? | It is always burned | *It is buried or ends up in rivers | It disappears quickly
+q Where is the bottle taken first? | To a plastics factory | *To a sorting centre | To a river
+q What happens before the plastic is cut? | *It is washed and labels removed | It is melted and coloured blue | It is coloured
+q What happens to waste that is not recycled? | It is always burned for electricity | *It is buried or ends up in rivers | It disappears quickly
 
 # Reported speech | B2
 > Contar lo que otro dijo o preguntó.
@@ -279,7 +279,7 @@ R The myth of multitasking
 Seldom has an idea been so widely accepted and so poorly supported as the belief that capable people can attend to several demanding tasks at once. What the laboratory evidence suggests is rather different: the mind does not divide its attention so much as move it, and each move carries a cost. Only when one of the tasks has become automatic, as walking has for most adults, can two activities proceed side by side without noticeable loss. Not only do frequent switchers tend to work more slowly, but they are also inclined to overestimate how well they have performed. It is this second finding that deserves attention. A habit that merely wasted time would be easy to abandon; one that leaves its owner feeling productive is far harder to give up. Employers who reward instant replies may therefore be fostering precisely the behaviour that undermines the work they value.
 q What does the author claim the mind does with attention? | *Moves it, at a cost | Splits it evenly | Expands it with practice
 q When can two activities proceed together without noticeable loss? | When both are demanding | *When one has become automatic | When the person switches often
-q Why is the habit hard to give up? | *It makes people feel productive | Employers forbid it | It saves time
+q Why is the habit hard to give up? | *It makes people feel productive | Employers forbid people to stop | It saves time
 q The author's tone towards rewarding instant replies is: | enthusiastic | *critical | indifferent
 
 # Hedging and academic stance | C1
@@ -295,10 +295,10 @@ El estilo formal convierte verbos en sustantivos: decide → decision, grow → 
 W evidence=pruebas; assumption=supuesto; findings=hallazgos; framework=marco; bias=sesgo; reliable=fiable; widespread=generalizado; plausible=verosímil; yield=arrojar, producir; account for=explicar; to some extent=en cierta medida; outweigh=pesar más que
 R Do green roofs cool cities?
 Planting vegetation on roofs is often presented as a straightforward remedy for urban heat. The reasoning appears sound: plants shade the surface beneath them and release water, and both processes lower the temperature of the roof itself. The difficulty lies in moving from the roof to the street. Measurements taken directly above planted surfaces tend to show clear reductions, yet the effect at pedestrian level may be slight, particularly where buildings are tall. It could be argued, then, that the benefit is to some extent a matter of scale and location. A district of low buildings with many planted roofs might plausibly become more comfortable, whereas a single garden on a skyscraper is unlikely to be noticed by anyone below. None of this implies that such roofs are pointless. They reduce the energy needed to cool the rooms underneath and slow the flow of rainwater into drains. The mistake would be to assume that one measure can account for all the advantages claimed for it.
-q According to the text, where is the cooling effect most clearly measured? | *Directly above the planted surface | At street level | Inside drains
+q According to the text, where is the cooling effect most clearly measured? | *Directly above the planted surface | At street level | Inside the drains below the building
 q A single garden on a skyscraper would probably: | cool the whole district | *not be noticed below | increase flooding
 q Which benefit is mentioned apart from cooling the air? | *Slowing rainwater | Producing food | Reducing noise
-q The writer's overall position is: | green roofs are useless | *they help, but claims should be measured | they solve urban heat
+q The writer's overall position is: | green roofs are useless and far too expensive | *they help, but claims should be measured | they solve urban heat
 
 # Participle clauses and mixed conditionals | C1
 > Frases compactas y condicionales que mezclan tiempos.
@@ -313,9 +313,9 @@ Causa pasada, efecto presente: If I had studied medicine, I would be a doctor no
 W hitherto=hasta ahora; whereby=por el cual; drawback=inconveniente; leverage=aprovechar; scrutiny=escrutinio; reluctant=reacio; inevitable=inevitable; sustain=sostener; curtail=recortar; prompt=provocar; wary=cauteloso; shortfall=déficit
 R The library that lends tools
 Faced with shrinking visitor numbers, a small town library tried something its staff had hitherto considered outside their job: lending objects. Drills, sewing machines and a single, much requested ladder were added to the catalogue. Having expected modest interest, the librarians were unprepared for the waiting lists that followed. Borrowers, many of whom had not set foot in the building for years, came for a saw and left with a novel. The scheme had drawbacks. Tools broke, insurance proved expensive and one volunteer was reluctant to take responsibility for anything with a blade. Had the council judged the project solely by its cost per loan, it would probably not exist today. What persuaded them instead was a less measurable change: people who had borrowed from one another's donations began, occasionally, to stay and talk.
-q Why did the library start lending objects? | *Visitor numbers were falling | The council ordered it | Books were too expensive
+q Why did the library start lending objects? | *Visitor numbers were falling | The council ordered it | Books had become too expensive
 q What surprised the librarians? | The lack of interest | *The waiting lists | The number of donations
-q What persuaded the council? | Cost per loan | *A social change that was hard to measure | The insurance terms
+q What persuaded the council? | Cost per loan | *A social change that was hard to measure | The new terms offered by the insurance company
 q "Hitherto" means: | *until then | from then on | reluctantly
 
 # Nuance, register and idiom | C2
@@ -332,9 +332,9 @@ It is essential that he be present. Were it not for… Lest + verbo base.
 W equivocate=hablar con ambigüedad; obfuscate=ofuscar; tacit=tácito; spurious=espurio; ostensibly=en apariencia; disingenuous=poco sincero; ubiquitous=omnipresente; laconic=lacónico; sanguine=optimista; mitigate=mitigar; exacerbate=agravar; nonetheless=aun así
 R In praise of the unfinished
 We are apt to treat a finished argument as a sign of a serious mind. The speaker who concedes nothing, who has an answer ready for every objection, is ostensibly the one who has thought hardest. I have come to suspect the opposite. A position without loose ends is frequently one from which the inconvenient threads have been quietly snipped. This is not a plea for equivocation. To refuse to say anything definite, lest one be shown to be wrong, is merely cowardice in scholarly dress. What I have in mind is rarer: the willingness to state a view plainly and then to indicate, without being asked, where it is weakest. Such candour costs something. It hands opponents their ammunition and disappoints those who came for certainty. Yet it is the only practice I know that allows a reader to judge not merely what an author believes but how much the belief can bear. Were it more common, our disputes might be no less fierce, but they would at least be about the right things.
-q What does the author suspect about arguments with no loose ends? | *Inconvenient points may have been removed | They show the deepest thought | They are always false
-q "Cowardice in scholarly dress" refers to: | honest doubt | *avoiding definite claims to escape being wrong | attacking opponents
-q What is the main benefit of pointing out one's weak spots? | It wins debates | *Readers can judge how much the belief can bear | It ends disputes
+q What does the author suspect about arguments with no loose ends? | *Inconvenient points may have been removed | They show the deepest thought | They are always false, however convincing
+q "Cowardice in scholarly dress" refers to: | honest doubt | *avoiding definite claims to escape being wrong | attacking opponents instead of their ideas
+q What is the main benefit of pointing out one's weak spots? | It makes opponents give up the debate sooner | *Readers can judge how much the belief can bear | It ends disputes
 q "Ostensibly" suggests the author: | fully agrees | *doubts that appearance | is unsure what was said
 
 # Rhetoric and inference | C2
@@ -352,5 +352,5 @@ R A modest proposal for meetings
 Our organisation, I am pleased to report, has solved the problem of too many meetings. After a series of meetings, it was agreed that meetings would in future be shorter. A committee, which meets fortnightly, now monitors their length. Its first report, not entirely unexpectedly, recommended a further committee. There are those who contend that the simplest remedy would be to cancel anything without a purpose. This view, while admittedly tempting, overlooks how many of us would then be left alone with our work, a prospect that nobody has yet had the courage to examine. For all its flaws, the present system offers something no empty calendar can: the warm and entirely unfounded sensation of progress.
 q The author's attitude to the solution is: | proud | *ironic | neutral
 q What did the first report recommend? | *Another committee | Fewer meetings | Cancelling the fortnightly meeting
-q The "prospect that nobody has had the courage to examine" is: | *being left to do the actual work | losing one's job | having longer meetings
+q The "prospect that nobody has had the courage to examine" is: | *being left to do the actual work | losing one's job | having longer and more frequent meetings
 q What does "entirely unfounded" tell us? | the sense of progress is deserved | *there is no real progress | progress cannot be measured
