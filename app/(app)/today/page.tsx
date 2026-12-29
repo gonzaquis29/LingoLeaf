@@ -67,10 +67,9 @@ export default async function TodayPage() {
               <h2 className="text-sm font-bold" style={{ color: 'var(--lime)' }}>Frase del día</h2>
               <p className="mt-1 text-xl font-bold" lang={lang}>{phrase.text}</p>
               <p className="mb-3 text-base">{phrase.translation}</p>
-              <PlayButton src={phrase.audio} />
+              <PlayButton src={phrase.audio} /> <Credit light>Voz: {phrase.voice} ({phrase.license}). Texto: {phrase.by}, Tatoeba (CC BY 2.0 FR).</Credit>
             </section>
           )}
-          {phrase && <p><Credit>Voz: {phrase.voice} ({phrase.license}). Texto: {phrase.by}, Tatoeba (CC BY 2.0 FR).</Credit></p>}
         </div>
       </div>
     </Page>

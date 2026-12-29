@@ -1,0 +1,127 @@
+# Frases de Tatoeba leídas por personas. Lección, y luego: id de la frase | traducción
+fr-2
+1121176 | Eres bueno.
+4678907 | Soy popular.
+429278 | Estoy casado.
+1313560 | Es mi oficio.
+5946751 | Estoy en el trabajo.
+2859943 | Tom es alto.
+fr-19
+1250744 | ¿Estás en casa?
+1243790 | ¿Estás ocupado?
+4547434 | ¿Está claro?
+4547443 | ¿Está sucio?
+1243788 | ¿Está usted ocupado?
+fr-3
+3566810 | Tengo ojos.
+1302575 | Tengo tiempo.
+2433212 | Tengo comida.
+6683691 | ¿Tienes calor?
+6683692 | ¿Tiene usted calor?
+fr-4
+6463302 | ¿Es la hora?
+4895881 | Es temprano.
+5390526 | Tengo una cita a las 14:30.
+5324451 | Tengo una reunión a las 14:30.
+1407088 | Llegas tarde.
+fr-5
+2723492 | Como pan.
+459079 | Me gustan los pasteles.
+3634423 | Me gusta el arroz.
+5311665 | Me gusta la leche.
+6486816 | Preparé arroz.
+fr-7
+800534 | Vivo aquí.
+4862860 | Todos trabajamos.
+2415913 | Como solo.
+3669707 | Estoy trabajando.
+fr-20
+452302 | Tienes que irte.
+4678743 | Los quiero.
+4777478 | Podemos esperar.
+5416342 | No puedo comer.
+4805507 | No podemos irnos.
+4779565 | ¿Podemos venir?
+fr-9
+6465581 | ¿Es azul?
+3633569 | Me gusta el azul.
+6456050 | ¿Son nuevos?
+5293637 | Es barato.
+2161360 | Lo compraré.
+fr-21
+1181159 | ¿Estás enfermo?
+427776 | Tengo buena salud.
+1156512 | ¡Estás enfermo!
+2109610 | Estamos cansados.
+1462324 | Me haces daño.
+fr-10
+2284692 | Hace más calor.
+129651 | Está nublado.
+1942211 | ¡Canta, por favor!
+14818 | Me gusta el rock.
+440770 | Me gustan los gatos.
+7230 | Esquío a menudo.
+fr-22
+5555278 | No puedo ganar.
+2497466 | Nunca gano.
+2464951 | No cuentes conmigo.
+4841796 | No soy viejo.
+4805505 | No podemos ir allí.
+fr-11
+6818 | Vi un perro.
+4602616 | Se levantó.
+5662094 | ¿Quién me vio?
+6810 | Tuve suerte.
+2884094 | ¡Ganaste!
+2460017 | Tom cambió.
+6465640 | Tom se negó.
+fr-23
+1313552 | Soy más alto.
+2284691 | Está más caliente.
+4694615 | Es joven.
+5371958 | Son viejos.
+5364440 | Tom es rápido.
+5894700 | Tom es lento.
+fr-12
+127846 | Estaba cansado.
+5063538 | Estaba solo.
+6473193 | Era difícil.
+6402376 | ¿Estaba bueno?
+5064937 | Yo estaba ahí.
+1882247 | Estaba equivocado.
+fr-27
+4654472 | Eres perezoso.
+2285416 | Es gracioso.
+2397179 | Es muy amable.
+4599645 | Eres amable.
+fr-28
+330832 | Está roto.
+5150046 | Ocurrió.
+2415948 | Me entrené.
+464800 | ¿Estás perdido?
+4693203 | No fui.
+fr-13
+1313557 | Iré a buscarlo.
+1554065 | Ven a buscarlo.
+1803603 | Ayúdame a salir.
+3530944 | No puedo decirlo.
+1313556 | Voy a ir a buscarlo.
+fr-24
+4693450 | Voy para allá ahora.
+5064935 | Estuve allí.
+1684547 | Puedo lograrlo.
+2109560 | Nos acordamos de eso.
+1159123 | ¿Irás allí?
+fr-26
+1845905 | Toma una carta.
+1845906 | Tome una carta.
+1491571 | Sé tú mismo.
+4893989 | ¡Hazlo, pues!
+4625944 | ¡Toma asiento!
+4897545 | ¡Vuelve a ponerlo en su sitio!
+3289386 | Hable conmigo.
+fr-14
+1054096 | Estaré presente.
+4693432 | Me levantaré.
+1119164 | Lograré entrar.
+5334712 | Tom va a renunciar.

@@ -17,10 +17,10 @@ export function PlayButton({ src, label = 'Escuchar' }: { src: string; label?: s
 }
 
 // Crédito de una voz o foto, a un toque para no llenar la pantalla.
-export function Credit({ children }: { children: React.ReactNode }) {
+export function Credit({ children, light }: { children: React.ReactNode; light?: boolean }) {
   const [open, setOpen] = useState(false)
   return (
-    <span className="text-xs" style={{ color: 'var(--muted)' }}>
+    <span className="text-xs" style={{ color: light ? '#fff' : 'var(--muted)' }}>
       <button type="button" aria-expanded={open} aria-label="Ver autoría y licencia" onClick={() => setOpen(!open)} className="h-8 w-8 text-sm">ⓘ</button>
       {open && children}
     </span>
