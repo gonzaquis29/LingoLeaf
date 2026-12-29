@@ -16,7 +16,7 @@ interface Preview {
   wordCount: number
 }
 
-export function UrlImportForm({ defaultLanguage }: { defaultLanguage: Language }) {
+export function UrlImportForm() {
   const [url, setUrl] = useState('')
   const [preview, setPreview] = useState<Preview | null>(null)
   const [failed, setFailed] = useState<ErrorKey | null>(null)

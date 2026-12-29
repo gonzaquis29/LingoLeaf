@@ -31,13 +31,13 @@ export default async function UnitPage({ params }: Props) {
       items: section.questions.map((q, i) => ({ ...q, key: `${unit.id}-s${n}-${i}`, language: unit.language })),
     }))
     return (
-      <Page header={header} width="read" back={{ href: '/course', label: 'Curso' }} title={unit.title} subtitle={unit.intro}>
+      <Page header={{ ...header, focus: true }} width="read" back={{ href: '/course', label: 'Curso' }} title={unit.title} subtitle={unit.intro}>
         <Exam id={unit.id} language={unit.language} minutes={unit.minutes} parts={parts} />
       </Page>
     )
   }
   return (
-    <Page header={header}>
+    <Page header={{ ...header, focus: true }}>
       <UnitLesson unit={unit} vocab={vocabEntries(await myWords(supabase, userId, unit.language))} streak={streak} />
     </Page>
   )

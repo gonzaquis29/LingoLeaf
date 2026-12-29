@@ -58,7 +58,7 @@ export interface CourseWord {
   context?: string
 }
 
-export function WordList({ words, language }: { words: CourseWord[]; language: Language }) {
+export function WordList({ words, language, sample }: { words: CourseWord[]; language: Language; sample?: boolean }) {
   const [saved, setSaved] = useState(false)
   return (
     <div>
@@ -68,13 +68,13 @@ export function WordList({ words, language }: { words: CourseWord[]; language: L
             <div className="min-w-0">
               <p className="text-lg font-bold" lang={language}><Word word={w.word} gender={w.gender} /> {w.pinyin && <span className="text-base font-normal">{w.pinyin}</span>}</p>
               <p className="text-base">{w.meaning}</p>
-              {w.context && w.context !== w.word && <p className="mt-1 text-sm" lang={language} style={{ color: 'var(--muted)' }}>{w.context}</p>}
+              {w.context && w.context !== w.word && <p className="mt-1 text-sm" lang={language} style={{ color: 'var(--muted)' }}>{w.context.replace(/ ([?!:;»])/g, '\u00a0$1')}</p>}
             </div>
             <ListenButton word={w.word} language={language} />
           </li>
         ))}
       </ul>
-      <button
+      {!sample && <button
         type="button"
         disabled={saved}
         className="lf-btn lf-btn-soft mt-4"
@@ -84,7 +84,7 @@ export function WordList({ words, language }: { words: CourseWord[]; language: L
         }}
       >
         {saved ? '✓ En tu repaso' : 'Añadir todas a mi repaso'}
-      </button>
+      </button>}
     </div>
   )
 }

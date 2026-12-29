@@ -71,7 +71,6 @@ export function MatchGame({ language, pairs }: { language: string; pairs: Pair[]
   if (!round)
     return (
       <div className="lf-panel text-center">
-        <p className="text-5xl" aria-hidden="true">🧩</p>
         {best > 0 && <p className="mt-2 font-bold">Tu mejor tiempo: {best.toFixed(1)} s</p>}
         <button type="button" className="lf-btn mt-4" onClick={play}>Jugar</button>
       </div>
@@ -104,7 +103,6 @@ export function MatchGame({ language, pairs }: { language: string; pairs: Pair[]
       </div>
       {won && (
         <div className="lf-panel mt-5 text-center">
-          <p className="lf-completion-icon text-4xl" aria-hidden="true">🏁</p>
           <p className="font-bold">Listo en {seconds.toFixed(1)} segundos</p>
           <button type="button" className="lf-btn mt-3" onClick={play}>Otra ronda</button>
         </div>

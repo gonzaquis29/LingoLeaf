@@ -53,6 +53,12 @@ export default async function TodayPage() {
         <div className="flex min-w-0 flex-col gap-7">
           <TodayHero language={lang} lessons={lessons} photo={HERO[lang] ?? HERO.fr} langName={languageName(lang)} />
           <TodayPlan language={lang} lessons={lessons} due={header.dueCount} reviewed={reviewed ?? 0} readings={readings} readToday={readToday} />
+          {listening.length > 0 && (
+            <section className="lf-panel lg:!p-6">
+              <h2 className="text-lg font-extrabold">Escucha del día</h2>
+              <ItemQuiz items={listening} single />
+            </section>
+          )}
         </div>
         <div className="flex flex-col gap-6">
           <WeekPanel streak={streak} today={today} days={week.map((d) => [d, byDay.get(d) ?? 0])} />
@@ -62,12 +68,6 @@ export default async function TodayPage() {
               <p className="mt-1 text-xl font-bold" lang={lang}>{phrase.text}</p>
               <p className="mb-3 text-base">{phrase.translation}</p>
               <PlayButton src={phrase.audio} />
-            </section>
-          )}
-          {listening.length > 0 && (
-            <section className="lf-panel">
-              <h2 className="text-lg font-extrabold">Escucha del día</h2>
-              <ItemQuiz items={listening} />
             </section>
           )}
           {phrase && <p><Credit>Voz: {phrase.voice} ({phrase.license}). Texto: {phrase.by}, Tatoeba (CC BY 2.0 FR).</Credit></p>}

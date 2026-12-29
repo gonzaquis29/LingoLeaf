@@ -41,7 +41,7 @@ export function Speaking({ phrases, language }: { phrases: { text: string; meani
   }
 
   function go(n: number) {
-    recorder.current?.state === 'recording' && recorder.current.stop()
+    if (recorder.current?.state === 'recording') recorder.current.stop()
     setAt(n)
     setUrl('')
   }

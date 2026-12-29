@@ -22,7 +22,7 @@ export interface Video {
 const decode = (s: string) => s.replace(/&quot;/g, '"').replace(/&#39;/g, "'").replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&')
 
 export async function channelVideos(language: Language): Promise<{ name: string; videos: Video[] }[]> {
-  return Promise.all(
+  const channels = await Promise.all(
     (CHANNELS[language] ?? []).map(async ({ id, name }) => {
       try {
         const res = await fetch(`https://www.youtube.com/feeds/videos.xml?channel_id=${id}`, {
@@ -39,4 +39,5 @@ export async function channelVideos(language: Language): Promise<{ name: string;
       }
     })
   )
+  return channels.filter((c) => c.videos.length)
 }

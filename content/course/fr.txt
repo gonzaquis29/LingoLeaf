@@ -27,7 +27,7 @@ W tu=tú; tout=todo; deux=dos; pain=pan; vin=vino; bon=bueno; blanc=blanco; lune
 ? A la panadera que no conoces le dices: | *vous | tu | toi
 == S'appeler
 Je m'appelle, tu t'appelles, il/elle s'appelle, vous vous appelez.
-- Je m'appelle Gonzalo. | Me llamo Gonzalo.
+- Je m'appelle Lucas. | Me llamo Lucas.
 - Elle s'appelle Marie. | Ella se llama Marie.
 ? Completa: Il ___ Paul. | *s'appelle | m'appelle | t'appelles
 ? Completa: Comment vous ___ ? | *appelez | appelle | appelles

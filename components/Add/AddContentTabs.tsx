@@ -18,7 +18,7 @@ export function AddContentTabs({ activeLang }: { activeLang: Language }) {
           </button>
         ))}
       </div>
-      {tab === 'paste' ? <PasteTextForm defaultLanguage={activeLang} /> : <UrlImportForm defaultLanguage={activeLang} />}
+      {tab === 'paste' ? <PasteTextForm defaultLanguage={activeLang} /> : <UrlImportForm />}
     </div>
   )
 }

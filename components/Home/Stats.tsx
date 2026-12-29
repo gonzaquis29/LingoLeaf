@@ -12,7 +12,7 @@ export function WeekBars({ days }: { days: { day: string; label: string; points:
   const goal = useGoal()
   const max = Math.max(goal * 1.15, ...days.map((d) => d.points))
   return (
-    <div className="relative mt-4">
+    <div className="relative mt-10">
       <div className="pointer-events-none absolute inset-x-0 border-t border-dashed" style={{ bottom: 24 + (goal / max) * 130, borderColor: 'var(--muted)' }}><span className="absolute -top-5 right-0 text-xs" style={{ color: 'var(--muted)' }}>meta {goal}</span></div>
       <ul className="flex items-end gap-2 sm:gap-3">
         {days.map((d) => (

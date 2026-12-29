@@ -289,7 +289,7 @@ export function InteractiveText({
         {tokens.map((token, i) => {
           if (only !== undefined && token.sentenceIndex !== only) return null
           const key = `${token.sentenceIndex}-${i}`
-          if (!token.isWordLike) return <span key={key} className={playing === token.sentenceIndex && token.text.trim() ? 'lf-playing' : undefined}>{token.text}</span>
+          if (!token.isWordLike) return <span key={key} className={playing === token.sentenceIndex && token.text.trim() ? 'lf-playing' : undefined}>{language === 'fr' ? token.text.replace(/ (?=[?!:;»])/g, '\u00a0').replace(/« /g, '«\u00a0') : token.text}</span>
 
           const lower = token.text.toLowerCase()
           const entry = vocab[lower]

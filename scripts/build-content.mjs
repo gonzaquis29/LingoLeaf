@@ -110,7 +110,7 @@ const phrasesOf = (u) =>
     ...u.sections.flatMap((x) => [...x.lines.map(([, said]) => said), ...(x.text ? splitSentences(x.text, u.language) : [])]),
     ...u.grammar.flatMap((g) => g.examples.map(([example]) => example)),
     ...(u.real ?? []).map((r) => r.text),
-  ].filter((x) => x && !x.includes('=') && x.length <= (u.language === 'zh' ? 32 : 110))
+  ].filter((x) => x && !/[=/]/.test(x) && x.length <= (u.language === 'zh' ? 32 : 110))
 const uses = {}
 for (const line of read('frases.txt').split('\n').filter(Boolean)) {
   const [id, list] = line.split(' | ')
@@ -131,7 +131,7 @@ for (const unit of units) {
   }
 }
 if (missing.length) console.log('Palabras sin frase:', missing.length, missing.join('; '))
-const exams = parse(read('exams.txt'), ([title, language, level, minutes], n) => ({ id: `examen-${n}`, language, title, level, minutes: Number(minutes) }))
+const exams = parse(read('exams.txt'), ([title, language, level, minutes], n) => ({ context: {}, id: `examen-${n}`, language, title, level, minutes: Number(minutes) }))
 writeFileSync(new URL('../content/course/course.json', import.meta.url), JSON.stringify([...units, ...exams]))
 
 const count = (list, f) => list.reduce((sum, u) => sum + f(u), 0)

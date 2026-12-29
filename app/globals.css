@@ -158,7 +158,7 @@ button:not(:disabled):active {
 .lf-word {
   cursor: pointer;
   border-radius: 6px;
-  padding: 1px 2px;
+  padding: 1px 0;
   box-decoration-break: clone;
   -webkit-box-decoration-break: clone;
   transition: background-color 0.12s ease;
@@ -217,7 +217,7 @@ h1, h2, h3 { letter-spacing: -0.02em; text-wrap: balance; }
 .lf-meter > i { display: block; height: 100%; border-radius: 9px; background: var(--accent); }
 .lf-hero { position: relative; overflow: hidden; border-radius: 26px; color: #fff; background: var(--accent-strong); display: flex; align-items: flex-end; isolation: isolate; }
 .lf-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
-.lf-hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(transparent 20%, rgba(6, 30, 23, 0.62) 55%, rgba(6, 30, 23, 0.94)); }
+.lf-hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(rgba(6, 30, 23, 0.25), rgba(6, 30, 23, 0.7) 45%, rgba(6, 30, 23, 0.95)); }
 .lf-round { width: 42px; height: 42px; flex: none; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; }
 .lf-chip { border: 1.5px solid var(--line); border-radius: 99px; padding: 6px 13px; font-weight: 700; font-size: 0.875rem; }
 .lf-plan li { display: flex; gap: 14px; position: relative; padding-bottom: 12px; }

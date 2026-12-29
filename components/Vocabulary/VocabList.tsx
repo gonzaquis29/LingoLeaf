@@ -89,8 +89,8 @@ export function VocabList({ words, language, status, searching, empty }: { words
       ) : (
         <ul className="flex flex-col gap-2">
           {rows.map((row) => (
-            <li key={row.id} className="lf-panel flex flex-wrap items-start justify-between gap-x-4 gap-y-2 !p-4">
-              <div className="min-w-0 flex-1 basis-[240px]">
+            <li key={row.id} className="lf-panel flex items-start justify-between gap-3 !p-4">
+              <div className="min-w-0 flex-1">
                 <p className="text-lg font-bold" lang={language}><Word word={row.word} gender={row.gender} /> {row.pinyin && <span className="ml-1 text-base font-normal">{row.pinyin}</span>}</p>
                 {editing?.id === row.id ? (
                   <form className="mt-1 flex gap-2" onSubmit={(e) => { e.preventDefault(); save(row, editing.value) }}>
@@ -106,7 +106,7 @@ export function VocabList({ words, language, status, searching, empty }: { words
                   <button type="button" className="underline" disabled={pending} onClick={() => remove(row)}>Quitar</button>
                 </p>
               </div>
-              <div className="flex flex-col items-end gap-1.5 text-right">
+              <div className="flex shrink-0 flex-col items-end gap-1.5 text-right">
                 <ListenButton word={row.word} language={language} />
                 <span className="flex items-center gap-1.5 text-xs font-semibold">
                   <span className="h-2 w-2 rounded-full" style={{ background: STATUS_COLOR[row.status] }} aria-hidden="true" />

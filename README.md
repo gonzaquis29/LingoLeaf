@@ -1,36 +1,36 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LingoLeaf
 
-## Getting Started
+Francés, chino e inglés para hispanohablantes: lecciones, lecturas en las que se toca cada palabra y repaso espaciado.
+Next.js, Supabase y Cloudflare Workers.
 
-First, run the development server:
+## En tu computadora
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+1. `npm install`
+2. `.env.local` con `NEXT_PUBLIC_SUPABASE_URL` y `NEXT_PUBLIC_SUPABASE_ANON_KEY` (Supabase → Project Settings → API).
+3. `npm run dev` y abre http://localhost:3000
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+`npm run check` revisa tipos, estilo y pruebas. `npm run build` compila.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Base de datos
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- Proyecto de Supabase vacío: ejecuta `supabase/base_nueva.sql`.
+- Proyecto que ya tiene LingoLeaf con la v8: ejecuta `supabase/migration_v9.sql`. Se puede repetir sin duplicar nada.
 
-## Learn More
+Los dos se generan con `npm run sql` a partir de `supabase/partes` y `content/`. No se editan a mano.
 
-To learn more about Next.js, take a look at the following resources:
+## Contenido
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+| Qué | Dónde se escribe | Cómo se aplica |
+| --- | --- | --- |
+| Lecciones | `content/course/{fr,zh,en}.txt` | `node scripts/build-content.mjs` |
+| Frase de ejemplo por palabra | `content/course/frases.txt` | igual |
+| Prácticas con tiempo | `content/course/exams.txt` | igual |
+| Voces de personas (Tatoeba) | `content/course/voices.json` y `public/audio` | igual |
+| Lecturas | `content/*.mjs` | `npm run sql` y ejecutar el SQL |
+| Fotos | `content/photos/<id de Pexels>.jpg` y `lib/photos.ts` | `node scripts/build-photos.mjs` |
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+Licencias de terceros: `data/dict/LICENCIAS.md` y la página `/creditos`.
 
-## Deploy on Vercel
+## Publicar
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Ver `docs/PUBLICAR.md`.

@@ -85,7 +85,7 @@ export async function UnitLesson({ unit, vocab, streak = 0, sample }: { unit: Un
   ]
 
   const steps: Step[] = [
-    ...(words.length ? [{ key: 'words' as const, label: 'Palabras', body: <WordList words={words} language={lang} /> }] : []),
+    ...(words.length ? [{ key: 'words' as const, label: 'Palabras', body: <WordList words={words} language={lang} sample={sample} /> }] : []),
     ...(talk.length ? [{ key: 'talk' as const, label: talk.some((x) => x.kind === 'dialogue') ? 'Diálogo' : 'Lectura', body: <OneByOne parts={talk.map(({ title, body }) => ({ title, body }))} /> }] : []),
     ...(unit.grammar.length ? [{ key: 'grammar' as const, label: 'Gramática', body: (
       <div className="flex flex-col gap-4">

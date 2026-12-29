@@ -10,7 +10,7 @@ export function Word({ word, gender }: { word: string; gender?: string }) {
     <>
       <span style={{ color: TONE[article.tone] }}>{article.text}</span>
       {word}
-      {article.mark && <small className="ml-1 text-xs font-semibold" style={{ color: TONE[article.tone] }}>{article.mark}</small>}
+      {article.mark && <> <small className="text-xs font-semibold" style={{ color: TONE[article.tone] }}>{article.mark}</small></>}
     </>
   )
 }

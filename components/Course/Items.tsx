@@ -64,15 +64,16 @@ export function Choices(props: { item: Item; chosen?: number; reveal: boolean; o
 }
 
 // Cada pregunta se corrige al elegir; los fallos quedan en «Mis errores».
-export function ItemQuiz({ items, onFinish }: { items: Item[]; onFinish?: () => void }) {
+export function ItemQuiz({ items, onFinish, single }: { items: Item[]; onFinish?: () => void; single?: boolean }) {
   const [answers, setAnswers] = useState<Record<string, number>>({})
   const [counted, setCounted] = useState(false)
+  const [at, setAt] = useState(0)
   if (!items.length) return null
   const done = items.filter((i) => answers[i.key] !== undefined)
   const right = done.filter((i) => answers[i.key] === i.correct_index).length
   return (
     <div className="mt-4 flex flex-col gap-6">
-      {items.map((item) => (
+      {(single ? [items[at]] : items).map((item) => (
         <Choices
           key={item.key}
           item={item}
@@ -88,9 +89,10 @@ export function ItemQuiz({ items, onFinish }: { items: Item[]; onFinish?: () => 
           }}
         />
       ))}
+      {single && answers[items[at].key] !== undefined && at < items.length - 1 && <button type="button" className="lf-btn self-start" onClick={() => setAt(at + 1)}>Siguiente</button>}
       <p role="status" className="text-sm" style={{ color: 'var(--muted)' }}>
         {done.length === items.length ? `Resultado: ${right} de ${items.length}.` : `Respondidas ${done.length} de ${items.length}.`}
-        {done.length === items.length && <button type="button" className="ml-3 underline" onClick={() => setAnswers({})}>Repetir</button>}
+        {done.length === items.length && <button type="button" className="ml-3 underline" onClick={() => { setAnswers({}); setAt(0) }}>Repetir</button>}
       </p>
     </div>
   )
