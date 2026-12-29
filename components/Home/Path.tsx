@@ -4,15 +4,15 @@ import { Fragment, useState } from 'react'
 import Link from 'next/link'
 import { useStore } from '@/lib/localStore'
 import { useDone } from '@/components/Course/Done'
+import { Photo } from '@/components/Shared/Photo'
 
 export interface PathUnit {
   id: string
   title: string
   level: string
+  levelText: string
   words: number
 }
-
-const levelName = (level: string) => level.replace('HSK', 'HSK ')
 
 // La siguiente lección sin terminar, empezando por el nivel que dio la prueba.
 export function useNext(language: string, lessons: PathUnit[]) {
@@ -22,12 +22,11 @@ export function useNext(language: string, lessons: PathUnit[]) {
   return { done, next: [...lessons.slice(start), ...lessons.slice(0, start)].find((l) => !done.includes(l.id)) }
 }
 
-const STEPS = 5
-
 // El curso como un camino: pestañas por nivel, foto por lección y un punto de control cada tres.
 export function CoursePath({ language, lessons }: { language: string; lessons: (PathUnit & { photo: string })[] }) {
   const { done, next } = useNext(language, lessons)
   const levels = [...new Set(lessons.map((l) => l.level))]
+  const levelName = (level: string) => lessons.find((l) => l.level === level)?.levelText ?? level
   const [chosen, setChosen] = useState<string | null>(null)
   const level = chosen ?? next?.level ?? levels[0]
   const units = lessons.filter((l) => l.level === level)
@@ -43,12 +42,12 @@ export function CoursePath({ language, lessons }: { language: string; lessons: (
           <span className="lf-round">→</span>
         </Link>
       )}
-      <div className="lf-scroll-x -mx-4 mb-6 flex gap-2.5 px-4" role="tablist" aria-label="Nivel">
+      <div className="lf-scroll-x -mx-4 mb-6 flex gap-2.5 px-4" role="group" aria-label="Nivel">
         {levels.map((l) => {
           const all = lessons.filter((x) => x.level === l)
           const on = l === level
           return (
-            <button key={l} type="button" role="tab" aria-selected={on} onClick={() => setChosen(l)} className="min-w-[78px] flex-1 rounded-2xl border-[1.5px] px-2 py-3" style={{ background: on ? 'var(--accent)' : '#fff', borderColor: on ? 'var(--accent)' : 'var(--line)', color: on ? '#fff' : undefined }}>
+            <button key={l} type="button" aria-pressed={on} onClick={() => setChosen(l)} className="min-w-[78px] flex-1 rounded-2xl border-[1.5px] px-2 py-3" style={{ background: on ? 'var(--accent)' : '#fff', borderColor: on ? 'var(--accent)' : 'var(--line)', color: on ? '#fff' : undefined }}>
               <b className="block text-lg">{levelName(l)}</b>
               <small className="text-xs" style={{ color: on ? 'var(--lime)' : 'var(--muted)' }}>{all.filter((x) => done.includes(x.id)).length} de {all.length}</small>
             </button>
@@ -56,11 +55,11 @@ export function CoursePath({ language, lessons }: { language: string; lessons: (
         })}
       </div>
       <div className="mb-2 flex items-baseline justify-between">
-        <h2 className="text-[22px] font-extrabold">Nivel {levelName(level)}</h2>
+        <h2 className="text-xl font-extrabold">Nivel {levelName(level)}</h2>
         <small style={{ color: 'var(--muted)' }}>{pct} %</small>
       </div>
       <div className="lf-meter mb-4"><i style={{ width: `${pct}%` }} /></div>
-      <ol className="lf-path flex flex-col gap-1.5 lg:grid lg:grid-cols-2 lg:gap-4 xl:grid-cols-3">
+      <ol className="lf-path flex flex-col gap-1.5 lg:grid lg:grid-cols-3 lg:gap-4">
         {units.map((u, n) => (
           <Fragment key={u.id}>
             <Row unit={u} number={n + 1} done={done.includes(u.id)} now={next?.id === u.id} />
@@ -89,13 +88,12 @@ function Row({ unit, number, done, now }: { unit: PathUnit & { photo: string }; 
   return (
     <li>
       <Link href={`/course/${unit.id}`} className="lf-tap flex h-full items-center gap-4 rounded-[20px] p-3 lg:flex-col lg:items-stretch lg:gap-2 lg:border" style={{ borderColor: 'var(--line)', background: now ? 'var(--accent-soft)' : undefined }}>
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={unit.photo} alt="" loading="lazy" className="lf-thumb lg:!h-[150px] lg:!w-full lg:!shadow-none" />
+        <Photo src={unit.photo} sizes="(min-width: 1024px) 300px, 76px" className="lf-thumb lg:!h-[150px] lg:!w-full lg:!shadow-none" />
         <span className="min-w-0 flex-1">
           <small className="block text-xs" style={{ color: 'var(--muted)' }}>Lección {number}</small>
           <b className="block leading-tight">{unit.title}</b>
           <small style={{ color: now ? 'var(--accent)' : 'var(--muted)', fontWeight: now ? 700 : 400 }}>
-            {unit.words} palabras{done ? ' · terminada' : step ? ` · paso ${Math.min(step + 1, STEPS)} de ${STEPS}` : ''}
+            {unit.words} palabras{done ? ' · terminada' : step ? ' · a medias' : ''}
           </small>
         </span>
         <span className="lf-round lg:hidden" style={done ? { background: 'var(--accent)', color: '#fff' } : now ? { background: 'var(--lime)' } : { background: '#fff', border: '1.5px solid var(--line)' }}>

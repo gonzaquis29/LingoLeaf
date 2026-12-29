@@ -1,123 +1,41 @@
 'use client'
 
-import { useEffect, useState, useTransition, type FormEvent } from 'react'
-import { saveWord } from '@/app/actions/vocabulary'
-import { authInputStyle, authButtonStyle } from '@/components/Auth/authStyles'
-import { COLORS, CARD_RADIUS, accentBase } from '@/lib/theme'
-import type { ErrorKey } from '@/lib/i18n/dict'
-import { useT } from '@/components/i18n/I18nProvider'
-import type { Language, WordStatus } from '@/types'
+import { useEffect, useRef, useState, type FormEvent } from 'react'
+import { enqueue } from '@/lib/outbox'
+import { t } from '@/lib/i18n/t'
+import type { Language } from '@/types'
 
-interface SavedRow {
-  id: string
-  word: string
-  translation: string
-  context?: string
-  language: Language
-  status: WordStatus
-  repetitions: number
-  due_date: string
-  created_at: string
-}
+// Una palabra suelta, que no viene de un texto. <dialog> trae foco atrapado y cierre con Escape.
+export function AddWordModal({ language, onClose, onSaved }: { language: Language; onClose: () => void; onSaved: () => void }) {
+  const ref = useRef<HTMLDialogElement>(null)
+  const [pending, setPending] = useState(false)
+  useEffect(() => ref.current?.showModal(), [])
 
-// AC US5.5: formulario simple para agregar una palabra suelta al vocabulario del idioma activo,
-// sin que venga de un texto — abierto desde el botón "+" de la pantalla de Vocabulario.
-export function AddWordModal({
-  language,
-  onClose,
-  onSaved,
-}: {
-  language: Language
-  onClose: () => void
-  onSaved: (row: SavedRow) => void
-}) {
-  const t = useT()
-  const [word, setWord] = useState('')
-  const [translation, setTranslation] = useState('')
-  const [context, setContext] = useState('')
-  const [error, setError] = useState<ErrorKey | null>(null)
-  const [isPending, startTransition] = useTransition()
-
-  useEffect(() => {
-    const onKey = (e: KeyboardEvent) => e.key === 'Escape' && onClose()
-    document.addEventListener('keydown', onKey)
-    return () => document.removeEventListener('keydown', onKey)
-  }, [onClose])
-
-  function handleSubmit(e: FormEvent) {
+  async function submit(e: FormEvent<HTMLFormElement>) {
     e.preventDefault()
-    setError(null)
-    startTransition(async () => {
-      const result = await saveWord({ word, translation, context: context || undefined, language })
-      if (result.error) {
-        setError(result.error)
-        return
-      }
-      onSaved({
-        id: crypto.randomUUID(),
-        word,
-        translation,
-        context: context || undefined,
-        language,
-        status: 'new',
-        repetitions: 0,
-        due_date: new Date().toISOString(),
-        created_at: new Date().toISOString(),
-      })
-    })
+    const data = new FormData(e.currentTarget)
+    const get = (k: string) => String(data.get(k) ?? '').trim()
+    if (!get('word') || !get('meaning')) return
+    setPending(true)
+    await enqueue({ type: 'words', language, words: [{ word: get('word'), meaning: get('meaning'), context: get('context') || undefined }] })
+    onSaved()
   }
 
   return (
-    <div
-      className="fixed inset-0 z-50 flex items-center justify-center p-6"
-      style={{ background: 'rgba(20,24,28,0.4)' }}
-      onClick={onClose}
-    >
-      <form
-        role="dialog"
-        aria-modal="true"
-        aria-label={t('vocab_add_word')}
-        onClick={(e) => e.stopPropagation()}
-        onSubmit={handleSubmit}
-        className="w-full"
-        style={{ maxWidth: 380, background: '#fff', borderRadius: CARD_RADIUS, padding: '28px 24px' }}
-      >
-        <h2 className="font-jakarta mb-4" style={{ fontSize: 18, fontWeight: 800, color: COLORS.ink }}>
-          {t('vocab_add_word')}
-        </h2>
-        <input autoFocus value={word} onChange={(e) => setWord(e.target.value)} placeholder={t('vocab_word')} required style={authInputStyle} />
-        <input
-          value={translation}
-          onChange={(e) => setTranslation(e.target.value)}
-          placeholder={t('vocab_translation')}
-          required
-          style={authInputStyle}
-        />
-        <input
-          value={context}
-          onChange={(e) => setContext(e.target.value)}
-          placeholder={t('vocab_context')}
-          style={{ ...authInputStyle, marginBottom: 8 }}
-        />
-        {error && (
-          <p role="alert" className="text-sm" style={{ color: 'oklch(58% 0.20 25)' }}>
-            {t(error)}
-          </p>
-        )}
-        <div className="mt-3 flex items-center gap-4">
-          <button type="button" onClick={onClose} className="text-sm underline" style={{ color: COLORS.muted }}>
-            {t('vocab_cancel')}
-          </button>
-          <button
-            type="submit"
-            disabled={isPending}
-            className="font-jakarta"
-            style={{ ...authButtonStyle(accentBase(language)), width: 'auto', padding: '10px 22px', marginTop: 0 }}
-          >
-            {isPending ? t('common_saving') : t('vocab_save')}
-          </button>
+    <dialog ref={ref} onClose={onClose} aria-labelledby="add-word" className="m-auto w-[380px] max-w-[calc(100vw-32px)] rounded-[22px] p-6 backdrop:bg-black/40">
+      <form onSubmit={submit} className="flex flex-col gap-4">
+        <h2 id="add-word" className="text-xl font-extrabold">{t('vocab_add_word')}</h2>
+        {([['word', t('vocab_word'), 100], ['meaning', t('vocab_translation'), 500], ['context', t('vocab_context'), 300]] as const).map(([name, label, max]) => (
+          <label key={name} className="text-sm font-bold">
+            {label}
+            <input name={name} maxLength={max} required={name !== 'context'} autoComplete="off" className="lf-option mt-1 w-full px-4 py-3 text-base font-normal" />
+          </label>
+        ))}
+        <div className="flex justify-end gap-3">
+          <button type="button" onClick={onClose} className="lf-btn lf-btn-soft">{t('vocab_cancel')}</button>
+          <button type="submit" disabled={pending} className="lf-btn">{pending ? t('common_saving') : t('vocab_save')}</button>
         </div>
       </form>
-    </div>
+    </dialog>
   )
 }

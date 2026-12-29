@@ -54,6 +54,11 @@ export function newCardState() {
   return { ease_factor: 2.5, interval_days: 0, repetitions: 0, due_date: new Date().toISOString(), status: 'new' as WordStatus }
 }
 
+// «Ya la sé»: entra directo como conocida, con el primer repaso a las tres semanas.
+export function knownCardState() {
+  return { ease_factor: 2.5, interval_days: 21, repetitions: 4, due_date: new Date(Date.now() + 21 * 86400000).toISOString(), status: 'known' as WordStatus }
+}
+
 // Nivel de familiaridad 1-4 dentro de 'learning' (estilo LingQ), derivado de repetitions.
 export function wordLevel(repetitions: number): 1 | 2 | 3 | 4 {
   return Math.min(Math.max(repetitions, 1), 4) as 1 | 2 | 3 | 4

@@ -196,6 +196,8 @@ revoke all on function public.report_error(text, text, text, text), public.file_
 grant execute on function public.report_error(text, text, text, text), public.file_complaint(jsonb) to anon, authenticated;
 
 -- 7. Lecturas nuevas de nivel inicial.
+alter table public.grammar_points add column if not exists explanation_lang text not null default 'es';
+alter table public.comprehension_questions add column if not exists explanation_lang text not null default 'es';
 --LECTURAS--
 notify pgrst, 'reload schema';
 commit;

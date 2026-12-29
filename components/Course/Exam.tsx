@@ -3,9 +3,8 @@
 import { useEffect, useState } from 'react'
 import { Choices } from '@/components/Course/Items'
 import { Lines } from '@/components/Course/Spoken'
-import { recordStudy } from '@/app/actions/course'
+import { enqueue } from '@/lib/outbox'
 import { recordAnswer, readStore, useStore, writeStore } from '@/lib/localStore'
-import { COLORS } from '@/lib/theme'
 import type { Item } from '@/lib/practice'
 import type { Language } from '@/types'
 
@@ -18,11 +17,12 @@ export interface ExamPart {
 }
 
 interface Result {
+  at?: number
   date: string
   scores: Record<string, [right: number, total: number]>
 }
 
-// Simulacro con reloj: no se corrige nada hasta entregar o hasta que se acabe el tiempo.
+// Práctica con reloj: no se corrige nada hasta entregar o hasta que se acabe el tiempo.
 export function Exam({ id, language, minutes, parts }: { id: string; language: Language; minutes: number; parts: ExamPart[] }) {
   // El intento en curso se guarda: recargar o salir no lo pierde, y el reloj sigue corriendo.
   const runKey = `lf-examrun-${id}`
@@ -51,11 +51,11 @@ export function Exam({ id, language, minutes, parts }: { id: string; language: L
         if (item.key in answers) recordAnswer(item, right)
       }
     }
-    writeStore(`lf-exam-${id}`, [...readStore<Result[]>(`lf-exam-${id}`, []), { date: new Date().toLocaleDateString('es'), scores }].slice(-10))
+    writeStore(`lf-exam-${id}`, [...readStore<Result[]>(`lf-exam-${id}`, []), { at: Date.now(), date: new Date().toLocaleDateString('es'), scores }].slice(-10))
     setResult(answers)
     setAsking(false)
     writeStore(runKey, null)
-    void recordStudy(15)
+    void enqueue({ type: 'study', kind: 'exam' })
     window.scrollTo({ top: 0 })
   }
 
@@ -90,20 +90,20 @@ export function Exam({ id, language, minutes, parts }: { id: string; language: L
         </div>
       )}
       {!started ? (
-        <button type="button" className="rounded-full px-6 py-3 text-sm font-bold text-white" style={{ background: COLORS.ink }} onClick={() => { setLeft(minutes * 60); writeStore(runKey, { end: Date.now() + minutes * 60000, answers: {} }) }}>
+        <button type="button" className="lf-btn" onClick={() => { setLeft(minutes * 60); writeStore(runKey, { end: Date.now() + minutes * 60000, answers: {} }) }}>
           Empezar ({minutes} minutos)
         </button>
       ) : (
         <>
           {running && (
-            <p className="sticky top-[68px] z-10 -mx-2 rounded-lg bg-white px-2 py-2 text-sm font-bold" role="timer">
+            <p className="lf-timer sticky z-10 -mx-2 rounded-lg bg-white px-2 py-2 text-base font-bold" role="timer">
               Tiempo: {Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}
             </p>
           )}
           {parts.map((part) => (
             <section key={part.title} className="mt-8">
-              <h2 className="font-jakarta mb-2 text-lg font-bold">{part.skill}: {part.title}</h2>
-              {part.text && <p className="whitespace-pre-line text-[15px] leading-7">{part.text}</p>}
+              <h2 className="mb-2 text-xl font-extrabold">{part.skill}: {part.title}</h2>
+              {part.text && <p lang={language} className="whitespace-pre-line text-lg leading-8">{part.text}</p>}
               {part.lines && <Lines lines={part.lines} language={language} hidden locked={!finished} />}
               <div className="mt-4 flex flex-col gap-4">
                 {part.items.map((item) => (
@@ -114,7 +114,7 @@ export function Exam({ id, language, minutes, parts }: { id: string; language: L
           ))}
           <div className="mt-8 text-center">
             {finished ? (
-              <button type="button" className="text-sm underline" onClick={() => { setResult(null); setLeft(minutes * 60) }}>
+              <button type="button" className="lf-btn lf-btn-soft" onClick={() => { setResult(null); setLeft(minutes * 60) }}>
                 Volver a empezar
               </button>
             ) : asking ? (

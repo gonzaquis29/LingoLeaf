@@ -9,17 +9,17 @@ export function DeleteText({ id, title }: { id: string; title: string }) {
   const [failed, setFailed] = useState(false)
   const [pending, start] = useTransition()
   return (
-    <div className="relative z-10 text-center text-xs">
+    <div className="relative z-10 text-center text-sm">
       <button
         type="button"
-        className="underline opacity-70"
+        className="min-h-[44px] px-3 underline"
         disabled={pending}
         aria-label={`Borrar ${title}`}
         onClick={() => (asking ? start(async () => setFailed(!(await deleteText(id)).ok)) : setAsking(true))}
       >
         {asking ? 'Toca otra vez para borrarlo' : 'Borrar'}
       </button>
-      {failed && <p>No se pudo borrar (falta ejecutar migration_v8).</p>}
+      {failed && <p>No se pudo borrar. Inténtalo otra vez.</p>}
     </div>
   )
 }

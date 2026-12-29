@@ -31,6 +31,6 @@ export async function proxy(request: NextRequest) {
 }
 
 export const config = {
-  // api/translate no usa la sesión (cliente admin + caché pública), así que no paga getUser().
-  matcher: ['/((?!_next/static|_next/image|api/translate|favicon.ico|.*\\.(?:svg|png|jpg|jpeg|gif|webp)$).*)'],
+  // Los archivos y las páginas de texto no usan la sesión.
+  matcher: ['/((?!_next/static|_next/image|dict/|photos/|audio/|terminos|privacidad|reembolsos|contacto|creditos|muestra|adios|.*\\.(?:ico|svg|png|jpg|jpeg|gif|webp|mp3|json|js|txt|xml|html)$).*)'],
 }

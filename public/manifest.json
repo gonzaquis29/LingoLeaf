@@ -1,11 +1,13 @@
 {
   "name": "LingoLeaf",
   "short_name": "LingoLeaf",
-  "description": "Lectura interactiva y vocabulario con repetición espaciada, gratis.",
-  "start_url": "/library",
+  "description": "Idiomas para hispanohablantes: lecciones, lecturas y repaso de palabras.",
+  "lang": "es",
+  "start_url": "/today",
+  "scope": "/",
   "display": "standalone",
-  "background_color": "#FAFAFB",
-  "theme_color": "#14181C",
+  "background_color": "#ffffff",
+  "theme_color": "#0e5a45",
   "icons": [
     { "src": "/icon-192.png", "sizes": "192x192", "type": "image/png" },
     { "src": "/icon-512.png", "sizes": "512x512", "type": "image/png" }

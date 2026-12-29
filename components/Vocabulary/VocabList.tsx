@@ -1,204 +1,125 @@
 'use client'
 
-import { updateTranslation } from '@/app/actions/vocabulary'
-import { useMemo, useState } from 'react'
+import { useState, useTransition } from 'react'
+import Link from 'next/link'
+import { useRouter } from 'next/navigation'
+import { exportWords, removeWord, updateTranslation } from '@/app/actions/vocabulary'
 import { wordLevel } from '@/lib/srs'
 import { downloadCsv, downloadAnki } from '@/lib/export'
-import { COLORS, CARD_RADIUS, accentBase, pillButtonStyle } from '@/lib/theme'
-import { EmptyState } from '@/components/Shared/EmptyState'
+import { COLORS } from '@/lib/theme'
 import { AddWordModal } from '@/components/Vocabulary/AddWordModal'
-import { useT } from '@/components/i18n/I18nProvider'
-import type { DictKey } from '@/lib/i18n/dict'
+import { ListenButton } from '@/components/Audio/ListenButton'
+import { Word } from '@/components/Shared/Word'
+import { t } from '@/lib/i18n/t'
 import type { Language, WordStatus } from '@/types'
 
-interface VocabRow {
+export interface VocabRow {
   id: string
   word: string
   translation: string
-  context?: string
-  language: Language
+  context?: string | null
   status: WordStatus
   repetitions: number
   due_date: string
-  created_at: string
   pinyin?: string
+  gender?: string
 }
 
-const STATUS_LABEL_KEY: Record<WordStatus, DictKey> = {
-  new: 'vocab_status_new',
-  learning: 'vocab_status_learning',
-  known: 'vocab_status_known',
-}
-const STATUS_COLOR: Record<WordStatus, string> = {
-  new: COLORS.stateNew,
-  learning: COLORS.stateLearning,
-  known: COLORS.stateKnown,
-}
+const STATUS_COLOR: Record<WordStatus, string> = { new: COLORS.stateNew, learning: COLORS.stateLearning, known: COLORS.stateKnown }
+const STATUS_KEY = { new: 'vocab_status_new', learning: 'vocab_status_learning', known: 'vocab_status_known' } as const
 
-// AC US5.1/US5.2: lista completa con traducción/contexto, filtro por estado (el idioma ya viene
-// filtrado por el idioma activo — US1.7), y nivel 1-4 visible en las palabras "aprendiendo".
-export function VocabList({ words, language }: { words: VocabRow[]; language: Language }) {
-  const t = useT()
-  const [filter, setFilter] = useState<'all' | WordStatus>('all')
+export function VocabList({ words, language, status, searching, empty }: { words: VocabRow[]; language: Language; status?: WordStatus; searching?: boolean; empty?: boolean }) {
+  const router = useRouter()
   const [rows, setRows] = useState(words)
-  const [modalOpen, setModalOpen] = useState(false)
-  const [exportOpen, setExportOpen] = useState(false)
+  const [adding, setAdding] = useState(false)
+  const [editing, setEditing] = useState<{ id: string; value: string } | null>(null)
+  const [message, setMessage] = useState('')
+  const [pending, start] = useTransition()
 
-  const filtered = useMemo(() => (filter === 'all' ? rows : rows.filter((r) => r.status === filter)), [rows, filter])
-
-  // AC US8.1/US8.2: exporta lo que está filtrado ahora mismo (idioma ya viene fijado por el
-  // idioma activo — US1.7 — y el estado por el filtro de esta pantalla).
-  function handleExportCsv() {
-    setExportOpen(false)
-    downloadCsv(filtered, `vocabulario-${language}.csv`)
+  function download(kind: 'csv' | 'anki') {
+    start(async () => {
+      const all = await exportWords(language, status).catch(() => null)
+      if (!all) return setMessage('No se pudo preparar el archivo. Revisa tu conexión e inténtalo otra vez.')
+      setMessage('')
+      if (kind === 'csv') downloadCsv(all, `vocabulario-${language}.csv`)
+      else downloadAnki(all, `LingoLeaf-${language}`)
+    })
   }
 
-  function handleExportAnki() {
-    setExportOpen(false)
-    downloadAnki(filtered, `LingoLeaf-${language}`)
+  function save(row: VocabRow, value: string) {
+    setEditing(null)
+    if (!value.trim() || value === row.translation) return
+    start(async () => {
+      const result = await updateTranslation({ word: row.word, language, translation: value }).catch(() => ({ error: true }))
+      setMessage(result.error ? 'No se pudo guardar el cambio.' : '')
+      if (!result.error) setRows((all) => all.map((r) => (r.id === row.id ? { ...r, translation: value.trim() } : r)))
+    })
+  }
+
+  function remove(row: VocabRow) {
+    start(async () => {
+      const result = await removeWord({ word: row.word, language }).catch(() => ({ error: true }))
+      setMessage(result.error ? 'No se pudo quitar la palabra.' : `«${row.word}» ya no está en tu repaso.`)
+      if (!result.error) setRows((all) => all.filter((r) => r.id !== row.id))
+    })
   }
 
   return (
-    <div className="relative">
-      <div className="mb-5 flex items-center justify-between gap-3">
-        <div className="lf-scroll-x -ml-5 flex min-w-0 gap-2 pl-5 pr-2 sm:ml-0 sm:flex-wrap sm:overflow-visible sm:p-0">
-          {(['all', 'new', 'learning', 'known'] as const).map((f) => (
-            <button
-              key={f}
-              type="button"
-              onClick={() => setFilter(f)}
-              style={{ ...pillButtonStyle(filter === f, accentBase(language)), flexShrink: 0, whiteSpace: 'nowrap', display: 'flex', alignItems: 'center', gap: 6 }}
-            >
-              {f !== 'all' && (
-                <span className="h-2 w-2 rounded-full" style={{ background: STATUS_COLOR[f], boxShadow: filter === f ? '0 0 0 1.5px #fff' : undefined }} aria-hidden="true" />
-              )}
-              {f === 'all' ? t('vocab_filter_all') : t(STATUS_LABEL_KEY[f])}
-            </button>
-          ))}
-        </div>
-
-        <div className="relative">
-          <button
-            type="button"
-            onClick={() => setExportOpen((o) => !o)}
-            aria-expanded={exportOpen}
-            className="shrink-0 cursor-pointer rounded-full px-4 py-2 text-xs font-bold"
-            style={{ border: '1px solid rgba(20,24,28,0.14)', color: COLORS.ink }}
-          >
-            {t('vocab_export')}
-          </button>
-          {exportOpen && (
-          <div
-            className="absolute right-0 top-[38px] z-30 w-[190px] rounded-2xl p-2"
-            style={{ background: '#fff', boxShadow: '0 12px 30px rgba(20,24,28,0.18)' }}
-          >
-            <button
-              type="button"
-              onClick={handleExportCsv}
-              disabled={filtered.length === 0}
-              className="block w-full rounded-lg px-3 py-2.5 text-left text-sm disabled:opacity-50"
-              style={{ color: COLORS.ink }}
-            >
-              CSV
-            </button>
-            <button
-              type="button"
-              onClick={handleExportAnki}
-              disabled={filtered.length === 0}
-              className="block w-full rounded-lg px-3 py-2.5 text-left text-sm disabled:opacity-50"
-              style={{ color: COLORS.ink }}
-            >
-              {t('vocab_export_anki')}
-            </button>
+    <div>
+      {!searching && !empty && (
+        <div className="mb-4 flex flex-wrap items-center justify-between gap-3">
+          <nav className="flex flex-wrap gap-2" aria-label="Filtrar por estado">
+            {([undefined, 'new', 'learning', 'known'] as const).map((s) => (
+              <Link key={s ?? 'all'} href={s ? `/vocabulary?estado=${s}` : '/vocabulary'} aria-current={status === s ? 'true' : undefined} className="lf-chip lf-pick">{s ? t(STATUS_KEY[s]) : t('vocab_filter_all')}</Link>
+            ))}
+          </nav>
+          <div className="flex flex-wrap items-center gap-3 text-sm font-bold">
+            <button type="button" className="underline" disabled={pending} onClick={() => download('csv')}>Descargar CSV</button>
+            <button type="button" className="underline" disabled={pending} onClick={() => download('anki')}>{t('vocab_export_anki')}</button>
           </div>
-          )}
         </div>
-      </div>
-
-      {filtered.length === 0 ? (
-        rows.length === 0 ? (
-          <EmptyState
-            scene="languages"
-            title={t('empty_vocab_title')}
-            hint={t('empty_vocab_hint')}
-            href="/library"
-            cta={t('empty_vocab_cta')}
-            accent={accentBase(language)}
-          />
-        ) : (
-          <p className="text-sm" style={{ color: COLORS.muted }}>
-            {t('vocab_empty_filter')}
-          </p>
-        )
+      )}
+      <p role="status" className="text-sm font-semibold">{message}</p>
+      {rows.length === 0 ? (
+        <div className="lf-panel text-center">
+          <h2 className="text-lg font-extrabold">{empty ? t('empty_vocab_title') : t('vocab_empty_filter')}</h2>
+          {empty && <p className="mb-4 mt-1 text-sm" style={{ color: 'var(--muted)' }}>{t('empty_vocab_hint')}</p>}
+          {empty && <Link href="/course" className="lf-btn">Ir al curso</Link>}
+        </div>
       ) : (
         <ul className="flex flex-col gap-2">
-          {filtered.map((row) => (
-            <li
-              key={row.id}
-              className="flex items-center justify-between gap-4 p-4"
-              style={{ background: COLORS.creamCard, borderRadius: CARD_RADIUS, border: '1px solid rgba(20,24,28,0.08)' }}
-            >
-              <div className="min-w-0">
-                <p className="font-jakarta" style={{ fontWeight: 700, color: COLORS.ink, fontSize: 15 }}>
-                  {row.word}
-                  {row.pinyin && <span className="ml-2 font-normal">{row.pinyin}</span>}
-                </p>
-                <p className="text-sm" style={{ color: COLORS.muted }}>
-                  {row.translation}{' '}
-                  <button
-                    type="button"
-                    className="text-xs underline"
-                    onClick={async () => {
-                      const value = window.prompt(t('bubble_edit'), row.translation)?.trim()
-                      if (!value) return
-                      const result = await updateTranslation(row.id, value)
-                      if (!result.error) setRows((all) => all.map((r) => (r.id === row.id ? { ...r, translation: value } : r)))
-                    }}
-                  >
-                    {t('bubble_edit')}
-                  </button>
-                </p>
-                {row.context && (
-                  <p className="mt-1 truncate text-xs italic" style={{ color: COLORS.muted, maxWidth: 340 }}>
-                    &quot;{row.context}&quot;
-                  </p>
+          {rows.map((row) => (
+            <li key={row.id} className="lf-panel flex flex-wrap items-start justify-between gap-x-4 gap-y-2 !p-4">
+              <div className="min-w-0 flex-1 basis-[240px]">
+                <p className="text-lg font-bold" lang={language}><Word word={row.word} gender={row.gender} /> {row.pinyin && <span className="ml-1 text-base font-normal">{row.pinyin}</span>}</p>
+                {editing?.id === row.id ? (
+                  <form className="mt-1 flex gap-2" onSubmit={(e) => { e.preventDefault(); save(row, editing.value) }}>
+                    <input autoFocus value={editing.value} maxLength={500} aria-label={t('bubble_edit')} onChange={(e) => setEditing({ id: row.id, value: e.target.value })} onKeyDown={(e) => e.key === 'Escape' && setEditing(null)} className="lf-option min-w-0 flex-1 px-3 py-2 text-base" />
+                    <button type="submit" className="text-sm font-bold underline">{t('vocab_save')}</button>
+                  </form>
+                ) : (
+                  <p className="text-base">{row.translation}</p>
                 )}
-              </div>
-              <div className="shrink-0 text-right">
-                <span className="flex items-center justify-end gap-1.5 text-xs font-semibold" style={{ color: COLORS.ink }}>
-                  <span className="h-2 w-2 rounded-full" style={{ background: STATUS_COLOR[row.status] }} aria-hidden="true" />
-                  {t(STATUS_LABEL_KEY[row.status])}
-                  {row.status === 'learning' ? ` · ${t('vocab_level_short')} ${wordLevel(row.repetitions)}/4` : ''}
-                </span>
-                <p className="mt-0.5 text-[11px]" style={{ color: COLORS.muted }}>
-                  {t('vocab_due')} {new Date(row.due_date).toLocaleDateString('es', { timeZone: 'America/Lima' })}
+                {row.context && <p className="mt-1 text-sm" lang={language} style={{ color: 'var(--muted)' }}>{row.context}</p>}
+                <p className="mt-2 flex gap-4 text-sm" style={{ color: 'var(--muted)' }}>
+                  <button type="button" className="underline" onClick={() => setEditing({ id: row.id, value: row.translation })}>{t('bubble_edit')}</button>
+                  <button type="button" className="underline" disabled={pending} onClick={() => remove(row)}>Quitar</button>
                 </p>
+              </div>
+              <div className="flex flex-col items-end gap-1.5 text-right">
+                <ListenButton word={row.word} language={language} />
+                <span className="flex items-center gap-1.5 text-xs font-semibold">
+                  <span className="h-2 w-2 rounded-full" style={{ background: STATUS_COLOR[row.status] }} aria-hidden="true" />
+                  {t(STATUS_KEY[row.status])}{row.status === 'learning' && ` · ${t('vocab_level_short')} ${wordLevel(row.repetitions)}/4`}
+                </span>
+                <span className="text-xs" style={{ color: 'var(--muted)' }} suppressHydrationWarning>{t('vocab_due')} {new Date(row.due_date).toLocaleDateString('es', { day: 'numeric', month: 'short' })}</span>
               </div>
             </li>
           ))}
         </ul>
       )}
-
-      <button
-        type="button"
-        onClick={() => setModalOpen(true)}
-        className="fixed bottom-[88px] right-5 flex h-14 w-14 items-center justify-center rounded-full text-2xl text-white md:bottom-8 md:right-8"
-        style={{ background: accentBase(language), boxShadow: '0 12px 30px rgba(20,24,28,0.25)' }}
-        aria-label={t('vocab_add_aria')}
-      >
-        +
-      </button>
-
-      {modalOpen && (
-        <AddWordModal
-          language={language}
-          onClose={() => setModalOpen(false)}
-          onSaved={(row) => {
-            setRows((r) => [row, ...r])
-            setModalOpen(false)
-          }}
-        />
-      )}
+      {!searching && <button type="button" className="lf-btn lf-btn-soft mt-5" onClick={() => setAdding(true)}>+ {t('vocab_add_word')}</button>}
+      {adding && <AddWordModal language={language} onClose={() => setAdding(false)} onSaved={() => { setAdding(false); router.refresh() }} />}
     </div>
   )
 }

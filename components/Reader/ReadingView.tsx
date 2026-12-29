@@ -3,6 +3,8 @@
 import { Fragment, useMemo, useState, type ComponentProps } from 'react'
 import Link from 'next/link'
 import { InteractiveText } from '@/components/Reader/InteractiveText'
+import { Photo } from '@/components/Shared/Photo'
+import { VoiceNotice } from '@/components/Audio/VoiceNotice'
 import { useSpeechQueue } from '@/lib/useSpeechQueue'
 
 const SIZES = [18, 21, 25]
@@ -45,14 +47,14 @@ export function ReadingView({ header, cover, audio, children, ...text }: TextPro
       <div className="sticky top-0 z-20 bg-white">
         <div className="flex items-center justify-between gap-3 py-3">
           <Link href="/library" aria-label="Salir de la lectura" className="lf-round !bg-white text-lg">✕</Link>
-          <div role="tablist" className="flex rounded-full p-1" style={{ background: 'var(--accent-soft)' }}>
+          <div role="group" aria-label="Cómo leer" className="flex rounded-full p-1" style={{ background: 'var(--accent-soft)' }}>
             {(['text', 'sentences'] as const).map((m) => (
-              <button key={m} type="button" role="tab" aria-selected={mode === m} onClick={() => change(m)} className="rounded-full px-4 py-1.5 text-sm font-bold" style={mode === m ? { background: '#fff', color: 'var(--accent)' } : { color: 'var(--muted)' }}>
+              <button key={m} type="button" aria-pressed={mode === m} onClick={() => change(m)} className="rounded-full px-4 py-2.5 text-sm font-bold" style={mode === m ? { background: '#fff', color: 'var(--accent)' } : { color: 'var(--muted)' }}>
                 {m === 'text' ? 'Texto' : 'Por frases'}
               </button>
             ))}
           </div>
-          <button type="button" aria-label="Cambiar tamaño de letra" onClick={() => setSize((size + 1) % SIZES.length)} className="h-[42px] w-[42px] text-[17px] font-extrabold">Aa</button>
+          <button type="button" aria-label="Cambiar tamaño de letra" onClick={() => setSize((size + 1) % SIZES.length)} className="h-[42px] w-[42px] text-lg font-extrabold">Aa</button>
         </div>
         <div className="h-[3px]" style={{ background: 'var(--accent-soft)' }}><i className="block h-full" style={{ width: `${progress}%`, background: 'var(--accent)' }} /></div>
       </div>
@@ -60,10 +62,10 @@ export function ReadingView({ header, cover, audio, children, ...text }: TextPro
       <div className="pt-5">
         {!single && (
           <>
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={cover} alt="" className="mb-4 h-[190px] w-full rounded-3xl object-cover lg:h-[260px]" />
+            <Photo src={cover} eager sizes="(min-width: 1024px) 900px, 100vw" className="mb-4 h-[190px] w-full rounded-3xl object-cover lg:h-[260px]" />
             {header}
             {audio}
+            <VoiceNotice language={language} />
           </>
         )}
         {single && <p className="mb-4 text-center text-sm" style={{ color: 'var(--muted)' }}>Frase {at + 1} de {sentences.length}</p>}
@@ -81,7 +83,7 @@ export function ReadingView({ header, cover, audio, children, ...text }: TextPro
             {words.length > 0 && (
               <div className="rounded-[18px] p-4" style={{ background: 'var(--accent-soft)' }}>
                 <b className="mb-1 block text-sm">Palabra por palabra</b>
-                <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-[15px]">
+                <dl className="grid grid-cols-[auto_1fr] gap-x-4 gap-y-1 text-base">
                   {words.map((w) => (
                     <Fragment key={w}>
                       <dt className="font-bold" lang={language}>{w}</dt>
@@ -107,9 +109,9 @@ export function ReadingView({ header, cover, audio, children, ...text }: TextPro
           </button>
           <div className="min-w-0 flex-1">
             <div className="h-1.5 overflow-hidden rounded-full bg-white/20"><i className="block h-full" style={{ width: `${progress}%`, background: 'var(--lime)' }} /></div>
-            <small className="mt-1 block text-xs opacity-75">Frase {position + 1} de {sentences.length} · voz sintética</small>
+            <small className="mt-1 block text-xs">Frase {position + 1} de {sentences.length}</small>
           </div>
-          <button type="button" onClick={speed} aria-pressed={slow} className="rounded-full border border-white/30 px-3 py-1.5 text-[13px] font-bold">{slow ? '0,75×' : '1×'}</button>
+          <button type="button" onClick={speed} aria-pressed={slow} className="rounded-full border border-white/30 px-4 py-2.5 text-sm font-bold">{slow ? '0,75×' : '1×'}</button>
         </div>
       )}
     </div>

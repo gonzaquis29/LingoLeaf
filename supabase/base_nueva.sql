@@ -3693,6 +3693,8 @@ revoke all on function public.report_error(text, text, text, text), public.file_
 grant execute on function public.report_error(text, text, text, text), public.file_complaint(jsonb) to anon, authenticated;
 
 -- 7. Lecturas nuevas de nivel inicial.
+alter table public.grammar_points add column if not exists explanation_lang text not null default 'es';
+alter table public.comprehension_questions add column if not exists explanation_lang text not null default 'es';
 insert into texts (title, content, language, level, source, word_count, source_type)
 select 'Le chat du boulanger', 'Dans ma rue, il y a une boulangerie. Le boulanger s''appelle Paul. Il a un gros chat orange, Croissant. Croissant dort devant la porte toute la journée. Les enfants l''adorent. Ils disent « Bonjour, Croissant ! » et le chat ouvre un œil. Aujourd''hui, le chat n''est pas devant la porte. Paul est inquiet. Il cherche dans la rue, dans le parc et sous les voitures. Il ne trouve rien. À midi, une dame arrive avec une boîte. Dans la boîte, il y a Croissant et trois petits chats. Paul rit : « Croissant est une fille ! »', 'fr', 'A1', 'original', 95, 'curated'
 where not exists (select 1 from texts where title = 'Le chat du boulanger');

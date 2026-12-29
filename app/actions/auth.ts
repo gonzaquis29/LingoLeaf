@@ -4,13 +4,15 @@ import { redirect } from 'next/navigation'
 import { revalidatePath } from 'next/cache'
 import { createClient } from '@/lib/supabase/server'
 import { headers } from 'next/headers'
+import { SITE } from '@/lib/site'
 import type { DictKey, ErrorKey } from '@/lib/i18n/dict'
 
 // El error es una clave del diccionario: la acción corre en el servidor sin saber el idioma de la
 // interfaz, así que el formulario (cliente) la traduce.
-export type AuthActionState = { error: ErrorKey } | undefined
-// Los formularios de correo también pueden devolver un aviso que no es un error.
 export type MailActionState = { error: ErrorKey } | { notice: DictKey } | undefined
+
+// Dirección para los enlaces de los correos.
+const origin = async () => (await headers()).get('origin') ?? SITE.url
 
 // AC US1.1: valida formato de email y longitud mínima antes de enviar.
 export async function signUp(
@@ -31,9 +33,11 @@ export async function signUp(
     return { error: 'err_password_mismatch' }
   }
 
+  if (!formData.get('terms')) return { error: 'err_terms' }
+
   const supabase = await createClient()
-  const origin = (await headers()).get('origin')
-  const { data, error } = await supabase.auth.signUp({ email, password, options: { emailRedirectTo: `${origin}/auth/callback?next=/onboarding` } })
+  const accepted = new Date().toISOString()
+  const { data, error } = await supabase.auth.signUp({ email, password, options: { emailRedirectTo: `${await origin()}/auth/callback?next=/onboarding`, data: { terms_accepted_at: accepted } } })
 
   // AC US1.1: si el email ya existe, error genérico — no confirma ni niega la cuenta.
   if (error) {
@@ -43,17 +47,15 @@ export async function signUp(
   // Si Supabase exige confirmar el correo no hay sesión todavía: hay que decirlo.
   if (!data.session) return { notice: 'auth_confirm_sent' }
 
-  // El idioma de la interfaz se calcula en el layout raíz; sin esto sigue mostrando el idioma anterior
-  // después de la redirección.
   revalidatePath('/', 'layout')
   redirect('/onboarding')
 }
 
 // AC US1.3: error genérico si las credenciales son inválidas, sin decir cuál campo falló.
 export async function signIn(
-  _prevState: AuthActionState,
+  _prevState: MailActionState,
   formData: FormData
-): Promise<AuthActionState> {
+): Promise<MailActionState> {
   const email = String(formData.get('email') ?? '').trim()
   const password = String(formData.get('password') ?? '')
 
@@ -68,8 +70,6 @@ export async function signIn(
     return { error: error.code === 'email_not_confirmed' ? 'err_email_unconfirmed' : 'err_bad_credentials' }
   }
 
-  // El idioma de la interfaz se calcula en el layout raíz; sin esto sigue mostrando el idioma anterior
-  // después de la redirección.
   revalidatePath('/', 'layout')
   redirect('/today')
 }
@@ -79,12 +79,11 @@ export async function requestPasswordReset(_prev: MailActionState, formData: For
   const email = String(formData.get('email') ?? '').trim()
   if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return { error: 'err_email_invalid' }
   const supabase = await createClient()
-  const origin = (await headers()).get('origin')
-  await supabase.auth.resetPasswordForEmail(email, { redirectTo: `${origin}/auth/callback?next=/reset` })
+  await supabase.auth.resetPasswordForEmail(email, { redirectTo: `${await origin()}/auth/callback?next=/reset` })
   return { notice: 'auth_reset_sent' }
 }
 
-export async function updatePassword(_prev: AuthActionState, formData: FormData): Promise<AuthActionState> {
+export async function updatePassword(_prev: MailActionState, formData: FormData): Promise<MailActionState> {
   const password = String(formData.get('password') ?? '')
   if (password.length < 8) return { error: 'err_password_short' }
   if (password !== String(formData.get('confirmPassword') ?? '')) return { error: 'err_password_mismatch' }
@@ -92,7 +91,7 @@ export async function updatePassword(_prev: AuthActionState, formData: FormData)
   const { error } = await supabase.auth.updateUser({ password })
   if (error) return { error: 'err_reset_failed' }
   revalidatePath('/', 'layout')
-  redirect('/library')
+  redirect('/today')
 }
 
 // AC US1.4: accesible desde el menú de avatar en cualquier pantalla.

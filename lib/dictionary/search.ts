@@ -21,6 +21,12 @@ export async function search(query: string, from: Language): Promise<Hit[]> {
   const hits: Hit[] = []
   const direct = await lookup(q, from)
   if (direct) hits.push({ word: from === 'zh' ? q : q.toLowerCase(), meaning: direct.translation, pinyin: direct.pinyin })
+  // Del español a lo que enseña el curso, también en chino (cuyo diccionario grande está en inglés).
+  const wanted = plain(q)
+  for (const unit of COURSE)
+    if (unit.language === from)
+      for (const [word, meaning] of unit.words)
+        if (hits.length < 8 && !hits.some((h) => h.word === word) && plain(meaning).split(/[^\p{L}]+/u).includes(wanted)) hits.push({ word, meaning, pinyin: (await lookup(word, from))?.pinyin })
   const name = from === 'zh' ? 'zh-en' : from === 'es' ? null : `${from}-es`
   if (!name) return hits
   const all = await entries<unknown[]>(name, [])
@@ -31,7 +37,7 @@ export async function search(query: string, from: Language): Promise<Hit[]> {
   const boost = (w: string) => (common.has(w) ? -1000 : 0)
   const found: (Hit & { rank: number })[] = []
   for (const word in all) {
-    if (word === q.toLowerCase()) continue
+    if (hits.some((h) => h.word === word)) continue
     if (from === 'zh') {
       for (const [py, defs] of all[word] as [string, string[]][]) {
         const sound = plainPinyin(toneMarks(py)) === plainPinyin(q)

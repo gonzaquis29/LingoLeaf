@@ -1,23 +1,25 @@
-import type { SupabaseClient } from '@supabase/supabase-js'
+// Fechas «AAAA-MM-DD» en una zona horaria. Sin dependencias: se prueba en tests/logica.test.mjs.
+export const dayIn = (zone: string, date = new Date()) => new Intl.DateTimeFormat('en-CA', { timeZone: zone, year: 'numeric', month: '2-digit', day: '2-digit' }).format(date)
 
-const ZONE = process.env.APP_TIMEZONE ?? 'America/Lima'
-const day = (date: Date) => new Intl.DateTimeFormat('en-CA', { timeZone: ZONE }).format(date)
-const yesterday = () => day(new Date(Date.now() - 86400000))
+export const shiftDay = (day: string, by: number) => new Date(Date.parse(`${day}T00:00:00Z`) + by * 86400000).toISOString().slice(0, 10)
 
-export const today = () => day(new Date())
-export const startOfToday = () => new Date(`${today()}T00:00:00${process.env.APP_UTC_OFFSET ?? '-05:00'}`).toISOString()
-
-// La racha sube al guardar o repasar una palabra, una vez por día.
-export async function touchStreak(supabase: SupabaseClient, userId: string) {
-  const { data } = await supabase.from('profiles').select('streak_days, last_active_date').eq('id', userId).single()
-  const today = day(new Date())
-  if (!data || data.last_active_date === today) return
-  const streak = data.last_active_date === yesterday() ? data.streak_days + 1 : 1
-  await supabase.from('profiles').update({ streak_days: streak, last_active_date: today }).eq('id', userId)
+// Instante (ISO) en que empieza el día en esa zona, también con horario de verano.
+export function startOfDay(zone: string, day: string): string {
+  const guess = Date.parse(`${day}T00:00:00Z`)
+  const offsetAt = (instant: number) => {
+    const p = Object.fromEntries(
+      new Intl.DateTimeFormat('en-US', { timeZone: zone, hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric', second: 'numeric' })
+        .formatToParts(new Date(instant))
+        .map((x) => [x.type, Number(x.value)])
+    )
+    return Date.UTC(p.year, p.month - 1, p.day, p.hour, p.minute, p.second) - instant
+  }
+  const first = guess - offsetAt(guess)
+  return new Date(guess - offsetAt(first)).toISOString()
 }
 
 // Si pasó un día entero sin actividad, la racha que se muestra es 0.
-export function currentStreak(profile: { streak_days: number | null; last_active_date?: string | null }) {
+export function currentStreak(profile: { streak_days: number | null; last_active_date?: string | null }, today: string) {
   const last = profile.last_active_date
-  return last === day(new Date()) || last === yesterday() ? (profile.streak_days ?? 0) : 0
+  return last && last >= shiftDay(today, -1) ? (profile.streak_days ?? 0) : 0
 }

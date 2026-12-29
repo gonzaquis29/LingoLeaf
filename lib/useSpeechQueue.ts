@@ -1,8 +1,7 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-
-const LANG: Record<string, string> = { fr: 'fr-FR', zh: 'zh-CN', en: 'en-GB', de: 'de-DE', es: 'es-ES' }
+import { utter } from '@/lib/voice'
 
 // Lee frase por frase con la voz del navegador y dice cuál está sonando, para resaltarla.
 export function useSpeechQueue(sentences: string[], language: string) {
@@ -24,9 +23,7 @@ export function useSpeechQueue(sentences: string[], language: string) {
     const say = (i: number) => {
       if (id !== run.current) return
       if (i >= sentences.length) return setIndex(null)
-      const utterance = new SpeechSynthesisUtterance(sentences[i])
-      utterance.lang = LANG[language] ?? language
-      utterance.rate = 0.95 * rate.current
+      const utterance = utter(sentences[i], language, 0.95 * rate.current)
       utterance.onend = () => (only ? id === run.current && setIndex(null) : say(i + 1))
       utterance.onerror = () => id === run.current && setIndex(null)
       setIndex(i)

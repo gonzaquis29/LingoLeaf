@@ -1,4 +1,4 @@
-import { VocabularyItem } from '@/types'
+import type { VocabularyItem } from '@/types'
 
 type CsvRow = Pick<VocabularyItem, 'word' | 'translation' | 'language' | 'status' | 'created_at'> &
   Partial<Pick<VocabularyItem, 'context'>>

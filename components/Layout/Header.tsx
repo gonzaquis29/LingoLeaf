@@ -1,311 +1,162 @@
 'use client'
 
-import { useEffect, useRef, useState, useTransition } from 'react'
+import { useEffect, useRef, useState, useTransition, type ReactNode } from 'react'
 import Link from 'next/link'
 import { usePathname, useRouter } from 'next/navigation'
 import { signOut } from '@/app/actions/auth'
 import { setActiveLang } from '@/app/actions/profile'
 import { languageInfo, languageName } from '@/lib/languages'
-import { COLORS, accentBase, accentSoft, accentStrong } from '@/lib/theme'
-import { useT, useUiLang, useUserInitial } from '@/components/i18n/I18nProvider'
+import { useUserInitial } from '@/components/UserProvider'
 import { Icon } from '@/components/Shared/Icon'
+import { Logo } from '@/components/Layout/Logo'
 import type { Language } from '@/types'
 
-export function Header({
-  activeLang,
-  learningLanguages,
-  streakDays,
-  dueCount,
-  focus,
-}: {
-  /** Pantallas de concentración (lector): en el celular no hay cabecera ni barra inferior. */
+interface HeaderProps {
+  /** Pantallas de concentración (lección, lectura, repaso): en el celular no hay cabecera ni barra inferior. */
   focus?: boolean
   activeLang?: Language
   learningLanguages?: Language[]
   streakDays?: number
   dueCount?: number
-}) {
-  const t = useT()
-  const uiLang = useUiLang()
-  const initial = useUserInitial()
-  const router = useRouter()
-  const pathname = usePathname()
-  const [openMenu, setOpenMenu] = useState<'lang' | 'user' | null>(null)
-  const [switching, startSwitch] = useTransition()
-  const headerRef = useRef<HTMLElement>(null)
-  const active = activeLang ? languageInfo(activeLang) : undefined
-  const otherLangs = (learningLanguages ?? []).filter((code) => code !== activeLang)
-
-  // Un solo menú abierto a la vez; se cierra con clic fuera, Escape o al navegar.
-  useEffect(() => {
-    if (!openMenu) return
-    const onPointerDown = (e: PointerEvent) => {
-      if (!headerRef.current?.contains(e.target as Node)) setOpenMenu(null)
-    }
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === 'Escape') setOpenMenu(null)
-    }
-    document.addEventListener('pointerdown', onPointerDown)
-    document.addEventListener('keydown', onKey)
-    return () => {
-      document.removeEventListener('pointerdown', onPointerDown)
-      document.removeEventListener('keydown', onKey)
-    }
-  }, [openMenu])
-
-  // Cambiar de idioma no te saca de la pantalla actual. Única excepción: el Lector, donde el texto
-  // abierto está en el idioma anterior y quedarse no mostraría ningún efecto del cambio.
-  function switchLanguage(code: Language) {
-    setOpenMenu(null)
-    startSwitch(async () => {
-      await setActiveLang(code)
-      if (pathname.startsWith('/reader')) router.push('/library')
-    })
-  }
-
-  return (
-    <>
-    {activeLang && <style>{`:root{--accent:${accentBase(activeLang)};--accent-soft:${accentSoft(activeLang)};--accent-strong:${accentStrong(activeLang)}}`}</style>}
-    <SideBar pathname={pathname} activeLang={activeLang} others={otherLangs} streakDays={streakDays} dueCount={dueCount} onLang={switchLanguage} />
-    {!focus && (
-    <>
-    <header
-      ref={headerRef}
-      className="sticky top-0 z-30 mx-auto flex h-[66px] w-full lg:!hidden items-center justify-between gap-3 px-4 sm:px-8"
-      style={{ background: '#fff', borderBottom: '1px solid var(--line)' }}
-    >
-      <Link href="/today" className="flex shrink-0 items-center gap-2.5">
-        <svg width="26" height="26" viewBox="0 0 32 32" aria-hidden="true">
-          <path d="M16 4C25 8 27 18 16 28C5 18 7 8 16 4Z" fill="var(--accent)" />
-          <path d="M16 9V24M16 15L11 11M16 21L21 17" stroke="#FFFFFF" strokeWidth="1.4" strokeLinecap="round" />
-        </svg>
-        <span className="font-jakarta hidden text-[19px] font-extrabold sm:inline" style={{ color: 'var(--accent)' }}>
-          LingoLeaf
-        </span>
-      </Link>
-
-      <nav className="hidden items-center gap-5 md:flex">
-        {sections(pathname, t).map((item) => (
-          <Link key={item.href} href={item.href} aria-current={item.on ? 'page' : undefined} className="flex items-center gap-1.5 py-[22px] text-sm font-semibold" style={{ boxShadow: item.on ? 'inset 0 -3px 0 var(--accent)' : undefined }}>
-            {item.label}
-            {item.href === '/practice' && !!dueCount && <span className="rounded-full px-1.5 text-[10.5px] font-bold" style={{ background: 'var(--lime)', color: 'var(--accent-strong)' }}>{dueCount}</span>}
-          </Link>
-        ))}
-      </nav>
-
-      <div className="flex shrink-0 items-center gap-2 sm:gap-3.5">
-        {typeof streakDays === 'number' && (
-          <Link
-            href="/stats"
-            aria-label={t('nav_progress')}
-            className="flex items-center gap-1.5 rounded-full px-2.5 py-1.5 sm:px-3"
-            style={{ background: 'oklch(92% 0.05 40)' }}
-          >
-            <Icon name="flame" size={15} strokeWidth={2.2} style={{ color: 'oklch(58% 0.17 40)' }} />
-            <span className="text-sm font-bold" style={{ color: 'oklch(42% 0.14 40)' }}>
-              {streakDays}
-            </span>
-          </Link>
-        )}
-
-        {active && (
-          <div className="relative">
-            <button
-              type="button"
-              onClick={() => setOpenMenu(openMenu === 'lang' ? null : 'lang')}
-              aria-haspopup="menu"
-              aria-expanded={openMenu === 'lang'}
-              className="flex cursor-pointer items-center gap-1.5 rounded-full px-2.5 py-1.5"
-              style={{ background: '#fff', border: '1px solid rgba(20,24,28,0.14)', opacity: switching ? 0.6 : 1 }}
-            >
-              <span className="text-[15px]">{active.flag}</span>
-              <span className="hidden text-sm sm:inline">{languageName(activeLang as Language, uiLang)}</span>
-              <span className="text-[11px]" style={{ color: '#6B6E76' }}>
-                ▾
-              </span>
-            </button>
-            {openMenu === 'lang' && (
-              <div
-                role="menu"
-                onClick={() => setOpenMenu(null)}
-                className="absolute right-0 top-[44px] z-40 w-[190px] rounded-2xl p-2"
-                style={{ background: '#fff', boxShadow: '0 12px 30px rgba(20,24,28,0.18)' }}
-              >
-                {otherLangs.map((code) => {
-                  const info = languageInfo(code)
-                  if (!info) return null
-                  return (
-                    <button
-                      key={code}
-                      type="button"
-                      role="menuitem"
-                      onClick={() => switchLanguage(code)}
-                      className="flex w-full items-center gap-2 rounded-lg px-3 py-2.5 text-left text-sm"
-                      style={{ color: '#14181C' }}
-                    >
-                      <span className="text-[15px]">{info.flag}</span>
-                      {languageName(code, uiLang)}
-                    </button>
-                  )
-                })}
-                <Link
-                  href="/profile"
-                  className="mt-1 block rounded-lg px-3 py-2.5 text-left text-sm font-semibold"
-                  style={{ color: COLORS.mossMid, borderTop: otherLangs.length > 0 ? '1px solid rgba(20,24,28,0.08)' : undefined }}
-                >
-                  {t('nav_add_language')}
-                </Link>
-              </div>
-            )}
-          </div>
-        )}
-
-        <div className="relative">
-          <button
-            type="button"
-            onClick={() => setOpenMenu(openMenu === 'user' ? null : 'user')}
-            aria-haspopup="menu"
-            aria-expanded={openMenu === 'user'}
-            aria-label={t('nav_profile')}
-            className="flex h-[34px] w-[34px] cursor-pointer items-center justify-center rounded-full font-jakarta font-bold text-white"
-            style={{ background: 'var(--accent)' }}
-          >
-            {initial || (
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" aria-hidden="true">
-                <path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8ZM4 21a8 8 0 0 1 16 0" />
-              </svg>
-            )}
-          </button>
-          {openMenu === 'user' && (
-          <div
-            role="menu"
-            onClick={(e) => {
-              // Solo al seguir un enlace: cerrar al pulsar «Cerrar sesión» quitaba el formulario antes de enviarlo.
-              if ((e.target as HTMLElement).closest('a')) setOpenMenu(null)
-            }}
-            className="absolute right-0 top-[44px] z-40 w-[200px] rounded-2xl p-2"
-            style={{ background: '#fff', boxShadow: '0 12px 30px rgba(20,24,28,0.18)' }}
-          >
-            <Link href="/stats" className="block rounded-lg px-3 py-2.5 text-left text-sm">{t('nav_progress')}</Link>
-            <Link href="/profile" className="block rounded-lg px-3 py-2.5 text-left text-sm">{t('nav_profile_langs')}</Link>
-            <form action={signOut}>
-              <button
-                type="submit"
-                className="block w-full rounded-lg px-3 py-2.5 text-left text-sm"
-                style={{ color: 'oklch(58% 0.20 25)' }}
-              >
-                {t('nav_sign_out')}
-              </button>
-            </form>
-          </div>
-          )}
-        </div>
-      </div>
-    </header>
-    <BottomNav pathname={pathname} dueCount={dueCount} />
-    </>
-    )}
-    </>
-  )
-}
-
-// En PC la navegación es una barra lateral con todo a la vista.
-function SideBar({ pathname, activeLang, others, streakDays, dueCount, onLang }: { pathname: string; activeLang?: Language; others: Language[]; streakDays?: number; dueCount?: number; onLang: (code: Language) => void }) {
-  const t = useT()
-  const uiLang = useUiLang()
-  const initial = useUserInitial()
-  const main = sections(pathname, t)
-  const active = activeLang ? languageInfo(activeLang) : undefined
-  return (
-    <aside className="lf-side fixed inset-y-0 left-0 z-30 hidden w-[232px] flex-col overflow-y-auto border-r bg-white px-4 py-5 lg:flex" style={{ borderColor: 'var(--line)' }}>
-      <Link href="/today" className="mb-6 flex items-center gap-2.5 px-2">
-        <svg width="28" height="28" viewBox="0 0 32 32" aria-hidden="true">
-          <path d="M16 4C25 8 27 18 16 28C5 18 7 8 16 4Z" fill="var(--accent)" />
-          <path d="M16 9V24M16 15L11 11M16 21L21 17" stroke="#FFFFFF" strokeWidth="1.4" strokeLinecap="round" />
-        </svg>
-        <span className="text-xl font-extrabold" style={{ color: 'var(--accent)' }}>LingoLeaf</span>
-      </Link>
-      <nav aria-label={t('nav_main_aria')} className="flex flex-col gap-1">
-        {main.map((item) => (
-          <Link key={item.href} href={item.href} aria-current={item.on ? 'page' : undefined} className="flex items-center gap-3 rounded-xl px-3 py-2.5 text-[15px] font-bold" style={item.on ? { background: 'var(--accent)', color: '#fff' } : undefined}>
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{NAV_ICONS[item.icon]}</svg>
-            <span className="flex-1">{item.label}</span>
-            {item.href === '/practice' && !!dueCount && <span className="rounded-full px-1.5 text-[11px] font-extrabold" style={{ background: 'var(--lime)', color: 'var(--accent-strong)' }}>{dueCount}</span>}
-          </Link>
-        ))}
-      </nav>
-      <div className="mt-auto flex flex-col gap-2 pt-5">
-        {typeof streakDays === 'number' && (
-          <Link href="/stats" className="flex items-center gap-2 rounded-xl px-3 py-2 text-sm font-extrabold" style={{ background: '#fdf0e6', color: '#c2571a' }}>
-            <Icon name="flame" size={16} strokeWidth={2.2} /> {streakDays} {streakDays === 1 ? 'día seguido' : 'días seguidos'}
-          </Link>
-        )}
-        {active && (
-          <details className="rounded-xl border text-sm" style={{ borderColor: 'var(--line)' }}>
-            <summary className="list-none px-3 py-2 font-bold">{active.flag} {languageName(activeLang as Language, uiLang)} ▾</summary>
-            {others.map((code) => (
-              <button key={code} type="button" onClick={() => onLang(code)} className="block w-full px-3 py-2 text-left">{languageInfo(code)?.flag} {languageName(code, uiLang)}</button>
-            ))}
-            <Link href="/profile" className="block px-3 py-2 font-semibold" style={{ color: 'var(--accent)' }}>{t('nav_add_language')}</Link>
-          </details>
-        )}
-        <details className="rounded-xl border text-sm" style={{ borderColor: 'var(--line)' }}>
-          <summary className="flex cursor-pointer list-none items-center gap-2.5 px-2 py-1.5 font-semibold">
-            <span className="flex h-8 w-8 items-center justify-center rounded-full font-bold text-white" style={{ background: 'var(--accent)' }}>{initial || '·'}</span>
-            {t('nav_profile')} ▾
-          </summary>
-          <Link href="/stats" className="block px-3 py-2">{t('nav_progress')}</Link>
-          <Link href="/profile" className="block px-3 py-2">{t('nav_profile_langs')}</Link>
-          <form action={signOut}>
-            <button type="submit" className="block w-full px-3 py-2 text-left" style={{ color: '#a92f1b' }}>{t('nav_sign_out')}</button>
-          </form>
-        </details>
-      </div>
-    </aside>
-  )
-}
-
-const NAV_ICONS = {
-  home: <path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1v-9Z" />,
-  course: <path d="M12 4 2 9l10 5 10-5-10-5ZM6 11.5V17c3 2.5 9 2.5 12 0v-5.5" />,
-  library: <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15ZM4 20.5A2.5 2.5 0 0 0 6.5 23H20" />,
-  practice: <path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 3v5h5M4 13a8 8 0 0 0 14.5 4.5L20 16m0 5v-5h-5" />,
-  words: <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z" />,
 }
 
 // Las cinco secciones: las mismas en celular y en PC.
-function sections(pathname: string, t: ReturnType<typeof useT>) {
-  const under = (...roots: string[]) => roots.some((r) => pathname === r || pathname.startsWith(`${r}/`))
-  return [
-    { href: '/today', icon: 'home' as const, label: t('nav_today'), on: under('/today') },
-    { href: '/course', icon: 'course' as const, label: t('nav_course'), on: under('/course', '/level') },
-    { href: '/library', icon: 'library' as const, label: t('nav_read'), on: under('/library', '/reader', '/add', '/videos') },
-    { href: '/practice', icon: 'practice' as const, label: t('nav_practice'), on: under('/practice', '/review', '/game', '/mistakes') },
-    { href: '/vocabulary', icon: 'words' as const, label: t('nav_words'), on: under('/vocabulary', '/dictionary') },
-  ]
+const SECTIONS = [
+  { href: '/today', label: 'Hoy', under: ['/today'], icon: <path d="M3 11 12 4l9 7v9a1 1 0 0 1-1 1h-5v-6h-6v6H4a1 1 0 0 1-1-1v-9Z" /> },
+  { href: '/course', label: 'Curso', under: ['/course', '/level'], icon: <path d="M12 4 2 9l10 5 10-5-10-5ZM6 11.5V17c3 2.5 9 2.5 12 0v-5.5" /> },
+  { href: '/library', label: 'Leer', under: ['/library', '/reader', '/add', '/videos'], icon: <path d="M4 5.5A2.5 2.5 0 0 1 6.5 3H20v15H6.5A2.5 2.5 0 0 0 4 20.5v-15ZM4 20.5A2.5 2.5 0 0 0 6.5 23H20" /> },
+  { href: '/practice', label: 'Practicar', under: ['/practice', '/review', '/game', '/mistakes'], icon: <path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 3v5h5M4 13a8 8 0 0 0 14.5 4.5L20 16m0 5v-5h-5" /> },
+  { href: '/vocabulary', label: 'Palabras', under: ['/vocabulary'], icon: <path d="M6 3h12a1 1 0 0 1 1 1v17l-7-4-7 4V4a1 1 0 0 1 1-1Z" /> },
+]
+const isOn = (pathname: string, roots: string[]) => roots.some((r) => pathname === r || pathname.startsWith(`${r}/`))
+const Glyph = ({ children, size }: { children: ReactNode; size: number }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.9" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{children}</svg>
+)
+
+export function Header({ focus, activeLang, learningLanguages = [], streakDays, dueCount = 0 }: HeaderProps) {
+  const initial = useUserInitial()
+  const router = useRouter()
+  const pathname = usePathname()
+  const [switching, startSwitch] = useTransition()
+
+  // Cambiar de idioma no te saca de la pantalla, salvo donde lo abierto es del idioma anterior.
+  const change = (code: Language) =>
+    startSwitch(async () => {
+      await setActiveLang(code)
+      if (pathname.startsWith('/reader')) router.push('/library')
+      else if (pathname.startsWith('/course/')) router.push('/course')
+      else router.refresh()
+    })
+
+  const active = activeLang && languageInfo(activeLang)
+  const langItems = (
+    <>
+      {learningLanguages.filter((code) => code !== activeLang).map((code) => (
+        <button key={code} type="button" onClick={() => change(code)} className="lf-item"><span aria-hidden="true">{languageInfo(code)?.flag}</span>{languageName(code, 'es')}</button>
+      ))}
+      <Link href="/profile#idiomas" className="lf-item">Agregar un idioma</Link>
+    </>
+  )
+  const userItems = (
+    <>
+      <Link href="/stats" className="lf-item">Progreso</Link>
+      <Link href="/profile" className="lf-item">Perfil y ajustes</Link>
+      <form action={signOut}><button type="submit" className="lf-item" style={{ color: 'var(--danger)' }}>Cerrar sesión</button></form>
+    </>
+  )
+  const avatar = <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full font-bold text-white" style={{ background: 'var(--accent)' }}>{initial || <Icon name="user" size={16} />}</span>
+  const streakText = streakDays === 1 ? '1 día seguido' : `${streakDays} días seguidos`
+
+  return (
+    <>
+      <aside className="lf-side fixed inset-y-0 left-0 z-30 hidden w-[232px] flex-col overflow-y-auto border-r bg-white px-4 py-5 lg:flex" style={{ borderColor: 'var(--line)' }}>
+        <Link href="/today" className="mb-6 px-2" aria-label="LingoLeaf, ir a Hoy"><Logo /></Link>
+        <nav aria-label="Secciones" className="flex flex-col gap-1">
+          {SECTIONS.map(({ href, label, under, icon }) => {
+            const on = isOn(pathname, under)
+            return (
+              <Link key={href} href={href} aria-current={on ? 'page' : undefined} className="flex items-center gap-3 rounded-xl px-3 py-2.5 font-bold" style={on ? { background: 'var(--accent)', color: '#fff' } : undefined}>
+                <Glyph size={20}>{icon}</Glyph>
+                <span className="flex-1">{label}</span>
+                {href === '/practice' && dueCount > 0 && <DueBadge n={dueCount} />}
+              </Link>
+            )
+          })}
+        </nav>
+        <div className="mt-auto flex flex-col gap-2 pt-5">
+          {streakDays !== undefined && <Link href="/stats" className="flex items-center gap-2 rounded-xl px-3 py-2.5 text-sm font-bold" style={{ background: 'var(--warn-soft)', color: 'var(--warn)' }}><Icon name="flame" size={16} strokeWidth={2.2} /> {streakText}</Link>}
+          {active && <Menu up label={<><span aria-hidden="true">{active.flag}</span> <span className="flex-1">{switching ? 'Cambiando…' : languageName(activeLang, 'es')}</span></>} name="Cambiar de idioma" className="w-full rounded-xl border px-3 py-2.5 text-sm font-bold">{langItems}</Menu>}
+          <Menu up label={<>{avatar}<span className="flex-1">Perfil</span></>} name="Perfil" className="w-full rounded-xl border px-2 py-1.5 text-sm font-bold">{userItems}</Menu>
+        </div>
+      </aside>
+
+      {!focus && (
+        <>
+          <header className="sticky top-0 z-30 flex h-[62px] w-full items-center justify-between gap-3 border-b bg-white px-4 sm:px-8 lg:hidden" style={{ borderColor: 'var(--line)' }}>
+            <Link href="/today" aria-label="LingoLeaf, ir a Hoy"><Logo size={26} /></Link>
+            <div className="flex shrink-0 items-center gap-2">
+              {streakDays !== undefined && <Link href="/stats" aria-label={`${streakText}, ver progreso`} className="flex h-11 items-center gap-1 rounded-full px-3 text-sm font-bold" style={{ background: 'var(--warn-soft)', color: 'var(--warn)' }}><Icon name="flame" size={16} strokeWidth={2.2} />{streakDays}</Link>}
+              {active && <Menu label={<span aria-hidden="true" className={switching ? 'opacity-50' : ''}>{active.flag}</span>} name={`Idioma: ${languageName(activeLang, 'es')}. Cambiar`} className="h-11 rounded-full border px-3">{langItems}</Menu>}
+              <Menu label={avatar} name="Perfil" className="h-11 rounded-full" plain>{userItems}</Menu>
+            </div>
+          </header>
+          <nav aria-label="Secciones" className="lf-bottom-nav fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 border-t bg-white lg:hidden" style={{ borderColor: 'var(--line)', paddingBottom: 'env(safe-area-inset-bottom)' }}>
+            {SECTIONS.map(({ href, label, under, icon }) => {
+              const on = isOn(pathname, under)
+              return (
+                <Link key={href} href={href} aria-current={on ? 'page' : undefined} className="relative flex h-[62px] flex-col items-center justify-center gap-1 text-xs font-bold" style={{ color: on ? 'var(--accent)' : 'var(--muted)' }}>
+                  {on && <span className="absolute left-1/2 top-0 h-[3px] w-8 -translate-x-1/2 rounded-b-full" style={{ background: 'var(--accent)' }} />}
+                  <span className="relative"><Glyph size={22}>{icon}</Glyph>{href === '/practice' && dueCount > 0 && <span className="absolute -right-4 -top-2"><DueBadge n={dueCount} /></span>}</span>
+                  {label}
+                </Link>
+              )
+            })}
+          </nav>
+        </>
+      )}
+    </>
+  )
 }
 
-// Navegación inferior fija para móvil (en escritorio la navegación vive al costado).
-function BottomNav({ pathname, dueCount }: { pathname: string; dueCount?: number }) {
-  const t = useT()
+const DueBadge = ({ n }: { n: number }) => (
+  <span className="rounded-full px-1.5 text-xs font-extrabold" style={{ background: 'var(--lime)', color: 'var(--accent-strong)' }}>{n > 99 ? '99+' : n}<span className="sr-only"> palabras por repasar</span></span>
+)
+
+// Menú desplegable: se cierra al elegir, con Escape o tocando fuera.
+function Menu({ label, name, className, up, plain, children }: { label: ReactNode; name: string; className: string; up?: boolean; plain?: boolean; children: ReactNode }) {
+  const [open, setOpen] = useState(false)
+  const box = useRef<HTMLDivElement>(null)
+  useEffect(() => {
+    if (!open) return
+    const outside = (e: PointerEvent) => !box.current?.contains(e.target as Node) && setOpen(false)
+    const escape = (e: KeyboardEvent) => {
+      if (e.key !== 'Escape') return
+      setOpen(false)
+      box.current?.querySelector('button')?.focus()
+    }
+    document.addEventListener('pointerdown', outside)
+    document.addEventListener('keydown', escape)
+    return () => {
+      document.removeEventListener('pointerdown', outside)
+      document.removeEventListener('keydown', escape)
+    }
+  }, [open])
   return (
-    <nav
-      aria-label={t('nav_main_aria')}
-      className="lf-bottom-nav fixed inset-x-0 bottom-0 z-30 grid grid-cols-5 md:hidden"
-      style={{ background: 'rgba(255,255,255,0.97)', borderTop: '1px solid var(--line)', paddingBottom: 'env(safe-area-inset-bottom)' }}
-    >
-      {sections(pathname, t).map((item) => (
-        <Link key={item.href} href={item.href} aria-current={item.on ? 'page' : undefined} className="relative flex h-[62px] flex-col items-center justify-center gap-1 text-[10.5px] font-semibold" style={{ color: item.on ? 'var(--accent)' : 'var(--muted)' }}>
-          {item.on && <span className="absolute left-1/2 top-0 h-[3px] w-8 -translate-x-1/2 rounded-b-full" style={{ background: 'var(--accent)' }} />}
-          <span className="relative">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth={item.on ? 2.1 : 1.8} strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">{NAV_ICONS[item.icon]}</svg>
-            {item.href === '/practice' && !!dueCount && (
-              <span className="absolute -right-2.5 -top-1.5 flex h-[16px] min-w-[16px] items-center justify-center rounded-full px-1 text-[9.5px] font-bold text-white" style={{ background: 'oklch(58% 0.20 25)' }}>{dueCount}</span>
-            )}
-          </span>
-          <span className="max-w-full truncate px-1">{item.label}</span>
-        </Link>
-      ))}
-    </nav>
+    <div ref={box} className="relative">
+      <button type="button" aria-expanded={open} aria-label={name} onClick={() => setOpen(!open)} className={`flex items-center gap-2 text-left ${className}`} style={{ borderColor: 'var(--line)' }}>
+        {label}
+        {!plain && <svg width="12" height="12" viewBox="0 0 12 12" aria-hidden="true"><path d="m2 4 4 4 4-4" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" /></svg>}
+      </button>
+      {open && (
+        <div
+          className={`absolute z-40 min-w-[200px] rounded-2xl border bg-white p-2 shadow-xl ${up ? 'bottom-[calc(100%+6px)] left-0 w-full' : 'right-0 top-[calc(100%+6px)]'}`}
+          style={{ borderColor: 'var(--line)' }}
+          // «Cerrar sesión» no cierra el menú: quitaría el formulario antes de enviarlo.
+          onClick={(e) => !(e.target as HTMLElement).closest('form') && (e.target as HTMLElement).closest('a,button') && setOpen(false)}
+        >
+          {children}
+        </div>
+      )}
+    </div>
   )
 }

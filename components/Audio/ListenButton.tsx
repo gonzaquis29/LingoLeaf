@@ -2,52 +2,39 @@
 
 import { useState } from 'react'
 import { findRecording, type Recording } from '@/lib/audio'
-import { useT } from '@/components/i18n/I18nProvider'
+import { speak } from '@/lib/voice'
+import { t } from '@/lib/i18n/t'
 import { Icon } from '@/components/Shared/Icon'
-import { COLORS } from '@/lib/theme'
 
+// Suena la grabación de una persona si existe (Lingua Libre); si no, la voz del dispositivo. El crédito va en ⓘ.
 export function ListenButton({ word, language }: { word: string; language: string }) {
-  const t = useT()
-  const [state, setState] = useState<{ word: string; recording?: Recording; failed?: 'none' | 'error' } | null>(null)
+  const [state, setState] = useState<{ word: string; recording: Recording | null } | null>(null)
+  const [open, setOpen] = useState(false)
   const current = state?.word === word ? state : null
 
-  async function play(rate: number) {
+  async function play() {
     try {
-      const recording = current?.recording ?? (await findRecording(word, language))
-      if (!recording) return setState({ word, failed: 'none' })
+      const recording = current ? current.recording : await findRecording(word, language)
       setState({ word, recording })
-      const audio = new Audio(recording.url)
-      audio.playbackRate = rate
-      await audio.play()
+      if (recording) return await new Audio(recording.url).play()
     } catch {
-      setState({ word, failed: 'error' })
+      // sin red o sin permiso para sonar: voz del dispositivo
     }
+    speak(word, language)
   }
 
   return (
-    <span className="inline-flex flex-wrap items-center gap-1.5">
-      {[1, 0.7].map((rate) => (
-        <button
-          key={rate}
-          type="button"
-          onClick={() => play(rate)}
-          className="flex items-center gap-1 rounded-full px-2.5 py-1.5 text-xs font-semibold"
-          aria-label={t(rate === 1 ? 'bubble_listen' : 'audio_slow')}
-          style={{ background: COLORS.mossSoft, color: COLORS.ink }}
-        >
-          <Icon name="speaker" size={15} />
-          {rate !== 1 && t('audio_slow')}
-        </button>
-      ))}
-      {current?.failed && (
-        <span role="status" className="text-xs" style={{ color: COLORS.muted }}>
-          {t(current.failed === 'none' ? 'audio_none' : 'audio_error')}
-        </span>
+    <span className="inline-flex flex-wrap items-center gap-1">
+      <button type="button" onClick={play} className="lf-round" aria-label={`${t('bubble_listen')}: ${word}`}>
+        <Icon name="speaker" size={18} />
+      </button>
+      {current && (
+        <button type="button" onClick={() => setOpen(!open)} aria-expanded={open} aria-label="De quién es esta voz" className="h-8 w-8 text-sm" style={{ color: 'var(--muted)' }}>ⓘ</button>
       )}
-      {current?.recording && (
-        <a href={current.recording.page} target="_blank" rel="noreferrer" className="block w-full text-[10.5px] underline" style={{ color: COLORS.muted }}>
-          {current.recording.speaker} · {current.recording.license} · Lingua Libre
-        </a>
+      {current && open && (
+        <span className="basis-full text-xs" style={{ color: 'var(--muted)' }}>
+          {current.recording ? <a href={current.recording.page} target="_blank" rel="noreferrer" className="underline">{current.recording.speaker} · {current.recording.license} · Lingua Libre</a> : 'Voz sintética de tu dispositivo'}
+        </span>
       )}
     </span>
   )

@@ -1,0 +1,10 @@
+<!doctype html>
+<html lang="es">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sin conexión · LingoLeaf</title>
+<style>body{margin:0;min-height:100vh;display:flex;flex-direction:column;justify-content:center;gap:14px;padding:0 24px;max-width:440px;margin-inline:auto;font:18px/1.5 system-ui,sans-serif;color:#14213a}h1{font-size:30px;margin:0}p{margin:0;color:#5a6478}button{align-self:flex-start;min-height:46px;padding:12px 22px;border:0;border-radius:99px;background:#0e5a45;color:#fff;font:700 16px system-ui}</style>
+<h1>Estás sin conexión</h1>
+<p>Lo que ya estudiaste está guardado en este dispositivo y se enviará cuando vuelva internet.</p>
+<button onclick="location.reload()">Intentar otra vez</button>
+<script>addEventListener('online', () => location.reload())</script>
+</html>

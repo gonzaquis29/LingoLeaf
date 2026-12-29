@@ -35,9 +35,16 @@ export interface Unit {
   minutes?: number
   intro: string
   grammar: { title: string; body: string; examples: string[][]; questions: Question[] }[]
+  /** Palabra, significado y, en sustantivos franceses, género ('m', 'f', 'mf' o 'pl'). */
   words: string[][]
+  /** Frase de ejemplo por palabra. */
+  context: Record<string, string>
+  writing?: { task: string; model: string }
   sections: Section[]
   real?: RealSentence[]
 }
 
 export const COURSE = data as unknown as Unit[]
+export const lessonsOf = (language: string) => COURSE.filter((u) => u.language === language && !u.minutes)
+export const examsOf = (language: string) => COURSE.filter((u) => u.language === language && u.minutes)
+

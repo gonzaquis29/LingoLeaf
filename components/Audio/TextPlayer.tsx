@@ -1,12 +1,11 @@
 'use client'
 
 import { useRef } from 'react'
-import { useT } from '@/components/i18n/I18nProvider'
+import { t } from '@/lib/i18n/t'
 import { TEXT_AUDIO } from '@/lib/audio'
 import { COLORS } from '@/lib/theme'
 
 export function TextPlayer({ title }: { title: string }) {
-  const t = useT()
   const ref = useRef<HTMLAudioElement>(null)
   const source = TEXT_AUDIO[title]
   if (!source) return null

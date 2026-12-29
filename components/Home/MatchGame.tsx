@@ -3,8 +3,8 @@
 import { useEffect, useState } from 'react'
 import { shuffledOrder } from '@/lib/shuffle'
 import { useStore, writeStore } from '@/lib/localStore'
-import { recordStudy } from '@/app/actions/course'
-import { speak } from '@/lib/speech'
+import { enqueue } from '@/lib/outbox'
+import { speak } from '@/lib/voice'
 import { COLORS } from '@/lib/theme'
 
 export type Pair = [word: string, meaning: string]
@@ -59,7 +59,7 @@ export function MatchGame({ language, pairs }: { language: string; pairs: Pair[]
         const time = elapsed(start)
         setSeconds(time)
         if (!best || time < best) writeStore(`lf-best-${language}`, time)
-        void recordStudy(5)
+        void enqueue({ type: 'study', kind: 'game' })
       }
       return
     }
@@ -79,7 +79,7 @@ export function MatchGame({ language, pairs }: { language: string; pairs: Pair[]
 
   return (
     <div>
-      <p role="timer" className="mb-3 text-lg font-extrabold">⏱ {seconds.toFixed(1)} s {best > 0 && <span className="text-sm font-semibold opacity-60">· mejor {best.toFixed(1)} s</span>}</p>
+      <p role="timer" className="mb-3 text-lg font-extrabold">⏱ {seconds.toFixed(1)} s {best > 0 && <span className="text-sm font-semibold " style={{ color: 'var(--muted)' }}>· mejor {best.toFixed(1)} s</span>}</p>
       <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
         {board.map((card) => {
           const done = found.includes(card.pair)

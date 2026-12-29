@@ -1,16 +1,19 @@
 'use client'
 
-import { useEffect, useMemo, useState, useSyncExternalStore, useTransition } from 'react'
-import { saveWord, markWordKnown, removeWord, updateTranslation } from '@/app/actions/vocabulary'
+import { useEffect, useMemo, useState, useTransition } from 'react'
+import { removeWord, updateTranslation } from '@/app/actions/vocabulary'
+import { enqueue, flush } from '@/lib/outbox'
+import { useChoice } from '@/lib/useChoice'
 import { wordLevel } from '@/lib/srs'
-import { COLORS, accentBase, accentSoft, learningHighlight } from '@/lib/theme'
+import { COLORS, learningHighlight } from '@/lib/theme'
 import { WordBubble } from '@/components/Reader/WordBubble'
-import { useT } from '@/components/i18n/I18nProvider'
+import { t } from '@/lib/i18n/t'
 import type { Token } from '@/lib/tokenize'
 import type { Language, WordStatus } from '@/types'
 
-interface VocabEntry {
-  id: string
+export interface VocabEntry {
+  /** Tal como se guardó (en el texto puede ir con mayúscula). */
+  word?: string
   translation: string
   status: WordStatus
   repetitions: number
@@ -23,12 +26,20 @@ interface SessionChip {
 
 // Pinyin sobre el texto: apagado, solo en lo que aún no sabes, o en todo. Se recuerda en este navegador.
 const PINYIN_MODES = ['off', 'new', 'all'] as const
-type PinyinMode = (typeof PINYIN_MODES)[number]
-const PINYIN_KEY = 'lf-pinyin'
-const pinyinListeners = new Set<() => void>()
-function subscribePinyin(cb: () => void) {
-  pinyinListeners.add(cb)
-  return () => void pinyinListeners.delete(cb)
+const usePinyin = () => useChoice('lf-pinyin', PINYIN_MODES, 'new')
+
+export function PinyinToggle() {
+  const [current, choose] = usePinyin()
+  return (
+    <div className="flex flex-wrap items-center gap-2 text-sm" role="group" aria-label="Pinyin">
+      <span>Pinyin:</span>
+      {PINYIN_MODES.map((mode) => (
+        <button key={mode} type="button" onClick={() => choose(mode)} aria-pressed={current === mode} className="lf-chip lf-pick">
+          {t(mode === 'off' ? 'pinyin_off' : mode === 'new' ? 'pinyin_new' : 'pinyin_all')}
+        </button>
+      ))}
+    </div>
+  )
 }
 
 export function InteractiveText({
@@ -43,7 +54,10 @@ export function InteractiveText({
   playing,
   only,
   size,
+  plain,
 }: {
+  /** Dentro de un diálogo: solo las palabras tocables, sin contadores. */
+  plain?: boolean
   /** Frase que está sonando, para resaltarla. */
   playing?: number | null
   /** Modo «por frases»: muestra solo esa. */
@@ -58,7 +72,6 @@ export function InteractiveText({
   textId?: string
   initialVocab: Record<string, VocabEntry>
 }) {
-  const t = useT()
   const [vocab, setVocab] = useState(initialVocab)
   const [activeKey, setActiveKey] = useState<string | null>(null)
   const [translations, setTranslations] = useState<Record<string, string>>(() =>
@@ -67,17 +80,7 @@ export function InteractiveText({
   const [loadingKey, setLoadingKey] = useState<string | null>(null)
   const [sessionWords, setSessionWords] = useState<SessionChip[]>([])
   const [isPending, startTransition] = useTransition()
-  const pinyinMode = useSyncExternalStore(
-    subscribePinyin,
-    () => (localStorage.getItem(PINYIN_KEY) ?? 'off') as PinyinMode,
-    () => 'off' as PinyinMode
-  )
-  function choosePinyin(mode: PinyinMode) {
-    localStorage.setItem(PINYIN_KEY, mode)
-    pinyinListeners.forEach((cb) => cb())
-  }
-  const accent = accentSoft(language)
-  const accentStrong = accentBase(language)
+  const [pinyinMode] = usePinyin()
 
   const wordTokens = useMemo(() => tokens.filter((t) => t.isWordLike), [tokens])
   const counts = useMemo(() => {
@@ -147,6 +150,8 @@ export function InteractiveText({
       const data = await res.json()
       setTranslations((t) => ({ ...t, [lower]: data.translation ?? '' }))
       pushSession(key, token.text)
+    } catch {
+      // sin red: la burbuja dice que no encontró el significado y deja escribir uno
     } finally {
       setLoadingKey(null)
     }
@@ -186,38 +191,29 @@ export function InteractiveText({
     })
   }
 
-  function persist(token: Token, status: 'new' | 'known', action: typeof saveWord) {
+  // Va por la cola: si no hay red se guarda igual y se envía después.
+  function persist(token: Token, known: boolean) {
     const lower = token.text.toLowerCase()
-    const previous = vocab[lower]
-    const translation = previous?.translation || translations[lower]
+    const translation = vocab[lower]?.translation || translations[lower]
     if (!translation) return
-    const entry: VocabEntry = { id: previous?.id ?? '', translation, status, repetitions: status === 'known' ? 4 : 0 }
-    setEntry(lower, entry)
+    setEntry(lower, { translation, status: known ? 'known' : 'new', repetitions: known ? 4 : 0 })
+    void enqueue({ type: 'words', language, known, words: [{ word: token.text, meaning: translation, context: sentences[token.sentenceIndex], textId }] })
+  }
 
+  // Corregir o quitar sí necesita respuesta: primero sale lo pendiente y, si falla, se deshace.
+  function change(lower: string, before: VocabEntry, action: () => Promise<{ error?: boolean }>) {
     startTransition(async () => {
-      const result = await action({
-        word: token.text,
-        translation,
-        context: sentences[token.sentenceIndex],
-        language,
-        textId,
-      }).catch(() => ({ id: undefined }))
-      setEntry(lower, result.id ? { ...entry, id: result.id } : previous)
+      const result = await flush().then(action).catch(() => ({ error: true }))
+      if (result.error) setEntry(lower, before)
     })
   }
 
   function handleEdit(token: Token, value: string) {
     const lower = token.text.toLowerCase()
     const entry = vocab[lower]
-    if (!entry) {
-      setTranslations((t) => ({ ...t, [lower]: value }))
-      return
-    }
+    if (!entry) return setTranslations((all) => ({ ...all, [lower]: value }))
     setEntry(lower, { ...entry, translation: value })
-    startTransition(async () => {
-      const result = await updateTranslation(entry.id, value).catch(() => ({ error: true }))
-      if (result.error) setEntry(lower, entry)
-    })
+    change(lower, entry, () => updateTranslation({ word: entry.word ?? token.text, language, translation: value }))
   }
 
   function handleRemove(token: Token, key: string) {
@@ -226,21 +222,15 @@ export function InteractiveText({
     if (!entry) return
     setEntry(lower, undefined)
     setSessionWords((s) => s.filter((w) => w.key !== key))
-
-    startTransition(async () => {
-      const result = await removeWord(entry.id).catch(() => ({ error: true }))
-      if (result.error) setEntry(lower, entry)
-    })
+    change(lower, entry, () => removeWord({ word: entry.word ?? token.text, language }))
   }
 
   return (
     <div>
-      {/* AC del aprendizaje "el Lector no puede sentirse vacío": progreso siempre visible, pero en una
-          sola franja compacta para que el texto empiece pronto. Cada contador lleva una muestra de cómo
-          se ve esa marca en el texto, así que no hace falta una leyenda aparte. */}
+      {/* Cada contador lleva una muestra de cómo se ve esa marca en el texto: hace de leyenda. */}
       <div
-        className={`mb-4 flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl px-4 py-3 text-[13.5px] ${only === undefined ? 'flex' : 'hidden'}`}
-        style={{ background: accent, color: COLORS.ink }}
+        className={`mb-4 flex-wrap items-center gap-x-4 gap-y-2 rounded-2xl px-4 py-3 text-sm ${only === undefined && !plain ? 'flex' : 'hidden'}`}
+        style={{ background: 'var(--accent-soft)', color: COLORS.ink }}
       >
         {[
           { status: 'new' as const, value: counts.newCount, label: t(counts.newCount === 1 ? 'reader_stat_new_one' : 'reader_stat_new') },
@@ -253,14 +243,14 @@ export function InteractiveText({
             <span style={{ color: '#3A3D42' }}>{stat.label}</span>
           </span>
         ))}
-        <span className="basis-full text-[13px] sm:ml-auto sm:basis-auto" style={{ color: '#3A3D42' }}>
+        <span className="basis-full text-sm sm:ml-auto sm:basis-auto" style={{ color: '#3A3D42' }}>
           {t('reader_hint')}
         </span>
       </div>
 
-      {sessionWords.length > 0 && only === undefined && (
+      {sessionWords.length > 0 && only === undefined && !plain && (
         <div className="mb-4 flex flex-wrap items-center gap-2 px-1">
-          <span className="text-[13px]" style={{ color: COLORS.muted }}>
+          <span className="text-sm" style={{ color: COLORS.muted }}>
             {t('reader_session_label')}
           </span>
           {sessionWords.map((chip) => {
@@ -289,28 +279,12 @@ export function InteractiveText({
         </div>
       )}
 
-      {language === 'zh' && (
-        <div className="mb-3 flex flex-wrap items-center gap-2 text-sm" role="group" aria-label="Pinyin">
-          <span>Pinyin:</span>
-          {PINYIN_MODES.map((mode) => (
-            <button
-              key={mode}
-              type="button"
-              onClick={() => choosePinyin(mode)}
-              aria-pressed={pinyinMode === mode}
-              className="rounded-full px-3 py-1 font-semibold"
-              style={{ border: '1px solid rgba(20,24,28,0.2)', background: pinyinMode === mode ? accent : '#fff' }}
-            >
-              {t(mode === 'off' ? 'pinyin_off' : mode === 'new' ? 'pinyin_new' : 'pinyin_all')}
-            </button>
-          ))}
-        </div>
-      )}
+      {language === 'zh' && !plain && <div className="mb-3"><PinyinToggle /></div>}
 
       <p
         lang={language}
-        className={only === undefined ? 'leading-[2.1]' : 'text-center font-bold leading-[1.6]'}
-        style={{ color: COLORS.ink, fontSize: size ?? 20 }}
+        className={plain ? 'font-semibold leading-snug' : only === undefined ? 'leading-[2.1]' : 'text-center font-bold leading-[1.6]'}
+        style={{ color: COLORS.ink, fontSize: size ?? (plain ? 18 : 20) }}
       >
         {tokens.map((token, i) => {
           if (only !== undefined && token.sentenceIndex !== only) return null
@@ -357,7 +331,7 @@ export function InteractiveText({
                   ...(elided && { paddingRight: 0 }),
                   ...(afterElision && { paddingLeft: 0 }),
                   boxShadow: isActive
-                    ? `0 0 0 2px ${accentStrong}`
+                    ? `0 0 0 2px var(--accent)`
                     : underline
                       ? `inset 0 -2px 0 ${underline}`
                       : undefined,
@@ -384,9 +358,10 @@ export function InteractiveText({
                   loading={loadingKey === key}
                   level={entry?.status === 'learning' ? wordLevel(entry.repetitions) : undefined}
                   status={entry?.status}
-                  onSave={!entry && translation ? () => persist(token, 'new', saveWord) : undefined}
-                  onMarkKnown={entry?.status !== 'known' && translation ? () => persist(token, 'known', markWordKnown) : undefined}
+                  onSave={!entry && translation ? () => persist(token, false) : undefined}
+                  onMarkKnown={entry?.status !== 'known' && translation ? () => persist(token, true) : undefined}
                   onRemove={entry ? () => handleRemove(token, key) : undefined}
+                  onClose={() => setActiveKey(null)}
                   saving={isPending}
                 />
               )}
@@ -407,7 +382,7 @@ function MarkSample({ status }: { status: WordStatus }) {
         ? { background: learningHighlight(2), boxShadow: `inset 0 -2px 0 ${COLORS.stateLearning}` }
         : { boxShadow: 'inset 0 0 0 1px rgba(20,24,28,0.18)' }
   return (
-    <span aria-hidden="true" className="rounded px-1 text-[12px] font-semibold leading-[18px]" style={{ ...style, color: COLORS.ink }}>
+    <span aria-hidden="true" className="rounded px-1 text-xs font-semibold leading-[18px]" style={{ ...style, color: COLORS.ink }}>
       Aa
     </span>
   )

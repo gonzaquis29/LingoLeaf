@@ -13,8 +13,7 @@
   }
 }
 
-/* Tokens portados de LingoLeaf-vf.html — ver lib/theme.ts para los equivalentes en TS
-   (colores de estado, acentos por idioma) que no pueden ser CSS estático. */
+/* Colores de la marca y de estado. */
 :root {
   --background: #ffffff;
   --accent: #0e5a45;
@@ -24,16 +23,27 @@
   --line: #e6e8ec;
   --foreground: #14213a;
   --ink: #14213a;
-  --muted: #667085;
-  --moss-soft: #f2f5f3;
-  --cream-card: #fafbfa;
+  --muted: #5a6478;
+  --muted-soft: #f6f7f8;
+  --ok-soft: #e3f3e9;
+  --bad-soft: #fdeae7;
+  --danger: #a92f1b;
+  --warn: #9a3f0c;
+  --warn-soft: #fdf0e6;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
   --font-sans: var(--font-figtree);
-  --font-jakarta: var(--font-jakarta);
+  /* Una sola escala de letra: 12, 14, 16, 18, 22, 30 y 40. */
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.375rem;
+  --text-2xl: 1.875rem;
+  --text-3xl: 2.5rem;
 }
 
 body {
@@ -170,28 +180,11 @@ button:not(:disabled):active {
   box-shadow: 0 14px 30px rgba(20, 24, 28, 0.12);
 }
 
-/* Motivos ambientales del banner: deriva lenta, casi imperceptible. */
-@keyframes lf-drift {
-  0%, 100% { transform: translateY(0); }
-  50% { transform: translateY(-5px); }
-}
-.lf-drift {
-  animation: lf-drift 7s ease-in-out infinite;
-}
-.lf-drift-slow {
-  animation: lf-drift 11s ease-in-out infinite;
-  animation-delay: -4s;
-}
-
 @media (prefers-reduced-motion: reduce) {
   .lf-card,
   .lf-card:hover {
     transition: none;
     transform: none;
-  }
-  .lf-drift,
-  .lf-drift-slow {
-    animation: none;
   }
 }
 
@@ -205,8 +198,8 @@ button:not(:disabled):active {
   display: none;
 }
 
-/* Con la barra de navegación inferior (solo móvil) el contenido no debe quedar tapado. */
-@media (max-width: 767px) {
+/* Con la barra de navegación inferior (celular y tableta) el contenido no debe quedar tapado. */
+@media (max-width: 1023px) {
   body:has(.lf-bottom-nav) {
     padding-bottom: calc(68px + env(safe-area-inset-bottom));
   }
@@ -215,7 +208,7 @@ button:not(:disabled):active {
 /* Piezas del diseño. */
 h1, h2, h3 { letter-spacing: -0.02em; text-wrap: balance; }
 .lf-panel { background: #fff; border: 1px solid var(--line); border-radius: 22px; padding: 18px; }
-.lf-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1.5px solid var(--accent); border-radius: 99px; padding: 12px 22px; font-weight: 700; font-size: 15px; background: var(--accent); color: #fff; }
+.lf-btn { display: inline-flex; align-items: center; justify-content: center; gap: 8px; border: 1.5px solid var(--accent); border-radius: 99px; padding: 12px 22px; font-weight: 700; font-size: 1rem; min-height: 46px; background: var(--accent); color: #fff; }
 .lf-btn:disabled { opacity: 0.45; }
 .lf-btn-soft { background: #fff; color: var(--accent); border-color: var(--line); }
 .lf-btn-lime { background: var(--lime); border-color: var(--lime); color: var(--accent-strong); }
@@ -226,7 +219,7 @@ h1, h2, h3 { letter-spacing: -0.02em; text-wrap: balance; }
 .lf-hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -2; }
 .lf-hero::after { content: ''; position: absolute; inset: 0; z-index: -1; background: linear-gradient(transparent 20%, rgba(6, 30, 23, 0.62) 55%, rgba(6, 30, 23, 0.94)); }
 .lf-round { width: 42px; height: 42px; flex: none; border-radius: 50%; background: var(--accent-soft); color: var(--accent); display: flex; align-items: center; justify-content: center; }
-.lf-chip { border: 1.5px solid var(--line); border-radius: 99px; padding: 6px 13px; font-weight: 700; font-size: 14px; }
+.lf-chip { border: 1.5px solid var(--line); border-radius: 99px; padding: 6px 13px; font-weight: 700; font-size: 0.875rem; }
 .lf-plan li { display: flex; gap: 14px; position: relative; padding-bottom: 12px; }
 .lf-plan li::before { content: ''; position: absolute; left: 17px; top: 46px; bottom: 0; width: 2px; background: var(--line); }
 .lf-plan li:last-child::before { display: none; }
@@ -253,3 +246,25 @@ h1, h2, h3 { letter-spacing: -0.02em; text-wrap: balance; }
 }
 
 button[data-suggested] { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+:where(a, button, input, select, textarea, summary, [tabindex]):focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.lf-item { display: flex; width: 100%; align-items: center; gap: 10px; min-height: 44px; padding: 8px 12px; border-radius: 10px; text-align: left; font-size: 0.875rem; font-weight: 600; }
+.lf-item:hover { background: var(--accent-soft); }
+.lf-pick[aria-pressed='true'], .lf-pick[aria-current='true'] { border-color: var(--accent); background: var(--accent); color: #fff; }
+.lf-option.lf-pick[aria-pressed='true'], .lf-option.lf-pick[aria-current='true'] { background: var(--accent-soft); color: var(--accent-strong); }
+.lf-answer[data-state='right'] { border-color: #2c8a57; background: var(--ok-soft); }
+.lf-answer[data-state='wrong'] { border-color: var(--danger); background: var(--bad-soft); }
+.lf-answer[data-state='picked'] { border-color: var(--accent); background: var(--accent-soft); }
+/* Acción principal siempre a mano, por encima de la barra inferior si la hay. */
+.lf-dock { position: sticky; bottom: 0; z-index: 20; margin-inline: -16px; padding: 12px 16px calc(12px + env(safe-area-inset-bottom)); background: #fff; border-top: 1px solid var(--line); }
+.lf-timer { position: sticky; top: 8px; z-index: 20; }
+.lf-skip { position: absolute; left: 12px; top: -80px; z-index: 60; border-radius: 12px; background: var(--accent-strong); color: #fff; padding: 12px 18px; font-weight: 700; }
+.lf-skip:focus { top: 12px; }
+.lf-article { line-height: 1.65; }
+.lf-article h2 { margin-top: 32px; font-size: 1.375rem; font-weight: 800; line-height: 1.3; }
+.lf-article p, .lf-article ul { margin-top: 12px; }
+.lf-article ul { list-style: disc; padding-left: 22px; display: grid; gap: 8px; }
+.lf-article :where(p, li) a { color: var(--accent); font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 1023px) { body:has(.lf-bottom-nav) .lf-dock { bottom: calc(62px + env(safe-area-inset-bottom)); } body:has(.lf-bottom-nav) .lf-dock { padding-bottom: 12px; } }
+@media (min-width: 1024px) { .lf-dock { margin-inline: 0; border: 0; } }
+@media print { .lf-side, .lf-bottom-nav, header, footer { display: none !important; } body { padding: 0 !important; } }
