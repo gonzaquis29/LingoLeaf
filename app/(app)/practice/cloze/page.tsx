@@ -4,6 +4,7 @@ import { courseProfile } from '@/lib/courseProfile'
 import { COURSE } from '@/lib/course'
 import { blank } from '@/lib/cloze'
 import { lookup } from '@/lib/dictionary'
+import { genderOf } from '@/lib/gender'
 import { t } from '@/lib/i18n/t'
 import { Page } from '@/components/Layout/Page'
 import { ClozeSession } from '@/components/Practice/ClozeSession'
@@ -34,7 +35,7 @@ export default async function ClozePage() {
       return sentence && hidden ? [{ word: w.word as string, translation: w.translation as string, sentence: sentence as string, hidden }] : []
     })
     .slice(0, ROUND)
-  const items = await Promise.all(chosen.map(async (w) => ({ ...w, pinyin: lang === 'zh' ? (await lookup(w.word, 'zh'))?.pinyin : undefined })))
+  const items = await Promise.all(chosen.map(async (w) => ({ ...w, gender: genderOf(w.word, lang), pinyin: lang === 'zh' ? (await lookup(w.word, 'zh'))?.pinyin : undefined })))
 
   return (
     <Page header={header} width="read" back={{ href: '/practice', label: 'Practicar' }} title="Completar frases">

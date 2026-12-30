@@ -8,7 +8,7 @@ export const metadata: Metadata = { title: 'Mis errores' }
 export default async function MistakesPage() {
   const { header, lang } = await courseProfile()
   return (
-    <Page header={header} width="read" back={{ href: '/practice', label: 'Practicar' }} title="Mis errores">
+    <Page header={header} width="list" back={{ href: '/practice', label: 'Practicar' }} title="Mis errores">
       <Mistakes language={lang} />
     </Page>
   )

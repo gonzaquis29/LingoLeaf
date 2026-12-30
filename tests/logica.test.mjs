@@ -5,7 +5,7 @@ import { youtubeId } from '../lib/youtubeId.ts'
 import { toneMarks, plainPinyin } from '../lib/dictionary/pinyin.ts'
 import { shuffledOrder } from '../lib/shuffle.ts'
 import { tokenizeText } from '../lib/tokenize.ts'
-import { limitNewCards, NEW_CARDS_PER_DAY } from '../lib/limits.ts'
+import { DAILY_GOAL, limitNewCards, newPerDay } from '../lib/limits.ts'
 import { isPrivateAddress, fetchPublicPage } from '../lib/safeFetch.ts'
 
 test('el hueco oculta la palabra, también con acentos y en chino', () => {
@@ -31,7 +31,7 @@ test('las opciones se mezclan: la correcta no queda siempre primera', () => {
 
 test('límite diario: deja los repasos y recorta las nuevas', () => {
   const cards = [{ repetitions: 2 }, ...Array.from({ length: 30 }, () => ({ repetitions: 0 }))]
-  assert.equal(limitNewCards(cards, 0).length, NEW_CARDS_PER_DAY + 1)
+  assert.equal(limitNewCards(cards, 0).length, newPerDay(DAILY_GOAL) + 1)
   assert.equal(limitNewCards(cards, 100).length, 1)
 })
 

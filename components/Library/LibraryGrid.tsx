@@ -5,6 +5,8 @@ import Link from 'next/link'
 import { textPhoto } from '@/lib/photos'
 import { Photo } from '@/components/Shared/Photo'
 import { DeleteText } from '@/components/Library/DeleteText'
+import { useNext, type PathUnit } from '@/components/Home/Path'
+import { levelStep } from '@/lib/languages'
 import { t } from '@/lib/i18n/t'
 import type { Language } from '@/types'
 
@@ -21,7 +23,13 @@ interface CardText {
   detail: string
 }
 
-export function LibraryGrid({ texts, language }: { texts: CardText[]; language: Language }) {
+// Qué tan cerca está de tu nivel en el curso. Con pocas palabras guardadas, el porcentaje solo desanima.
+const FIT = ['Para tu nivel', 'Un paso más', 'Para más adelante']
+
+export function LibraryGrid({ texts, language, lessons }: { texts: CardText[]; language: Language; lessons: PathUnit[] }) {
+  const { next } = useNext(language, lessons)
+  const mine = levelStep(next?.level ?? lessons.at(-1)?.level ?? 'A1')
+  const fit = (level: string) => Math.min(2, Math.max(0, levelStep(level) - mine))
   const [level, setLevel] = useState<string | null>(null)
   const levels = [...new Map(texts.map((x) => [x.level, x.levelText]))]
   const shown = texts.filter((x) => !level || x.level === level)
@@ -42,7 +50,7 @@ export function LibraryGrid({ texts, language }: { texts: CardText[]; language: 
               <Photo src={text.cover_url || textPhoto(text.title, language)} sizes="(min-width: 640px) 33vw, 112px" className="h-full w-full object-cover" />
             </div>
             <div className="flex min-w-0 flex-1 flex-col gap-1.5 p-4">
-              <p className="text-xs font-bold" style={{ color: 'var(--accent)' }}>{text.levelText} · {text.word_count} {t('library_words')}{text.read && ` · ✓ ${t('library_read_done')}`}</p>
+              <p className="text-xs font-bold" style={{ color: 'var(--accent)' }}>{text.own ? '' : `${FIT[fit(text.level)]} · `}{text.levelText} · {text.word_count} {t('library_words')}{text.read && ` · ✓ ${t('library_read_done')}`}</p>
               <h2 className="text-lg font-bold leading-tight" lang={language}>
                 <Link href={`/reader/${text.id}`} className="after:absolute after:inset-0">{text.title}</Link>
               </h2>

@@ -21,10 +21,11 @@ export function utter(text: string, language: string, rate = 0.95) {
   return utterance
 }
 
-export function speak(text: string, language: string) {
+export const SLOW = 0.65
+export function speak(text: string, language: string, slow = false) {
   if (typeof window === 'undefined' || !window.speechSynthesis) return
   window.speechSynthesis.cancel()
-  window.speechSynthesis.speak(utter(text, language))
+  window.speechSynthesis.speak(utter(text, language, slow ? SLOW : undefined))
 }
 
 // Las voces cargan un momento después de abrir la página; se avisa solo si al final falta la del idioma.

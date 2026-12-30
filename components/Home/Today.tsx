@@ -1,10 +1,12 @@
 'use client'
 
 import Link from 'next/link'
-import { useStore, writeStore } from '@/lib/localStore'
+import { useRouter } from 'next/navigation'
+import { rememberGoal, useStore, writeStore } from '@/lib/localStore'
+import { WHY, type Why } from '@/lib/why'
 import { useNext, type PathUnit } from '@/components/Home/Path'
 import { Photo } from '@/components/Shared/Photo'
-import { DAILY_GOAL, POINTS } from '@/lib/limits'
+import { DAILY_GOAL, newPerDay, POINTS, sessionSize } from '@/lib/limits'
 import { levelStep } from '@/lib/languages'
 
 type Unit = PathUnit & { photo: string; intro: string }
@@ -16,11 +18,29 @@ export interface Reading {
   step: number
 }
 
+// Cuántas sesiones de repaso acumuladas son demasiadas.
+const BEHIND = 2
+
 // La lección que sigue.
-export function TodayHero({ language, lessons, langName, photo }: { language: string; lessons: Unit[]; langName: string; photo: string }) {
+export function TodayHero({ language, lessons, langName, photo, words }: { language: string; lessons: Unit[]; langName: string; photo: string; words: number }) {
   const { next } = useNext(language, lessons)
+  const goal = useGoal()
   const lesson = lessons.find((l) => l.id === next?.id)
   const level = lessons.filter((l) => l.level === lesson?.level)
+  // Con el repaso muy atrasado, otra lección solo suma más olvido.
+  if (words > BEHIND * sessionSize(goal))
+    return (
+      <section className="lf-hero min-h-[340px]">
+        <Photo src={photo} eager sizes="(min-width: 1024px) 900px, 100vw" />
+        <div className="p-6 lg:p-9">
+          <p className="text-sm font-bold" style={{ color: 'var(--lime)' }}>{words} palabras esperan repaso</p>
+          <h1 className="mt-2 max-w-[18ch] text-3xl font-extrabold leading-[1.05]">Hoy conviene ponerse al día</h1>
+          <p className="mt-2 max-w-[52ch] text-base">Van en sesiones cortas, primero las más atrasadas. La lección nueva puede esperar uno o dos días.</p>
+          <Link href="/review" className="lf-btn lf-btn-lime lf-tap mt-4">Repasar ahora →</Link>
+          {lesson && <Link href={`/course/${lesson.id}`} className="ml-4 inline-block py-3 text-sm font-bold underline">Ir igual a la lección</Link>}
+        </div>
+      </section>
+    )
   return (
     <section className="lf-hero min-h-[340px]">
       <Photo src={lesson?.photo ?? photo} eager sizes="(min-width: 1024px) 900px, 100vw" />
@@ -43,8 +63,8 @@ export function TodayHero({ language, lessons, langName, photo }: { language: st
   )
 }
 
-// El plan: primero la lección, después el repaso si hay tarjetas y una lectura de tu nivel.
-export function TodayPlan({ language, lessons, due, reviewed, readings, readToday }: { language: string; lessons: Unit[]; due: number; reviewed: number; readings: Reading[]; readToday: boolean }) {
+// El plan: primero recordar lo de antes, después la lección y una lectura de tu nivel. Cabe en el ritmo elegido.
+export function TodayPlan({ language, lessons, words, rules, reviewed, readings, readToday }: { language: string; lessons: Unit[]; words: number; rules: number; reviewed: number; readings: Reading[]; readToday: boolean }) {
   const { next, done } = useNext(language, lessons)
   const stored = useStore<{ day: string; id: string } | null>(`lf-lesson-day-${language}`, null)
   const doneToday = stored?.day === new Date().toLocaleDateString('en-CA') && done.includes(stored.id) ? lessons.find((l) => l.id === stored.id) : undefined
@@ -52,9 +72,15 @@ export function TodayPlan({ language, lessons, due, reviewed, readings, readToda
   // Nunca por encima de tu nivel.
   const mine = levelStep(next?.level ?? lessons.at(-1)?.level ?? 'A1')
   const reading = readings.filter((r) => r.step <= mine).sort((a, b) => b.step - a.step)[0]
+  const size = sessionSize(useGoal())
+  // Con una sesión hecha hoy, el repaso cuenta como cumplido aunque queden más.
+  const due = words + rules
+  const reviewDone = due === 0 || reviewed >= size
+  const behind = words > BEHIND * size
+  const cards = [words > 0 && (words > size ? `${size} de ${words} palabras` : `${words} ${words === 1 ? 'palabra' : 'palabras'}`), rules > 0 && `${rules} de gramática`].filter(Boolean).join(' y ')
   const steps = [
-    ...(lesson ? [{ key: 'lesson', done: !!doneToday, href: `/course/${lesson.id}`, title: lesson.title, detail: doneToday ? 'Lección hecha hoy' : `Lección · ${lesson.words} palabras`, action: 'Empezar' }] : []),
-    ...(due || reviewed ? [{ key: 'review', done: due === 0, href: '/review', title: 'Repaso', detail: due ? `${due} ${due === 1 ? 'tarjeta' : 'tarjetas'}` : `${reviewed} ${reviewed === 1 ? 'palabra repasada' : 'palabras repasadas'} hoy`, action: 'Repasar' }] : []),
+    ...(due || reviewed ? [{ key: 'review', done: reviewDone, href: '/review', title: 'Repaso', detail: reviewDone ? `${reviewed} ${reviewed === 1 ? 'palabra repasada' : 'palabras repasadas'} hoy${due ? `, quedan ${due}` : ''}` : cards, action: 'Repasar' }] : []),
+    ...(lesson && (!behind || doneToday) ? [{ key: 'lesson', done: !!doneToday, href: `/course/${lesson.id}`, title: lesson.title, detail: doneToday ? 'Lección hecha hoy' : `Lección · ${lesson.words} palabras`, action: 'Empezar' }] : []),
     ...(reading || readToday ? [{ key: 'read', done: readToday, href: reading && !readToday ? `/reader/${reading.id}` : '/library', title: readToday ? 'Lectura' : reading!.title, detail: readToday ? 'Lectura hecha hoy' : reading!.detail, action: 'Leer' }] : []),
   ]
   const current = steps.find((s) => !s.done)
@@ -82,14 +108,15 @@ export function TodayPlan({ language, lessons, due, reviewed, readings, readToda
 }
 
 export const GOALS = [
-  { points: 15, name: 'Tranquilo', detail: 'una lección corta o unos repasos' },
-  { points: DAILY_GOAL, name: 'Constante', detail: 'una lección, el repaso y una lectura' },
-  { points: 60, name: 'Intenso', detail: 'dos lecciones y mucha práctica' },
+  { points: 15, name: 'Tranquilo', detail: `unos repasos o media lección, y hasta ${newPerDay(15)} palabras nuevas` },
+  { points: DAILY_GOAL, name: 'Constante', detail: `el repaso y una lección, y hasta ${newPerDay(DAILY_GOAL)} palabras nuevas` },
+  { points: 60, name: 'Intenso', detail: `dos lecciones con repaso y lectura, y hasta ${newPerDay(60)} palabras nuevas` },
 ]
 export const useGoal = () => useStore<number>('lf-goal', DAILY_GOAL)
 
 export function WeekPanel({ days, today, streak }: { days: [string, number][]; today: string; streak: number }) {
   const goal = useGoal()
+  const router = useRouter()
   const points = days.find(([d]) => d === today)?.[1] ?? 0
   return (
     <section className="lf-panel">
@@ -111,10 +138,27 @@ export function WeekPanel({ days, today, streak }: { days: [string, number][]; t
         <p className="mt-2" style={{ color: 'var(--muted)' }}>Lección {POINTS.lesson}, lectura {POINTS.reading}, práctica con tiempo {POINTS.exam}, completar frases o preguntas de una lectura {POINTS.practice}, parejas {POINTS.game} y cada tarjeta repasada {POINTS.review}.</p>
         <label className="mt-3 block font-bold">
           Meta diaria
-          <select value={goal} onChange={(e) => writeStore('lf-goal', Number(e.target.value))} className="lf-option mt-1 block w-full px-3 py-2 text-base font-normal">
+          <select value={goal} onChange={(e) => { writeStore('lf-goal', Number(e.target.value)); rememberGoal(); router.refresh() }} className="lf-option mt-1 block w-full px-3 py-2 text-base font-normal">
             {GOALS.map((g) => <option key={g.points} value={g.points}>{g.name}: {g.points} puntos</option>)}
           </select>
         </label>
+      </details>
+    </section>
+  )
+}
+
+// Para qué se aprende: acerca lo que sirve para eso. Se puede cambiar aquí mismo.
+export function WhyPanel({ language }: { language: string }) {
+  const why = useStore<Why | ''>('lf-why', '')
+  const chosen = WHY.find((w) => w.key === why)
+  const link = chosen?.links[language]
+  return (
+    <section className="lf-panel">
+      <h2 className="text-lg font-extrabold">{chosen ? `Aprendes ${chosen.short}` : '¿Para qué aprendes?'}</h2>
+      {link && <p className="mt-1 text-base">Te va a servir: <Link href={link[0]} className="font-bold underline" style={{ color: 'var(--accent)' }}>{link[1]}</Link>.</p>}
+      <details className="mt-2 text-sm" open={!chosen || undefined}>
+        <summary className="font-bold underline">{chosen ? 'Cambiar' : 'Elegir'}</summary>
+        <div className="mt-3 flex flex-wrap gap-2">{WHY.map((w) => <button key={w.key} type="button" aria-pressed={w.key === why} className="lf-chip lf-pick" onClick={() => writeStore('lf-why', w.key)}>{w.name}</button>)}</div>
       </details>
     </section>
   )

@@ -4,9 +4,9 @@ import { useEffect, useSyncExternalStore } from 'react'
 import { loadProgress } from '@/app/actions/sync'
 import { mergeProgress } from '@/lib/merge'
 import { flush, enqueue, usePending, whenMerged, OWNER } from '@/lib/outbox'
-import { timeOf, writeRaw } from '@/lib/localStore'
+import { rememberGoal, timeOf, writeRaw } from '@/lib/localStore'
 
-const isProgress = (key: string) => /^lf-(mistakes|course-done|level-|exam|step-|lesson-day|best-|writing-|goal)/.test(key)
+const isProgress = (key: string) => /^lf-(mistakes|course-done|level-|exam|step-|lesson-day|best-|writing-|goal|round-|rules-|why)/.test(key)
 
 async function join() {
   const cloud = await loadProgress()
@@ -22,6 +22,7 @@ async function join() {
     if (value !== local.value) writeRaw(key, value, false, Math.max(local.at, remote.at))
     if (value !== remote.value) void enqueue({ type: 'progress', key, value })
   }
+  rememberGoal()
 }
 
 // Al entrar junta el progreso de este navegador con el de la cuenta y envía lo que quedó pendiente.

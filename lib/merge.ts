@@ -50,12 +50,17 @@ export function mergeProgress(key: string, a: Stamped, b: Stamped): string {
     }
     return JSON.stringify([...out.values()].sort((x, y) => (x.at ?? 0) - (y.at ?? 0)))
   }
+  if (/^lf-rules-/.test(key)) {
+    const out = parse<Record<string, { at: number }>>(a.value, {})
+    for (const [id, rule] of Object.entries(parse<Record<string, { at: number }>>(b.value, {}))) if (!out[id] || rule.at > out[id].at) out[id] = rule
+    return JSON.stringify(out)
+  }
   if (/^lf-exam-/.test(key)) {
     const all = [...parse<{ at?: number }[]>(a.value, []), ...parse<{ at?: number }[]>(b.value, [])]
     const unique = [...new Map(all.map((r) => [JSON.stringify(r), r])).values()]
     return JSON.stringify(unique.sort((x, y) => (x.at ?? 0) - (y.at ?? 0)).slice(-10))
   }
-  if (/^lf-step-/.test(key)) return String(Math.max(Number(a.value) || 0, Number(b.value) || 0))
+  if (/^lf-(step|round)-/.test(key)) return String(Math.max(Number(a.value) || 0, Number(b.value) || 0))
   if (/^lf-best-/.test(key)) return String(Math.min(...[Number(a.value), Number(b.value)].filter((n) => n > 0)))
   return newest
 }

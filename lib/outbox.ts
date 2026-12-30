@@ -11,6 +11,7 @@ import type { Activity } from '@/lib/activity'
 type Body =
   | { type: 'review'; vocabId: string; grade: Grade }
   | { type: 'words'; language: Language; known?: boolean; words: { word: string; meaning: string; context?: string; textId?: string }[] }
+  | { type: 'placed'; language: Language; level: string }
   | { type: 'study'; kind: Activity }
   | { type: 'read'; textId: string; pct: number }
   | { type: 'progress'; key: string; value: string }

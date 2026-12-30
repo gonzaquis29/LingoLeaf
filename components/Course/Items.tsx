@@ -3,15 +3,31 @@
 import { useState } from 'react'
 import { shuffledOrder } from '@/lib/shuffle'
 import { recordAnswer } from '@/lib/localStore'
-import { speak, useVoiceMissing } from '@/lib/voice'
+import { SLOW, speak, useVoiceMissing } from '@/lib/voice'
 import type { Item } from '@/lib/practice'
 
 export function PlayButton({ src, label = 'Escuchar' }: { src: string; label?: string }) {
   const [failed, setFailed] = useState(false)
+  function play(rate: number) {
+    const audio = new Audio(src)
+    audio.playbackRate = rate
+    audio.play().then(() => setFailed(false), () => setFailed(true))
+  }
   return (
     <span className="inline-flex items-center gap-2">
-      <button type="button" className="lf-btn lf-btn-soft !px-4 !py-2" onClick={() => new Audio(src).play().then(() => setFailed(false), () => setFailed(true))}>▶ {label}</button>
+      <button type="button" className="lf-btn lf-btn-soft !px-4 !py-2" onClick={() => play(1)}>▶ {label}</button>
+      <button type="button" className="lf-btn lf-btn-soft !px-4 !py-2" onClick={() => play(SLOW)}>Lento</button>
       {failed && <span role="status" className="text-xs">No se pudo reproducir.</span>}
+    </span>
+  )
+}
+
+// La voz del dispositivo, a ritmo normal o lento.
+export function SayButtons({ text, language, label = 'Escuchar' }: { text: string; language: string; label?: string }) {
+  return (
+    <span className="inline-flex flex-wrap gap-2">
+      <button type="button" className="lf-btn lf-btn-soft !px-4 !py-2" onClick={() => speak(text, language)}>▶ {label}</button>
+      <button type="button" className="lf-btn lf-btn-soft !px-4 !py-2" onClick={() => speak(text, language, true)}>Lento</button>
     </span>
   )
 }
@@ -32,9 +48,10 @@ export function Heard({ item }: { item: Item }) {
   const missing = useVoiceMissing(item.language)
   if (item.audio) return <p className="mb-3"><PlayButton src={item.audio} /> {item.credit && <Credit>{item.credit}</Credit>}</p>
   if (!item.say) return null
+  if (item.shown) return missing ? null : <p className="mb-3"><SayButtons text={item.say} language={item.language} /></p>
   // Sin voz en este aparato la pregunta se vuelve de lectura, en vez de quedar sin respuesta posible.
   if (missing) return <p className="mb-3 rounded-2xl p-3 text-base" style={{ background: 'var(--accent-soft)' }}><span lang={item.language}>{item.say}</span><small className="block" style={{ color: 'var(--muted)' }}>Tu dispositivo no tiene voz en este idioma: léelo.</small></p>
-  return <p className="mb-3"><button type="button" className="lf-btn lf-btn-soft !px-4 !py-2" onClick={() => speak(item.say!, item.language)}>▶ Escuchar</button></p>
+  return <p className="mb-3"><SayButtons text={item.say} language={item.language} /></p>
 }
 
 export function Options({ item, chosen, reveal, onChoose }: { item: Item; chosen?: number; reveal: boolean; onChoose: (i: number) => void }) {

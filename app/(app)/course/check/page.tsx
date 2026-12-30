@@ -15,10 +15,13 @@ export default async function CheckPage({ searchParams }: { searchParams: Promis
   const units = COURSE.filter((u) => ids.includes(u.id) && !u.minutes)
   if (!units.length) notFound()
   const { header, today } = await courseProfile()
-  const all = units.flatMap((u) => [...grammarItems(u), ...wordItems(u)])
+  const tanda = (n: number) => {
+    const all = units.flatMap((u) => [...grammarItems(u), ...wordItems(u, {}, `${u.id}-${today}-${n}`).filter((i) => !i.typed || u.language !== 'zh')])
+    return shuffledOrder(`${today}-${ids.join()}-${n}`, all.length).slice(0, 12).map((i) => all[i])
+  }
   return (
     <Page header={header} width="read" back={{ href: '/course', label: 'Curso' }} title="Punto de control">
-      <Practice items={shuffledOrder(`${today}-${ids.join()}`, all.length).slice(0, 12).map((i) => all[i])} />
+      <Practice rounds={[tanda(0), tanda(1), tanda(2)]} />
     </Page>
   )
 }

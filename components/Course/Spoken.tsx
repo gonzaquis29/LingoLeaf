@@ -1,7 +1,10 @@
 'use client'
 
 import { useState, type ComponentProps } from 'react'
-import { enqueue } from '@/lib/outbox'
+import { playWord } from '@/components/Course/Exercises'
+import { useCompleted } from '@/components/Course/Flow'
+import { shuffledOrder } from '@/lib/shuffle'
+import { SLOW } from '@/lib/voice'
 import { ListenButton } from '@/components/Audio/ListenButton'
 import { VoiceNotice } from '@/components/Audio/VoiceNotice'
 import { Credit } from '@/components/Course/Items'
@@ -19,6 +22,7 @@ export type LineText = Pick<ComponentProps<typeof InteractiveText>, 'sentences' 
 export function Lines({ lines, texts, language, hidden, locked }: { lines: string[][]; texts?: LineText[]; language: Language; hidden?: boolean; locked?: boolean }) {
   const [show, setShow] = useState(!hidden)
   const [translate, setTranslate] = useState(!hidden)
+  const [slow, setSlow] = useState(false)
   const player = useSpeechQueue(lines.map(([, said]) => said), language)
   const people = [...new Set(lines.map(([who]) => who))]
 
@@ -26,6 +30,7 @@ export function Lines({ lines, texts, language, hidden, locked }: { lines: strin
     <div>
       <div className="flex flex-wrap items-center gap-3 text-sm font-bold">
         <button type="button" className="lf-btn lf-btn-soft !px-4 !py-2" onClick={() => (player.playing ? player.stop() : player.play(0))}>{player.playing ? '■ Parar' : '▶ Escuchar todo'}</button>
+        <button type="button" aria-pressed={slow} className="lf-chip lf-pick" onClick={() => { player.setRate(slow ? 1 : SLOW); setSlow(!slow) }}>Lento</button>
         {!locked && <button type="button" className="py-1 underline" onClick={() => setShow(!show)}>{show ? 'Ocultar texto' : 'Ver texto'}</button>}
         {show && lines.some((l) => l[2]) && <button type="button" className="py-1 underline" onClick={() => setTranslate(!translate)}>{translate ? 'Ocultar traducción' : 'Ver traducción'}</button>}
       </div>
@@ -58,8 +63,32 @@ export interface CourseWord {
   context?: string
 }
 
-export function WordList({ words, language, sample }: { words: CourseWord[]; language: Language; sample?: boolean }) {
-  const [saved, setSaved] = useState(false)
+// Pocas palabras a la vez: se miran, y enseguida se recuerdan sin mirar.
+export function WordGroup({ words, language }: { words: CourseWord[]; language: Language }) {
+  const [turn, setTurn] = useState(-1)
+  const [chosen, setChosen] = useState<string>()
+  const completed = useCompleted()
+  const order = shuffledOrder(`${words[0].word}-turnos`, words.length)
+  const target = words[order[turn]]
+
+  if (turn >= 0 && target)
+    return (
+      <div className="lf-panel">
+        <p className="text-sm" style={{ color: 'var(--muted)' }}>{turn + 1} de {words.length}. ¿Cómo se dice?</p>
+        <p className="mt-1 text-xl font-extrabold">{target.meaning}</p>
+        <div className="mt-4 grid grid-cols-2 gap-2">
+          {shuffledOrder(`${target.word}-opciones`, words.length).map((i) => (
+            <button key={words[i].word} type="button" disabled={chosen !== undefined} lang={language} data-state={chosen === undefined ? undefined : words[i] === target ? 'right' : chosen === words[i].word ? 'wrong' : undefined} onClick={() => { setChosen(words[i].word); void playWord(target.word, language) }} className="lf-option lf-answer px-3 py-3 text-lg font-semibold">
+              <Word word={words[i].word} gender={words[i].gender} />
+            </button>
+          ))}
+        </div>
+        {chosen !== undefined && (
+          <button type="button" autoFocus className="lf-btn mt-4" onClick={() => { setChosen(undefined); setTurn(turn + 1); if (turn + 1 === words.length) completed() }}>{turn + 1 === words.length ? 'Listo' : 'Siguiente'}</button>
+        )}
+      </div>
+    )
+
   return (
     <div>
       <ul className="grid gap-3 sm:grid-cols-2">
@@ -74,17 +103,7 @@ export function WordList({ words, language, sample }: { words: CourseWord[]; lan
           </li>
         ))}
       </ul>
-      {!sample && <button
-        type="button"
-        disabled={saved}
-        className="lf-btn lf-btn-soft mt-4"
-        onClick={() => {
-          setSaved(true)
-          void enqueue({ type: 'words', language, words: words.map(({ word, meaning, context }) => ({ word, meaning, context })) })
-        }}
-      >
-        {saved ? '✓ En tu repaso' : 'Añadir todas a mi repaso'}
-      </button>}
+      <button type="button" className="lf-btn mt-4" onClick={() => setTurn(0)}>{turn >= words.length ? 'Probar otra vez' : 'Probar sin mirar'}</button>
     </div>
   )
 }

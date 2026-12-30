@@ -104,3 +104,51 @@ R 学做饭
 q 作者以前会做饭吗？ | 会 | *不会 | 会一点儿
 q 第一次做饭为什么不好吃？ | *把盐当成了糖 | 时间太长了 | 菜不新鲜
 q 学做饭给作者带来了什么？ | 很多钱 | 一份工作 | *很多朋友
+
+# Examen de la unidad 1 | fr | A1 | 15 | tras fr-4
+> Todo sale de las seis lecciones: leer, escuchar y usar lo aprendido. Se aprueba con 80 %.
+C Saludar, pedir algo y despedirte.
+C Decir quién eres, de dónde vienes y qué haces.
+C Hablar de tu familia y de la edad.
+C Quedar con alguien a una hora.
+== Usar lo aprendido
+Una respuesta por pregunta.
+- Je m'appelle Ana. | Me llamo Ana.
+? Bonjour ! ___ café, s'il vous plaît. | *Un | Une | Et
+? Comment vous ___-vous ? | *appelez | appelles | appelle
+? Je ___ péruvien et j'___ deux sœurs. | *suis / ai | ai / suis | suis / as
+? Inès est ___. | *espagnole | espagnol | une espagnol
+? Tu ___ dans un hôpital ? | *travailles | travaille | travaillez
+? — ___ est-ce que tu habites ? — À Lima. | *Où | Quand | Qui
+? — Pourquoi est-ce que tu étudies ? — ___ j'aime le français. | *Parce que | Pourquoi | Aussi
+? C'est ___ mère et c'est ___ frère. | *ma / mon | mon / ma | ma / ma
+? Il ___ dix ans. | *a | est | as
+? Il est huit ___ du soir. | *heures | heure | ans
+R Un message
+Bonjour ! Je m'appelle Karim. Je suis français, de Paris, et j'habite à Lyon avec ma famille. Je suis professeur : je travaille dans une école. J'ai deux enfants. Mon père et ma mère habitent aussi à Lyon. Ma mère a un chat et elle parle un peu espagnol.
+J'étudie l'espagnol samedi matin, parce que j'aime parler avec les étudiants péruviens. Et vous ? Un café dimanche, à trois heures ? À dimanche !
+q ¿De dónde es Karim? | *De París | De Lyon | De Lima
+q ¿Dónde trabaja? | *En una escuela | En un café | En un hospital
+q ¿Quién tiene un gato? | *Su madre | Karim | Sus hijos
+q ¿Por qué estudia español? | *Le gusta hablar con estudiantes peruanos | Su madre es española | Lo necesita en el hospital
+q ¿Qué propone? | *Un café el domingo a las tres | Una clase el sábado | Un café el sábado a las tres
+L Dans le train
+Homme: Pardon, madame. Vous êtes espagnole ? | Perdón, señora. ¿Es usted española?
+Femme: Non, je suis péruvienne. Et vous, vous êtes français ? | No, soy peruana. ¿Y usted es francés?
+Homme: Oui, je suis de Paris. Je suis médecin. Et vous ? | Sí, soy de París. Soy médico. ¿Y usted?
+Femme: Moi, je suis ingénieure. Je travaille à Lyon. | Yo soy ingeniera. Trabajo en Lyon.
+Homme: Vous avez des enfants ? | ¿Tiene hijos?
+Femme: Oui, un enfant. Il a huit ans. Et vous ? | Sí, uno. Tiene ocho años. ¿Y usted?
+Homme: Non, moi, j'ai deux chats ! | No, ¡yo tengo dos gatos!
+q ¿De dónde es la mujer? | *De Perú | De España | De Francia
+q ¿A qué se dedica el hombre? | *Es médico | Es ingeniero | Es profesor
+q ¿Qué edad tiene el hijo? | *Ocho años | Siete años | Diez años
+q ¿Qué tiene el hombre? | *Dos gatos | Dos hijos | Un gato
+L Un message vocal
+Nina: Salut, Tom ! C'est Nina. Ça va ? | ¡Hola, Tom! Soy Nina. ¿Qué tal?
+Nina: Quand est-ce que tu travailles ? Moi, je travaille aujourd'hui. Un café samedi ? | ¿Cuándo trabajas? Yo trabajo hoy. ¿Un café el sábado?
+Nina: À sept heures du soir, avec mon frère et ma sœur. | A las siete de la tarde, con mi hermano y mi hermana.
+Nina: D'accord ? À samedi ! | ¿De acuerdo? ¡Hasta el sábado!
+q ¿Qué hace Nina hoy? | *Trabaja | Toma un café | Estudia
+q ¿A qué hora es el café? | *A las siete | A las ocho | A las tres
+q ¿Quiénes van con Nina? | *Su hermano y su hermana | Su hermano y Tom | Sus padres

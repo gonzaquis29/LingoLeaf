@@ -1,5 +1,99 @@
 {
+ "fr-0": [
+  {
+   "id": 6463386,
+   "text": "Dites au revoir.",
+   "by": "Aiji",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Diga adiós.",
+   "language": "es",
+   "audio": "/audio/6463386.mp3"
+  },
+  {
+   "id": 6463144,
+   "text": "Restez, s'il vous plaît.",
+   "by": "Aiji",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Quédese, por favor.",
+   "language": "es",
+   "audio": "/audio/6463144.mp3"
+  },
+  {
+   "id": 5364369,
+   "text": "Arrêtez, s'il vous plaît.",
+   "by": "pititnatole",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Deténgase, por favor.",
+   "language": "es",
+   "audio": "/audio/5364369.mp3"
+  }
+ ],
+ "fr-1": [
+  {
+   "id": 4189529,
+   "text": "Comment ça va ?",
+   "by": "lbdx",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¿Cómo va todo?",
+   "language": "es",
+   "audio": "/audio/4189529.mp3"
+  },
+  {
+   "id": 6463385,
+   "text": "Dis au revoir.",
+   "by": "Aiji",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Di adiós.",
+   "language": "es",
+   "audio": "/audio/6463385.mp3"
+  },
+  {
+   "id": 1803394,
+   "text": "Appelez-moi !",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¡Llámeme!",
+   "language": "es",
+   "audio": "/audio/1803394.mp3"
+  },
+  {
+   "id": 1153665,
+   "text": "Qui es-tu ?",
+   "by": "Wittydev",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¿Quién eres?",
+   "language": "es",
+   "audio": "/audio/1153665.mp3"
+  },
+  {
+   "id": 1153666,
+   "text": "Qui êtes-vous ?",
+   "by": "Wittydev",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¿Quién es usted?",
+   "language": "es",
+   "audio": "/audio/1153666.mp3"
+  }
+ ],
  "fr-2": [
+  {
+   "id": 6948,
+   "text": "Je suis boulanger.",
+   "by": "TRANG",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Soy panadero.",
+   "language": "es",
+   "audio": "/audio/6948.mp3"
+  },
   {
    "id": 1121176,
    "text": "Tu es bon.",
@@ -11,34 +105,66 @@
    "audio": "/audio/1121176.mp3"
   },
   {
-   "id": 4678907,
-   "text": "Je suis populaire.",
+   "id": 4599647,
+   "text": "Tu es gentille.",
    "by": "sacredceltic",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0",
-   "translation": "Soy popular.",
+   "translation": "Eres amable.",
    "language": "es",
-   "audio": "/audio/4678907.mp3"
+   "audio": "/audio/4599647.mp3"
   },
   {
-   "id": 429278,
-   "text": "Je suis marié.",
-   "by": "rtroisgr",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0",
-   "translation": "Estoy casado.",
-   "language": "es",
-   "audio": "/audio/429278.mp3"
-  },
-  {
-   "id": 1313560,
-   "text": "C'est mon métier.",
+   "id": 4654501,
+   "text": "Vous êtes sympa.",
    "by": "sacredceltic",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0",
-   "translation": "Es mi oficio.",
+   "translation": "Usted es simpático.",
    "language": "es",
-   "audio": "/audio/1313560.mp3"
+   "audio": "/audio/4654501.mp3"
+  },
+  {
+   "id": 2190367,
+   "text": "C'est super.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Es genial.",
+   "language": "es",
+   "audio": "/audio/2190367.mp3"
+  }
+ ],
+ "fr-19": [
+  {
+   "id": 800534,
+   "text": "J'habite ici.",
+   "by": "melospawn",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Vivo aquí.",
+   "language": "es",
+   "audio": "/audio/800534.mp3"
+  },
+  {
+   "id": 3686193,
+   "text": "Où est Tom ?",
+   "by": "fleur74",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¿Dónde está Tom?",
+   "language": "es",
+   "audio": "/audio/3686193.mp3"
+  },
+  {
+   "id": 3356612,
+   "text": "Où est-elle ?",
+   "by": "rabicat22",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¿Dónde está ella?",
+   "language": "es",
+   "audio": "/audio/3356612.mp3"
   },
   {
    "id": 5946751,
@@ -51,69 +177,57 @@
    "audio": "/audio/5946751.mp3"
   },
   {
-   "id": 2859943,
-   "text": "Tom est grand.",
-   "by": "Rovo",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0",
-   "translation": "Tom es alto.",
-   "language": "es",
-   "audio": "/audio/2859943.mp3"
-  }
- ],
- "fr-19": [
-  {
-   "id": 1250744,
-   "text": "Es-tu chez toi ?",
+   "id": 4862860,
+   "text": "Nous travaillons tous.",
    "by": "sacredceltic",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0",
-   "translation": "¿Estás en casa?",
+   "translation": "Todos trabajamos.",
    "language": "es",
-   "audio": "/audio/1250744.mp3"
+   "audio": "/audio/4862860.mp3"
   },
   {
-   "id": 1243790,
-   "text": "Es-tu occupé ?",
-   "by": "sacredceltic",
+   "id": 440770,
+   "text": "J'aime les chats.",
+   "by": "bourdu",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0",
-   "translation": "¿Estás ocupado?",
+   "translation": "Me gustan los gatos.",
    "language": "es",
-   "audio": "/audio/1243790.mp3"
-  },
-  {
-   "id": 4547434,
-   "text": "Est-ce clair ?",
-   "by": "sacredceltic",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0",
-   "translation": "¿Está claro?",
-   "language": "es",
-   "audio": "/audio/4547434.mp3"
-  },
-  {
-   "id": 4547443,
-   "text": "Est-ce sale ?",
-   "by": "sacredceltic",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0",
-   "translation": "¿Está sucio?",
-   "language": "es",
-   "audio": "/audio/4547443.mp3"
-  },
-  {
-   "id": 1243788,
-   "text": "Êtes-vous occupé ?",
-   "by": "sacredceltic",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0",
-   "translation": "¿Está usted ocupado?",
-   "language": "es",
-   "audio": "/audio/1243788.mp3"
+   "audio": "/audio/440770.mp3"
   }
  ],
  "fr-3": [
+  {
+   "id": 4366797,
+   "text": "C’est qui ?",
+   "by": "gillux",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¿Quién es?",
+   "language": "es",
+   "audio": "/audio/4366797.mp3"
+  },
+  {
+   "id": 2427348,
+   "text": "Je veux des enfants.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Quiero hijos.",
+   "language": "es",
+   "audio": "/audio/2427348.mp3"
+  },
+  {
+   "id": 1801949,
+   "text": "J'adore les enfants.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Me encantan los niños.",
+   "language": "es",
+   "audio": "/audio/1801949.mp3"
+  },
   {
    "id": 3566810,
    "text": "J'ai des yeux.",
@@ -133,48 +247,18 @@
    "translation": "Tengo tiempo.",
    "language": "es",
    "audio": "/audio/1302575.mp3"
-  },
-  {
-   "id": 2433212,
-   "text": "J'ai de la nourriture.",
-   "by": "nimfeo",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0",
-   "translation": "Tengo comida.",
-   "language": "es",
-   "audio": "/audio/2433212.mp3"
-  },
-  {
-   "id": 6683691,
-   "text": "As-tu chaud ?",
-   "by": "GB3",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0",
-   "translation": "¿Tienes calor?",
-   "language": "es",
-   "audio": "/audio/6683691.mp3"
-  },
-  {
-   "id": 6683692,
-   "text": "Avez-vous chaud ?",
-   "by": "GB3",
-   "voice": "vlecomte",
-   "license": "CC BY-SA 4.0",
-   "translation": "¿Tiene usted calor?",
-   "language": "es",
-   "audio": "/audio/6683692.mp3"
   }
  ],
  "fr-4": [
   {
-   "id": 6463302,
-   "text": "Est-il l'heure ?",
-   "by": "Aiji",
+   "id": 5294858,
+   "text": "Tom est d'accord.",
+   "by": "pititnatole",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0",
-   "translation": "¿Es la hora?",
+   "translation": "Tom está de acuerdo.",
    "language": "es",
-   "audio": "/audio/6463302.mp3"
+   "audio": "/audio/5294858.mp3"
   },
   {
    "id": 4895881,
@@ -187,14 +271,130 @@
    "audio": "/audio/4895881.mp3"
   },
   {
-   "id": 5390526,
-   "text": "J’ai un rendez-vous à 14 h 30.",
-   "by": "pititnatole",
+   "id": 6463302,
+   "text": "Est-il l'heure ?",
+   "by": "Aiji",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0",
-   "translation": "Tengo una cita a las 14:30.",
+   "translation": "¿Es la hora?",
    "language": "es",
-   "audio": "/audio/5390526.mp3"
+   "audio": "/audio/6463302.mp3"
+  },
+  {
+   "id": 4654086,
+   "text": "Tu es libre.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Estás libre.",
+   "language": "es",
+   "audio": "/audio/4654086.mp3"
+  },
+  {
+   "id": 1407088,
+   "text": "Tu es en retard.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Llegas tarde.",
+   "language": "es",
+   "audio": "/audio/1407088.mp3"
+  }
+ ],
+ "fr-35": [
+  {
+   "id": 1313560,
+   "text": "C'est mon métier.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Es mi oficio.",
+   "language": "es",
+   "audio": "/audio/1313560.mp3"
+  },
+  {
+   "id": 429278,
+   "text": "Je suis marié.",
+   "by": "rtroisgr",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Estoy casado.",
+   "language": "es",
+   "audio": "/audio/429278.mp3"
+  },
+  {
+   "id": 4777470,
+   "text": "Nous sommes en colère.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Estamos enfadados.",
+   "language": "es",
+   "audio": "/audio/4777470.mp3"
+  },
+  {
+   "id": 2109610,
+   "text": "Nous sommes fatigués.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Estamos cansados.",
+   "language": "es",
+   "audio": "/audio/2109610.mp3"
+  },
+  {
+   "id": 4775650,
+   "text": "Nous sommes en avance.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Llegamos antes de hora.",
+   "language": "es",
+   "audio": "/audio/4775650.mp3"
+  }
+ ],
+ "fr-36": [
+  {
+   "id": 7555,
+   "text": "J'aime les chiens.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Me gustan los perros.",
+   "language": "es",
+   "audio": "/audio/7555.mp3"
+  },
+  {
+   "id": 6818,
+   "text": "J'ai vu un chien.",
+   "by": "Cocorico",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Vi un perro.",
+   "language": "es",
+   "audio": "/audio/6818.mp3"
+  },
+  {
+   "id": 2433212,
+   "text": "J'ai de la nourriture.",
+   "by": "nimfeo",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Tengo comida.",
+   "language": "es",
+   "audio": "/audio/2433212.mp3"
+  }
+ ],
+ "fr-37": [
+  {
+   "id": 1331452,
+   "text": "Pile à l'heure !",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¡Justo a la hora!",
+   "language": "es",
+   "audio": "/audio/1331452.mp3"
   },
   {
    "id": 5324451,
@@ -207,14 +407,98 @@
    "audio": "/audio/5324451.mp3"
   },
   {
-   "id": 1407088,
-   "text": "Tu es en retard.",
+   "id": 5390526,
+   "text": "J’ai un rendez-vous à 14 h 30.",
+   "by": "pititnatole",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Tengo una cita a las 14:30.",
+   "language": "es",
+   "audio": "/audio/5390526.mp3"
+  }
+ ],
+ "fr-38": [
+  {
+   "id": 564436,
+   "text": "C'est quoi ?",
    "by": "sacredceltic",
    "voice": "vlecomte",
    "license": "CC BY-SA 4.0",
-   "translation": "Llegas tarde.",
+   "translation": "¿Qué es?",
    "language": "es",
-   "audio": "/audio/1407088.mp3"
+   "audio": "/audio/564436.mp3"
+  },
+  {
+   "id": 564437,
+   "text": "C'est quoi, ça ?",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¿Qué es eso?",
+   "language": "es",
+   "audio": "/audio/564437.mp3"
+  },
+  {
+   "id": 4547434,
+   "text": "Est-ce clair ?",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¿Está claro?",
+   "language": "es",
+   "audio": "/audio/4547434.mp3"
+  },
+  {
+   "id": 1243788,
+   "text": "Êtes-vous occupé ?",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "¿Está usted ocupado?",
+   "language": "es",
+   "audio": "/audio/1243788.mp3"
+  }
+ ],
+ "fr-39": [
+  {
+   "id": 4678725,
+   "text": "J'ai du vin.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Tengo vino.",
+   "language": "es",
+   "audio": "/audio/4678725.mp3"
+  },
+  {
+   "id": 4694614,
+   "text": "Il a du vin.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Tiene vino.",
+   "language": "es",
+   "audio": "/audio/4694614.mp3"
+  },
+  {
+   "id": 3633569,
+   "text": "J'aime le bleu.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Me gusta el azul.",
+   "language": "es",
+   "audio": "/audio/3633569.mp3"
+  },
+  {
+   "id": 3634423,
+   "text": "J'aime le riz.",
+   "by": "sacredceltic",
+   "voice": "vlecomte",
+   "license": "CC BY-SA 4.0",
+   "translation": "Me gusta el arroz.",
+   "language": "es",
+   "audio": "/audio/3634423.mp3"
   }
  ],
  "fr-5": [

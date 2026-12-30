@@ -6,5 +6,5 @@ export const metadata: Metadata = { title: 'Prueba una lección', description: '
 export const dynamic = 'force-static'
 
 export default function SamplePage() {
-  return <div className="mx-auto w-full max-w-[1320px] px-4 pb-16 pt-5 lg:px-8 lg:pt-7"><UnitLesson unit={COURSE.find((u) => u.id === 'fr-1')!} vocab={{}} sample /></div>
+  return <div className="mx-auto w-full max-w-[1320px] px-4 pb-16 pt-5 lg:px-8 lg:pt-7"><UnitLesson unit={COURSE.find((u) => u.id === 'fr-0')!} vocab={{}} sample /></div>
 }

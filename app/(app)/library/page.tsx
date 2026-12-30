@@ -4,6 +4,7 @@ import { courseProfile, myWords } from '@/lib/courseProfile'
 import { levelLabel, levelStep, languageName } from '@/lib/languages'
 import { LibraryGrid } from '@/components/Library/LibraryGrid'
 import { Page } from '@/components/Layout/Page'
+import { lessonsOf } from '@/lib/course'
 import { textWords } from '@/lib/textWords'
 import { pctInfo } from '@/lib/theme'
 import { t, tn } from '@/lib/i18n/t'
@@ -13,7 +14,7 @@ export const metadata: Metadata = { title: 'Leer' }
 export default async function LibraryPage() {
   const { supabase, userId, lang, header } = await courseProfile()
   const [{ data: texts, error }, words, { data: progressRows }] = await Promise.all([
-    supabase.from('texts').select('id, title, content, level, word_count, cover_url, owner_id').eq('language', lang).order('created_at', { ascending: true }),
+    supabase.from('texts').select('id, title, content, level, word_count, cover_url, owner_id').eq('language', lang).neq('source_type', 'archived').order('created_at', { ascending: true }),
     myWords(supabase, userId, lang),
     supabase.from('reading_progress').select('text_id, progress_pct, completed').eq('user_id', userId).order('last_read_at', { ascending: false }),
   ])
@@ -44,6 +45,7 @@ export default async function LibraryPage() {
       )}
       <LibraryGrid
         language={lang}
+        lessons={lessonsOf(lang).map((u) => ({ id: u.id, title: u.title, level: u.level, levelText: '', words: 0 }))}
         texts={texts
           .map((text) => {
             const unique = [...textWords(text.id, text.content, lang)]
@@ -63,7 +65,7 @@ export default async function LibraryPage() {
               read,
               knownPct: pct(known),
               // Sin palabras conocidas todavía no hay dato de dificultad.
-              detail: known + studying === 0 ? t('pct_new') : `${pct(known)} % ${t('library_known')} · ${pct(studying)} % ${t('library_learning')} · ${t(pctInfo(pct(known)).labelKey)}`,
+              detail: known + studying < 25 ? `${text.word_count < 120 ? 'Corta' : text.word_count < 300 ? 'Mediana' : 'Larga'}, con cada palabra explicada al tocarla` : `${pct(known)} % ${t('library_known')} · ${pct(studying)} % ${t('library_learning')} · ${t(pctInfo(pct(known)).labelKey)}`,
             }
           })
           .sort((a, b) => levelStep(a.level) - levelStep(b.level))}

@@ -1,0 +1,478 @@
+# Tus primeras palabras | A1 | es fr-0
+> Entras en un café de Lyon. Con doce palabras ya puedes saludar, pedir y despedirte.
+C Saludar y despedirte en una tienda o un café.
+C Pedir algo con cortesía y decir que no.
+C Leer una palabra sin pronunciar las letras mudas.
+== Un o une
+En francés las cosas son masculinas o femeninas, como en español, aunque no siempre coinciden. «Un» va con las masculinas y «une» con las femeninas.¶ Aprende cada palabra con su «un» o su «une» pegado.
+- un café | un café
+- un croissant | un cruasán
+- une baguette | una barra de pan
+? ___ café, s'il vous plaît. | *Un | Une | Et
+? ___ baguette, s'il vous plaît. | *Une | Un | Non
+? ___ croissant et une baguette. | *Un | Une | Oui
+? Quieres una barra de pan y un café. Dices: | *une baguette et un café | un baguette et un café | une baguette et une café
+? «Un croissant et ___ café.» | *un | une | merci
+== La cortesía: bonjour, madame, s'il vous plaît
+En Francia se saluda siempre al entrar, antes de pedir nada, y es cortés añadir «madame» o «monsieur». Un pedido sin «bonjour» suena brusco.¶ Si no entiendes, «Pardon ?» sirve para pedir que repitan.
+- Bonjour, madame ! | ¡Buenos días, señora!
+- Pardon, madame ? | ¿Perdón, señora? ¿Cómo dice?
+- Non, merci. | No, gracias.
+? Entras en una panadería. Lo primero que dices es: | *Bonjour ! | Un croissant ! | Pardon ?
+? No entendiste lo que te dijeron: | *Pardon ? | Merci ! | Au revoir !
+? Atiende un hombre. Le dices: | *Bonjour, monsieur. | Bonjour, madame. | Au revoir, madame.
+? Te ofrecen algo y no lo quieres: | *Non, merci. | Oui, merci. | Pardon, madame.
+? Ya pagaste y te vas: | *Merci, au revoir ! | Bonjour, madame ! | S'il vous plaît !
+== Letras finales que no suenan
+Al final de una palabra casi nunca suenan la -s, la -t, la -d, la -x ni la -e. Por eso «croissant» no termina en «t» al oído.¶ Sí suelen sonar la -c, la -r, la -f y la -l: se oye la r de «bonjour».
+- croissant | la t no suena
+- s'il vous plaît | no suenan la s ni la t del final
+- bonjour | la r sí suena
+? ¿Qué letra no suena en «croissant»? | *la t | la r | la c
+? En «vous», la -s del final… | *no suena | suena como en «bus» | suena fuerte
+? ¿Qué letra final sí suena? | *la r de «bonjour» | la t de «croissant» | la s de «vous»
+? «Et» (y) se pronuncia: | *«e» | «et» | «it»
+== El aire por la nariz: non, pardon, croissant
+Cuando «on», «an» o «en» cierran la sílaba, el aire sale por la nariz y la «n» no se oye por separado. Al decir «non», la lengua no toca el paladar al final.¶ Si detrás viene una vocal, la n sí suena, como en «une».
+- non | termina por la nariz
+- bonjour | «bon» también es nasal
+- une | aquí la n sí suena
+? En «non», la última n… | *hace nasal la o | suena como en «pan» | suena doble
+? ¿En cuál se oye bien la n? | *une | non | pardon
+? ¿Cuál termina con el mismo sonido que «non»? | *pardon | merci | café
+? ¿Dónde está el sonido nasal de «bonjour»? | *en «bon» | en «jour» | en ninguna parte
+W bonjour=buenos días, hola; madame=señora; monsieur=señor; au revoir=adiós; oui=sí; non=no; merci=gracias; s'il vous plaît=por favor; pardon=perdón; et=y; café=café; croissant=cruasán
+D Au café
+Serveur: Bonjour, madame ! | ¡Buenos días, señora!
+Ana: Bonjour, monsieur. Un café, s'il vous plaît. | Buenos días, señor. Un café, por favor.
+Serveur: Un café. Et un croissant ? | Un café. ¿Y un cruasán?
+Ana: Pardon ? | ¿Perdón?
+Serveur: Un croissant, madame ? | ¿Un cruasán, señora?
+Ana: Ah, oui ! Un croissant, s'il vous plaît. | ¡Ah, sí! Un cruasán, por favor.
+Serveur: Et une baguette ? | ¿Y una barra de pan?
+Ana: Non, merci. | No, gracias.
+Serveur: Voilà : un café et un croissant. | Aquí tiene: un café y un cruasán.
+Ana: Merci, monsieur. Au revoir ! | Gracias, señor. ¡Adiós!
+q ¿Qué pide Ana? | *Un café y un cruasán | Un café y una barra de pan | Solo un café
+q ¿Por qué dice «Pardon ?»? | *Porque no entendió | Porque llegó tarde | Porque quiere pagar
+q ¿Quiere una barra de pan? | *No | Sí | Pide dos
+R Le tableau du café
+Bonjour, madame ! Bonjour, monsieur !
+Un café : 2 €. Un croissant : 1 €. Une baguette : 1 €.
+Un café et un croissant : 3 €.
+Un café, un croissant et une baguette : 4 €.
+Merci et au revoir !
+q ¿Cuánto cuesta el café solo? | *2 € | 1 € | 3 €
+q ¿Qué te llevas por 4 €? | *Las tres cosas | Dos cafés | Cuatro cruasanes
+L Un autre client
+Serveuse: Bonjour, monsieur ! Un café ? | ¡Buenos días, señor! ¿Un café?
+Client: Bonjour, madame. Non, merci. | Buenos días, señora. No, gracias.
+Serveuse: Un croissant ? | ¿Un cruasán?
+Client: Oui, un croissant et une baguette, s'il vous plaît. | Sí, un cruasán y una barra de pan, por favor.
+Serveuse: Voilà, monsieur. | Aquí tiene, señor.
+Client: Merci, madame. Au revoir ! | Gracias, señora. ¡Adiós!
+q ¿Quién atiende? | *Una mujer | Un hombre | Dos hombres
+q ¿Qué se lleva el cliente? | *Un cruasán y una barra de pan | Un café y un cruasán | Un café y una barra de pan
+q ¿Qué no quiere? | *El café | El cruasán | La barra de pan
+E Estás en un café de Lyon y atiende un señor. Saluda, pide dos cosas, da las gracias y despídete. | Bonjour, monsieur ! Un café et un croissant, s'il vous plaît. Merci ! Au revoir, monsieur !
+
+# Saludar y decir tu nombre | A1 | es fr-1
+> Ana conoce a sus vecinos. Aprende a presentarte y a elegir entre «tú» y «usted».
+C Decir cómo te llamas y preguntar el nombre.
+C Preguntar qué tal y contestar.
+C Elegir entre «tu» y «vous».
+== Tu o vous
+«Tu» es para amigos, familia y niños. «Vous» es para desconocidos, para personas mayores y en tiendas u oficinas. También es «ustedes».¶ Si dudas, empieza con «vous»: nadie se ofende.
+- Comment tu t'appelles ? | ¿Cómo te llamas?
+- Comment vous appelez-vous ? | ¿Cómo se llama usted?
+- Et toi ? Et vous ? | ¿Y tú? ¿Y usted?
+? A un señor que no conoces le dices: | *vous | tu | toi
+? A un niño de seis años le dices: | *tu | vous | monsieur
+? — Ça va ? — Oui, merci. Et ___, madame ? | *vous | toi | tu
+? — Ça va, Lucas ? — Très bien ! Et ___ ? | *toi | tu | madame
+? Preguntas el nombre a tu nueva profesora: | *Comment vous appelez-vous ? | Comment tu t'appelles ? | Et toi, ça va ?
+== Decir el nombre: je m'appelle
+je m'appelle (me llamo), tu t'appelles (te llamas), il / elle s'appelle (se llama), vous vous appelez (usted se llama).¶ «M'appelle», «t'appelles» y «s'appelle» terminan igual al oído: la -s y la -e no suenan.
+- Je m'appelle Ana. | Me llamo Ana.
+- Tu t'appelles Lucas ? | ¿Te llamas Lucas?
+- Elle s'appelle Claire. | Ella se llama Claire.
+- Vous vous appelez Claire Petit ? | ¿Usted se llama Claire Petit?
+? Bonjour ! Je ___ Ana Ramos. | *m'appelle | t'appelles | s'appelle
+? Tu ___ comment ? | *t'appelles | m'appelle | s'appelle
+? Il ___ Lucas. | *s'appelle | m'appelle | t'appelles
+? Comment vous ___-vous ? | *appelez | appelles | appelle
+? «Ella se llama Claire» es: | *Elle s'appelle Claire. | Elle m'appelle Claire. | Elle t'appelles Claire.
+== Ça va ? y sus respuestas
+«Ça va ?», con la voz hacia arriba, pregunta qué tal. «Ça va», con la voz hacia abajo, contesta. Puedes añadir «bien» o «très bien».¶ Después de contestar se devuelve la pregunta: «Et toi ?» o «Et vous ?».
+- Ça va ? — Oui, ça va bien, merci. | ¿Qué tal? — Bien, gracias.
+- Très bien, et vous ? | Muy bien, ¿y usted?
+? — Ça va ? — ___, merci. | *Très bien | Très merci | Bonsoir
+? «Muy bien» es: | *très bien | bien très | trop bien
+? Un amigo pregunta «Ça va ?». Contestas: | *Oui, ça va. Et toi ? | Oui, je m'appelle Ana. | Au revoir, et toi ?
+? — Ça va bien, madame ? — Oui, ___ ! Et vous ? | *merci | pardon | comment
+== Qué saludo usar
+«Bonjour» sirve todo el día y «bonsoir» desde el final de la tarde. «Salut» es para gente de confianza y vale para llegar y para irse.¶ Para despedirte: «au revoir» con todos, «à demain» si os veis mañana.
+- Bonsoir, madame Petit ! | ¡Buenas noches, señora Petit!
+- Salut, Lucas ! | ¡Hola, Lucas! / ¡Chao, Lucas!
+- À demain ! | ¡Hasta mañana!
+? Son las ocho de la noche y entras en un restaurante: | *Bonsoir ! | À demain ! | Salut, monsieur !
+? Te despides de un amigo al que verás mañana: | *Salut, à demain ! | Bonsoir, monsieur ! | Bonjour !
+? ¿Cuál no le dirías a una clienta? | *Salut ! | Bonjour ! | Au revoir !
+? Te vas de una tienda: | *Au revoir ! | Bonjour ! | Comment ?
+W salut=hola, chao (con confianza); je m'appelle=me llamo; toi=tú (en «¿y tú?»); moi=yo (para resaltar); ça va=¿qué tal?, bien; bien=bien; très=muy; enchanté=encantado, mucho gusto; bonsoir=buenas noches (al llegar); comment=cómo; vous=usted, ustedes; à demain=hasta mañana
+D Dans l'immeuble
+Lucas: Salut ! Moi, je m'appelle Lucas. Et toi, comment tu t'appelles ? | ¡Hola! Yo me llamo Lucas. ¿Y tú cómo te llamas?
+Ana: Salut, Lucas ! Je m'appelle Ana. | ¡Hola, Lucas! Me llamo Ana.
+Lucas: Enchanté, Ana ! Ça va ? | ¡Encantado, Ana! ¿Qué tal?
+Ana: Oui, ça va bien, merci. Et toi ? | Bien, gracias. ¿Y tú?
+Lucas: Très bien ! Ah, bonsoir, madame Petit ! | ¡Muy bien! ¡Ah, buenas noches, señora Petit!
+Madame Petit: Bonsoir, Lucas. Bonsoir, madame. Comment vous appelez-vous ? | Buenas noches, Lucas. Buenas noches, señora. ¿Cómo se llama?
+Ana: Je m'appelle Ana Ramos. Et vous ? | Me llamo Ana Ramos. ¿Y usted?
+Madame Petit: Moi, je m'appelle Claire Petit. Enchantée ! | Yo me llamo Claire Petit. ¡Encantada!
+Ana: Enchantée, madame. Au revoir ! | Encantada, señora. ¡Adiós!
+Lucas: Salut, Ana ! À demain ! | ¡Chao, Ana! ¡Hasta mañana!
+q ¿A quién trata Ana de «vous»? | *A la señora Petit | A Lucas | A los dos
+q ¿En qué momento del día están? | *Por la noche | Por la mañana | A mediodía
+q ¿Cuándo volverán a verse Lucas y Ana? | *Mañana | Esta noche | No se dice
+R Le message de Lucas
+Bonsoir, Ana ! Ça va bien ? Moi, très bien, merci.
+Demain, un café et un croissant ? Oui ? Non ?
+Et madame Petit ? Oui, un café et un croissant, merci !
+Salut, à demain !
+Lucas
+q ¿Qué propone Lucas? | *Tomar un café mañana | Salir esta noche | Ir a la panadería ahora
+q ¿Quién ya dijo que sí? | *La señora Petit | Ana | Nadie
+L Au restaurant
+Julie: Bonsoir, monsieur ! Comment vous appelez-vous ? | ¡Buenas noches, señor! ¿Cómo se llama usted?
+Marc: Bonsoir, madame. Je m'appelle Marc Dubois. Et vous ? | Buenas noches, señora. Me llamo Marc Dubois. ¿Y usted?
+Julie: Moi, je m'appelle Julie Morel. Enchantée ! | Yo me llamo Julie Morel. ¡Encantada!
+Marc: Enchanté ! Ça va bien ? | ¡Encantado! ¿Qué tal?
+Julie: Très bien, merci. Un café ? | Muy bien, gracias. ¿Un café?
+Marc: Oui, merci ! | ¡Sí, gracias!
+q ¿Ya se conocían? | *No, se acaban de conocer | Sí, son amigos | Sí, son vecinos
+q ¿Cómo se tratan? | *De usted | De tú | Ella de tú y él de usted
+q ¿Qué acepta Marc? | *Un café | Un cruasán | Nada
+E Escribe a un vecino nuevo: salúdalo, di cómo te llamas, pregunta su nombre y qué tal está. | Bonjour ! Je m'appelle Ana. Et toi, comment tu t'appelles ? Ça va ? Moi, ça va très bien. À demain !
+
+# Quién eres y de dónde vienes | A1 | es fr-2
+> Primer día en la escuela de francés. Aprende a decir quién eres, a qué te dedicas y de dónde vienes.
+C Decir tu nacionalidad, tu ciudad y tu profesión.
+C Presentar a otra persona.
+C Usar el femenino de las palabras que ya conoces.
+== El verbo être: ser y estar
+je suis (soy), tu es (eres), il / elle est (es), vous êtes (usted es).¶ Vale para «ser» y para «estar»: «Je suis péruvien» y «Je suis à Lyon». El sujeto se dice siempre: no basta con «suis».
+- Je suis de Lima. | Soy de Lima.
+- Tu es étudiant ? | ¿Eres estudiante?
+- Il est professeur. | Él es profesor.
+- Vous êtes français ? | ¿Es usted francés?
+? Je ___ péruvien. | *suis | es | est
+? Tu ___ de Madrid ? | *es | est | suis
+? Elle ___ médecin. | *est | es | êtes
+? Vous ___ professeur, monsieur ? | *êtes | es | suis
+? «Soy de Lima» es: | *Je suis de Lima. | Suis de Lima. | Je m'appelle de Lima.
+? Moi, je ___ étudiant, et Tom ___ anglais. | *suis / est | est / suis | suis / es
+== Masculino y femenino
+Muchas palabras añaden una -e para el femenino: étudiant, étudiante; anglais, anglaise; français, française. Al oído, aparece la consonante que antes estaba muda.¶ «Péruvien» hace «péruvienne». «Médecin» no cambia.
+- Il est espagnol. Elle est espagnole. | Él es español. Ella es española.
+- Il est péruvien. Elle est péruvienne. | Él es peruano. Ella es peruana.
+- Il est ingénieur. Elle est ingénieure. | Él es ingeniero. Ella es ingeniera.
+? Inès est ___. | *espagnole | espagnol | un espagnol
+? Tom est ___. | *anglais | anglaise | une anglaise
+? Ana est ___. | *péruvienne | péruvien | péruviens
+? Elle est ___. | *étudiante | étudiant | un étudiant
+? ¿En cuál suena la t? | *étudiante | étudiant | croissant
+== La profesión va sin artículo
+Después de «être», la profesión va sola, igual que en español: «Je suis médecin», soy médico.¶ Pero al presentar a alguien con «c'est» sí lleva artículo: «C'est un professeur».
+- Je suis ingénieur. | Soy ingeniero.
+- C'est un médecin français. | Es un médico francés.
+? Je suis ___. | *professeur | un professeur | le professeur
+? Ana est ___. | *ingénieure | une ingénieure | ingénieur
+? C'est ___ étudiant. | *un | — | est
+? «Ella es médica» es: | *Elle est médecin. | Elle est une médecin. | C'est médecin.
+== C'est para presentar, il est para describir
+Con «c'est» dices quién es alguien: «C'est Inès». Con «il est» o «elle est» añades cómo es o qué hace: «Elle est espagnole».
+- C'est Tom. Il est anglais. | Este es Tom. Es inglés.
+- C'est Inès. Elle est médecin. | Esta es Inès. Es médica.
+? Ana, ___ Lucas ! | *c'est | il est | elle est
+? C'est Inès. ___ de Madrid. | *Elle est | C'est | Il est
+? C'est Tom. ___ étudiant. | *Il est | Elle est | C'est
+? «Este es el señor Martin» es: | *C'est monsieur Martin. | Il est monsieur Martin. | Je suis monsieur Martin.
+W je suis=soy, estoy; c'est=es, este es; elle=ella; de=de; professeur=profesor; étudiant=estudiante; ingénieur=ingeniero; médecin=médico; péruvien=peruano; français=francés; espagnol=español; anglais=inglés
+D À l'école de français
+Monsieur Martin: Bonjour ! Je m'appelle Paul Martin. Je suis professeur de français. Et vous ? | ¡Buenos días! Me llamo Paul Martin. Soy profesor de francés. ¿Y usted?
+Ana: Bonjour, monsieur. Je m'appelle Ana. Je suis péruvienne, de Lima. | Buenos días, señor. Me llamo Ana. Soy peruana, de Lima.
+Monsieur Martin: Enchanté, Ana. Vous êtes étudiante ? | Encantado, Ana. ¿Es estudiante?
+Ana: Non, je suis ingénieure. | No, soy ingeniera.
+Monsieur Martin: Très bien ! Et vous, monsieur ? | ¡Muy bien! ¿Y usted, señor?
+Tom: Moi, c'est Tom. Je suis étudiant. Je suis anglais, de Londres. | Yo soy Tom. Soy estudiante. Soy inglés, de Londres.
+Monsieur Martin: Et elle, c'est Inès. Elle est espagnole. | Y ella es Inès. Es española.
+Inès: Oui, je suis de Madrid. Je suis médecin. | Sí, soy de Madrid. Soy médica.
+Ana: Salut, Inès ! Enchantée ! | ¡Hola, Inès! ¡Encantada!
+q ¿Quién es ingeniera? | *Ana | Inès | Nadie
+q ¿De dónde es Tom? | *De Londres | De Madrid | De Lyon
+q ¿A qué se dedica Inès? | *Es médica | Es estudiante | Es profesora
+R La classe de monsieur Martin
+Monsieur Martin est professeur de français. Il est de Lyon.
+Ana est péruvienne, de Lima. Elle est ingénieure.
+Tom est anglais. Il est étudiant.
+Inès est espagnole. Elle est médecin.
+Et Mateo ? Il est péruvien, de Cusco. Il est ingénieur.
+Et Pablo ? Il est espagnol, de Madrid. C'est un étudiant très timide !
+q ¿Quiénes son de Madrid? | *Inès y Pablo | Ana y Mateo | Tom e Inès
+q ¿Qué tienen en común Ana y Mateo? | *El país y la profesión | Solo la ciudad | Solo la profesión
+q ¿Cómo es Pablo? | *Tímido | Alto | Simpático
+L Sofia et Paul
+Paul: Salut ! Je m'appelle Paul. Et toi ? | ¡Hola! Me llamo Paul. ¿Y tú?
+Sofia: Salut, Paul ! Moi, c'est Sofia. | ¡Hola, Paul! Yo soy Sofia.
+Paul: Enchanté ! Tu es espagnole ? | ¡Encantado! ¿Eres española?
+Sofia: Non, je suis péruvienne, de Cusco. Et toi, tu es français ? | No, soy peruana, de Cusco. ¿Y tú eres francés?
+Paul: Oui, je suis de Paris. Je suis médecin. | Sí, soy de París. Soy médico.
+Sofia: Très bien ! Moi, je suis étudiante. | ¡Muy bien! Yo soy estudiante.
+q ¿De dónde es Sofia? | *De Cusco | De Lima | De Madrid
+q ¿A qué se dedica Paul? | *Es médico | Es profesor | Es estudiante
+q ¿Cómo se tratan? | *De tú | De usted | No se hablan
+E Preséntate y presenta a otra persona: nombre, nacionalidad, ciudad y profesión de cada uno. | Bonjour ! Je m'appelle Ana. Je suis péruvienne, de Lima. Je suis ingénieure. Et elle, c'est Inès. Elle est espagnole, de Madrid. Elle est médecin.
+
+# Dónde vives y qué haces | A1 | es fr-19
+> En la pausa de clase, Inès y Ana se hacen preguntas. Aprende a preguntar y a contar tu día a día.
+C Decir dónde vives, qué haces y qué idiomas hablas.
+C Hacer preguntas con «est-ce que», «où» y «pourquoi».
+C Explicar un motivo con «parce que».
+== Verbos en -er: je parle, tu parles
+La mayoría de los verbos franceses va así: je parle, tu parles, il / elle parle, vous parlez.¶ Las terminaciones -e, -es y -e no suenan: «parle» y «parles» se oyen igual. Solo «vous» cambia al oído: «parlez» termina en «e» cerrada.
+- Je travaille à Lyon. | Trabajo en Lyon.
+- Tu habites à Lima ? | ¿Vives en Lima?
+- Elle étudie le français. | Ella estudia francés.
+- Vous parlez espagnol ? | ¿Habla usted español?
+? Tu ___ à Lyon ? | *habites | habite | habitez
+? Je ___ dans un café. | *travaille | travailles | travaillez
+? Vous ___ français, madame ? | *parlez | parles | parle
+? Inès ___ dans un hôpital. | *travaille | travailles | travaillez
+? ¿Cuál se oye distinto de los otros dos? | *parlez | parle | parles
+? «Ella estudia» es: | *elle étudie | elle étudies | elle étudiez
+== Preguntar con est-ce que
+Pon «est-ce que» delante de una frase normal y ya es una pregunta. No significa nada por sí solo: avisa de que viene una pregunta.¶ Ante vocal se acorta: «est-ce qu'il», «est-ce qu'elle».
+- Tu travailles. Est-ce que tu travailles ? | Trabajas. ¿Trabajas?
+- Est-ce qu'elle parle anglais ? | ¿Habla ella inglés?
+? ___ tu habites à Lyon ? | *Est-ce que | C'est que | Est-ce qu'
+? ___ il est médecin ? | *Est-ce qu' | Est-ce que | Où est
+? «¿Trabaja usted?» es: | *Est-ce que vous travaillez ? | Est-ce que travaillez ? | Vous est-ce que travaillez ?
+? ___ vous parlez espagnol ? | *Est-ce que | Est-ce qu' | Pourquoi parce
+== Où, comment, pourquoi
+La palabra de pregunta va delante de «est-ce que»: «Où est-ce que tu habites ?». Al hablar también se oye al final: «Tu habites où ?».¶ A «pourquoi» se contesta con «parce que». Ante vocal: «parce qu'il».
+- Où est-ce que vous travaillez ? | ¿Dónde trabaja usted?
+- Pourquoi est-ce que tu étudies ? | ¿Por qué estudias?
+- Parce que j'aime le français. | Porque me gusta el francés.
+? — ___ est-ce que tu habites ? — À Lyon. | *Où | Pourquoi | Comment
+? — ___ est-ce que tu es à Lyon ? — Parce que j'aime Lyon. | *Pourquoi | Où | Comment
+? — Pourquoi est-ce que tu étudies ? — ___ j'aime le français. | *Parce que | Pourquoi | Est-ce que
+? — ___ tu t'appelles ? — Lucas. | *Comment | Où | Pourquoi
+? Tom étudie ___ il aime le français. | *parce qu' | pourquoi | est-ce qu'
+== Je se acorta ante vocal
+«Je» se vuelve «j'» delante de vocal y de la mayoría de las h, que en francés no suenan: «j'aime», «j'habite». Lo mismo pasa con «le» y «la»: «l'école».
+- J'habite à Lyon. | Vivo en Lyon.
+- J'aime le café. | Me gusta el café.
+- Je parle un peu français. | Hablo un poco de francés.
+? ___ habite à Lima. | *J' | Je | Moi
+? ___ travaille dans une école. | *Je | J' | Tu
+? ___ étudie le français. | *J' | Je | Vous
+? «Me gusta el café» es: | *J'aime le café. | Je aime le café. | J'aime café.
+W où=dónde; j'habite=vivo (en un lugar); je travaille=trabajo; dans=en, dentro de; aussi=también; est-ce que=(abre una pregunta); je parle=hablo; un peu=un poco; pourquoi=por qué; parce que=porque; j'aime=me gusta, quiero; j'étudie=estudio
+D La pause
+Inès: Ana, où est-ce que tu habites ? | Ana, ¿dónde vives?
+Ana: J'habite à Lyon, rue Victor-Hugo. Et toi ? | Vivo en Lyon, en la calle Victor-Hugo. ¿Y tú?
+Inès: Moi aussi, j'habite à Lyon ! Est-ce que tu travailles ? | ¡Yo también vivo en Lyon! ¿Trabajas?
+Ana: Oui, je travaille dans un café. Et toi ? | Sí, trabajo en un café. ¿Y tú?
+Inès: Moi, je travaille dans un hôpital. Je suis médecin. | Yo trabajo en un hospital. Soy médica.
+Ana: Très bien ! Est-ce que tu parles anglais ? | ¡Muy bien! ¿Hablas inglés?
+Inès: Un peu. Je parle espagnol, français et un peu anglais. | Un poco. Hablo español, francés y un poco de inglés.
+Ana: Pourquoi est-ce que tu es à Lyon ? | ¿Por qué estás en Lyon?
+Inès: Parce que j'aime Lyon ! Et toi ? | ¡Porque me gusta Lyon! ¿Y tú?
+Ana: Moi aussi, j'aime Lyon. Et j'étudie le français ! | A mí también me gusta Lyon. ¡Y estudio francés!
+Inès: Très bien. À demain, Ana ! | Muy bien. ¡Hasta mañana, Ana!
+q ¿Dónde trabaja Ana? | *En un café | En un hospital | En una escuela
+q ¿Qué tienen en común? | *Las dos viven en Lyon | Las dos son médicas | Las dos son peruanas
+q ¿Por qué está Inès en Lyon? | *Porque le gusta | Porque estudia inglés | No lo dice
+R Tom à Lyon
+Tom est anglais, de Londres. Il habite à Lyon, rue de Paris. Il est étudiant : il étudie le français dans l'école de monsieur Martin.
+Il travaille aussi. Il est professeur d'anglais dans une petite école. Il parle anglais, français et un peu espagnol.
+Pourquoi est-ce que Tom est à Lyon ? Parce qu'il aime le français. Et aussi parce qu'il aime le café et les croissants de Lyon !
+q ¿Qué enseña Tom? | *Inglés | Francés | Español
+q ¿Qué idioma habla menos? | *Español | Francés | Inglés
+q ¿Qué le gusta de Lyon? | *El café y los cruasanes | El hospital | Su calle
+L Une nouvelle voisine
+Lucas: Bonsoir, madame ! Vous habitez à Lyon ? | ¡Buenas noches, señora! ¿Vive en Lyon?
+Emma: Bonsoir ! Oui, j'habite à Lyon. Je m'appelle Emma. | ¡Buenas noches! Sí, vivo en Lyon. Me llamo Emma.
+Lucas: Enchanté ! Moi, c'est Lucas. Est-ce que vous travaillez ? | ¡Encantado! Yo soy Lucas. ¿Trabaja usted?
+Emma: Oui, je travaille dans une école. Je suis professeur. Et vous ? | Sí, trabajo en una escuela. Soy profesora. ¿Y usted?
+Lucas: Moi, j'étudie l'espagnol. | Yo estudio español.
+Emma: Pourquoi est-ce que vous étudiez l'espagnol ? | ¿Por qué estudia español?
+Lucas: Parce que j'aime Madrid ! | ¡Porque me gusta Madrid!
+q ¿Dónde trabaja Emma? | *En una escuela | En un café | En un hospital
+q ¿Qué estudia Lucas? | *Español | Francés | Medicina
+q ¿Por qué? | *Le gusta Madrid | Es su trabajo | Tiene un amigo español
+E Escribe cuatro o cinco frases sobre ti: dónde vives, si trabajas o estudias, qué idiomas hablas y por qué estudias francés. | J'habite à Lima. Je travaille dans une école. Je parle espagnol et un peu anglais. J'étudie le français parce que j'aime Lyon. Et toi, où est-ce que tu habites ?
+
+# Tu familia | A1 | es fr-3
+> Ana le enseña una foto a Lucas. Aprende a hablar de tu familia y a decir la edad.
+C Presentar a tu familia.
+C Decir la edad de alguien y preguntarla.
+C Usar mi, tu y su.
+== El verbo avoir: tener
+j'ai (tengo), tu as (tienes), il / elle a (tiene), vous avez (usted tiene).¶ Ojo al oído: «tu as» y «il a» suenan igual. No confundas «il a» (tiene) con «il est» (es).
+- J'ai une sœur. | Tengo una hermana.
+- Tu as un chat ? | ¿Tienes un gato?
+- Elle a deux enfants. | Tiene dos hijos.
+- Vous avez une famille ? | ¿Tiene usted familia?
+? J'___ un frère. | *ai | as | a
+? Tu ___ une sœur ? | *as | a | ai
+? Elle ___ deux enfants. | *a | as | est
+? Vous ___ un chat, madame ? | *avez | êtes | as
+? Lucas ___ français et il ___ un chat. | *est / a | a / est | est / est
+? «Tengo dos hermanos» es: | *J'ai deux frères. | Je suis deux frères. | J'as deux frères.
+== Mi, tu, su: mon, ma, ton, ta, son, sa
+Dependen de la cosa, no de quién la tiene: «mon père», «ma mère». «Son père» puede ser el padre de él o el de ella.¶ Ante vocal se usa «mon», «ton», «son» aunque la palabra sea femenina: «mon école».
+- mon père et ma mère | mi padre y mi madre
+- ton frère et ta sœur | tu hermano y tu hermana
+- son chat et sa famille | su gato y su familia
+- mon école | mi escuela
+? C'est ___ mère. | *ma | mon | un
+? C'est ___ père. | *mon | ma | une
+? Lucas a un chat. ___ chat s'appelle Croissant. | *Son | Sa | Ton
+? Comment s'appelle ___ sœur, Ana ? | *ta | ton | mon
+? J'aime ___ école. | *mon | ma | une
+? «La familia de Inès» es: | *sa famille | son famille | ta famille
+== La edad se tiene
+Como en español, la edad va con «tener»: «J'ai dix ans». La palabra «ans» no se puede quitar.¶ Para preguntar: «Quel âge as-tu ?» o, más hablado, «Tu as quel âge ?».
+- Il a dix ans. | Tiene diez años.
+- Quel âge as-tu ? | ¿Cuántos años tienes?
+- Quel âge avez-vous ? | ¿Cuántos años tiene usted?
+? Mon frère ___ dix ans. | *a | est | as
+? Leo a deux ___. | *ans | an | frères
+? «Tengo diez años» es: | *J'ai dix ans. | Je suis dix ans. | J'ai dix.
+? Preguntas la edad a un niño: | *Quel âge as-tu ? | Comment tu t'appelles ? | Où est-ce que tu habites ?
+== El plural casi no se oye
+Se añade una -s que no suena: «un frère», «deux frères» se oyen igual. Lo que avisa del plural es la palabra de delante: «un» cambia a «des» y «le» a «les».¶ Ante vocal esa -s sí se une: «les enfants» suena «le-zan-fan».
+- un enfant, des enfants | un niño, unos niños
+- le croissant, les croissants | el cruasán, los cruasanes
+? J'ai deux ___. | *sœurs | sœur | la sœur
+? Vous avez ___ enfants ? | *des | un | le
+? J'aime ___ croissants. | *les | le | un
+? En «deux frères», la -s final… | *no suena | suena como z | suena fuerte
+W j'ai=tengo; famille=familia; père=padre; mère=madre; frère=hermano; sœur=hermana; enfant=niño, hijo; chat=gato; qui=quién; deux=dos; dix=diez; ans=años (de edad)
+D La photo
+Lucas: C'est ta famille, Ana ? | ¿Es tu familia, Ana?
+Ana: Oui ! C'est mon père, et c'est ma mère. | ¡Sí! Este es mi padre, y esta es mi madre.
+Lucas: Et l'enfant, c'est qui ? | ¿Y el niño quién es?
+Ana: C'est mon frère, Diego. Il a dix ans. | Es mi hermano, Diego. Tiene diez años.
+Lucas: Est-ce que tu as aussi une sœur ? | ¿Tienes también una hermana?
+Ana: Oui, j'ai une sœur. Elle s'appelle Rosa. Elle a deux enfants. | Sí, tengo una hermana. Se llama Rosa. Tiene dos hijos.
+Lucas: Moi, j'ai un frère et un chat ! | ¡Yo tengo un hermano y un gato!
+Ana: Un chat ? Comment est-ce qu'il s'appelle ? | ¿Un gato? ¿Cómo se llama?
+Lucas: Il s'appelle Croissant ! | ¡Se llama Croissant!
+Ana: Pardon ? Croissant ? Pourquoi ? | ¿Perdón? ¿Croissant? ¿Por qué?
+Lucas: Parce que j'aime les croissants ! | ¡Porque me gustan los cruasanes!
+q ¿Cuántos años tiene Diego? | *Diez | Dos | Doce
+q ¿Quién tiene dos hijos? | *Rosa | Ana | Lucas
+q ¿Por qué el gato se llama Croissant? | *A Lucas le gustan los cruasanes | Vive en un café | Lo eligió Ana
+R La famille d'Inès
+Ma famille habite à Madrid. Mon père s'appelle Carlos. Il est professeur. Ma mère s'appelle Elena. Elle travaille dans un hôpital : elle est médecin aussi.
+J'ai deux frères, Hugo et Luis. Hugo est ingénieur. Il a un enfant : c'est Leo, et il a deux ans. Luis est étudiant. Il étudie l'anglais.
+Et moi ? J'habite à Lyon et j'ai un chat. Il est très petit. Il s'appelle Café !
+q ¿Quién más es médico en la familia de Inès? | *Su madre | Su padre | Hugo
+q ¿Quién es Leo? | *El hijo de Hugo | El hermano de Inès | El gato
+q ¿Qué hace Luis? | *Estudia inglés | Es ingeniero | Trabaja en Lyon
+L Les enfants de madame Petit
+Ana: Bonjour, madame Petit ! Est-ce que vous avez des enfants ? | ¡Buenos días, señora Petit! ¿Tiene hijos?
+Madame Petit: Oui, j'ai deux enfants, Paul et Louise. | Sí, tengo dos hijos, Paul y Louise.
+Ana: Où est-ce qu'ils habitent ? | ¿Dónde viven?
+Madame Petit: Paul habite à Paris. Il est ingénieur. Louise habite à Lyon. | Paul vive en París. Es ingeniero. Louise vive en Lyon.
+Ana: Et Louise a des enfants ? | ¿Y Louise tiene hijos?
+Madame Petit: Oui, un enfant. Il a dix ans. | Sí, uno. Tiene diez años.
+Ana: Mon frère Diego aussi a dix ans ! | ¡Mi hermano Diego también tiene diez años!
+q ¿Cuántos hijos tiene la señora Petit? | *Dos | Uno | Diez
+q ¿Quién vive en París? | *Paul | Louise | Diego
+q ¿Quiénes tienen la misma edad? | *Diego y el hijo de Louise | Paul y Louise | Diego y Paul
+E Presenta a tu familia: di quiénes son, cómo se llaman, dónde viven y la edad de alguien. | J'ai une sœur et un frère. Ma sœur s'appelle Rosa. Elle habite à Lima et elle a deux enfants. Mon frère s'appelle Diego. Il a dix ans. Mon père est professeur et ma mère est ingénieure.
+
+# Quedar con alguien | A1 | es fr-4
+> Lucas quiere organizar un café. Aprende los números hasta doce, la hora y a ponerte de acuerdo.
+C Proponer un plan y aceptar o cambiarlo.
+C Decir y entender la hora.
+C Contar hasta doce y nombrar los días.
+== Los números del uno al doce
+1 un, 2 deux, 3 trois, 4 quatre, 5 cinq, 6 six, 7 sept, 8 huit, 9 neuf, 10 dix, 11 onze, 12 douze.¶ «Sept» suena «set»: la p es muda. «Six» y «dix» terminan en «s» si van solos.
+- trois cafés et quatre croissants | tres cafés y cuatro cruasanes
+- cinq, six, sept | cinco, seis, siete
+- onze, douze | once, doce
+? 3 + 4 = | *sept | six | huit
+? ¿Qué número es «onze»? | *11 | 12 | 10
+? Deux, quatre, six, ___ | *huit | neuf | sept
+? «Nueve cafés» es: | *neuf cafés | cinq cafés | onze cafés
+? ¿Qué letra no suena en «sept»? | *la p | la s | la e
+? Dix, onze, ___ | *douze | deux | neuf
+== La hora
+«Quelle heure est-il ?» se contesta con «Il est…»: «Il est trois heures». La palabra «heure» no se quita: no basta con «il est trois».¶ Con una sola es «une heure». «Du matin» y «du soir» aclaran el momento.
+- Il est une heure. | Es la una.
+- Il est huit heures du soir. | Son las ocho de la noche.
+- À quelle heure ? À sept heures. | ¿A qué hora? A las siete.
+? Il est trois ___. | *heures | heure | ans
+? Il est ___ heure. | *une | un | deux
+? «A las ocho» es: | *à huit heures | il est huit | à huit
+? «Son las diez de la mañana» es: | *Il est dix heures du matin. | Il a dix heures du matin. | Il est dix du matin.
+? — ___ — À sept heures. | *À quelle heure ? | Quel âge as-tu ? | Où est-ce ?
+== Los días
+lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche. Van en minúscula y sin artículo si es un día concreto: «samedi» es «el sábado» que viene.¶ Con «le» se habla de todas las semanas: «le samedi», los sábados.
+- Samedi, je travaille. | El sábado trabajo.
+- Le dimanche, j'étudie. | Los domingos estudio.
+- samedi matin, samedi soir | el sábado por la mañana, el sábado por la noche
+? ¿Qué día va después de «samedi»? | *dimanche | vendredi | lundi
+? «El sábado por la noche» es: | *samedi soir | le soir samedi | samedi matin
+? «Los domingos trabajo» es: | *Le dimanche, je travaille. | Dimanche, je travaille. | À dimanche, je travaille.
+? Lundi, mardi, ___ | *mercredi | vendredi | dimanche
+? Te despides hasta el sábado: | *À samedi ! | Le samedi ! | Samedi soir ?
+== Proponer y contestar
+Para proponer basta un nombre con tono de pregunta: «Un café samedi ?». Para aceptar: «D'accord !» o «Oui, ça va». Para cambiar el plan, propón otra hora: «À huit heures ?».¶ «Quand» pregunta el día y «à quelle heure», la hora.
+- Quand est-ce que tu travailles ? | ¿Cuándo trabajas?
+- D'accord, à samedi ! | De acuerdo, ¡hasta el sábado!
+? — ___ est-ce que tu travailles ? — Samedi matin. | *Quand | Où | Qui
+? — À huit heures, ça va ? — ___ | *D'accord ! | Enchanté ! | Il a huit ans.
+? Propones un café para el domingo: | *Un café dimanche ? | Le café est dimanche. | Où est le café ?
+? Un café ___ Inès et Tom ? | *avec | dans | parce que
+W aujourd'hui=hoy; quand=cuándo; heure=hora; avec=con; samedi=sábado; dimanche=domingo; matin=mañana (parte del día); soir=noche, tarde-noche; trois=tres; sept=siete; huit=ocho; d'accord=de acuerdo, vale
+D Un café samedi ?
+Lucas: Salut, Ana ! Quand est-ce que tu travailles ? | ¡Hola, Ana! ¿Cuándo trabajas?
+Ana: Salut ! Aujourd'hui, et samedi matin. | ¡Hola! Hoy y el sábado por la mañana.
+Lucas: Un café samedi soir ? | ¿Un café el sábado por la noche?
+Ana: Avec qui ? | ¿Con quién?
+Lucas: Avec Inès et Tom. | Con Inès y Tom.
+Ana: D'accord ! À quelle heure ? | ¡Vale! ¿A qué hora?
+Lucas: À sept heures, ça va ? | ¿A las siete te va bien?
+Ana: Non, à sept heures, je parle avec mon père et ma mère. À huit heures ? | No, a las siete hablo con mi padre y mi madre. ¿A las ocho?
+Lucas: D'accord, à huit heures. Et dimanche ? | De acuerdo, a las ocho. ¿Y el domingo?
+Ana: Dimanche, à trois heures, j'étudie avec Inès. | El domingo a las tres estudio con Inès.
+Lucas: Très bien. À samedi, Ana ! | Muy bien. ¡Hasta el sábado, Ana!
+q ¿A qué hora quedan? | *A las ocho | A las siete | A las tres
+q ¿Por qué cambian la hora? | *Ana habla con sus padres | Lucas trabaja | Tom no puede
+q ¿Qué hace Ana el domingo? | *Estudia con Inès | Trabaja | Toma café con Lucas
+R La semaine d'Ana
+Aujourd'hui, Ana travaille dans le café. Avec trois étudiants, elle parle français, et avec Mateo, elle parle espagnol !
+Samedi matin, elle travaille aussi. À quelle heure ? À sept heures ! Samedi soir, à huit heures, elle est avec Lucas, Inès et Tom.
+Dimanche matin, elle a un café, deux croissants et le chat de Lucas : c'est très bien. À trois heures, elle étudie avec Inès.
+Et quand est-ce qu'elle parle avec son frère ? Samedi, à sept heures du soir. Diego aime parler avec Ana !
+q ¿A qué hora empieza a trabajar el sábado? | *A las siete de la mañana | A las ocho de la noche | A las tres
+q ¿Con quién está el domingo por la mañana? | *Con el gato de Lucas | Con Diego | Con Tom
+q ¿Cuándo habla con su hermano? | *El sábado por la tarde-noche | El domingo por la mañana | Hoy
+L Au téléphone
+Julie: Salut, Marc ! Un café aujourd'hui ? | ¡Hola, Marc! ¿Un café hoy?
+Marc: Aujourd'hui, je travaille. Samedi ? | Hoy trabajo. ¿El sábado?
+Julie: Samedi, j'étudie. Et dimanche matin ? | El sábado estudio. ¿Y el domingo por la mañana?
+Marc: D'accord ! Quand ? À quelle heure ? | ¡Vale! ¿Cuándo? ¿A qué hora?
+Julie: À dix heures, avec ma sœur et son enfant. | A las diez, con mi hermana y su hijo.
+Marc: Très bien ! Quel âge a l'enfant ? | ¡Muy bien! ¿Qué edad tiene el niño?
+Julie: Il a trois ans. | Tiene tres años.
+Marc: D'accord. À dimanche, Julie ! | De acuerdo. ¡Hasta el domingo, Julie!
+q ¿Cuándo quedan? | *El domingo por la mañana | El sábado | Hoy por la noche
+q ¿A qué hora? | *A las diez | A las tres | A las siete
+q ¿Quién más va? | *La hermana de Julie y su hijo | El hermano de Marc | Nadie más
+E Escribe un mensaje a un amigo: propón un café, di el día y la hora, y con quién van. Cuenta también cuándo trabajas o estudias. | Salut, Tom ! Ça va ? Un café samedi soir, à huit heures ? Avec Inès et Lucas. Aujourd'hui, je travaille, et samedi matin, j'étudie. D'accord ? À samedi !

@@ -4,8 +4,8 @@ import { courseProfile } from '@/lib/courseProfile'
 import { Page } from '@/components/Layout/Page'
 import { Photo } from '@/components/Shared/Photo'
 import { MistakeCount } from '@/components/Course/Mistakes'
-import { REVIEW_PHOTO } from '@/lib/photos'
-import { examsOf } from '@/lib/course'
+import { REVIEW_PHOTO, unitPhoto } from '@/lib/photos'
+import { examsOf, lessonsOf } from '@/lib/course'
 
 export const metadata: Metadata = { title: 'Practicar' }
 
@@ -13,6 +13,7 @@ export const metadata: Metadata = { title: 'Practicar' }
 export default async function PracticeHub() {
   const { header, lang } = await courseProfile()
   const due = header.dueCount
+  const photos = lessonsOf(lang).slice(4)
   const cards = [
     { href: '/practice/cloze', name: 'Completar frases', detail: 'Tus palabras guardadas, en frases de verdad' },
     { href: '/game', name: 'Parejas', detail: 'Une palabra y significado contra el reloj' },
@@ -29,11 +30,11 @@ export default async function PracticeHub() {
         </div>
       </section>
       <ul className="mt-4 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        {cards.map((c) => (
+        {cards.map((c, n) => (
           <li key={c.href}>
-            <Link href={c.href} className="lf-panel lf-card flex h-full items-center justify-between gap-3">
-              <span><b className="block text-lg">{c.name}</b><span className="text-sm" style={{ color: 'var(--muted)' }}>{c.detail}</span></span>
-              <span className="lf-round" aria-hidden="true">→</span>
+            <Link href={c.href} className="lf-panel lf-card flex h-full items-center gap-4 !p-0 sm:flex-col sm:items-stretch sm:gap-0">
+              <Photo src={unitPhoto(photos[n % photos.length]?.id ?? '', lang)} sizes="(min-width: 640px) 400px, 100px" className="h-[96px] w-[100px] shrink-0 rounded-l-[21px] object-cover sm:h-[150px] sm:w-full sm:rounded-b-none sm:rounded-t-[21px]" />
+              <span className="flex-1 pr-4 sm:p-5"><b className="block text-lg">{c.name}</b><span className="text-sm" style={{ color: 'var(--muted)' }}>{c.detail}</span></span>
             </Link>
           </li>
         ))}

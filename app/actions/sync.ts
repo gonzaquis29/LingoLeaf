@@ -6,7 +6,10 @@ import { recordActivity } from '@/lib/activity'
 import { dayIn, shiftDay, userZone } from '@/lib/day'
 import { POINTS } from '@/lib/limits'
 import { mergeProgress } from '@/lib/merge'
-import { newCardState, knownCardState, schedule } from '@/lib/srs'
+import { knownCardState, newCardState, placedCardState, schedule } from '@/lib/srs'
+import { lessonsOf } from '@/lib/course'
+import { levelStep } from '@/lib/languages'
+import { startedKey, startedOn } from '@/lib/limits'
 import type { Op, SyncResult } from '@/lib/outbox'
 
 // Errores que no se arreglan reintentando: dato no válido, sin permiso o límite de la cuenta.
@@ -29,7 +32,7 @@ export async function sync(ops: Op[]): Promise<SyncResult> {
 
     if (op.type === 'review') {
       const { data: card, error } = await supabase
-        .from('vocabulary').select('ease_factor, interval_days, repetitions, last_reviewed_at').eq('id', op.vocabId).eq('user_id', userId).maybeSingle()
+        .from('vocabulary').select('language, ease_factor, interval_days, repetitions, last_reviewed_at').eq('id', op.vocabId).eq('user_id', userId).maybeSingle()
       if (error || !card) {
         finish(error)
         continue
@@ -41,7 +44,16 @@ export async function sync(ops: Op[]): Promise<SyncResult> {
       }
       const next = schedule(card, op.grade, at)
       const saved = await supabase.from('vocabulary').update({ ...next, last_reviewed_at: at.toISOString() }).eq('id', op.vocabId).eq('user_id', userId)
-      if (!saved.error) await recordActivity(supabase, userId, { id: op.id, day: clampDay(op.day), kind: 'review', points: POINTS.review })
+      if (!saved.error) {
+        const day = clampDay(op.day)
+        await recordActivity(supabase, userId, { id: op.id, day, kind: 'review', points: POINTS.review })
+        // Solo las que se ven por primera vez gastan el cupo de nuevas; las falladas de antes, no.
+        if (!card.last_reviewed_at && card.repetitions === 0) {
+          const key = startedKey(card.language)
+          const { data: row } = await supabase.from('course_progress').select('value').eq('user_id', userId).eq('key', key).maybeSingle()
+          await supabase.from('course_progress').upsert({ user_id: userId, key, value: `${day}:${startedOn(row?.value, day) + 1}` }, { onConflict: 'user_id,key' })
+        }
+      }
       finish(saved.error)
     } else if (op.type === 'words') {
       const card = op.known ? knownCardState() : newCardState()
@@ -58,6 +70,17 @@ export async function sync(ops: Op[]): Promise<SyncResult> {
         .from('vocabulary').upsert(rows, { onConflict: 'user_id,word,language', ignoreDuplicates: !op.known }).select('id')
       result.added[op.id] = data?.length ?? 0
       finish(error)
+    } else if (op.type === 'placed') {
+      // La prueba de nivel dio por sabido lo anterior: esas palabras entran como conocidas y se comprueban de a pocas.
+      const seen = new Set<string>()
+      const rows = lessonsOf(op.language)
+        .filter((u) => levelStep(u.level) < levelStep(op.level))
+        .flatMap((u) => u.words.map(([word, translation]) => ({ word, translation, context: u.context[word] ?? null })))
+        .filter((w) => !seen.has(w.word) && seen.add(w.word))
+        .map((w, n) => ({ ...w, user_id: userId, language: op.language, ...placedCardState(n) }))
+      let failed: { code?: string } | null = null
+      for (let from = 0; from < rows.length && !failed; from += 300) failed = (await supabase.from('vocabulary').upsert(rows.slice(from, from + 300), { onConflict: 'user_id,word,language', ignoreDuplicates: true })).error
+      finish(failed)
     } else if (op.type === 'study') {
       if (await recordActivity(supabase, userId, { id: op.id, day: clampDay(op.day), kind: op.kind, points: POINTS[op.kind] })) result.done.push(op.id)
     } else if (op.type === 'read') {
@@ -74,7 +97,7 @@ export async function sync(ops: Op[]): Promise<SyncResult> {
       if (!saved.error && best >= 100 && !data?.completed) await recordActivity(supabase, userId, { id: op.id, day: clampDay(op.day), kind: 'reading', points: POINTS.reading })
       finish(saved.error)
     } else if (op.type === 'progress') {
-      if (!op.key.startsWith('lf-') || op.key.length > 80 || op.value.length > 200000) {
+      if (!op.key.startsWith('lf-') || op.key.startsWith('lf-srv-') || op.key.length > 80 || op.value.length > 200000) {
         result.done.push(op.id)
         continue
       }
@@ -99,5 +122,5 @@ export async function loadProgress(): Promise<{ userId: string; rows: Record<str
   if (!userId) return null
   const { data, error } = await supabase.from('course_progress').select('key, value, updated_at').eq('user_id', userId)
   if (error) return { userId, rows: {} }
-  return { userId, rows: Object.fromEntries(data.map((r) => [r.key, { value: r.value, at: Date.parse(r.updated_at) }])) }
+  return { userId, rows: Object.fromEntries(data.filter((r) => !r.key.startsWith('lf-srv-')).map((r) => [r.key, { value: r.value, at: Date.parse(r.updated_at) }])) }
 }

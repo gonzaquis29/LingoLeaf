@@ -2,7 +2,7 @@
 // Formato: "# título | nivel[ | tras id]" (o "# título | idioma | nivel | minutos" en exámenes), "> intro",
 // "== gramática", "- ejemplo | traducción", "? pregunta | *correcta | otra", "W palabra=significado; …",
 // "D diálogo" + "Nombre: frase | traducción", "R lectura" + texto, "L escucha" + "Nombre: frase", "q pregunta | …",
-// "E consigna | modelo" (escritura). Las frases de ejemplo sueltas están en frases.txt: "id | palabra=frase; …".
+// "E consigna | modelo" (escritura), "C lo que se podrá hacer". En la gramática, «¶» separa párrafos. Las frases de ejemplo sueltas están en frases.txt: "id | palabra=frase; …".
 // Los ids salen del orden en el archivo y el progreso se guarda con ellos: las lecciones nuevas van
 // siempre al final de <idioma>-nuevas.txt y "tras id" dice en qué lugar del curso se muestran.
 import { blank } from '../lib/cloze.ts'
@@ -38,7 +38,8 @@ function parse(source, onHeader) {
     } else if (line.startsWith('E ')) {
       const [task, model] = rest.split(' | ')
       unit.writing = { task, model }
-    } else if (line.startsWith('q ')) block.questions.push(question(rest, unit.title))
+    } else if (line.startsWith('C ')) (unit.can ??= []).push(rest)
+    else if (line.startsWith('q ')) block.questions.push(question(rest, unit.title))
     else if (block.kind === 'grammar') block.body += line
     else if (block.kind === 'reading') block.text += (block.text ? '\n' : '') + line
     else {
@@ -64,6 +65,14 @@ const units = LANGS.flatMap((language) => {
   }
   return base
 })
+// Unidades escritas de nuevo (<idioma>-unidad1.txt): "es fr-0" dice a qué lección sustituyen, sin cambiarle el id ni el lugar.
+for (const language of LANGS) {
+  for (const { target, ...fresh } of parse(file(`${language}-unidad1.txt`), ([title, level, id]) => ({ language, title, level, target: id.replace('es ', '') }))) {
+    const at = units.findIndex((u) => u.id === target)
+    if (at < 0) throw new Error(`No existe la lección ${target}`)
+    units[at] = { id: target, ...fresh }
+  }
+}
 // Ampliaciones (<idioma>-extra.txt): mismo formato; el "# título" dice a qué lección se suman.
 for (const language of LANGS) {
   for (const extra of parse(file(`${language}-extra.txt`), ([title]) => ({ language, title }))) {
@@ -79,7 +88,7 @@ for (const language of LANGS) {
 // Género de los sustantivos franceses: sale del diccionario y se corrige a mano donde duda o se equivoca.
 const dict = JSON.parse(readFileSync(new URL('../data/dict/fr-es.json', import.meta.url), 'utf8'))
 const NOT_NOUN = new Set(
-  "tout deux bon blanc rouge bonjour salut oui pardon monsieur madame français espagnol anglais chinois péruvien un huit neuf cent midi aujourd'hui manger derrière parler noir bleu vert jaune froid dernier dîner pendant autrefois souvenir prochain nécessaire ancien calme goûter étranger pouvoir vouloir devoir rien vide rapide mieux propre vieux sérieux grand fort drôle paresseux conseiller merci bienvenue gauche droite personne lunettes vacances toux".split(' ')
+  "tout deux bon blanc rouge bonjour salut oui pardon monsieur madame français espagnol anglais chinois péruvien un huit neuf cent midi aujourd'hui manger derrière parler noir bleu vert jaune froid dernier dîner pendant autrefois souvenir prochain nécessaire ancien calme goûter étranger pouvoir vouloir devoir rien vide rapide mieux propre vieux sérieux grand fort drôle paresseux conseiller merci bienvenue gauche droite personne lunettes vacances toux bien j'aime lundi mardi mercredi jeudi vendredi samedi dimanche".split(' ')
 )
 const GENDER = {
   livre: 'm', enfant: 'mf', professeur: 'm', médecin: 'm', vélo: 'm', automne: 'm', mois: 'm', bénévole: 'mf', réforme: 'f', 'appartement partagé': 'm', inscription: 'f',
@@ -131,7 +140,7 @@ for (const unit of units) {
   }
 }
 if (missing.length) console.log('Palabras sin frase:', missing.length, missing.join('; '))
-const exams = parse(read('exams.txt'), ([title, language, level, minutes], n) => ({ context: {}, id: `examen-${n}`, language, title, level, minutes: Number(minutes) }))
+const exams = parse(read('exams.txt'), ([title, language, level, minutes, after], n) => ({ context: {}, id: `examen-${n}`, language, title, level, minutes: Number(minutes), ...(after && { after: after.replace('tras ', '') }) }))
 writeFileSync(new URL('../content/course/course.json', import.meta.url), JSON.stringify([...units, ...exams]))
 
 const count = (list, f) => list.reduce((sum, u) => sum + f(u), 0)

@@ -5,10 +5,10 @@ import Link from 'next/link'
 import { useRouter } from 'next/navigation'
 import { enqueue } from '@/lib/outbox'
 import { markDone, useDone } from '@/components/Course/Done'
-import { Heard, Options } from '@/components/Course/Items'
+import { Ask } from '@/components/Course/Ask'
 import { Photo } from '@/components/Shared/Photo'
-import { recordAnswer, writeStore } from '@/lib/localStore'
-import type { Item } from '@/lib/practice'
+import { localDay, recordAnswer, recordRule, startRules, useStore, writeStore } from '@/lib/localStore'
+import { ruleOf, type Item } from '@/lib/practice'
 import type { Language } from '@/types'
 
 export interface Finish {
@@ -16,6 +16,10 @@ export interface Finish {
   language: Language
   words: { word: string; meaning: string; context?: string }[]
   goal: string
+  /** Puntos de gramática que entran al repaso. */
+  rules: string[]
+  /** Lo que ya sabe hacer quien la termina. */
+  can?: string[]
   photo: string
   streak: number
   next?: { id: string; title: string; photo: string }
@@ -23,26 +27,54 @@ export interface Finish {
   sample?: boolean
 }
 
-// Una pregunta a la vez. Al fallar se ve tu respuesta, la correcta y la regla de la lección.
-export function Practice({ items, finish, onRule }: { items: Item[]; finish?: Finish; onRule?: () => void }) {
-  const [step, setStep] = useState(0)
-  const [chosen, setChosen] = useState<number>()
+const PASS = 70
+
+// Una pregunta a la vez. La que se falla vuelve más adelante en la misma tanda, y la lección se termina
+// cuando al menos siete de cada diez salieron a la primera; si no, sigue otra tanda con preguntas distintas.
+export function Practice({ rounds, finish, onRule, skipped = [] }: { rounds: Item[][]; finish?: Finish; onRule?: () => void; skipped?: { title: string; open: () => void }[] }) {
+  const roundKey = `lf-round-${finish?.id ?? 'check'}`
+  const played = useStore<number>(roundKey, 0)
+  const [run, setRun] = useState<{ round: number; queue: Item[]; at: number } | null>(null)
+  const [answered, setAnswered] = useState<boolean>()
   const [first, setFirst] = useState<Record<string, boolean>>({})
+  const [solved, setSolved] = useState<string[]>([])
   const [added, setAdded] = useState<number | null>()
   const [saving, setSaving] = useState(false)
   const done = useDone()
   const router = useRouter()
-  const item = items[step]
-  const right = Object.values(first).filter(Boolean).length
-  const wrong = chosen !== undefined && chosen !== item?.correct_index
 
-  function choose(i: number) {
-    setChosen(i)
-    const ok = i === item.correct_index
+  const round = run?.round ?? played
+  const items = rounds[round % rounds.length]
+  const { queue, at } = run ?? { queue: items, at: 0 }
+  const item = queue[at]
+  const right = Object.values(first).filter(Boolean).length
+  const pct = items.length ? Math.round((100 * right) / items.length) : 100
+  const passed = pct >= PASS
+  const wrong = answered === false
+
+  function answer(ok: boolean) {
+    setAnswered(ok)
+    recordAnswer(item, ok)
+    if (ok) setSolved([...solved, item.key])
     if (!(item.key in first)) {
       setFirst({ ...first, [item.key]: ok })
-      recordAnswer(item, ok)
+      const rule = ruleOf(item.key)
+      if (rule && item.old) recordRule(item.language, rule, ok)
     }
+  }
+
+  function next() {
+    // Vuelve cuatro preguntas después, o al final si quedan menos.
+    const later = wrong ? [...queue.slice(0, at + 5), item, ...queue.slice(at + 5)] : queue
+    if (at + 1 >= later.length) writeStore(roundKey, round + 1)
+    setRun({ round, queue: later, at: at + 1 })
+    setAnswered(undefined)
+  }
+
+  function again() {
+    setRun({ round: round + 1, queue: rounds[(round + 1) % rounds.length], at: 0 })
+    setFirst({})
+    setSolved([])
   }
 
   async function complete() {
@@ -50,22 +82,27 @@ export function Practice({ items, finish, onRule }: { items: Item[]; finish?: Fi
     setSaving(true)
     if (!done.includes(finish.id)) void enqueue({ type: 'study', kind: 'lesson' })
     markDone(finish.id, true)
-    writeStore(`lf-lesson-day-${finish.language}`, { day: new Date().toLocaleDateString('en-CA'), id: finish.id })
-    setAdded(await enqueue({ type: 'words', language: finish.language, words: finish.words }))
+    startRules(finish.language, finish.rules)
+    writeStore(`lf-lesson-day-${finish.language}`, { day: localDay(), id: finish.id })
+    const saved = enqueue({ type: 'words', language: finish.language, words: finish.words })
+    // Sin cuenta no hay a dónde enviarlas todavía: se guardan al crearla.
+    setAdded(finish.sample ? null : await saved)
     router.refresh()
     window.scrollTo(0, 0)
   }
 
-  if (added !== undefined && finish) return <FinishScreen finish={finish} added={added} right={right} total={Object.keys(first).length} />
+  if (added !== undefined && finish) return <FinishScreen finish={finish} added={added} right={right} total={Object.keys(first).length} skipped={skipped} />
 
   if (!item)
     return (
       <div className="lf-panel text-center">
-        {items.length > 0 && <p className="text-xl font-extrabold">{right} de {items.length} a la primera</p>}
-        {finish && <p className="mb-4 mt-1 text-base" style={{ color: 'var(--muted)' }}>Al terminar, las palabras de la lección pasan a tu repaso.</p>}
+        <p className="text-3xl font-extrabold" style={{ color: 'var(--accent)' }}>{right} de {items.length}</p>
+        <p className="text-base">a la primera</p>
+        {finish && <p className="mx-auto mb-4 mt-3 max-w-[46ch] text-base" style={{ color: 'var(--muted)' }}>{passed ? 'Ya puedes cerrar la lección. Sus palabras y su gramática vuelven en tu repaso.' : `Para darla por aprendida hacen falta ${Math.ceil((items.length * PASS) / 100)}. Haz otra tanda: son preguntas distintas de lo mismo.`}</p>}
         <div className="mt-3 flex flex-wrap justify-center gap-3">
-          {finish ? <button type="button" className="lf-btn" disabled={saving} onClick={complete}>{saving ? 'Guardando…' : 'Terminar lección'}</button> : <Link href="/course" className="lf-btn">Volver al curso</Link>}
-          {items.length > 0 && <button type="button" className="lf-btn lf-btn-soft" onClick={() => { setStep(0); setFirst({}) }}>Repetir las preguntas</button>}
+          {finish ? passed && <button type="button" className="lf-btn" disabled={saving} onClick={complete}>{saving ? 'Guardando…' : 'Terminar la lección'}</button> : <Link href="/course" className="lf-btn">Volver al curso</Link>}
+          <button type="button" className={finish && !passed ? 'lf-btn' : 'lf-btn lf-btn-soft'} onClick={again}>Otra tanda</button>
+          {finish && !passed && <Link href={finish.sample ? '/' : '/today'} className="lf-btn lf-btn-soft">Seguir otro día</Link>}
         </div>
         {finish && !finish.sample && done.includes(finish.id) && <button type="button" className="mt-3 text-sm underline" onClick={() => markDone(finish.id, false)}>Desmarcar como terminada</button>}
       </div>
@@ -74,33 +111,28 @@ export function Practice({ items, finish, onRule }: { items: Item[]; finish?: Fi
   return (
     <div>
       <div className="mb-4 flex items-center gap-3">
-        <div className="lf-meter flex-1"><i style={{ width: `${(100 * (step + (chosen === undefined ? 0 : 1))) / items.length}%` }} /></div>
-        <b className="text-sm">{step + 1}/{items.length}</b>
+        <div className="lf-meter flex-1" role="progressbar" aria-label="Avance de la práctica" aria-valuenow={solved.length} aria-valuemin={0} aria-valuemax={items.length}><i style={{ width: `${(100 * solved.length) / items.length}%` }} /></div>
+        <b className="text-sm">{solved.length}/{items.length}</b>
       </div>
+      {(item.old || item.key in first) && answered === undefined && <p className="mb-1 text-sm font-bold" style={{ color: 'var(--accent)' }}>{item.key in first ? 'Otra vez, esta la fallaste' : 'De una lección anterior'}</p>}
       <h2 className="mb-4 text-xl font-extrabold">{item.question}</h2>
-      <Heard item={item} />
-      <Options item={item} chosen={chosen} reveal={chosen !== undefined} onChoose={choose} />
+      <Ask key={`${round}-${at}`} item={item} onAnswer={answer} />
       <div aria-live="polite">
         {wrong && item.rule && (
           <div className="mt-4 rounded-2xl p-4" style={{ background: 'var(--accent-soft)' }}>
             <b className="block">{item.rule.title}</b>
             {item.rule.example && <p className="mt-1">{item.rule.example}</p>}
-            {onRule && item.key.includes('-g') && <button type="button" onClick={onRule} className="mt-1 text-sm font-bold underline" style={{ color: 'var(--accent)' }}>Ver la gramática</button>}
+            {onRule && !item.old && ruleOf(item.key) && <button type="button" onClick={onRule} className="mt-1 text-sm font-bold underline" style={{ color: 'var(--accent)' }}>Ver la gramática</button>}
           </div>
         )}
-        {wrong && <p className="mt-3 text-sm" style={{ color: 'var(--muted)' }}>Quedó en «Mis errores» para repasarla.</p>}
+        {wrong && <p className="mt-3 text-sm" style={{ color: 'var(--muted)' }}>Te la volvemos a preguntar en un momento, y otro día en «Mis errores».</p>}
       </div>
-      {chosen !== undefined && (
-        <div className="mt-5 flex flex-wrap gap-3">
-          {wrong && <button type="button" className="lf-btn lf-btn-soft flex-1" onClick={() => setChosen(undefined)}>Intentar otra vez</button>}
-          <button type="button" autoFocus className="lf-btn flex-1" onClick={() => { setStep(step + 1); setChosen(undefined) }}>Continuar</button>
-        </div>
-      )}
+      {answered !== undefined && <button type="button" autoFocus className="lf-btn mt-5 w-full" onClick={next}>Continuar</button>}
     </div>
   )
 }
 
-function FinishScreen({ finish, added, right, total }: { finish: Finish; added: number | null; right: number; total: number }) {
+function FinishScreen({ finish, added, right, total, skipped }: { finish: Finish; added: number | null; right: number; total: number; skipped: { title: string; open: () => void }[] }) {
   const stats = [
     ...(total ? [[`${right}/${total}`, 'a la primera']] : []),
     ...(added === null ? [] : [[String(added), added === 1 ? 'palabra nueva' : 'palabras nuevas']]),
@@ -122,6 +154,18 @@ function FinishScreen({ finish, added, right, total }: { finish: Finish; added: 
               <small className="text-xs" style={{ color: 'var(--muted)' }}>{label}</small>
             </div>
           ))}
+        </div>
+      )}
+      {finish.can && (
+        <div className="mt-6 rounded-[20px] border p-5 text-left" style={{ borderColor: 'var(--line)' }}>
+          <h3 className="font-extrabold">Ahora puedes</h3>
+          <ul className="mt-2 flex flex-col gap-2">{finish.can.map((c) => <li key={c} className="flex gap-3"><span aria-hidden="true" style={{ color: 'var(--accent)' }}>✓</span>{c}</li>)}</ul>
+        </div>
+      )}
+      {skipped.length > 0 && (
+        <div className="mt-4 rounded-[20px] p-5 text-left" style={{ background: 'var(--warn-soft)' }}>
+          <h3 className="font-extrabold">Te faltó hacer</h3>
+          <ul className="mt-1 flex flex-wrap gap-x-4">{skipped.map((s) => <li key={s.title}><button type="button" className="py-1 underline" onClick={s.open}>{s.title}</button></li>)}</ul>
         </div>
       )}
       {finish.sample ? (

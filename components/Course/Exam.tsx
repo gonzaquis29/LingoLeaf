@@ -1,6 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
+import Link from 'next/link'
 import { Choices } from '@/components/Course/Items'
 import { Lines } from '@/components/Course/Spoken'
 import { enqueue } from '@/lib/outbox'
@@ -9,7 +10,7 @@ import type { Item } from '@/lib/practice'
 import type { Language } from '@/types'
 
 export interface ExamPart {
-  skill: 'Lectura' | 'Escucha'
+  skill: 'Lectura' | 'Escucha' | 'Lengua'
   title: string
   text?: string
   lines?: string[][]
@@ -23,7 +24,7 @@ interface Result {
 }
 
 // Práctica con reloj: no se corrige nada hasta entregar o hasta que se acabe el tiempo.
-export function Exam({ id, language, minutes, parts }: { id: string; language: Language; minutes: number; parts: ExamPart[] }) {
+export function Exam({ id, language, minutes, parts, can }: { id: string; language: Language; minutes: number; parts: ExamPart[]; can?: string[] }) {
   // El intento en curso se guarda: recargar o salir no lo pierde, y el reloj sigue corriendo.
   const runKey = `lf-examrun-${id}`
   const run = useStore<{ end: number; answers: Record<string, number> } | null>(runKey, null)
@@ -77,8 +78,21 @@ export function Exam({ id, language, minutes, parts }: { id: string; language: L
   const summary = (result: Result) =>
     Object.entries(result.scores).map(([skill, [right, total]]) => `${skill} ${Math.round((100 * right) / total)} % (${right}/${total})`).join(' · ')
 
+  const last = finished ? Object.values(history.at(-1)?.scores ?? {}) : []
+  const pct = last.length ? Math.round((100 * last.reduce((n, s) => n + s[0], 0)) / last.reduce((n, s) => n + s[1], 0)) : 0
+
   return (
     <div className="mt-6">
+      {finished && can && (
+        <section className="mb-6 rounded-[22px] p-6" style={{ background: pct >= 80 ? 'var(--ok-soft)' : 'var(--warn-soft)' }}>
+          <p className="text-3xl font-extrabold">{pct} %</p>
+          <h2 className="text-xl font-extrabold">{pct >= 80 ? 'Unidad aprobada. Ya puedes:' : 'Todavía no: se aprueba con 80 %'}</h2>
+          {pct >= 80
+            ? <ul className="mt-2 flex flex-col gap-1">{can.map((c) => <li key={c}>✓ {c}</li>)}</ul>
+            : <p className="mt-1 max-w-[60ch]">Abajo están las respuestas correctas. Lo que fallaste quedó en «Mis errores»: repásalo dos días y vuelve a intentarlo.</p>}
+          <Link href={pct >= 80 ? '/course' : '/mistakes'} className="lf-btn mt-4">{pct >= 80 ? 'Seguir el curso' : 'Ir a Mis errores'}</Link>
+        </section>
+      )}
       {history.length > 0 && !running && (
         <div className="mb-5 text-sm">
           <b>{finished ? 'Tu resultado' : 'Intentos anteriores'}</b>

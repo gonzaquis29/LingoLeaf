@@ -1,6 +1,6 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
-import { examsOf, lessonsOf } from '@/lib/course'
+import { examsOf, lessonsOf, unitExamsOf } from '@/lib/course'
 import { courseProfile } from '@/lib/courseProfile'
 import { unitPhoto } from '@/lib/photos'
 import { languageName, levelLabel, levelStep } from '@/lib/languages'
@@ -19,7 +19,7 @@ export default async function CoursePage() {
       <div className="lg:grid lg:grid-cols-[minmax(0,1fr)_320px] lg:items-start lg:gap-8">
         <div className="min-w-0">
           {lessons.length === 0 && <p className="lf-panel">Todavía no hay curso para este idioma. Puedes leer textos y guardar palabras, o cambiar a francés, chino o inglés en <Link href="/profile" className="font-bold underline">Perfil</Link>.</p>}
-          <CoursePath language={lang} lessons={lessons.map((u) => ({ id: u.id, title: u.title, level: u.level, levelText: levelLabel(u.level, lang), words: u.words.length, photo: unitPhoto(u.id, lang) }))} />
+          <CoursePath language={lang} lessons={lessons.map((u) => ({ id: u.id, title: u.title, level: u.level, levelText: levelLabel(u.level, lang), words: u.words.length, photo: unitPhoto(u.id, lang) }))} exams={unitExamsOf(lang).map((u) => ({ id: u.id, title: u.title, after: u.after! }))} />
         </div>
         <div className="flex flex-col gap-5 lg:sticky lg:top-6">
           <nav className="lf-panel flex flex-col gap-1" aria-label="Más del curso">

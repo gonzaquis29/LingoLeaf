@@ -30,9 +30,12 @@ export default async function UnitPage({ params }: Props) {
       lines: section.kind === 'reading' ? undefined : section.lines,
       items: section.questions.map((q, i) => ({ ...q, key: `${unit.id}-s${n}-${i}`, language: unit.language })),
     }))
+    // Los exámenes de unidad también preguntan la lengua, y dicen qué se sabe hacer si se aprueba.
+    const language = unit.grammar.flatMap((g) => g.questions)
+    if (language.length) parts.unshift({ skill: 'Lengua', title: unit.grammar[0].title, items: language.map((q, i) => ({ ...q, key: `${unit.id}-lengua-${i}`, language: unit.language })) })
     return (
       <Page header={{ ...header, focus: true }} width="read" back={{ href: '/course', label: 'Curso' }} title={unit.title} subtitle={unit.intro}>
-        <Exam id={unit.id} language={unit.language} minutes={unit.minutes} parts={parts} />
+        <Exam id={unit.id} language={unit.language} minutes={unit.minutes} parts={parts} can={unit.can} />
       </Page>
     )
   }

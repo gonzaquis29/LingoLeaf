@@ -4,7 +4,8 @@ import { useState } from 'react'
 import { useRouter } from 'next/navigation'
 import { enqueue } from '@/lib/outbox'
 import { t } from '@/lib/i18n/t'
-import { checkAnswer, type Verdict } from '@/lib/answer'
+import { VERDICT } from '@/components/Course/Ask'
+import { checkAnswer, isRight, type Verdict } from '@/lib/answer'
 import { hint } from '@/lib/cloze'
 import { COLORS } from '@/lib/theme'
 import type { Language } from '@/types'
@@ -15,6 +16,7 @@ interface Item {
   sentence: string
   hidden: string
   pinyin?: string
+  gender?: string
 }
 
 export function ClozeSession({ items: initial, language }: { items: Item[]; language: Language }) {
@@ -56,17 +58,17 @@ export function ClozeSession({ items: initial, language }: { items: Item[]; lang
             setVerdict(null)
             return
           }
-          const result = checkAnswer(answer, item.word, item.pinyin)
+          const result = checkAnswer(answer, item.word, { pinyin: item.pinyin, gender: item.gender })
           setVerdict(result)
-          if (result !== 'wrong') setScore((s) => s + 1)
+          if (isRight(result)) setScore((s) => s + 1)
         }}
       >
         <input autoFocus value={answer} onChange={(e) => setAnswer(e.target.value)} readOnly={verdict !== null} placeholder={t('review_type_ph')} aria-label={t('review_type_ph')} lang={language} autoComplete="off" autoCapitalize="off" spellCheck={false} className="lf-option min-w-0 flex-1 basis-[220px] px-4 py-3 text-lg" />
         <button type="submit" className="lf-btn">{verdict ? t('common_next_item') : t('review_check')}</button>
       </form>
       {verdict && (
-        <p role="status" className="mt-3 font-bold" style={{ color: verdict === 'wrong' ? COLORS.stateNew : COLORS.stateKnown }}>
-          {t(verdict === 'wrong' ? 'review_wrong' : verdict === 'accent' ? 'review_accent' : 'review_right')}: {item.word}{item.pinyin ? ` (${item.pinyin})` : ''}
+        <p role="status" className="mt-3 font-bold" style={{ color: isRight(verdict) ? COLORS.stateKnown : COLORS.stateNew }}>
+          {t(VERDICT[verdict])}: {item.word}{item.pinyin ? ` (${item.pinyin})` : ''}
         </p>
       )}
     </div>

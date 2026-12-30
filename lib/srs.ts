@@ -59,6 +59,12 @@ export function knownCardState() {
   return { ease_factor: 2.5, interval_days: 21, repetitions: 4, due_date: new Date(Date.now() + 21 * 86400000).toISOString(), status: 'known' as WordStatus }
 }
 
+// Palabras que la prueba de nivel da por sabidas: su primera comprobación se reparte, unas doce por día desde la próxima semana.
+export function placedCardState(n: number) {
+  const days = 7 + Math.floor(n / 12)
+  return { ...knownCardState(), interval_days: Math.max(21, days), due_date: new Date(Date.now() + days * 86400000).toISOString() }
+}
+
 // Nivel de familiaridad 1-4 dentro de 'learning' (estilo LingQ), derivado de repetitions.
 export function wordLevel(repetitions: number): 1 | 2 | 3 | 4 {
   return Math.min(Math.max(repetitions, 1), 4) as 1 | 2 | 3 | 4

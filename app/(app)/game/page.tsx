@@ -20,7 +20,7 @@ export default async function GamePage() {
     return true
   })
   return (
-    <Page header={header} width="read" back={{ href: '/practice', label: 'Practicar' }} title="Parejas" subtitle="Une cada palabra con su significado lo más rápido que puedas.">
+    <Page header={header} width="list" back={{ href: '/practice', label: 'Practicar' }} title="Parejas" subtitle="Une cada palabra con su significado lo más rápido que puedas.">
       {pairs.length < 6 ? (
         <div className="lf-panel text-center">
           <p className="mb-4">Todavía no hay palabras suficientes para este idioma.</p>

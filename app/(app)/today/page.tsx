@@ -8,13 +8,13 @@ import { textWords } from '@/lib/textWords'
 import { shuffledOrder } from '@/lib/shuffle'
 import { HERO, unitPhoto } from '@/lib/photos'
 import { Page } from '@/components/Layout/Page'
-import { TodayHero, TodayPlan, WeekPanel } from '@/components/Home/Today'
+import { TodayHero, TodayPlan, WeekPanel, WhyPanel } from '@/components/Home/Today'
 import { Credit, ItemQuiz, PlayButton } from '@/components/Course/Items'
 
 export const metadata: Metadata = { title: 'Hoy' }
 
 export default async function TodayPage() {
-  const { supabase, userId, lang, today, start, streak, header } = await courseProfile()
+  const { supabase, userId, lang, today, start, streak, header, words: dueWords, rules } = await courseProfile()
   const units = lessonsOf(lang)
   const lessons = units.map((u) => ({ id: u.id, title: u.title, level: u.level, levelText: levelLabel(u.level, lang), words: u.words.length, intro: u.intro, photo: unitPhoto(u.id, lang) }))
   const sentences = units.flatMap((u) => u.real ?? [])
@@ -22,7 +22,7 @@ export default async function TodayPage() {
 
   const [{ data: stats }, { data: texts }, { data: progress }, words, { count: reviewed }] = await Promise.all([
     supabase.from('daily_stats').select('date, words_seen').eq('user_id', userId).gte('date', week[0]),
-    supabase.from('texts').select('id, title, content, word_count, level').eq('language', lang).order('created_at', { ascending: true }).limit(80),
+    supabase.from('texts').select('id, title, content, word_count, level').eq('language', lang).neq('source_type', 'archived').order('created_at', { ascending: true }).limit(80),
     supabase.from('reading_progress').select('text_id, completed, last_read_at').eq('user_id', userId),
     myWords(supabase, userId, lang),
     supabase.from('vocabulary').select('id', { count: 'exact', head: true }).eq('user_id', userId).eq('language', lang).gte('last_reviewed_at', start),
@@ -51,8 +51,8 @@ export default async function TodayPage() {
     <Page header={header}>
       <div className="flex flex-col gap-7 lg:grid lg:grid-cols-[minmax(0,1fr)_340px] lg:items-start lg:gap-8">
         <div className="flex min-w-0 flex-col gap-7">
-          <TodayHero language={lang} lessons={lessons} photo={HERO[lang] ?? HERO.fr} langName={languageName(lang)} />
-          <TodayPlan language={lang} lessons={lessons} due={header.dueCount} reviewed={reviewed ?? 0} readings={readings} readToday={readToday} />
+          <TodayHero language={lang} lessons={lessons} photo={HERO[lang] ?? HERO.fr} langName={languageName(lang)} words={dueWords} />
+          <TodayPlan language={lang} lessons={lessons} words={dueWords} rules={rules.length} reviewed={reviewed ?? 0} readings={readings} readToday={readToday} />
           {listening.length > 0 && (
             <section className="lf-panel lg:!p-6">
               <h2 className="text-lg font-extrabold">Escucha del día</h2>
@@ -62,6 +62,7 @@ export default async function TodayPage() {
         </div>
         <div className="flex flex-col gap-6">
           <WeekPanel streak={streak} today={today} days={week.map((d) => [d, byDay.get(d) ?? 0])} />
+          <WhyPanel language={lang} />
           {phrase && (
             <section className="rounded-[22px] p-5 text-white" style={{ background: 'var(--accent-strong)' }}>
               <h2 className="text-sm font-bold" style={{ color: 'var(--lime)' }}>Frase del día</h2>

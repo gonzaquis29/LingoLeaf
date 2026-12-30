@@ -1,7 +1,8 @@
 'use client'
 
 import { useEffect, useRef, useState } from 'react'
-import { speak } from '@/lib/voice'
+import { useCompleted } from '@/components/Course/Flow'
+import { SayButtons } from '@/components/Course/Items'
 import { VoiceNotice } from '@/components/Audio/VoiceNotice'
 import { useStore, writeStore } from '@/lib/localStore'
 import type { Language } from '@/types'
@@ -12,7 +13,16 @@ export function Speaking({ phrases, language }: { phrases: { text: string; meani
   const [state, setState] = useState<'idle' | 'recording' | 'denied'>('idle')
   const [url, setUrl] = useState('')
   const recorder = useRef<MediaRecorder | null>(null)
+  const [spoken, setSpoken] = useState<number[]>([])
+  const completed = useCompleted()
   const phrase = phrases[at]
+
+  // Dicha en voz alta, grabada o no. Con todas, el ejercicio queda hecho.
+  function said() {
+    if (spoken.includes(at)) return
+    setSpoken([...spoken, at])
+    if (spoken.length + 1 === phrases.length) completed()
+  }
 
   useEffect(() => () => { if (url) URL.revokeObjectURL(url) }, [url])
   useEffect(() => () => { if (recorder.current?.state === 'recording') recorder.current.stop() }, [])
@@ -34,6 +44,7 @@ export function Speaking({ phrases, language }: { phrases: { text: string; meani
       rec.start()
       setUrl('')
       setState('recording')
+      said()
       setTimeout(() => rec.state === 'recording' && rec.stop(), 15000)
     } catch {
       setState('denied')
@@ -53,8 +64,10 @@ export function Speaking({ phrases, language }: { phrases: { text: string; meani
       {phrase.pinyin && <p className="text-base">{phrase.pinyin}</p>}
       <p className="text-base" style={{ color: 'var(--muted)' }}>{phrase.meaning}</p>
       <div className="mt-4 flex flex-wrap gap-3">
-        <button type="button" className="lf-btn lf-btn-soft" disabled={state === 'recording'} onClick={() => speak(phrase.text, language)}>▶ Modelo</button>
+        {state !== 'recording' && <SayButtons text={phrase.text} language={language} label="Modelo" />}
         <button type="button" className="lf-btn" onClick={record}>{state === 'recording' ? '■ Parar' : '● Grabarme'}</button>
+        {state !== 'recording' && !spoken.includes(at) && <button type="button" className="px-1 text-sm underline" onClick={said}>Ya la dije sin grabarme</button>}
+        {state !== 'recording' && spoken.includes(at) && <span className="self-center text-sm font-bold" style={{ color: 'var(--accent)' }}>✓ Dicha ({spoken.length} de {phrases.length})</span>}
       </div>
       {url && <audio src={url} controls className="mt-4 w-full" aria-label="Tu grabación" />}
       {state === 'recording' && <p role="status" className="mt-3 text-sm font-bold">Grabando…</p>}
@@ -78,6 +91,7 @@ export function Writing({ id, task, model, language }: { id: string; task: strin
   const [checked, setChecked] = useState<number[]>([])
   const [show, setShow] = useState(false)
   const value = draft ?? text
+  const completed = useCompleted()
   const ready = value.trim().length >= (language === 'zh' ? 8 : 30)
   return (
     <div className="lf-panel">
@@ -89,7 +103,7 @@ export function Writing({ id, task, model, language }: { id: string; task: strin
           <label key={c} className="flex items-start gap-3"><input type="checkbox" className="mt-1 h-5 w-5 shrink-0" checked={checked.includes(n)} onChange={() => setChecked(checked.includes(n) ? checked.filter((x) => x !== n) : [...checked, n])} />{c}</label>
         ))}
       </fieldset>
-      <button type="button" className="lf-btn mt-4" disabled={!ready} onClick={() => setShow(!show)}>{show ? 'Ocultar el modelo' : 'Comparar con un modelo'}</button>
+      <button type="button" className="lf-btn mt-4" disabled={!ready} onClick={() => { setShow(!show); completed() }}>{show ? 'Ocultar el modelo' : 'Comparar con un modelo'}</button>
       {!ready && <p className="mt-2 text-sm" style={{ color: 'var(--muted)' }}>Escribe un par de frases para ver el modelo.</p>}
       {show && ready && <div className="mt-4 rounded-2xl p-4" style={{ background: 'var(--accent-soft)' }}><b className="block text-sm">Una respuesta posible</b><p className="mt-1 text-lg" lang={language}>{model}</p></div>}
     </div>

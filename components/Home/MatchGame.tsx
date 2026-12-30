@@ -70,7 +70,9 @@ export function MatchGame({ language, pairs }: { language: string; pairs: Pair[]
 
   if (!round)
     return (
-      <div className="lf-panel text-center">
+      <div className="lf-panel mx-auto max-w-[560px] py-8 text-center">
+        <ul className="mx-auto mb-5 flex max-w-[420px] flex-wrap justify-center gap-2" aria-hidden="true">{pairs.slice(0, 4).flatMap(([w, m]) => [w, m]).map((x) => <li key={x} className="lf-chip">{x}</li>)}</ul>
+        <p>Seis parejas. Al tocar una palabra, también la oyes.</p>
         {best > 0 && <p className="mt-2 font-bold">Tu mejor tiempo: {best.toFixed(1)} s</p>}
         <button type="button" className="lf-btn mt-4" onClick={play}>Jugar</button>
       </div>
@@ -79,7 +81,7 @@ export function MatchGame({ language, pairs }: { language: string; pairs: Pair[]
   return (
     <div>
       <p role="timer" className="mb-3 text-lg font-extrabold">⏱ {seconds.toFixed(1)} s {best > 0 && <span className="text-sm font-semibold " style={{ color: 'var(--muted)' }}>· mejor {best.toFixed(1)} s</span>}</p>
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3">
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-4 lg:gap-4">
         {board.map((card) => {
           const done = found.includes(card.pair)
           return (
@@ -89,7 +91,7 @@ export function MatchGame({ language, pairs }: { language: string; pairs: Pair[]
               disabled={done}
               aria-pressed={picked?.id === card.id}
               onClick={() => tap(card)}
-              className={`lf-option min-h-[76px] px-3 py-3 ${card.isWord ? 'text-lg font-extrabold' : 'text-sm font-semibold'}`}
+              className={`lf-option min-h-[76px] lg:min-h-[104px] px-3 py-3 ${card.isWord ? 'text-lg font-extrabold' : 'text-sm font-semibold'}`}
               style={{
                 opacity: done ? 0.25 : 1,
                 background: wrong.includes(card.id) ? COLORS.stateNewSoft : picked?.id === card.id ? 'var(--accent-soft)' : done ? COLORS.stateKnownSoft : '#fff',

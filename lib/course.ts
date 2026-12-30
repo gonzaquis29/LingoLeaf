@@ -39,6 +39,10 @@ export interface Unit {
   words: string[][]
   /** Frase de ejemplo por palabra. */
   context: Record<string, string>
+  /** Lo que se sabe hacer al terminarla. */
+  can?: string[]
+  /** Lección tras la que va un examen de unidad. */
+  after?: string
   writing?: { task: string; model: string }
   sections: Section[]
   real?: RealSentence[]
@@ -46,5 +50,6 @@ export interface Unit {
 
 export const COURSE = data as unknown as Unit[]
 export const lessonsOf = (language: string) => COURSE.filter((u) => u.language === language && !u.minutes)
-export const examsOf = (language: string) => COURSE.filter((u) => u.language === language && u.minutes)
+export const examsOf = (language: string) => COURSE.filter((u) => u.language === language && u.minutes && !u.after)
+export const unitExamsOf = (language: string) => COURSE.filter((u) => u.language === language && u.minutes && u.after)
 

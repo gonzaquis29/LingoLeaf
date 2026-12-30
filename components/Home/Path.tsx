@@ -23,7 +23,8 @@ export function useNext(language: string, lessons: PathUnit[]) {
 }
 
 // El curso como un camino: pestañas por nivel, foto por lección y un punto de control cada tres.
-export function CoursePath({ language, lessons }: { language: string; lessons: (PathUnit & { photo: string })[] }) {
+export function CoursePath({ language, lessons, exams = [] }: { language: string; lessons: (PathUnit & { photo: string })[]; exams?: { id: string; title: string; after: string }[] }) {
+  const last = exams[0]
   const { done, next } = useNext(language, lessons)
   const levels = [...new Set(lessons.map((l) => l.level))]
   const levelName = (level: string) => lessons.find((l) => l.level === level)?.levelText ?? level
@@ -63,7 +64,8 @@ export function CoursePath({ language, lessons }: { language: string; lessons: (
         {units.map((u, n) => (
           <Fragment key={u.id}>
             <Row unit={u} number={n + 1} done={done.includes(u.id)} now={next?.id === u.id} />
-            {n % 3 === 2 && (
+            {exams.filter((e) => e.after === u.id).map((e) => <ExamRow key={e.id} exam={e} />)}
+            {n % 3 === 2 && u.id !== last?.after && (
               <li className="lg:col-span-full">
                 <Link href={`/course/check?u=${units.slice(n - 2, n + 1).map((x) => x.id).join(',')}`} className="lf-tap flex items-center gap-4 rounded-[20px] p-3">
                   <span className="flex h-[76px] w-[76px] shrink-0 items-center justify-center rounded-full border-[3px] border-dashed bg-white text-2xl" style={{ borderColor: 'var(--accent)', color: 'var(--accent)' }} aria-hidden="true">↻</span>
@@ -80,6 +82,20 @@ export function CoursePath({ language, lessons }: { language: string; lessons: (
         ))}
       </ol>
     </section>
+  )
+}
+
+function ExamRow({ exam }: { exam: { id: string; title: string } }) {
+  const tries = useStore<{ scores: Record<string, [number, number]> }[]>(`lf-exam-${exam.id}`, [])
+  const best = Math.max(0, ...tries.map(({ scores }) => { const all = Object.values(scores); return Math.round((100 * all.reduce((n, s) => n + s[0], 0)) / Math.max(1, all.reduce((n, s) => n + s[1], 0))) }))
+  return (
+    <li className="lg:col-span-full">
+      <Link href={`/course/${exam.id}`} className="lf-tap flex items-center gap-4 rounded-[20px] p-4 text-white" style={{ background: 'var(--accent-strong)' }}>
+        <span className="flex h-[68px] w-[68px] shrink-0 items-center justify-center rounded-full text-xl font-extrabold" style={{ background: 'var(--lime)', color: 'var(--accent-strong)' }} aria-hidden="true">{best ? `${best}%` : '★'}</span>
+        <span className="flex-1"><b className="block text-lg">{exam.title}</b><span className="text-sm">{!tries.length ? 'Lee, escucha y comprueba lo que ya puedes hacer' : best >= 80 ? 'Aprobado. Puedes repetirlo cuando quieras' : `Tu mejor resultado: ${best} %. Se aprueba con 80 %`}</span></span>
+        <span aria-hidden="true">→</span>
+      </Link>
+    </li>
   )
 }
 

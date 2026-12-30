@@ -405,3 +405,145 @@ q Pourquoi s'est-elle trompée de train ? | Elle était en retard | *Elle n'avai
 q Que cherchait la dame ? | Un livre rare | Un logement près de la gare | *Quelqu'un pour la remplacer
 q Que pensaient ses parents ? | *Qu'elle aurait dû y aller quand même | Qu'elle avait eu raison | Qu'elle devait d'abord finir ses études
 E Cuenta una decisión de tu vida y qué habría pasado si hubieras elegido otra cosa. | J'ai choisi d'étudier le droit. Si j'avais étudié la musique, j'aurais voyagé davantage, mais j'aurais gagné moins d'argent. Je ne serais pas resté dans ma ville et je n'aurais pas rencontré ma femme.
+
+# Más oficios y países: nous sommes | A1 | tras fr-4
+> En la recepción y en el tren: más formas de decir quiénes son ustedes y de dónde vienen.
+C Hablar de un grupo: nosotros, ustedes, ellos.
+C Decir tu nombre y tu apellido por separado.
+== Être en plural
+nous sommes (somos), vous êtes (son ustedes), ils / elles sont (son).¶ «Ils» y «il» suenan igual: se distinguen por el verbo.
+- Nous sommes étudiants. | Somos estudiantes.
+- Vous êtes français ? | ¿Son ustedes franceses?
+- Ils sont de Lyon. | Son de Lyon.
+? Nous ___ péruviens. | *sommes | sont | êtes
+? Ana et Inès ___ à Lyon. | *sont | est | sommes
+? Vous ___ étudiants ? | *êtes | sont | sommes
+? «Son médicos» es: | *Ils sont médecins. | Il est médecin. | Ils ont médecins.
+W pays=país; ville=ciudad; chinois=chino; avocat=abogado; métier=oficio; travail=trabajo; bureau=oficina; école=escuela; université=universidad; ami=amigo; prénom=nombre (de pila); nom=apellido; bienvenue=bienvenido
+D À la réception
+Claire: Bonjour, monsieur. Votre nom, s'il vous plaît ? | Buenos días, señor. ¿Su apellido, por favor?
+Diego: Ramos. Et mon prénom est Diego. | Ramos. Y mi nombre es Diego.
+Claire: Enchantée. Vous êtes péruvien ? | Encantada. ¿Es peruano?
+Diego: Oui. Nous sommes deux : mon ami Li est chinois. | Sí. Somos dos: mi amigo Li es chino.
+Claire: Très bien. Bienvenue à Lyon ! | Muy bien. ¡Bienvenidos a Lyon!
+Diego: Merci, madame ! | ¡Gracias, señora!
+q ¿Cuál es el apellido de Diego? | *Ramos | Li | Claire
+q ¿De dónde es su amigo? | *De China | De Perú | De Lyon
+D Dans le train
+Léa: Vous êtes espagnols ? | ¿Son españoles?
+Marco: Non, nous sommes péruviens. Et vous ? | No, somos peruanos. ¿Y usted?
+Léa: Moi, je suis française, de Nantes. C'est une belle ville ! | Yo soy francesa, de Nantes. ¡Es una ciudad bonita!
+Marco: Vous êtes étudiante ? | ¿Es estudiante?
+Léa: Non, je suis avocate. J'aime mon métier. | No, soy abogada. Me gusta mi oficio.
+Marco: Moi, je travaille à l'université. | Yo trabajo en la universidad.
+q ¿Qué hace Léa? | *Es abogada | Es estudiante | Es profesora
+q ¿Dónde trabaja Marco? | *En la universidad | En una oficina | En un hospital
+
+# Toda la familia: mes, tes, ses | A1 | tras fr-4
+> De los abuelos al bebé. Amplía tu familia y aprende el plural de tener.
+C Nombrar a toda tu familia.
+C Decir mis, tus y sus.
+== Avoir en plural
+nous avons (tenemos), vous avez (tienen ustedes), ils / elles ont (tienen).¶ Se une al oído: «nous avons» suena «nu-zavón» e «ils ont», «il-zon».
+- Nous avons un chien. | Tenemos un perro.
+- Ils ont deux enfants. | Tienen dos hijos.
+? Nous ___ un chien. | *avons | ont | sommes
+? Mes parents ___ un chat. | *ont | sont | avez
+? «Tienen dos hijos» es: | *Ils ont deux enfants. | Ils sont deux enfants. | Il a deux enfants.
+== Mes, tes, ses
+Con plural hay una sola forma para masculino y femenino: mes parents, tes tantes, ses cousins.
+- mes parents | mis padres
+- ses enfants | sus hijos
+? ___ parents habitent à Lima. | *Mes | Mon | Ma
+? Rosa aime ___ enfants. | *ses | sa | son
+? Où habitent ___ cousins, Paul ? | *tes | ton | ta
+W parents=padres; fils=hijo; fille=hija; mari=marido; femme=mujer, esposa; grand-père=abuelo; grand-mère=abuela; oncle=tío; tante=tía; cousin=primo; bébé=bebé; chien=perro; âge=edad
+R La famille de Camille
+Je m'appelle Camille et j'ai vingt-deux ans. Dans ma famille, nous sommes cinq. Mon père s'appelle Hugo. Il est professeur. Ma mère s'appelle Sophie. Elle est infirmière. J'ai un frère et une sœur. Mon frère a dix ans et ma sœur a dix-sept ans. Mon oncle et ma tante habitent à Paris avec leur fille et leur bébé. Mes grands-parents ont un chien. Nous avons aussi un chat. Il s'appelle Caramel et il est très drôle.
+q ¿Cuántas personas hay en la familia? | *Cinco | Cuatro | Seis
+q ¿Qué hace la madre? | Es profesora | *Es enfermera | Es médica
+q ¿Quiénes tienen un perro? | *Los abuelos | Los tíos | Camille y sus hermanos
+
+# La semana y los números hasta cien | A1 | tras fr-4
+> Todos los días, las horas con minutos y los números grandes, que en francés se calculan.
+C Decir cualquier día y una hora exacta.
+C Entender un precio o un número hasta cien.
+== Y media, y cuarto, menos cuarto
+Y media: et demie. Y cuarto: et quart. Menos cuarto: moins le quart.
+- Il est trois heures et demie. | Son las tres y media.
+- Il est midi. | Son las doce del día.
+? «Las ocho y cuarto» es: | *huit heures et quart | huit heures moins le quart | quatre heures et huit
+? «Dix heures et demie» son las: | *10:30 | 10:15 | 9:30
+? «Son las siete menos cuarto» es: | *Il est sept heures moins le quart. | Il est sept heures et quart. | Il est six heures et quart.
+== Setenta, ochenta, noventa
+20 vingt, 30 trente, 40 quarante, 50 cinquante, 60 soixante. Después se suma y se multiplica: 70 = soixante-dix (60 + 10), 80 = quatre-vingts (4 × 20), 90 = quatre-vingt-dix (4 × 20 + 10).
+- soixante-quinze | setenta y cinco
+- quatre-vingts euros | ochenta euros
+? ¿Qué número es «quatre-vingt-dix»? | *90 | 80 | 24
+? ¿Qué número es «soixante-dix»? | *70 | 60 | 16
+? «Ochenta» es: | *quatre-vingts | huit-dix | soixante-vingt
+W un=uno; quatre=cuatro; cinq=cinco; six=seis; neuf=nueve; vingt=veinte; cent=cien; minute=minuto; midi=mediodía; minuit=medianoche; lundi=lunes; mardi=martes; mercredi=miércoles; jeudi=jueves; vendredi=viernes; semaine=semana
+D Un rendez-vous
+Nina: On se voit quand cette semaine ? | ¿Cuándo nos vemos esta semana?
+Paul: Mercredi à midi, ça te va ? | El miércoles a mediodía, ¿te va bien?
+Nina: Non, lundi, mardi et mercredi, je travaille. Vendredi ? | No, el lunes, el martes y el miércoles trabajo. ¿El viernes?
+Paul: D'accord. À quelle heure ? | De acuerdo. ¿A qué hora?
+Nina: À six heures et demie. | A las seis y media.
+Paul: Parfait. Le café est à cinq minutes du cinéma. | Perfecto. El café está a cinco minutos del cine.
+q ¿Qué día quedan? | *El viernes | El miércoles | El lunes
+q ¿A qué hora? | *A las 6:30 | A las 12:00 | A las 5:00
+
+# En la escuela de idiomas: quel y qu'est-ce que | A1 | tras fr-4
+> Inscribirte en un curso y pedir que te repitan, te expliquen o te deletreen algo.
+C Pedir que repitan o deletreen.
+C Preguntar qué, cuál y cuánto.
+== Qu'est-ce que y quel
+«Qu'est-ce que» pregunta por una cosa. «Quel, quelle, quels, quelles» acompaña a un nombre y concuerda con él.
+- Qu'est-ce que tu fais ? | ¿Qué haces?
+- Quelle est votre adresse ? | ¿Cuál es su dirección?
+? ___ tu cherches ? | *Qu'est-ce que | Quel est-ce | Pourquoi quoi
+? ___ langue parlez-vous ? | Quel | *Quelle | Quels
+? ___ est ton numéro ? | *Quel | Quelle | Qu'est-ce que
+== Vous pouvez… ?
+«Vous pouvez» más infinitivo es la forma cortés de pedir algo: «Vous pouvez répéter ?».
+- Vous pouvez répéter, s'il vous plaît ? | ¿Puede repetir, por favor?
+- Vous pouvez épeler votre nom ? | ¿Puede deletrear su apellido?
+? No entendiste. Dices: | *Vous pouvez répéter ? | Vous répétez pouvez ? | Quel répéter ?
+? Vous pouvez ___ votre nom ? | *épeler | épelez | épelle
+W question=pregunta; réponse=respuesta; quoi=qué; combien=cuánto; stylo=bolígrafo; langue=idioma; chercher=buscar; comprendre=entender; répéter=repetir; épeler=deletrear; numéro=número; téléphone=teléfono; demain=mañana; bientôt=pronto
+D À l'école de langues
+Secrétaire: Bonjour ! Est-ce que vous venez pour un cours ? | ¡Buenos días! ¿Viene por un curso?
+Iván: Oui. J'ai une question : quand est-ce que les cours commencent ? | Sí. Tengo una pregunta: ¿cuándo empiezan los cursos?
+Secrétaire: Demain, à neuf heures. Quelle langue parlez-vous ? | Mañana, a las nueve. ¿Qué idioma habla?
+Iván: Je parle espagnol et un peu anglais. | Hablo español y un poco de inglés.
+Secrétaire: Vous pouvez épeler votre nom ? | ¿Puede deletrear su apellido?
+Iván: Q, U, I, S, P, E. Combien coûte le cours ? | Q, U, I, S, P, E. ¿Cuánto cuesta el curso?
+Secrétaire: Cent vingt euros par mois. Et votre numéro de téléphone ? | Ciento veinte euros al mes. ¿Y su número de teléfono?
+Iván: Voilà. Merci, à bientôt ! | Aquí tiene. Gracias, ¡hasta pronto!
+q ¿Cuándo empiezan los cursos? | *Mañana | El martes | El mes que viene
+q ¿Qué idiomas habla Iván? | Solo español | *Español y algo de inglés | Francés y un poco de inglés
+E Escribe tres preguntas para conocer a una persona nueva: su nombre, dónde vive y qué idiomas habla. | Comment tu t'appelles ? Où est-ce que tu habites ? Quelles langues est-ce que tu parles ?
+
+# Más sonidos: u, ou, eu y las nasales | A1 | tras fr-4
+> Vocales que no existen en español. Escucha cada palabra y repítela en voz alta.
+C Distinguir «u» de «ou» al oído.
+C Pronunciar «eu», «in» y «on».
+== u, ou, eu
+«u» se dice con labios de «u» y lengua de «i» (tu). «ou» es nuestra «u» (tout). «eu» suena entre «e» y «o» (deux).
+- tu / tout | tú / todo
+- rue / roue | calle / rueda
+- dessus / dessous | encima / debajo
+? ¿Cuál suena como la «u» española? | *ou | u | eu
+? «Dessus» y «dessous»… | *no se dicen igual | suenan igual | solo cambian por escrito
+? ¿Qué palabra tiene el sonido de «tu»? | *rue | roue | tout
+== Tres nasales
+«an» y «en» son una a nasal abierta (blanc). «in» y «ain» son una e nasal (vin, pain). «on» es una o nasal (bon, maison).
+- pain, vin | pan, vino
+- bon, maison | bueno, casa
+? «Pain» y «vin» riman: | *sí, igual vocal nasal | no, nunca | solo en plural
+? ¿Cuál rima con «maison»? | *poisson | blanc | vin
+W tu=tú; tout=todo; rue=calle; roue=rueda; dessus=encima; dessous=debajo; lune=luna; rouge=rojo; fleur=flor; petit=pequeño; pain=pan; vin=vino; blanc=blanco; bon=bueno; maison=casa; poisson=pescado, pez
+R La maison de Paul
+Paul habite dans une petite maison, rue de la Lune. La porte est rouge. Dans le jardin, il y a un chat blanc et une fleur. Le soir, Paul aime le poisson, le bon pain et un peu de vin.
+q ¿De qué color es la puerta? | *Roja | Blanca | Verde
+q ¿Qué le gusta cenar? | *Pescado con pan | Solo pan | Carne con vino

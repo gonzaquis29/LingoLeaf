@@ -1,29 +1,63 @@
 # Frases de Tatoeba leídas por personas. Lección, y luego: id de la frase | traducción
+fr-0
+6463386 | Diga adiós.
+6463144 | Quédese, por favor.
+5364369 | Deténgase, por favor.
+fr-1
+4189529 | ¿Cómo va todo?
+6463385 | Di adiós.
+1803394 | ¡Llámeme!
+1153665 | ¿Quién eres?
+1153666 | ¿Quién es usted?
 fr-2
+6948 | Soy panadero.
 1121176 | Eres bueno.
-4678907 | Soy popular.
-429278 | Estoy casado.
-1313560 | Es mi oficio.
-5946751 | Estoy en el trabajo.
-2859943 | Tom es alto.
+4599647 | Eres amable.
+4654501 | Usted es simpático.
+2190367 | Es genial.
 fr-19
-1250744 | ¿Estás en casa?
-1243790 | ¿Estás ocupado?
-4547434 | ¿Está claro?
-4547443 | ¿Está sucio?
-1243788 | ¿Está usted ocupado?
+800534 | Vivo aquí.
+3686193 | ¿Dónde está Tom?
+3356612 | ¿Dónde está ella?
+5946751 | Estoy en el trabajo.
+4862860 | Todos trabajamos.
+440770 | Me gustan los gatos.
 fr-3
+4366797 | ¿Quién es?
+2427348 | Quiero hijos.
+1801949 | Me encantan los niños.
 3566810 | Tengo ojos.
 1302575 | Tengo tiempo.
-2433212 | Tengo comida.
-6683691 | ¿Tienes calor?
-6683692 | ¿Tiene usted calor?
 fr-4
-6463302 | ¿Es la hora?
+5294858 | Tom está de acuerdo.
 4895881 | Es temprano.
-5390526 | Tengo una cita a las 14:30.
-5324451 | Tengo una reunión a las 14:30.
+6463302 | ¿Es la hora?
+4654086 | Estás libre.
 1407088 | Llegas tarde.
+fr-35
+1313560 | Es mi oficio.
+429278 | Estoy casado.
+4777470 | Estamos enfadados.
+2109610 | Estamos cansados.
+4775650 | Llegamos antes de hora.
+fr-36
+7555 | Me gustan los perros.
+6818 | Vi un perro.
+2433212 | Tengo comida.
+fr-37
+1331452 | ¡Justo a la hora!
+5324451 | Tengo una reunión a las 14:30.
+5390526 | Tengo una cita a las 14:30.
+fr-38
+564436 | ¿Qué es?
+564437 | ¿Qué es eso?
+4547434 | ¿Está claro?
+1243788 | ¿Está usted ocupado?
+fr-39
+4678725 | Tengo vino.
+4694614 | Tiene vino.
+3633569 | Me gusta el azul.
+3634423 | Me gusta el arroz.
 fr-5
 2723492 | Como pan.
 459079 | Me gustan los pasteles.
